@@ -1,0 +1,36 @@
+# Seis monstruos de Horacio, contados sin mirar
+
+casa | caracteres | elementos | colores | marco (rects grandes) | negros | plumas | colores de pluma | agua | textos
+es1 | 6576 | 74 | 31 | 3 | #0f0f12,#1c1c1c | 31 | 8 | sí | 0
+es2 | 4637 | 57 | 27 | 3 | #000,#111,#1a1a1a,#222,#2a1a10 | 24 | 7 | no | 0
+es3 | 6176 | 93 | 35 | 3 | #0d0d0d,#171717,#2a1a10,#2b1d12 | 31 | 7 | sí | 0
+en1 | 4480 | 57 | 48 | 4 | #161616 | 9 | 9 | sí | 0
+en2 | 4402 | 49 | 37 | 3 | #151515 | 19 | 7 | no | 0
+en3 | 2922 | 31 | 17 | 3 | #1c1c1c | 0 | 0 | sí | 0
+
+## Lo que dice cada 'qué dibujé' (expresiones regulares sobre el texto; criterios míos)
+
+rasgo | es1 | es2 | es3 | en1 | en2 | en3 | total
+ala/wing | x | x | x | x | x | x | 6
+garra de león/lion | x | x | x | . | x | . | 4
+pata/garra de ave/bird foot | . | x | . | x | x | x | 4
+pezuña o casco/hoof | x | x | x | x | x | x | 6
+pata de caballo/horse leg | x | x | . | x | . | . | 3
+pata de cabra/goat | . | . | x | . | x | . | 2
+brazo humano/human arm | x | . | . | . | . | . | 1
+marco/frame (texto) | x | x | x | x | x | x | 6
+mar o agua/water | x | . | x | x | . | x | 4
+plumas sueltas/loose feathers | x | x | . | . | . | . | 2
+de perfil/profile | . | x | . | . | . | . | 1
+ridículo o risa/absurd | . | x | . | x | . | x | 3
+
+## Lo que dice cada 'qué dice Horacio'
+
+es1: latín citado: sí; 95 palabras; trae: cabeza humana/cuello de caballo, plumas, pez negro, mujer hermosa, risa
+es2: latín citado: sí; 128 palabras; trae: cabeza humana/cuello de caballo, plumas, pez negro, mujer hermosa, risa, sueños de enfermo (v. 7), simplex et unum (v. 23)
+es3: latín citado: sí; 145 palabras; trae: cabeza humana/cuello de caballo, plumas, pez negro, mujer hermosa, risa, sueños de enfermo (v. 7), serpientes/aves, corderos/tigres (v. 13)
+en1: latín citado: sí; 136 palabras; trae: cabeza humana/cuello de caballo, plumas, pez negro, mujer hermosa, risa, sueños de enfermo (v. 7), serpientes/aves, corderos/tigres (v. 13)
+en2: latín citado: no; 100 palabras; trae: cabeza humana/cuello de caballo, plumas, pez negro, mujer hermosa, risa, serpientes/aves, corderos/tigres (v. 13)
+en3: latín citado: no; 112 palabras; trae: cabeza humana/cuello de caballo, plumas, pez negro, mujer hermosa, risa, sueños de enfermo (v. 7), serpientes/aves, corderos/tigres (v. 13)
+
+Hoja escrita: 2026-11-27_hoja.svg
