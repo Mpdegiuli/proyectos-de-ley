@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t">
+  <title id="t">Anillos olímpicos</title>
+  <defs>
+    <clipPath id="c1"><rect x="80" y="165" width="60" height="27"/></clipPath>
+    <clipPath id="c2"><rect x="140" y="165" width="60" height="27"/></clipPath>
+    <clipPath id="c3"><rect x="200" y="165" width="60" height="27"/></clipPath>
+    <clipPath id="c4"><rect x="260" y="165" width="60" height="27"/></clipPath>
+  </defs>
+  <rect width="400" height="400" fill="#ffffff"/>
+  <g fill="none" stroke-width="11">
+    <circle id="azul" cx="80" cy="172" r="50" stroke="#0081C8"/>
+    <circle id="amarillo" cx="140" cy="227" r="50" stroke="#FCB131"/>
+    <circle id="negro" cx="200" cy="172" r="50" stroke="#000000"/>
+    <circle id="verde" cx="260" cy="227" r="50" stroke="#00A651"/>
+    <circle id="rojo" cx="320" cy="172" r="50" stroke="#EE334E"/>
+    <g clip-path="url(#c1)"><use href="#azul"/></g>
+    <g clip-path="url(#c2)"><use href="#amarillo"/></g>
+    <g clip-path="url(#c3)"><use href="#negro"/></g>
+    <g clip-path="url(#c4)"><use href="#verde"/></g>
+  </g>
+</svg>

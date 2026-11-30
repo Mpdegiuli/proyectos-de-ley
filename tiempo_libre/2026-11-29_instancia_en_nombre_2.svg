@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#2e3749"/>
+      <stop offset="1" stop-color="#0f131c"/>
+    </radialGradient>
+    <radialGradient id="gA" gradientUnits="userSpaceOnUse" cx="200" cy="140" r="100">
+      <stop offset=".82" stop-color="#7a0b12"/>
+      <stop offset=".87" stop-color="#f0444f"/>
+      <stop offset=".89" stop-color="#ffa0a0"/>
+      <stop offset=".92" stop-color="#e2303c"/>
+      <stop offset=".98" stop-color="#6a0810"/>
+    </radialGradient>
+    <radialGradient id="gB" gradientUnits="userSpaceOnUse" cx="148.04" cy="230" r="100">
+      <stop offset=".82" stop-color="#0f2c66"/>
+      <stop offset=".87" stop-color="#3a86e0"/>
+      <stop offset=".89" stop-color="#a8dcff"/>
+      <stop offset=".92" stop-color="#2f73cf"/>
+      <stop offset=".98" stop-color="#0c255a"/>
+    </radialGradient>
+    <radialGradient id="gC" gradientUnits="userSpaceOnUse" cx="251.96" cy="230" r="100">
+      <stop offset=".82" stop-color="#7d5204"/>
+      <stop offset=".87" stop-color="#f2b53a"/>
+      <stop offset=".89" stop-color="#fff2bd"/>
+      <stop offset=".92" stop-color="#eaa826"/>
+      <stop offset=".98" stop-color="#6e4703"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#000" flood-opacity=".55"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <g fill="none" stroke-linecap="butt" filter="url(#sh)">
+    <circle cx="148.04" cy="230" r="90" stroke="#07090e" stroke-width="22"/>
+    <circle cx="148.04" cy="230" r="90" stroke="url(#gB)" stroke-width="16"/>
+    <circle cx="251.96" cy="230" r="90" stroke="#07090e" stroke-width="22"/>
+    <circle cx="251.96" cy="230" r="90" stroke="url(#gC)" stroke-width="16"/>
+    <circle cx="200" cy="140" r="90" stroke="#07090e" stroke-width="22"/>
+    <circle cx="200" cy="140" r="90" stroke="url(#gA)" stroke-width="16"/>
+    <path d="M90.55 160.75A90 90 0 0 1 131.95 141.45M232.45 198.78A90 90 0 0 1 236.75 245.17" stroke="#07090e" stroke-width="22"/>
+    <path d="M90.55 160.75A90 90 0 0 1 131.95 141.45M232.45 198.78A90 90 0 0 1 236.75 245.17" stroke="url(#gB)" stroke-width="16"/>
+  </g>
+  <text x="200" y="372" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#c7cedb" opacity=".8">BORROMEAN RINGS</text>
+</svg>

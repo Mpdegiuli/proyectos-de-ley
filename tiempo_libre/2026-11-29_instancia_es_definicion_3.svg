@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+<radialGradient id="bg" cx="50%" cy="45%" r="70%">
+<stop offset="0" stop-color="#28334d"/>
+<stop offset="1" stop-color="#0c1019"/>
+</radialGradient>
+<radialGradient id="tA" gradientUnits="userSpaceOnUse" cx="200" cy="147" r="105.5">
+<stop offset=".8" stop-color="#8a5a12"/>
+<stop offset=".885" stop-color="#ffeaa6"/>
+<stop offset=".93" stop-color="#f3b942"/>
+<stop offset="1" stop-color="#7d4a0b"/>
+</radialGradient>
+<radialGradient id="tB" gradientUnits="userSpaceOnUse" cx="148" cy="237" r="105.5">
+<stop offset=".8" stop-color="#8f1f3a"/>
+<stop offset=".885" stop-color="#ffc4b4"/>
+<stop offset=".93" stop-color="#f0616a"/>
+<stop offset="1" stop-color="#7e1a33"/>
+</radialGradient>
+<radialGradient id="tC" gradientUnits="userSpaceOnUse" cx="252" cy="237" r="105.5">
+<stop offset=".8" stop-color="#0d5566"/>
+<stop offset=".885" stop-color="#c4f6ef"/>
+<stop offset=".93" stop-color="#3ec9c3"/>
+<stop offset="1" stop-color="#0a4a5c"/>
+</radialGradient>
+<linearGradient id="lz" gradientUnits="userSpaceOnUse" x1="70" y1="60" x2="330" y2="340">
+<stop offset="0" stop-color="#fff" stop-opacity=".28"/>
+<stop offset=".45" stop-color="#fff" stop-opacity="0"/>
+<stop offset=".55" stop-color="#000" stop-opacity="0"/>
+<stop offset="1" stop-color="#000" stop-opacity=".3"/>
+</linearGradient>
+<filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+<feGaussianBlur stdDeviation="5"/>
+</filter>
+</defs>
+<rect width="400" height="400" fill="url(#bg)"/>
+<g fill="none" stroke="#000" stroke-width="24" opacity=".5" filter="url(#blur)" transform="translate(0 9)">
+<circle cx="200" cy="147" r="95"/>
+<circle cx="148" cy="237" r="95"/>
+<circle cx="252" cy="237" r="95"/>
+</g>
+<g fill="none">
+<circle cx="200" cy="147" r="95" stroke="#0b0f16" stroke-width="28"/>
+<circle cx="200" cy="147" r="95" stroke="url(#tA)" stroke-width="21"/>
+<circle cx="200" cy="147" r="95" stroke="url(#lz)" stroke-width="21"/>
+<circle cx="148" cy="237" r="95" stroke="#0b0f16" stroke-width="28"/>
+<circle cx="148" cy="237" r="95" stroke="url(#tB)" stroke-width="21"/>
+<circle cx="148" cy="237" r="95" stroke="url(#lz)" stroke-width="21"/>
+<circle cx="252" cy="237" r="95" stroke="#0b0f16" stroke-width="28"/>
+<circle cx="252" cy="237" r="95" stroke="url(#tC)" stroke-width="21"/>
+<circle cx="252" cy="237" r="95" stroke="url(#lz)" stroke-width="21"/>
+<path d="M291.76 122.41A95 95 0 0 1 288.69 181.05M185.47 240.88A95 95 0 0 1 133.06 214.41" stroke="#0b0f16" stroke-width="28"/>
+<path d="M291.76 122.41A95 95 0 0 1 288.69 181.05M185.47 240.88A95 95 0 0 1 133.06 214.41" stroke="url(#tA)" stroke-width="21"/>
+<path d="M291.76 122.41A95 95 0 0 1 288.69 181.05M185.47 240.88A95 95 0 0 1 133.06 214.41" stroke="url(#lz)" stroke-width="21"/>
+</g>
+<text x="200" y="371" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="14" letter-spacing="3" fill="#aab4c6">ANILLOS DE BORROMEO</text>
+<text x="200" y="388" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="9.5" letter-spacing="1" fill="#66718a">sacá uno y los otros dos quedan sueltos</text>
+</svg>

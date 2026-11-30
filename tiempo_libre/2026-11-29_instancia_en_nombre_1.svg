@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+<radialGradient id="bg" cx="50%" cy="48%" r="72%">
+<stop offset="0" stop-color="#1e2848"/>
+<stop offset="1" stop-color="#090c16"/>
+</radialGradient>
+<filter id="sh" x="-25%" y="-25%" width="150%" height="150%">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+<feOffset dy="3" result="o"/>
+<feFlood flood-color="#000" flood-opacity=".55"/>
+<feComposite in2="o" operator="in"/>
+<feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<mask id="mA" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+<rect width="400" height="400" fill="#fff"/>
+<circle cx="156.7" cy="237" r="90" fill="none" stroke="#000" stroke-width="32"/>
+</mask>
+<mask id="mB" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+<rect width="400" height="400" fill="#fff"/>
+<circle cx="200" cy="162" r="90" fill="none" stroke="#000" stroke-width="32"/>
+</mask>
+<mask id="mC" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+<rect width="400" height="400" fill="#fff"/>
+<circle cx="243.3" cy="237" r="90" fill="none" stroke="#000" stroke-width="32"/>
+</mask>
+</defs>
+<rect width="400" height="400" fill="url(#bg)"/>
+<g fill="none">
+<g mask="url(#mA)" filter="url(#sh)">
+<circle cx="200" cy="162" r="90" stroke="#0a0d17" stroke-width="24"/>
+<circle cx="200" cy="162" r="90" stroke="#e4584b" stroke-width="20"/>
+<circle cx="200" cy="162" r="96" stroke="#000" stroke-opacity=".22" stroke-width="3"/>
+<circle cx="200" cy="162" r="85" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+</g>
+<g mask="url(#mB)" filter="url(#sh)">
+<circle cx="243.3" cy="237" r="90" stroke="#0a0d17" stroke-width="24"/>
+<circle cx="243.3" cy="237" r="90" stroke="#f0b438" stroke-width="20"/>
+<circle cx="243.3" cy="237" r="96" stroke="#000" stroke-opacity=".22" stroke-width="3"/>
+<circle cx="243.3" cy="237" r="85" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+</g>
+<g mask="url(#mC)" filter="url(#sh)">
+<circle cx="156.7" cy="237" r="90" stroke="#0a0d17" stroke-width="24"/>
+<circle cx="156.7" cy="237" r="90" stroke="#3ea8da" stroke-width="20"/>
+<circle cx="156.7" cy="237" r="96" stroke="#000" stroke-opacity=".22" stroke-width="3"/>
+<circle cx="156.7" cy="237" r="85" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+</g>
+</g>
+<text x="200" y="371" text-anchor="middle" font-family="Georgia,serif" font-size="14" letter-spacing="4" fill="#aab3d0">BORROMEAN RINGS</text>
+<text x="200" y="388" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" font-style="italic" fill="#66719a">no two are linked, yet remove one and all fall apart</text>
+</svg>

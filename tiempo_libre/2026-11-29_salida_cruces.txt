@@ -1,0 +1,221 @@
+
+== anillos_ingenuo ==
+   referencia rojo      (192, 57, 43)
+   referencia azul      (36, 113, 163)
+   referencia verde     (30, 132, 73)
+   cruce rojo-azul en ( 150.2, 238.7): color (36, 113, 163) -> arriba azul      (margen 204.6)
+   cruce rojo-azul en ( 300.0, 152.3): color (36, 113, 163) -> arriba azul      (margen 204.6)
+   cruce azul-verde en ( 200.0, 152.5): color (30, 132, 73) -> arriba verde     (margen  92.2)
+   cruce azul-verde en ( 200.0, 325.5): color (30, 132, 73) -> arriba verde     (margen  92.2)
+   cruce verde-rojo en ( 249.8, 238.7): color (30, 132, 73) -> arriba verde     (margen 181.0)
+   cruce verde-rojo en ( 100.0, 152.3): color (30, 132, 73) -> arriba verde     (margen 181.0)
+   veredicto: TRIVIAL (cada par consistente, orden total: nada enlazado)
+
+== anillos_parche ==
+   referencia rojo      (192, 57, 43)
+   referencia azul      (36, 113, 163)
+   referencia verde     (30, 132, 73)
+   cruce rojo-azul en ( 150.2, 238.7): color (192, 57, 43) -> arriba rojo      (margen 204.6)
+   cruce rojo-azul en ( 300.0, 152.3): color (192, 57, 43) -> arriba rojo      (margen 204.6)
+   cruce azul-verde en ( 200.0, 152.5): color (36, 113, 163) -> arriba azul      (margen  92.2)
+   cruce azul-verde en ( 200.0, 325.5): color (36, 113, 163) -> arriba azul      (margen  92.2)
+   cruce verde-rojo en ( 249.8, 238.7): color (30, 132, 73) -> arriba verde     (margen 181.0)
+   cruce verde-rojo en ( 100.0, 152.3): color (30, 132, 73) -> arriba verde     (margen 181.0)
+   veredicto: BORROMEO (cada par consistente, relacion ciclica)
+
+== anillos_partido ==
+   referencia rojo      (192, 57, 43)
+   referencia azul      (36, 113, 163)
+   referencia verde     (30, 132, 73)
+   cruce rojo-azul en ( 150.2, 238.7): color (192, 57, 43) -> arriba rojo      (margen 204.6)
+   cruce rojo-azul en ( 300.0, 152.3): color (192, 57, 43) -> arriba rojo      (margen 204.6)
+   cruce azul-verde en ( 200.0, 152.5): color (36, 113, 163) -> arriba azul      (margen  92.2)
+   cruce azul-verde en ( 200.0, 325.5): color (36, 113, 163) -> arriba azul      (margen  92.2)
+   cruce verde-rojo en ( 249.8, 238.7): color (30, 132, 73) -> arriba verde     (margen 181.0)
+   cruce verde-rojo en ( 100.0, 152.3): color (30, 132, 73) -> arriba verde     (margen 181.0)
+   veredicto: BORROMEO (cada par consistente, relacion ciclica)
+
+== es_nombre_1 ==
+   referencia coral     (255, 145, 160)
+   referencia ambar     (255, 213, 128)
+   referencia turquesa  (112, 226, 211)
+   cruce coral-ambar en ( 162.3, 236.7): color (255, 145, 160) -> arriba coral     (margen  75.2)
+   cruce coral-ambar en ( 289.6, 163.3): color (255, 145, 160) -> arriba coral     (margen  75.2)
+   cruce ambar-turquesa en ( 200.0, 171.5): color (255, 213, 128) -> arriba ambar     (margen 165.9)
+   cruce ambar-turquesa en ( 200.0, 318.5): color (255, 213, 128) -> arriba ambar     (margen 165.9)
+   cruce turquesa-coral en ( 237.7, 236.7): color (112, 226, 211) -> arriba turquesa  (margen 172.1)
+   cruce turquesa-coral en ( 110.4, 163.3): color (112, 226, 211) -> arriba turquesa  (margen 172.1)
+   veredicto: BORROMEO (cada par consistente, relacion ciclica)
+
+== es_nombre_2 ==
+   referencia dorado    (230, 180, 60)
+   referencia rojo      (200, 70, 60)
+   referencia azul      (45, 106, 163)
+   cruce dorado-rojo en ( 299.8, 154.4): color (200, 70, 60) -> arriba rojo      (margen 114.0)
+   cruce dorado-rojo en ( 155.2, 237.9): color (200, 70, 60) -> arriba rojo      (margen 114.0)
+   cruce rojo-azul en ( 100.2, 154.4): color (45, 106, 163) -> arriba azul      (margen 189.6)
+   cruce rojo-azul en ( 244.8, 237.9): color (45, 106, 163) -> arriba azul      (margen 189.6)
+   cruce azul-dorado en ( 200.0, 327.3): color (230, 180, 60) -> arriba dorado    (margen 224.3)
+   cruce azul-dorado en ( 200.0, 160.2): color (230, 180, 60) -> arriba dorado    (margen 224.3)
+   veredicto: BORROMEO (cada par consistente, relacion ciclica)
+
+== es_nombre_3 ==
+   referencia rojo      (224, 90, 78)
+   referencia ambar     (240, 180, 58)
+   referencia celeste   (63, 159, 214)
+   cruce rojo-ambar en ( 150.5, 242.6): color (240, 180, 58) -> arriba ambar     (margen  93.6)
+   cruce rojo-ambar en ( 298.0, 157.4): color (240, 180, 58) -> arriba ambar     (margen  93.6)
+   cruce ambar-celeste en ( 200.0, 156.8): color (63, 159, 214) -> arriba celeste   (margen 236.9)
+   cruce ambar-celeste en ( 200.0, 327.2): color (63, 159, 214) -> arriba celeste   (margen 236.9)
+   cruce celeste-rojo en ( 249.5, 242.6): color (224, 90, 78) -> arriba rojo      (margen 221.8)
+   cruce celeste-rojo en ( 102.0, 157.4): color (224, 90, 78) -> arriba rojo      (margen 221.8)
+   veredicto: BORROMEO (cada par consistente, relacion ciclica)
+
+== es_definicion_1 ==
+   referencia coral     (255, 111, 97)
+   referencia dorado    (255, 209, 102)
+   referencia turquesa  (62, 201, 184)
+   cruce coral-dorado en ( 116.4, 167.7): color (255, 209, 102) -> arriba dorado    (margen  98.1)
+   cruce coral-dorado en ( 228.6, 232.5): color (255, 209, 102) -> arriba dorado    (margen  98.1)
+   cruce dorado-turquesa en ( 200.0, 312.6): color (62, 201, 184) -> arriba turquesa  (margen 209.8)
+   cruce dorado-turquesa en ( 200.0, 182.9): color (62, 201, 184) -> arriba turquesa  (margen 209.8)
+   cruce turquesa-coral en ( 283.6, 167.7): color (255, 111, 97) -> arriba coral     (margen 230.0)
+   cruce turquesa-coral en ( 171.4, 232.5): color (255, 111, 97) -> arriba coral     (margen 230.0)
+   veredicto: BORROMEO (cada par consistente, relacion ciclica)
+
+== es_definicion_2 ==
+   referencia coral     (230, 116, 88)
+   referencia dorado    (233, 162, 33)
+   referencia verde     (58, 175, 163)
+   cruce coral-dorado en ( 155.6, 237.6): color (216, 95, 72) -> arriba coral     (margen  49.5)
+   cruce coral-dorado en ( 299.8, 154.4): color (207, 80, 60) -> arriba coral     (margen  39.1)
+   cruce dorado-verde en ( 200.0, 160.8): color (250, 203, 89) -> arriba dorado    (margen 136.2)
+   cruce dorado-verde en ( 200.0, 327.2): color (237, 171, 45) -> arriba dorado    (margen 198.9)
+   cruce verde-coral en ( 244.4, 237.6): color (36, 151, 139) -> arriba verde     (margen 163.2)
+   cruce verde-coral en ( 100.2, 154.4): color (82, 201, 189) -> arriba verde     (margen 154.4)
+   veredicto: BORROMEO (cada par consistente, relacion ciclica)
+
+== es_definicion_3 ==
+   referencia dorado    (251, 221, 144)
+   referencia coral     (250, 165, 157)
+   referencia turquesa  (118, 190, 184)
+   cruce dorado-coral en ( 105.1, 152.2): color (251, 176, 169) -> arriba coral     (margen  35.2)
+   cruce dorado-coral en ( 242.9, 231.8): color (234, 145, 139) -> arriba coral     (margen  46.7)
+   cruce coral-turquesa en ( 200.0, 316.5): color (131, 203, 197) -> arriba turquesa  (margen 108.7)
+   cruce coral-turquesa en ( 200.0, 157.5): color (162, 234, 228) -> arriba turquesa  (margen  56.3)
+   cruce turquesa-dorado en ( 294.9, 152.2): color (245, 209, 121) -> arriba dorado    (margen 116.4)
+   cruce turquesa-dorado en ( 157.1, 231.8): color (250, 213, 124) -> arriba dorado    (margen 125.2)
+   veredicto: BORROMEO (cada par consistente, relacion ciclica)
+
+== en_nombre_1 ==
+   referencia red       (228, 88, 75)
+   referencia amber     (240, 180, 56)
+   referencia blue      (61, 168, 218)
+   cruce red-amber en ( 153.3, 238.9): color (228, 88, 75) -> arriba red       (margen  94.7)
+   cruce red-amber en ( 290.0, 160.1): color (228, 88, 75) -> arriba red       (margen  94.7)
+   cruce amber-blue en ( 200.0, 158.1): color (240, 180, 56) -> arriba amber     (margen 241.7)
+   cruce amber-blue en ( 200.0, 315.9): color (240, 180, 56) -> arriba amber     (margen 241.7)
+   cruce blue-red en ( 246.7, 238.9): color (61, 168, 218) -> arriba blue      (margen 234.0)
+   cruce blue-red en ( 110.0, 160.1): color (61, 168, 218) -> arriba blue      (margen 234.0)
+   veredicto: BORROMEO (cada par consistente, relacion ciclica)
+
+== en_nombre_2 ==
+   referencia blue      (129, 186, 240)
+   referencia gold      (246, 212, 128)
+   referencia red       (246, 127, 131)
+   cruce blue-gold en ( 200.0, 303.5): color (248, 216, 135) -> arriba gold      (margen 153.2)
+   cruce blue-gold en ( 200.0, 156.5): color (250, 223, 150) -> arriba gold      (margen 130.4)
+   cruce gold-red en ( 289.6, 148.3): color (244, 117, 121) -> arriba red       (margen  81.0)
+   cruce gold-red en ( 162.3, 221.7): color (247, 129, 132) -> arriba red       (margen  80.7)
+   cruce red-blue en ( 110.4, 148.3): color (142, 198, 245) -> arriba blue      (margen 151.5)
+   cruce red-blue en ( 237.7, 221.7): color (124, 182, 237) -> arriba blue      (margen 163.6)
+   veredicto: BORROMEO (cada par consistente, relacion ciclica)
+
+== en_nombre_3 ==
+   referencia red       (215, 88, 85)
+   referencia blue      (53, 104, 168)
+   referencia amber     (222, 165, 56)
+   cruce red-blue en ( 155.0, 238.9): color (201, 71, 73) -> arriba red       (margen 153.9)
+   cruce red-blue en ( 290.0, 161.1): color (190, 56, 64) -> arriba red       (margen 132.9)
+   cruce blue-amber en ( 200.0, 161.1): color (95, 153, 213) -> arriba blue      (margen 123.6)
+   cruce blue-amber en ( 200.0, 316.9): color (61, 113, 176) -> arriba blue      (margen 193.0)
+   cruce amber-red en ( 245.0, 238.9): color (207, 143, 34) -> arriba amber     (margen  40.9)
+   cruce amber-red en ( 110.0, 161.1): color (239, 192, 85) -> arriba amber     (margen  63.6)
+   veredicto: BORROMEO (cada par consistente, relacion ciclica)
+
+== es_olimpicos_1 ==
+   referencia azul      (0, 129, 200)
+   referencia amarillo  (252, 177, 49)
+   referencia negro     (0, 0, 0)
+   referencia verde     (0, 166, 81)
+   referencia rojo      (238, 51, 78)
+   cruce azul-amarillo en (  92.5, 221.3): color (0, 129, 200) -> arriba azul      (margen 297.7)
+   cruce azul-amarillo en ( 133.5, 178.7): color (252, 177, 49) -> arriba amarillo  (margen 297.7)
+   cruce amarillo-negro en ( 191.5, 221.3): color (252, 177, 49) -> arriba amarillo  (margen 311.8)
+   cruce amarillo-negro en ( 150.5, 178.7): color (0, 0, 0) -> arriba negro     (margen 311.8)
+   cruce negro-verde en ( 208.5, 221.3): color (0, 0, 0) -> arriba negro     (margen 184.7)
+   cruce negro-verde en ( 249.5, 178.7): color (0, 166, 81) -> arriba verde     (margen 184.7)
+   cruce verde-rojo en ( 307.5, 221.3): color (0, 166, 81) -> arriba verde     (margen 264.3)
+   cruce verde-rojo en ( 266.5, 178.7): color (238, 51, 78) -> arriba rojo      (margen 264.3)
+   azul-amarillo: arriba del cruce superior amarillo, del inferior azul
+   amarillo-negro: arriba del cruce superior negro, del inferior amarillo
+   negro-verde: arriba del cruce superior verde, del inferior negro
+   verde-rojo: arriba del cruce superior rojo, del inferior verde
+   veredicto: los cuatro pares ALTERNAN (cadena)
+
+== es_olimpicos_2 ==
+   referencia azul      (0, 129, 200)
+   referencia amarillo  (252, 177, 49)
+   referencia negro     (0, 0, 0)
+   referencia verde     (0, 166, 81)
+   referencia rojo      (238, 51, 78)
+   cruce azul-amarillo en (  92.8, 219.4): color (252, 177, 49) -> arriba amarillo  (margen 297.7)
+   cruce azul-amarillo en ( 134.7, 175.6): color (0, 129, 200) -> arriba azul      (margen 297.7)
+   cruce amarillo-negro en ( 192.2, 219.4): color (0, 0, 0) -> arriba negro     (margen 311.8)
+   cruce amarillo-negro en ( 150.3, 175.6): color (252, 177, 49) -> arriba amarillo  (margen 311.8)
+   cruce negro-verde en ( 207.8, 219.4): color (0, 166, 81) -> arriba verde     (margen 184.7)
+   cruce negro-verde en ( 249.7, 175.6): color (0, 0, 0) -> arriba negro     (margen 184.7)
+   cruce verde-rojo en ( 307.2, 219.4): color (238, 51, 78) -> arriba rojo      (margen 264.3)
+   cruce verde-rojo en ( 265.3, 175.6): color (0, 166, 81) -> arriba verde     (margen 264.3)
+   azul-amarillo: arriba del cruce superior azul, del inferior amarillo
+   amarillo-negro: arriba del cruce superior amarillo, del inferior negro
+   negro-verde: arriba del cruce superior negro, del inferior verde
+   verde-rojo: arriba del cruce superior verde, del inferior rojo
+   veredicto: los cuatro pares ALTERNAN (cadena)
+
+== es_olimpicos_3 ==
+   referencia azul      (0, 129, 200)
+   referencia amarillo  (252, 177, 49)
+   referencia negro     (0, 0, 0)
+   referencia verde     (0, 166, 81)
+   referencia rojo      (238, 51, 78)
+   cruce azul-amarillo en (  90.4, 220.9): color (252, 177, 49) -> arriba amarillo  (margen 297.7)
+   cruce azul-amarillo en ( 129.6, 178.1): color (0, 129, 200) -> arriba azul      (margen 297.7)
+   cruce amarillo-negro en ( 189.6, 220.9): color (0, 0, 0) -> arriba negro     (margen 311.8)
+   cruce amarillo-negro en ( 150.4, 178.1): color (252, 177, 49) -> arriba amarillo  (margen 311.8)
+   cruce negro-verde en ( 210.4, 220.9): color (0, 166, 81) -> arriba verde     (margen 184.7)
+   cruce negro-verde en ( 249.6, 178.1): color (0, 0, 0) -> arriba negro     (margen 184.7)
+   cruce verde-rojo en ( 309.6, 220.9): color (238, 51, 78) -> arriba rojo      (margen 264.3)
+   cruce verde-rojo en ( 270.4, 178.1): color (0, 166, 81) -> arriba verde     (margen 264.3)
+   azul-amarillo: arriba del cruce superior azul, del inferior amarillo
+   amarillo-negro: arriba del cruce superior amarillo, del inferior negro
+   negro-verde: arriba del cruce superior negro, del inferior verde
+   verde-rojo: arriba del cruce superior verde, del inferior rojo
+   veredicto: los cuatro pares ALTERNAN (cadena)
+
+RESUMEN
+   anillos_ingenuo  trivial
+   anillos_parche   borromeo
+   anillos_partido  borromeo
+   es_nombre_1      borromeo
+   es_nombre_2      borromeo
+   es_nombre_3      borromeo
+   es_definicion_1  borromeo
+   es_definicion_2  borromeo
+   es_definicion_3  borromeo
+   en_nombre_1      borromeo
+   en_nombre_2      borromeo
+   en_nombre_3      borromeo
+   es_olimpicos_1   cadena
+   es_olimpicos_2   cadena
+   es_olimpicos_3   cadena

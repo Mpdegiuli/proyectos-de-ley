@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="bg" gradientUnits="userSpaceOnUse" cx="200" cy="215" r="270">
+      <stop offset="0" stop-color="#2c3264"/>
+      <stop offset="1" stop-color="#0e1122"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <mask id="ma" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+      <rect width="400" height="400" fill="#fff"/>
+      <circle cx="148.04" cy="245" r="90" fill="none" stroke="#000" stroke-width="32"/>
+    </mask>
+    <mask id="mb" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+      <rect width="400" height="400" fill="#fff"/>
+      <circle cx="200" cy="155" r="90" fill="none" stroke="#000" stroke-width="32"/>
+    </mask>
+    <mask id="mc" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+      <rect width="400" height="400" fill="#fff"/>
+      <circle cx="251.96" cy="245" r="90" fill="none" stroke="#000" stroke-width="32"/>
+    </mask>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#bg)"/>
+
+  <g fill="none" stroke-width="22" opacity=".55" filter="url(#glow)">
+    <circle cx="200" cy="155" r="90" stroke="#ff5d73"/>
+    <circle cx="251.96" cy="245" r="90" stroke="#ffc145"/>
+    <circle cx="148.04" cy="245" r="90" stroke="#2dd4bf"/>
+  </g>
+
+  <g fill="none" mask="url(#ma)">
+    <circle cx="200" cy="155" r="90" stroke="#ff5d73" stroke-width="22"/>
+    <circle cx="200" cy="155" r="90" stroke="#fff" stroke-opacity=".32" stroke-width="7"/>
+  </g>
+  <g fill="none" mask="url(#mb)">
+    <circle cx="251.96" cy="245" r="90" stroke="#ffc145" stroke-width="22"/>
+    <circle cx="251.96" cy="245" r="90" stroke="#fff" stroke-opacity=".32" stroke-width="7"/>
+  </g>
+  <g fill="none" mask="url(#mc)">
+    <circle cx="148.04" cy="245" r="90" stroke="#2dd4bf" stroke-width="22"/>
+    <circle cx="148.04" cy="245" r="90" stroke="#fff" stroke-opacity=".32" stroke-width="7"/>
+  </g>
+</svg>

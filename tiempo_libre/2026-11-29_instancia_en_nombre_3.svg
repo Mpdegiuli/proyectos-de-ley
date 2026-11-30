@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+<radialGradient id="bg" gradientUnits="userSpaceOnUse" cx="200" cy="190" r="270">
+<stop offset="0" stop-color="#fdfaf3"/>
+<stop offset="1" stop-color="#e7dfcc"/>
+</radialGradient>
+<linearGradient id="gA" gradientUnits="userSpaceOnUse" x1="110" y1="71" x2="290" y2="251">
+<stop offset="0" stop-color="#f27a6c"/>
+<stop offset="1" stop-color="#ad2330"/>
+</linearGradient>
+<linearGradient id="gB" gradientUnits="userSpaceOnUse" x1="155" y1="149" x2="335" y2="329">
+<stop offset="0" stop-color="#6aa8e2"/>
+<stop offset="1" stop-color="#1c4b8e"/>
+</linearGradient>
+<linearGradient id="gC" gradientUnits="userSpaceOnUse" x1="65" y1="149" x2="245" y2="329">
+<stop offset="0" stop-color="#f8cd62"/>
+<stop offset="1" stop-color="#c27a0c"/>
+</linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+<feOffset dy="4" result="o"/>
+<feFlood flood-color="#3b2e20" flood-opacity="0.3"/>
+<feComposite in2="o" operator="in"/>
+<feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<mask id="mA" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+<rect width="400" height="400" fill="#fff"/>
+<path d="M241.9 215.7A90 90 0 0 1 241.9 262.3M91.4 175.4A90 90 0 0 1 131.7 152.1" fill="none" stroke="#000" stroke-width="26"/>
+</mask>
+<mask id="mB" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+<rect width="400" height="400" fill="#fff"/>
+<path d="M286.9 137.7A90 90 0 0 1 286.9 184.3M176.7 247.9A90 90 0 0 1 136.4 224.6" fill="none" stroke="#000" stroke-width="26"/>
+</mask>
+<mask id="mC" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+<rect width="400" height="400" fill="#fff"/>
+<path d="M221.7 325.9A90 90 0 0 1 181.4 302.6M181.4 175.4A90 90 0 0 1 221.7 152.1" fill="none" stroke="#000" stroke-width="26"/>
+</mask>
+</defs>
+<rect width="400" height="400" fill="url(#bg)"/>
+<g fill="none" stroke-width="14" filter="url(#sh)">
+<circle cx="200" cy="161" r="90" stroke="url(#gA)" mask="url(#mA)"/>
+<circle cx="245" cy="239" r="90" stroke="url(#gB)" mask="url(#mB)"/>
+<circle cx="155" cy="239" r="90" stroke="url(#gC)" mask="url(#mC)"/>
+</g>
+<text x="200" y="368" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="14" letter-spacing="3" fill="#5c5247">BORROMEAN RINGS</text>
+<text x="200" y="386" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="10.5" font-style="italic" fill="#8b8072">any two are unlinked &#183; all three are inseparable</text>
+</svg>

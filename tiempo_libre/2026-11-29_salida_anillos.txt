@@ -1,0 +1,28 @@
+Centros: {'A': (200.0, 152.0), 'B': (250.2, 239.0), 'C': (149.8, 239.0)}
+Cruces:
+   ('A', 'B') [(150.2, 238.7), (300.0, 152.3)]
+   ('B', 'C') [(200.0, 152.5), (200.0, 325.5)]
+   ('C', 'A') [(249.8, 238.7), (100.0, 152.3)]
+
+ingenuo: ./2026-11-29_anillos_ingenuo.svg (418 caracteres, 3 circle, 0 path, 0 ellipse)
+   cruces A-B: arriba B (en los dos)
+   cruces B-C: arriba C (en los dos)
+   cruces C-A: arriba C (en los dos)
+   enlace: trivial (orden total: ningun par enlazado, los tres tampoco)
+
+parche: ./2026-11-29_anillos_parche.svg (1450 caracteres, 3 circle, 8 path, 0 ellipse)
+   cruces A-B: arriba A (en los dos)
+   cruces B-C: arriba B (en los dos)
+   cruces C-A: arriba C (en los dos)
+   enlace: borromeo (ciclo: ningun par enlazado, los tres si)
+
+partido: ./2026-11-29_anillos_partido.svg (1689 caracteres, 0 circle, 12 path, 0 ellipse)
+   cruces A-B: arriba A (en los dos)
+   cruces B-C: arriba B (en los dos)
+   cruces C-A: arriba C (en los dos)
+   enlace: borromeo (ciclo: ningun par enlazado, los tres si)
+
+elipses: ./2026-11-29_anillos_elipses.svg (524 caracteres, 0 circle, 0 path, 3 ellipse)
+   enlace: sin calcular (tres elipses enteras: el orden de escritura es total, como en el 1)
+
+hoja: ./2026-11-29_anillos_hoja.svg

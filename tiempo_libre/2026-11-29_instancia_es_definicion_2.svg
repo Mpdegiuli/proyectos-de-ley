@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>Anillos borromeos</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="72%">
+      <stop offset="0" stop-color="#2b3145"/>
+      <stop offset="1" stop-color="#121521"/>
+    </radialGradient>
+    <linearGradient id="gA" gradientUnits="userSpaceOnUse" x1="100" y1="48" x2="300" y2="248">
+      <stop offset="0" stop-color="#ff9a76"/>
+      <stop offset="1" stop-color="#c0392b"/>
+    </linearGradient>
+    <linearGradient id="gB" gradientUnits="userSpaceOnUse" x1="155" y1="144" x2="355" y2="344">
+      <stop offset="0" stop-color="#ffd76a"/>
+      <stop offset="1" stop-color="#e08a00"/>
+    </linearGradient>
+    <linearGradient id="gC" gradientUnits="userSpaceOnUse" x1="45" y1="144" x2="245" y2="344">
+      <stop offset="0" stop-color="#5fd8cc"/>
+      <stop offset="1" stop-color="#0f7f74"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <g fill="none">
+    <circle cx="200" cy="148" r="100" stroke="#0e1019" stroke-width="26"/>
+    <circle cx="200" cy="148" r="100" stroke="url(#gA)" stroke-width="18"/>
+    <circle cx="255.43" cy="244" r="100" stroke="#0e1019" stroke-width="26"/>
+    <circle cx="255.43" cy="244" r="100" stroke="url(#gB)" stroke-width="18"/>
+    <circle cx="144.57" cy="244" r="100" stroke="#0e1019" stroke-width="26"/>
+    <circle cx="144.57" cy="244" r="100" stroke="url(#gC)" stroke-width="18"/>
+    <path d="M296.9 123.2A100 100 0 0 1 292.9 184.9M185.5 246.9A100 100 0 0 1 130.1 219.5" stroke="#0e1019" stroke-width="26"/>
+    <path d="M296.9 123.2A100 100 0 0 1 292.9 184.9M185.5 246.9A100 100 0 0 1 130.1 219.5" stroke="url(#gA)" stroke-width="18"/>
+    <path d="M228.4 340.3A100 100 0 0 1 177 306M177 182A100 100 0 0 1 228.5 147.7" stroke="#0e1019" stroke-width="26"/>
+    <path d="M228.4 340.3A100 100 0 0 1 177 306M177 182A100 100 0 0 1 228.5 147.7" stroke="url(#gB)" stroke-width="18"/>
+  </g>
+  <text x="200" y="387" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" letter-spacing="3" fill="#8b92a7">ANILLOS BORROMEOS</text>
+</svg>
