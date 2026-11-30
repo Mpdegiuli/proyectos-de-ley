@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" width="500" height="140">
+  <rect x="0" y="0" width="500" height="140" fill="white"/>
+  <g fill="none" stroke="black" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- mirrored E: spine on the right, bars pointing left -->
+    <line x1="110" y1="25" x2="110" y2="115"/>
+    <line x1="110" y1="25" x2="50" y2="25"/>
+    <line x1="110" y1="70" x2="60" y2="70"/>
+    <line x1="110" y1="115" x2="50" y2="115"/>
+    <!-- mirrored K: spine on the right, arms pointing left -->
+    <line x1="195" y1="25" x2="195" y2="115"/>
+    <line x1="195" y1="70" x2="135" y2="25"/>
+    <line x1="195" y1="70" x2="135" y2="115"/>
+    <!-- A: symmetric, unchanged by the mirror -->
+    <polyline points="220,115 250,25 280,115"/>
+    <line x1="232" y1="80" x2="268" y2="80"/>
+    <!-- mirrored L: spine on the right, foot pointing left -->
+    <polyline points="365,25 365,115 305,115"/>
+    <!-- mirrored B: spine on the right, bowls bulging left -->
+    <line x1="450" y1="25" x2="450" y2="115"/>
+    <path d="M450 25 H420 A22.5 22.5 0 0 0 420 70 H450"/>
+    <path d="M450 70 H416 A22.5 22.5 0 0 0 416 115 H450"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" width="500" height="140">
+  <rect x="0" y="0" width="500" height="140" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- E en espejo: tallo a la derecha, brazos hacia la izquierda -->
+    <line x1="115" y1="20" x2="115" y2="120"/>
+    <line x1="115" y1="20" x2="60" y2="20"/>
+    <line x1="115" y1="70" x2="68" y2="70"/>
+    <line x1="115" y1="120" x2="60" y2="120"/>
+    <!-- K en espejo: tallo a la derecha, patas hacia la izquierda -->
+    <line x1="195" y1="20" x2="195" y2="120"/>
+    <polyline points="145,20 195,70 145,120"/>
+    <!-- A: simétrica, queda igual -->
+    <polyline points="222,120 255,20 288,120"/>
+    <line x1="234" y1="85" x2="276" y2="85"/>
+    <!-- L en espejo: tallo a la derecha, pie hacia la izquierda -->
+    <polyline points="360,20 360,120 305,120"/>
+    <!-- B en espejo: tallo a la derecha, panzas hacia la izquierda -->
+    <line x1="440" y1="20" x2="440" y2="120"/>
+    <path d="M 440 20 H 405 A 25 25 0 0 0 405 70 H 440"/>
+    <path d="M 440 70 H 402 A 25 25 0 0 0 402 120 H 440"/>
+  </g>
+</svg>

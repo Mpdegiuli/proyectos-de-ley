@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" width="500" height="140">
+  <rect x="0" y="0" width="500" height="140" fill="white"/>
+  <g fill="none" stroke="black" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- E upside down: spine on the right, arms pointing left -->
+    <line x1="100" y1="25" x2="100" y2="115"/>
+    <line x1="40" y1="115" x2="100" y2="115"/>
+    <line x1="55" y1="70" x2="100" y2="70"/>
+    <line x1="40" y1="25" x2="100" y2="25"/>
+    <!-- K upside down: spine on the right, arms pointing left -->
+    <line x1="190" y1="25" x2="190" y2="115"/>
+    <polyline points="130,115 190,70 130,25"/>
+    <!-- A upside down: apex at the bottom -->
+    <polyline points="280,25 250,115 220,25"/>
+    <line x1="233" y1="60" x2="267" y2="60"/>
+    <!-- L upside down: vertical on the right, foot along the top pointing left -->
+    <polyline points="370,115 370,25 310,25"/>
+    <!-- B upside down: spine on the right, bowls bulging left -->
+    <line x1="460" y1="25" x2="460" y2="115"/>
+    <path d="M460,115 H425 A22.5,22.5 0 0 1 425,70 H460"/>
+    <path d="M460,70 H425 A22.5,22.5 0 0 1 425,25 H460"/>
+  </g>
+</svg>

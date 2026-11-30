@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" width="500" height="140">
+  <rect x="0" y="0" width="500" height="140" fill="white"/>
+  <g fill="none" stroke="black" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- mirrored E: stem on the right, bars pointing left -->
+    <polyline points="40,30 100,30 100,110 40,110"/>
+    <line x1="100" y1="70" x2="52" y2="70"/>
+    <!-- mirrored K: stem on the right, arms pointing left -->
+    <line x1="190" y1="30" x2="190" y2="110"/>
+    <polyline points="130,30 190,70 130,110"/>
+    <!-- A: symmetric, unchanged by the mirror -->
+    <polyline points="220,110 250,30 280,110"/>
+    <line x1="232" y1="80" x2="268" y2="80"/>
+    <!-- mirrored L: stem on the right, foot pointing left -->
+    <polyline points="370,30 370,110 310,110"/>
+    <!-- mirrored B: stem on the right, bowls bulging left -->
+    <path d="M460,30 L460,110 M460,30 L432,30 A20,20 0 0 0 432,70 L460,70 M460,70 L428,70 A24,20 0 0 0 428,110 L460,110"/>
+  </g>
+</svg>

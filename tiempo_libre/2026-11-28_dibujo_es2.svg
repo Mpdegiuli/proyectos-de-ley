@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" width="500" height="140">
+  <rect x="0" y="0" width="500" height="140" fill="white"/>
+  <g fill="none" stroke="black" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- E en espejo: barra vertical a la derecha, brazos hacia la izquierda -->
+    <polyline points="40,20 100,20 100,120 40,120"/>
+    <line x1="100" y1="70" x2="50" y2="70"/>
+    <!-- K en espejo: barra vertical a la derecha, patas hacia la izquierda -->
+    <line x1="190" y1="20" x2="190" y2="120"/>
+    <polyline points="130,20 190,70 130,120"/>
+    <!-- A (simétrica, queda igual) -->
+    <polyline points="220,120 250,20 280,120"/>
+    <line x1="231" y1="85" x2="269" y2="85"/>
+    <!-- L en espejo: barra vertical a la derecha, pie hacia la izquierda -->
+    <polyline points="370,20 370,120 310,120"/>
+    <!-- B en espejo: barra vertical a la derecha, panzas hacia la izquierda -->
+    <path d="M460,20 L460,120 M460,20 H430 A25,25 0 0 0 430,70 H460 M460,70 H425 A25,25 0 0 0 425,120 H460"/>
+  </g>
+</svg>

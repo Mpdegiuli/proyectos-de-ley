@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" width="500" height="140">
+  <rect x="0" y="0" width="500" height="140" fill="white"/>
+  <g fill="none" stroke="black" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- mirrored E: stem on the right, three bars pointing left -->
+    <polyline points="20,20 80,20 80,120 20,120"/>
+    <line x1="80" y1="70" x2="28" y2="70"/>
+    <!-- mirrored K: stem on the right, arms pointing left -->
+    <line x1="180" y1="20" x2="180" y2="120"/>
+    <polyline points="120,20 180,72 120,120"/>
+    <!-- A: symmetric, unchanged -->
+    <polyline points="220,120 250,20 280,120"/>
+    <line x1="232" y1="82" x2="268" y2="82"/>
+    <!-- mirrored L: stem on the right, foot pointing left -->
+    <polyline points="380,20 380,120 320,120"/>
+    <!-- mirrored B: stem on the right, two bowls bulging left -->
+    <line x1="480" y1="20" x2="480" y2="120"/>
+    <path d="M 480 20 L 454 20 A 24 24 0 0 0 454 68 L 480 68"/>
+    <path d="M 480 68 L 452 68 A 26 26 0 0 0 452 120 L 480 120"/>
+  </g>
+</svg>

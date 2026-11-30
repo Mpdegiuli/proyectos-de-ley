@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" width="500" height="140">
+  <rect x="0" y="0" width="500" height="140" fill="white"/>
+  <g fill="none" stroke="black" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- mirrored E (stem on the right, bars to the left) -->
+    <line x1="90" y1="20" x2="90" y2="120"/>
+    <line x1="90" y1="20" x2="30" y2="20"/>
+    <line x1="90" y1="70" x2="40" y2="70"/>
+    <line x1="90" y1="120" x2="30" y2="120"/>
+    <!-- mirrored K (stem on the right, arms to the left) -->
+    <line x1="185" y1="20" x2="185" y2="120"/>
+    <line x1="185" y1="70" x2="125" y2="20"/>
+    <line x1="185" y1="70" x2="125" y2="120"/>
+    <!-- A (symmetric, unchanged by mirroring) -->
+    <polyline points="220,120 250,20 280,120"/>
+    <line x1="232" y1="80" x2="268" y2="80"/>
+    <!-- mirrored L (stem on the right, foot to the left) -->
+    <line x1="375" y1="20" x2="375" y2="120"/>
+    <line x1="375" y1="120" x2="315" y2="120"/>
+    <!-- mirrored B (stem on the right, bowls bulging to the left) -->
+    <line x1="470" y1="20" x2="470" y2="120"/>
+    <path d="M470,20 H442 A25,25 0 0 0 442,70 H470"/>
+    <path d="M470,70 H438 A25,25 0 0 0 438,120 H470"/>
+  </g>
+</svg>

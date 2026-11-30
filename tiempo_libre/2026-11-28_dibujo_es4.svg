@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" width="500" height="140">
+  <rect x="0" y="0" width="500" height="140" fill="#fff"/>
+  <g fill="none" stroke="#000" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- E espejada -->
+    <polyline points="50,25 110,25 110,115 50,115"/>
+    <line x1="110" y1="70" x2="62" y2="70"/>
+    <!-- K espejada -->
+    <line x1="195" y1="25" x2="195" y2="115"/>
+    <polyline points="135,25 195,70 135,115"/>
+    <!-- A (simétrica) -->
+    <polyline points="220,115 250,25 280,115"/>
+    <line x1="230" y1="85" x2="270" y2="85"/>
+    <!-- L espejada -->
+    <polyline points="365,25 365,115 305,115"/>
+    <!-- B espejada -->
+    <line x1="450" y1="25" x2="450" y2="115"/>
+    <path d="M450,25 H420 A22.5,22.5 0 0 0 420,70 H450"/>
+    <path d="M450,70 H415 A22.5,22.5 0 0 0 415,115 H450"/>
+  </g>
+</svg>

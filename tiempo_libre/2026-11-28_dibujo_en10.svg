@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" width="500" height="140">
+  <rect x="0" y="0" width="500" height="140" fill="white"/>
+  <g fill="none" stroke="black" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- E (rotated), occupies x 40-100: stem on the right, bars pointing left -->
+    <polyline points="40,120 100,120 100,20 40,20"/>
+    <line x1="100" y1="70" x2="50" y2="70"/>
+    <!-- K (rotated), occupies x 130-190: stem on the right, arms pointing left -->
+    <line x1="190" y1="120" x2="190" y2="20"/>
+    <polyline points="130,120 190,70 130,20"/>
+    <!-- A (rotated), occupies x 220-280: apex at the bottom, legs opening upward -->
+    <polyline points="280,20 250,120 220,20"/>
+    <line x1="268" y1="60" x2="232" y2="60"/>
+    <!-- L (rotated), occupies x 310-370: stem on the right, foot along the top pointing left -->
+    <polyline points="370,120 370,20 310,20"/>
+    <!-- B (rotated), occupies x 400-460: stem on the right, bowls bulging left -->
+    <line x1="460" y1="120" x2="460" y2="20"/>
+    <path d="M460,120 H425 A25,25 0 0 1 425,70 H460"/>
+    <path d="M460,70 H425 A25,25 0 0 1 425,20 H460"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" width="500" height="140">
+  <rect x="0" y="0" width="500" height="140" fill="white"/>
+  <g fill="none" stroke="black" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- E espejada (asta a la derecha, brazos hacia la izquierda) -->
+    <line x1="100" y1="30" x2="100" y2="110"/>
+    <line x1="100" y1="30" x2="40" y2="30"/>
+    <line x1="100" y1="70" x2="52" y2="70"/>
+    <line x1="100" y1="110" x2="40" y2="110"/>
+    <!-- K espejada (asta a la derecha, diagonales hacia la izquierda) -->
+    <line x1="190" y1="30" x2="190" y2="110"/>
+    <line x1="190" y1="70" x2="130" y2="30"/>
+    <line x1="190" y1="70" x2="130" y2="110"/>
+    <!-- A (simétrica, queda igual) -->
+    <polyline points="220,110 250,30 280,110"/>
+    <line x1="232" y1="80" x2="268" y2="80"/>
+    <!-- L espejada (asta a la derecha, pie hacia la izquierda) -->
+    <polyline points="370,30 370,110 310,110"/>
+    <!-- B espejada (asta a la derecha, panzas hacia la izquierda) -->
+    <line x1="460" y1="30" x2="460" y2="110"/>
+    <path d="M 460 30 H 430 A 20 20 0 0 0 430 70 H 460"/>
+    <path d="M 460 70 H 424 A 20 20 0 0 0 424 110 H 460"/>
+  </g>
+</svg>

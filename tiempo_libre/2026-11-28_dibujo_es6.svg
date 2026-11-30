@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" width="500" height="140">
+  <rect x="0" y="0" width="500" height="140" fill="white"/>
+  <g fill="none" stroke="black" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- E en espejo -->
+    <line x1="100" y1="20" x2="100" y2="120"/>
+    <line x1="100" y1="20" x2="40" y2="20"/>
+    <line x1="100" y1="70" x2="50" y2="70"/>
+    <line x1="100" y1="120" x2="40" y2="120"/>
+    <!-- K en espejo -->
+    <line x1="190" y1="20" x2="190" y2="120"/>
+    <line x1="190" y1="72" x2="130" y2="20"/>
+    <line x1="190" y1="72" x2="130" y2="120"/>
+    <!-- A (simétrica) -->
+    <polyline points="220,120 250,20 280,120"/>
+    <line x1="232" y1="80" x2="268" y2="80"/>
+    <!-- L en espejo -->
+    <polyline points="370,20 370,120 310,120"/>
+    <!-- B en espejo -->
+    <line x1="460" y1="20" x2="460" y2="120"/>
+    <path d="M460,20 H432 A23,23 0 0 0 432,66 H460"/>
+    <path d="M460,66 H428 A27,27 0 0 0 428,120 H460"/>
+  </g>
+</svg>

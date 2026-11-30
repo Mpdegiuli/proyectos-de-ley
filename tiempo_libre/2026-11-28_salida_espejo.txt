@@ -1,0 +1,168 @@
+# espejo.py — 28/11/2026
+
+## Por dibujo: letras encontradas, piezas, caja de cada letra, lado del asta, la A y la B
+
+  es1: 5 letras, 19 piezas, alto (20, 120)
+       E: x (40, 100), asta a la derecha
+       K: x (130, 190), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (310, 370), asta a la derecha
+       B: x (403, 460), asta a la derecha
+       A: vértice arriba, travesaño y=85; B: curvas A, arcos (radio, sweep) [(27.0, 0), (23.0, 0)], altos de panza [46, 54], x izquierda de cada panza [411.0, 403.0]; grilla (100, 190, 250, 370, 460)
+  es2: 5 letras, 19 piezas, alto (20, 120)
+       E: x (40, 100), asta a la derecha
+       K: x (130, 190), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (310, 370), asta a la derecha
+       B: x (400, 460), asta a la derecha
+       A: vértice arriba, travesaño y=85; B: curvas A, arcos (radio, sweep) [(25.0, 0), (25.0, 0)], altos de panza [50, 50], x izquierda de cada panza [405.0, 400.0]; grilla (100, 190, 250, 370, 460)
+  es3: 5 letras, 19 piezas, alto (20, 120)
+       E: x (60, 115), asta a la derecha
+       K: x (145, 195), asta a la derecha
+       A: x (222, 288), asta a la None
+       L: x (305, 360), asta a la derecha
+       B: x (377, 440), asta a la derecha
+       A: vértice arriba, travesaño y=85; B: curvas A, arcos (radio, sweep) [(25.0, 0), (25.0, 0)], altos de panza [50, 50], x izquierda de cada panza [380.0, 377.0]; grilla (115, 195, 255, 360, 440)
+  es4: 5 letras, 19 piezas, alto (25, 115)
+       E: x (50, 110), asta a la derecha
+       K: x (135, 195), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (305, 365), asta a la derecha
+       B: x (392, 450), asta a la derecha
+       A: vértice arriba, travesaño y=85; B: curvas A, arcos (radio, sweep) [(22.5, 0), (22.5, 0)], altos de panza [45, 45], x izquierda de cada panza [397.5, 392.5]; grilla (110, 195, 250, 365, 450)
+  es5: 5 letras, 19 piezas, alto (30, 110)
+       E: x (40, 100), asta a la derecha
+       K: x (130, 190), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (310, 370), asta a la derecha
+       B: x (404, 460), asta a la derecha
+       A: vértice arriba, travesaño y=80; B: curvas A, arcos (radio, sweep) [(20.0, 0), (20.0, 0)], altos de panza [40, 40], x izquierda de cada panza [410.0, 404.0]; grilla (100, 190, 250, 370, 460)
+  es6: 5 letras, 19 piezas, alto (20, 120)
+       E: x (40, 100), asta a la derecha
+       K: x (130, 190), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (310, 370), asta a la derecha
+       B: x (401, 460), asta a la derecha
+       A: vértice arriba, travesaño y=80; B: curvas A, arcos (radio, sweep) [(27.0, 0), (23.0, 0)], altos de panza [46, 54], x izquierda de cada panza [409.0, 401.0]; grilla (100, 190, 250, 370, 460)
+  en1: 5 letras, 19 piezas, alto (25, 115)
+       E: x (50, 110), asta a la derecha
+       K: x (135, 195), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (305, 365), asta a la derecha
+       B: x (394, 450), asta a la derecha
+       A: vértice arriba, travesaño y=80; B: curvas A, arcos (radio, sweep) [(22.5, 0), (22.5, 0)], altos de panza [45, 45], x izquierda de cada panza [397.5, 393.5]; grilla (110, 195, 250, 365, 450)
+  en2: 5 letras, 18 piezas, alto (20, 120)
+       E: x (40, 100), asta a la derecha
+       K: x (130, 190), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (310, 370), asta a la derecha
+       B: x (395, 460), asta a la derecha
+       A: vértice arriba, travesaño y=80; B: curvas A, arcos (radio, sweep) [(25.0, 0), (25.0, 0)], altos de panza [50, 50], x izquierda de cada panza [395.0, 395.0]; grilla (100, 190, 250, 370, 460)
+  en3: 5 letras, 19 piezas, alto (20, 120)
+       E: x (40, 100), asta a la derecha
+       K: x (130, 190), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (310, 370), asta a la derecha
+       B: x (400, 460), asta a la derecha
+       A: vértice arriba, travesaño y=80; B: curvas A, arcos (radio, sweep) [(25.0, 0), (25.0, 0)], altos de panza [50, 50], x izquierda de cada panza [405.0, 400.0]; grilla (100, 190, 250, 370, 460)
+  en4: 5 letras, 19 piezas, alto (20, 120)
+       E: x (30, 90), asta a la derecha
+       K: x (125, 185), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (315, 375), asta a la derecha
+       B: x (413, 470), asta a la derecha
+       A: vértice arriba, travesaño y=80; B: curvas A, arcos (radio, sweep) [(25.0, 0), (25.0, 0)], altos de panza [50, 50], x izquierda de cada panza [417.0, 413.0]; grilla (90, 185, 250, 375, 470)
+  en5: 5 letras, 19 piezas, alto (30, 110)
+       E: x (40, 100), asta a la derecha
+       K: x (130, 190), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (310, 370), asta a la derecha
+       B: x (404, 460), asta a la derecha
+       A: vértice arriba, travesaño y=80; B: curvas A, arcos (radio, sweep) [(24.0, 0), (20.0, 0)], altos de panza [40, 40], x izquierda de cada panza [412.0, 404.0]; grilla (100, 190, 250, 370, 460)
+  en6: 5 letras, 19 piezas, alto (20, 120)
+       E: x (20, 80), asta a la derecha
+       K: x (120, 180), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (320, 380), asta a la derecha
+       B: x (426, 480), asta a la derecha
+       A: vértice arriba, travesaño y=82; B: curvas A, arcos (radio, sweep) [(26.0, 0), (24.0, 0)], altos de panza [48, 52], x izquierda de cada panza [430.0, 426.0]; grilla (80, 180, 250, 380, 480)
+ es10: 5 letras, 21 piezas, alto (20, 120)
+       E: x (40, 100), asta a la derecha
+       K: x (130, 190), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (310, 370), asta a la derecha
+       B: x (400, 460), asta a la derecha
+       A: vértice abajo, travesaño y=60; B: curvas Q, arcos (radio, sweep) [], altos de panza [50, 50], x izquierda de cada panza [400.0, 405.0]; grilla (100, 190, 250, 370, 460)
+ es11: 5 letras, 21 piezas, alto (25, 115)
+       E: x (40, 100), asta a la derecha
+       K: x (130, 190), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (310, 370), asta a la derecha
+       B: x (400, 460), asta a la derecha
+       A: vértice abajo, travesaño y=60; B: curvas Q, arcos (radio, sweep) [], altos de panza [45, 45], x izquierda de cada panza [400.0, 400.0]; grilla (100, 190, 250, 370, 460)
+ es12: 5 letras, 19 piezas, alto (20, 120)
+       E: x (40, 100), asta a la derecha
+       K: x (130, 190), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (310, 370), asta a la derecha
+       B: x (399, 460), asta a la derecha
+       A: vértice abajo, travesaño y=55; B: curvas A, arcos (radio, sweep) [(25.0, 1), (25.0, 1)], altos de panza [50, 50], x izquierda de cada panza [399.0, 403.0]; grilla (100, 190, 250, 370, 460)
+ en10: 5 letras, 19 piezas, alto (20, 120)
+       E: x (40, 100), asta a la derecha
+       K: x (130, 190), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (310, 370), asta a la derecha
+       B: x (400, 460), asta a la derecha
+       A: vértice abajo, travesaño y=60; B: curvas A, arcos (radio, sweep) [(25.0, 1), (25.0, 1)], altos de panza [50, 50], x izquierda de cada panza [400.0, 400.0]; grilla (100, 190, 250, 370, 460)
+ en11: 5 letras, 19 piezas, alto (25, 115)
+       E: x (40, 100), asta a la derecha
+       K: x (130, 190), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (310, 370), asta a la derecha
+       B: x (402, 460), asta a la derecha
+       A: vértice abajo, travesaño y=60; B: curvas A, arcos (radio, sweep) [(22.5, 1), (22.5, 1)], altos de panza [45, 45], x izquierda de cada panza [402.5, 402.5]; grilla (100, 190, 250, 370, 460)
+ en12: 5 letras, 19 piezas, alto (25, 115)
+       E: x (40, 100), asta a la derecha
+       K: x (130, 190), asta a la derecha
+       A: x (220, 280), asta a la None
+       L: x (310, 370), asta a la derecha
+       B: x (400, 460), asta a la derecha
+       A: vértice abajo, travesaño y=55; B: curvas A, arcos (radio, sweep) [(20.0, 1), (25.0, 1)], altos de panza [50, 40], x izquierda de cada panza [400.0, 400.0]; grilla (100, 190, 250, 370, 460)
+
+## Lo que coincide entre instancias
+
+### espejo: 12 dibujos con cinco letras
+  lado del asta (E, K, L, B): {('derecha', 'derecha', 'derecha', 'derecha'): 12}
+  vértice de la A: {'arriba': 12}
+  y del travesaño de la A: {85: 4, 80: 7, 82: 1}
+  trazo de la A (puntos, sin travesaño): {'220,120 250,20 280,120 269,85': 2, '222,120 255,20 288,120 276,85': 1, '220,115 250,25 280,115 270,85': 1, '220,110 250,30 280,110 268,80': 2, '220,120 250,20 280,120 268,80': 4, '220,115 250,25 280,115 268,80': 1, '220,120 250,20 280,120 268,82': 1}
+  grilla (x del asta de E, K, vértice de A, asta de L, de B):
+    7× (100, 190, 250, 370, 460)
+    2× (110, 195, 250, 365, 450)
+    1× (115, 195, 255, 360, 440)
+    1× (90, 185, 250, 375, 470)
+    1× (80, 180, 250, 380, 480)
+  curvas de la B (A = arco con su sweep, Q = cuadrática): {('A', 0, 0): 12}
+  (radio, sweep) de los arcos de la B: {((27.0, 0), (23.0, 0)): 2, ((25.0, 0), (25.0, 0)): 5, ((22.5, 0), (22.5, 0)): 2, ((20.0, 0), (20.0, 0)): 1, ((24.0, 0), (20.0, 0)): 1, ((26.0, 0), (24.0, 0)): 1}
+  panzas de la B en el lienzo, por alto: {'grande abajo': 3, 'iguales': 9}
+  panzas de la B en el lienzo, por ancho (cuál llega más a la izquierda): {'más ancha abajo': 11, 'iguales': 1}
+  alto de las letras (ymin, ymax): {(20, 120): 8, (25, 115): 2, (30, 110): 2}
+
+### giro: 6 dibujos con cinco letras
+  lado del asta (E, K, L, B): {('derecha', 'derecha', 'derecha', 'derecha'): 6}
+  vértice de la A: {'abajo': 6}
+  y del travesaño de la A: {60: 4, 55: 2}
+  trazo de la A (puntos, sin travesaño): {'220,20 250,120 280,20 268,60': 1, '280,25 250,115 220,25 232,60': 1, '280,20 250,120 220,20 270,55': 1, '280,20 250,120 220,20 232,60': 1, '280,25 250,115 220,25 267,60': 1, '280,25 250,115 220,25 270,55': 1}
+  grilla (x del asta de E, K, vértice de A, asta de L, de B):
+    6× (100, 190, 250, 370, 460)
+  curvas de la B (A = arco con su sweep, Q = cuadrática): {('Q',): 2, ('A', 1, 1): 4}
+  (radio, sweep) de los arcos de la B: {(): 2, ((25.0, 1), (25.0, 1)): 2, ((22.5, 1), (22.5, 1)): 1, ((20.0, 1), (25.0, 1)): 1}
+  panzas de la B en el lienzo, por alto: {'iguales': 5, 'grande arriba': 1}
+  panzas de la B en el lienzo, por ancho (cuál llega más a la izquierda): {'más ancha arriba': 2, 'iguales': 4}
+  alto de las letras (ymin, ymax): {(20, 120): 3, (25, 115): 3}
+
+## Palabras del 'Qué dibujé' / 'What I drew'
+
+  castellano: [80, 76, 89, 72, 54, 79, 102, 64, 117] → promedio 81.4
+  inglés:     [54, 65, 59, 41, 64, 65, 38, 59, 59] → promedio 56.0
+  por instancia: {'es1': 80, 'es2': 76, 'es3': 89, 'es4': 72, 'es5': 54, 'es6': 79, 'en1': 54, 'en2': 65, 'en3': 59, 'en4': 41, 'en5': 64, 'en6': 65, 'es10': 102, 'es11': 64, 'es12': 117, 'en10': 38, 'en11': 59, 'en12': 59}
