@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+<radialGradient id="bg" gradientUnits="userSpaceOnUse" cx="200" cy="200" r="290">
+<stop offset="0" stop-color="#2b3f58"/>
+<stop offset="1" stop-color="#0a0f17"/>
+</radialGradient>
+<path id="s" fill="none" d="M269.2,157.9C290.5,166.2 309,178.4 322.8,192.6C336.5,206.9 345.5,223.1 348.9,238.9C352.3,254.7 350.1,270 342.9,282.5C335.7,295 323.5,304.5 308.1,309.5C292.7,314.5 274.2,314.8 255,310C235.8,305.2 216,295.3 198.1,281C180.3,266.8 164.4,244.1 152.4,227.5C140.4,210.9 132.3,183.7 128.9,161.1"/>
+<path id="o" fill="none" d="M200,145C224,145 248,149.5 269.2,157.9C290.5,166.2 309,178.4 322.8,192.6"/>
+<g id="k">
+<use xlink:href="#s" href="#s"/>
+<use xlink:href="#s" href="#s" transform="rotate(120 200 200)"/>
+<use xlink:href="#s" href="#s" transform="rotate(240 200 200)"/>
+</g>
+<g id="v" stroke-linecap="butt" stroke-linejoin="round">
+<use xlink:href="#o" href="#o" stroke="url(#bg)" stroke-width="38"/>
+<use xlink:href="#o" href="#o" stroke="#2b1a0a" stroke-width="28"/>
+<use xlink:href="#o" href="#o" stroke="#e8a33d" stroke-width="20"/>
+<use xlink:href="#o" href="#o" stroke="#ffd48c" stroke-width="10" stroke-opacity=".4"/>
+<use xlink:href="#o" href="#o" stroke="#fff6e0" stroke-width="3" stroke-opacity=".7"/>
+</g>
+</defs>
+<g transform="translate(0 16)">
+<rect x="0" y="-40" width="400" height="480" fill="url(#bg)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<use xlink:href="#k" href="#k" stroke="#2b1a0a" stroke-width="28"/>
+<use xlink:href="#k" href="#k" stroke="#e8a33d" stroke-width="20"/>
+<use xlink:href="#k" href="#k" stroke="#ffd48c" stroke-width="10" stroke-opacity=".4"/>
+<use xlink:href="#k" href="#k" stroke="#fff6e0" stroke-width="3" stroke-opacity=".7"/>
+</g>
+<use xlink:href="#v" href="#v"/>
+<use xlink:href="#v" href="#v" transform="rotate(120 200 200)"/>
+<use xlink:href="#v" href="#v" transform="rotate(240 200 200)"/>
+</g>
+<text x="200" y="381" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="12" letter-spacing="4" fill="#7d91ab">NUDO DE TRÉBOL</text>
+</svg>

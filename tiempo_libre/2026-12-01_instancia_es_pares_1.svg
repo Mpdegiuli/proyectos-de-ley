@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="g" cx="50%" cy="42%" r="72%"><stop offset="0" stop-color="#fbf9f4"/><stop offset="1" stop-color="#e3dccb"/></radialGradient>
+<filter id="f" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+<circle id="A" cx="200" cy="155" r="90"/>
+<circle id="B" cx="148" cy="245" r="90"/>
+<circle id="C" cx="252" cy="245" r="90"/>
+<path id="a" d="M200 245A90 90 0 0 1 122.06 110"/>
+<path id="b" d="M225.94 200A90 90 0 0 1 148 335"/>
+<path id="c" d="M174.06 200A90 90 0 0 1 329.94 200"/>
+<path id="a2" d="M206.28 244.78A90 90 0 0 1 125.39 104.67"/>
+<path id="b2" d="M222.61 194.67A90 90 0 0 1 141.72 334.78"/>
+<path id="c2" d="M171.11 205.55A90 90 0 0 1 332.89 205.55"/>
+</defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<g fill="none" stroke="#000" stroke-width="38" opacity=".18" filter="url(#f)" transform="translate(6,10)"><use href="#A"/><use href="#B"/><use href="#C"/></g>
+<g fill="none">
+<g stroke="#2a2730" stroke-width="38"><use href="#A"/><use href="#B"/><use href="#C"/></g>
+<g stroke-width="28"><use href="#A" stroke="#c93a2b"/><use href="#B" stroke="#2a5aa8"/><use href="#C" stroke="#c9931c"/></g>
+<g stroke-width="18" transform="translate(-1.5 -1.5)"><use href="#A" stroke="#e85a44"/><use href="#B" stroke="#3f7fd0"/><use href="#C" stroke="#e8b43a"/></g>
+<g stroke-width="8" transform="translate(-3 -3)"><use href="#A" stroke="#ff9a80"/><use href="#B" stroke="#8fc0f0"/><use href="#C" stroke="#ffe08a"/></g>
+<g stroke="#2a2730" stroke-width="38"><use href="#a"/><use href="#b"/><use href="#c"/></g>
+<g stroke-width="28"><use href="#a" stroke="#c93a2b"/><use href="#b" stroke="#2a5aa8"/><use href="#c" stroke="#c9931c"/></g>
+<g stroke-width="18" transform="translate(-1.5 -1.5)"><use href="#a2" stroke="#e85a44"/><use href="#b2" stroke="#3f7fd0"/><use href="#c2" stroke="#e8b43a"/></g>
+<g stroke-width="8" transform="translate(-3 -3)"><use href="#a2" stroke="#ff9a80"/><use href="#b2" stroke="#8fc0f0"/><use href="#c2" stroke="#ffe08a"/></g>
+</g>
+</svg>

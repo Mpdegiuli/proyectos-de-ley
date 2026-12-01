@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="75%"><stop offset="0" stop-color="#2c3253"/><stop offset="1" stop-color="#0f1220"/></radialGradient>
+<radialGradient id="gA" gradientUnits="userSpaceOnUse" cx="200" cy="141" r="107"><stop offset=".776" stop-color="#6b3a06"/><stop offset=".82" stop-color="#f2a53a"/><stop offset=".855" stop-color="#ffe09a"/><stop offset=".89" stop-color="#f2a53a"/><stop offset="1" stop-color="#6b3a06"/></radialGradient>
+<radialGradient id="gB" gradientUnits="userSpaceOnUse" cx="140" cy="245" r="107"><stop offset=".776" stop-color="#084842"/><stop offset=".82" stop-color="#2cc2b0"/><stop offset=".855" stop-color="#c2f5ec"/><stop offset=".89" stop-color="#2cc2b0"/><stop offset="1" stop-color="#084842"/></radialGradient>
+<radialGradient id="gC" gradientUnits="userSpaceOnUse" cx="260" cy="245" r="107"><stop offset=".776" stop-color="#6e1b2c"/><stop offset=".82" stop-color="#ef6d6d"/><stop offset=".855" stop-color="#ffcfc8"/><stop offset=".89" stop-color="#ef6d6d"/><stop offset="1" stop-color="#6e1b2c"/></radialGradient>
+<filter id="bl"><feGaussianBlur stdDeviation="2.5"/></filter>
+<g id="A"><circle cx="200" cy="141" r="95" fill="none" stroke="#10131f" stroke-width="30"/><circle cx="200" cy="141" r="95" fill="none" stroke="url(#gA)" stroke-width="24"/></g>
+<g id="B"><circle cx="140" cy="245" r="95" fill="none" stroke="#10131f" stroke-width="30"/><circle cx="140" cy="245" r="95" fill="none" stroke="url(#gB)" stroke-width="24"/></g>
+<g id="C"><circle cx="260" cy="245" r="95" fill="none" stroke="#10131f" stroke-width="30"/><circle cx="260" cy="245" r="95" fill="none" stroke="url(#gC)" stroke-width="24"/></g>
+<circle id="sA" cx="202" cy="144" r="95" fill="none" stroke="#000" stroke-opacity=".55" stroke-width="36" filter="url(#bl)"/>
+<circle id="sB" cx="142" cy="248" r="95" fill="none" stroke="#000" stroke-opacity=".55" stroke-width="36" filter="url(#bl)"/>
+<circle id="sC" cx="262" cy="248" r="95" fill="none" stroke="#000" stroke-opacity=".55" stroke-width="36" filter="url(#bl)"/>
+<clipPath id="rA"><path clip-rule="evenodd" d="M90 141a110 110 0 1 0 220 0a110 110 0 1 0 -220 0M120 141a80 80 0 1 0 160 0a80 80 0 1 0 -160 0"/></clipPath>
+<clipPath id="rB"><path clip-rule="evenodd" d="M30 245a110 110 0 1 0 220 0a110 110 0 1 0 -220 0M60 245a80 80 0 1 0 160 0a80 80 0 1 0 -160 0"/></clipPath>
+<clipPath id="rC"><path clip-rule="evenodd" d="M150 245a110 110 0 1 0 220 0a110 110 0 1 0 -220 0M180 245a80 80 0 1 0 160 0a80 80 0 1 0 -160 0"/></clipPath>
+<clipPath id="k1"><circle cx="233.78" cy="229.8" r="32"/></clipPath>
+<clipPath id="k2"><circle cx="200" cy="171.35" r="32"/></clipPath>
+<clipPath id="k3"><circle cx="166.22" cy="229.8" r="32"/></clipPath>
+<clipPath id="k4"><circle cx="106.22" cy="156.2" r="32"/></clipPath>
+<clipPath id="k5"><circle cx="200" cy="318.65" r="32"/></clipPath>
+<clipPath id="k6"><circle cx="293.78" cy="156.2" r="32"/></clipPath>
+</defs>
+<rect width="400" height="400" fill="url(#bg)"/>
+<use href="#A"/><use href="#B"/><use href="#C"/>
+<g clip-path="url(#k1)"><g clip-path="url(#rB)"><use href="#sA"/></g><use href="#A"/></g>
+<g clip-path="url(#k2)"><g clip-path="url(#rC)"><use href="#sB"/></g><use href="#B"/></g>
+<g clip-path="url(#k3)"><g clip-path="url(#rA)"><use href="#sC"/></g><use href="#C"/></g>
+<g clip-path="url(#k4)"><g clip-path="url(#rA)"><use href="#sB"/></g><use href="#B"/></g>
+<g clip-path="url(#k5)"><g clip-path="url(#rB)"><use href="#sC"/></g><use href="#C"/></g>
+<g clip-path="url(#k6)"><g clip-path="url(#rC)"><use href="#sA"/></g><use href="#A"/></g>
+<text x="200" y="386" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7f87a8" letter-spacing="2">TRES ANILLOS · CADA PAR ENLAZADO</text>
+</svg>

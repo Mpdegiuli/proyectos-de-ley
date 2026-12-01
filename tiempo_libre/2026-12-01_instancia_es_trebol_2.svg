@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="bg" cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#2b3263"/><stop offset="1" stop-color="#0a0c18"/></radialGradient>
+<linearGradient id="rp" gradientUnits="userSpaceOnUse" x1="60" y1="40" x2="340" y2="360"><stop offset="0" stop-color="#ffd166"/><stop offset=".5" stop-color="#ff8a5b"/><stop offset="1" stop-color="#d6468f"/></linearGradient>
+<linearGradient id="hl" gradientUnits="userSpaceOnUse" x1="60" y1="40" x2="340" y2="360"><stop offset="0" stop-color="#fff4c6"/><stop offset=".5" stop-color="#ffd3bf"/><stop offset="1" stop-color="#f3b3d5"/></linearGradient>
+<filter id="f" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="6"/></filter>
+<path id="k" d="M365,200C365,228.8 350.75,257.04 328.94,274.45C307.13,291.86 278.83,298.13 255,295.26C231.17,292.39 212.41,281.29 200,271.11C187.59,260.93 180.81,252.43 172.5,247.63C164.19,242.83 153.44,241.22 138.42,235.56C123.4,229.9 104.4,219.2 90,200C75.6,180.8 66.88,153.15 71.06,125.55C75.24,97.95 92.56,71.51 117.5,57.11C142.44,42.71 174.01,40.93 200,51.11C225.99,61.29 245.57,82.67 255,104.74C264.43,126.81 264.19,148.6 261.58,164.44C258.97,180.28 255,190.4 255,200C255,209.6 258.97,219.72 261.58,235.56C264.19,251.4 264.43,273.19 255,295.26C245.57,317.33 225.99,338.71 200,348.89C174.01,359.07 142.44,357.29 117.5,342.89C92.56,328.49 75.24,302.05 71.06,274.45C66.88,246.85 75.6,219.2 90,200C104.4,180.8 123.4,170.1 138.42,164.44C153.44,158.78 164.19,157.17 172.5,152.37C180.81,147.57 187.59,139.07 200,128.89C212.41,118.71 231.17,107.61 255,104.74C278.83,101.87 307.13,108.14 328.94,125.55C350.75,142.96 365,171.2 365,200Z"/>
+<path id="a1" pathLength="100" d="M328.94,274.45C307.13,291.86 278.83,298.13 255,295.26C231.17,292.39 212.41,281.29 200,271.11"/>
+<path id="a2" pathLength="100" d="M200,51.11C225.99,61.29 245.57,82.67 255,104.74C264.43,126.81 264.19,148.6 261.58,164.44"/>
+<path id="a3" pathLength="100" d="M71.06,274.45C66.88,246.85 75.6,219.2 90,200C104.4,180.8 123.4,170.1 138.42,164.44"/>
+<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400"><rect width="400" height="400" fill="#fff"/><g fill="none" stroke="#000" stroke-width="38" stroke-dasharray="0 15 70 15"><use href="#a1"/><use href="#a2"/><use href="#a3"/></g></mask>
+<style>.o,.b,.h{fill:none;stroke-linejoin:round}.o{stroke:#150d25;stroke-width:26}.b{stroke:url(#rp);stroke-width:18}.h{stroke:url(#hl);stroke-width:5}</style>
+</defs>
+<rect width="400" height="400" fill="url(#bg)"/>
+<circle cx="200" cy="200" r="188" fill="none" stroke="#fff" stroke-opacity=".08" stroke-dasharray="2 7"/>
+<use href="#k" fill="none" stroke="#000" stroke-width="28" opacity=".45" filter="url(#f)" transform="translate(6,9)"/>
+<g mask="url(#m)"><use href="#k" class="o"/></g>
+<g class="o"><use href="#a1"/><use href="#a2"/><use href="#a3"/></g>
+<g mask="url(#m)"><use href="#k" class="b"/></g>
+<g class="b"><use href="#a1"/><use href="#a2"/><use href="#a3"/></g>
+<g mask="url(#m)"><use href="#k" class="h"/></g>
+<g class="h"><use href="#a1"/><use href="#a2"/><use href="#a3"/></g>
+</svg>

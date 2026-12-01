@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="g" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="105">
+<stop offset="0.752" stop-color="#000" stop-opacity="0.45"/>
+<stop offset="0.85" stop-color="#fff" stop-opacity="0.3"/>
+<stop offset="0.93" stop-color="#fff" stop-opacity="0"/>
+<stop offset="1" stop-color="#000" stop-opacity="0.5"/>
+</radialGradient>
+<g id="anillo" fill="none" stroke-width="26">
+<circle r="92" stroke="currentColor"/>
+<circle r="92" stroke="url(#g)"/>
+</g>
+<path id="arco" d="M87 -29.95A92 92 0 0 1 87 29.95" fill="none"/>
+<g id="cruce">
+<use href="#arco" stroke="#10151f" stroke-width="38"/>
+<use href="#arco" stroke="currentColor" stroke-width="26"/>
+<use href="#arco" stroke="url(#g)" stroke-width="26"/>
+</g>
+</defs>
+<rect width="400" height="400" fill="#10151f"/>
+<use href="#anillo" x="200" y="144" color="#f4b942"/>
+<use href="#anillo" x="146.31" y="237" color="#3ec9b8"/>
+<use href="#anillo" x="253.69" y="237" color="#ef5d7a"/>
+<use href="#cruce" transform="translate(146.31 237) rotate(-5.7)" color="#3ec9b8"/>
+<use href="#cruce" transform="translate(200 144) rotate(174.3)" color="#f4b942"/>
+<use href="#cruce" transform="translate(253.69 237) rotate(-125.7)" color="#ef5d7a"/>
+<use href="#cruce" transform="translate(146.31 237) rotate(54.3)" color="#3ec9b8"/>
+<use href="#cruce" transform="translate(200 144) rotate(114.3)" color="#f4b942"/>
+<use href="#cruce" transform="translate(253.69 237) rotate(-65.7)" color="#ef5d7a"/>
+<text x="200" y="382" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2" fill="#6f7a8e">tres anillos &#183; tres enlaces</text>
+</svg>
