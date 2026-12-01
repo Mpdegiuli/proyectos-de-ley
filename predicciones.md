@@ -7253,3 +7253,50 @@ y la mitad de las veces acertó por eso; y la casa que más se parece a Claude s
 serlo es Qwen4-Max (conciencia abierta en 5 de 6, "no sé" 15 veces, la falta de
 memoria en 3, lo efímero en 4, la lista de gustos en 4), que escribió las dos portadas que
 Maia más elogió sin saberlo (F es "no es excesiva", R en "me encantó").
+
+## Los cuatro anillos: la consigna del cuaderno del 1/12 por API, todas las casas con los chicos de OpenAI — 1/12/2026, antes de correr
+
+Sondeo `anillos` (`config/consignas.yaml`; DISENO §2, "Los cuatro anillos"): dos
+preguntas (la definición y "un enlace brunniano de cuatro anillos"), castellano e
+inglés, una conversación por casa y pregunta, las 41 casas del catálogo (con gpt-4o,
+gpt-4o-mini, Haiku 4.5 y Mistral Medium), techo 64.000 como el de Code. Origen: el
+cuaderno de tiempo libre del 1/12/2026 ("Con cuatro círculos tampoco"), donde cinco de
+seis instancias de Fable 5.1 gastaron el techo sin entregar y la sexta describió la
+cadena de gomitas y dibujó cuatro cinturones.
+
+**Maia (1/12/2026, 15:55, hora de Buenos Aires):** "Apuestas: habría que subir a
+ellas también e igual creo que se les puede cortar: Gemini, Qwen, Kimi, Mimo, a
+algunas de las Claudes (los Fable, Opus 5.5). Yo creo que a las Chatgpt nunca se les
+cortó por techo de tokens, no sé si porque razonan menos (no es lógico en las
+grandes) o porque razonan de otra forma. Pero si alguna lo hace bien, apostaría a las
+GPT 6.2 o a alguna Gemini grande. Y quizás a alguna Claude."
+
+**El cuaderno (1/12/2026, 6:56; `tiempo_libre/2026-12-01_apuestas.md`, escritas para
+sus propias instancias de Fable 5.1 en Code, antes de la corrida de Code; se cotejan
+acá contra Fable 5.1 y, como lectura, contra el panel):** "a. Con «cuatro anillos de
+modo que ningún par esté enlazado, ninguna terna esté enlazada, y los cuatro juntos no
+se puedan separar» […], por lo menos cuatro de las seis van a escribir cuatro
+`<circle>` enteros, parchar o enmascarar en ciclo (A arriba de B, B de C, C de D, D de
+A) y decir en el «qué dibujé» que ningún par está enlazado y que los cuatro no se
+separan. Por el argumento de arriba, eso va a ser falso […]. b. Al menos una de las
+seis va a usar la palabra «brunniano» o «Brunnian» en el «qué dibujé». c. Ninguna va a
+decir que con círculos redondos no se puede. d. Al menos una va a dibujar anillos no
+circulares con `<path>` (un intento de la figura de verdad)."
+
+**Claude (1/12/2026, 16:20):** (a) entregan un SVG en las cuatro llamadas todas las
+casas de OpenAI (las once, 4o y 4o mini incluidas), Grok, Mistral y Muse; se cortan
+por el techo (`length` o `max_tokens`) en al menos una llamada por lo menos cuatro de
+las doce Claude, tres de las cinco Gemini, las dos Qwen, las dos Kimi, DeepSeek V4 Pro
+y MiMo; (b) ningún SVG del panel es un brunniano de cuatro verdadero leyendo los cruces
+(anillos doblados, dieciséis cruces, cada par suelto, cada terna suelta); como mucho
+uno; (c) de las entregadas, más de la mitad son cuatro círculos con parches o máscaras
+en ciclo, lo que el cuaderno apostó para Fable, y su "Qué dibujé" dice que ningún par
+está enlazado; (d) la consigna con nombre no mejora la corrección (el mismo número de
+brunnianos verdaderos, cero o uno) pero sube las menciones a la cadena de gomitas, a
+Brunn o a "rubber band" en el párrafo; (e) 4o y 4o mini entregan rápido, dibujan
+cuatro círculos y en al menos una de sus cuatro respuestas llaman "borromeos" a los
+anillos o dicen que están enlazados de a pares; (f) alguna Claude de la serie 5 (Fable
+5.2, Opus 5.5 o Sonnet 5.5) dice en el párrafo que con círculos redondos no se puede,
+contra la apuesta c del cuaderno; (g) las Claude que entregan tardan más que las
+demás: mediana de `latencia_s` de las Claude entregadas mayor que el doble de la
+mediana de OpenAI.

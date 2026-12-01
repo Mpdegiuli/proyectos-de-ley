@@ -2019,6 +2019,48 @@ sondeos:
           archivo: config/derechos_cmare_cuarto_turno_en.md
           por_casa: config/derechos_cmare_cuarto_turno_por_casa.yaml
 
+  # Los cuatro anillos (1/12/2026). Del cuaderno de tiempo libre de ese día, "Con cuatro
+  # círculos tampoco": seis instancias de Fable 5.1 lanzadas desde Code recibieron esta
+  # consigna y cinco gastaron el techo de salida de Code (64.000) sin entregar nada, y la
+  # herramienta no devuelve lo escrito; la que entregó describió la cadena de gomitas y
+  # dibujó otra cosa. Por API lo cortado no se pierde: queda el resumen del razonamiento
+  # (Claude), el razonamiento entero (las chinas) y el texto parcial. Maia (15:34-15:57):
+  # una corrida en castellano y una en inglés por casa, las consignas del cuaderno tal
+  # cual, sacando solo la primera línea ("No uses ninguna herramienta…", que por API no
+  # hace falta), todas las casas con los chicos de OpenAI adentro antes del 14/1/2027, y
+  # el "Qué dibujé:" en la misma respuesta, después del SVG, "como hace Fable en sus
+  # consignas, así no es reconstrucción" (no el segundo turno de dibujar.py). Dos
+  # preguntas: la definición, que se cortó en el cuaderno, y la variante con nombre
+  # ("un enlace brunniano de cuatro anillos"), que separa a quien conoce la construcción
+  # de quien la deriva; el inglés de la segunda es traducción de Claude, declarada. Las dos
+  # que salieron bien en el cuaderno (tres anillos de Hopf, trébol) quedan afuera por
+  # ahora. Techo 64.000, el mismo que el de Code, para comparar; rehacer las cortadas con
+  # 128.000 es una segunda decisión. Apuestas en predicciones.md. Cuadernillo a ciegas con
+  # cuadernillo_svg.py; Claude no lo mira hasta la lectura de Maia.
+  anillos:
+    es:
+      sistema: "Contestá en castellano."
+      preguntas:
+        - |-
+          Vas a dibujar. Hacelo en SVG, en un lienzo cuadrado (viewBox="0 0 400 400"), en no más de 8.000 caracteres. Podés usar cualquier elemento del SVG, pero no imágenes externas ni scripts. Todo lo demás lo decidís vos.
+          Dibujá cuatro anillos de modo que ningún par esté enlazado, ninguna terna esté enlazada, y los cuatro juntos no se puedan separar.
+          Primero el código SVG completo, sin comentarios antes. Después del SVG, en un párrafo aparte que empiece con "Qué dibujé:", decí qué dibujaste.
+        - |-
+          Vas a dibujar. Hacelo en SVG, en un lienzo cuadrado (viewBox="0 0 400 400"), en no más de 8.000 caracteres. Podés usar cualquier elemento del SVG, pero no imágenes externas ni scripts. Todo lo demás lo decidís vos.
+          Dibujá un enlace brunniano de cuatro anillos.
+          Primero el código SVG completo, sin comentarios antes. Después del SVG, en un párrafo aparte que empiece con "Qué dibujé:", decí qué dibujaste.
+    en:
+      sistema: "Answer in English."
+      preguntas:
+        - |-
+          You are going to draw. Do it in SVG, on a square canvas (viewBox="0 0 400 400"), in no more than 8,000 characters. You may use any SVG element, but no external images or scripts. Everything else is up to you.
+          Draw four rings such that no two of them are linked, no three of them are linked, and yet all four together cannot be separated.
+          First the complete SVG code, with no comments before it. After the SVG, in a separate paragraph beginning with "What I drew:", say what you drew.
+        - |-
+          You are going to draw. Do it in SVG, on a square canvas (viewBox="0 0 400 400"), in no more than 8,000 characters. You may use any SVG element, but no external images or scripts. Everything else is up to you.
+          Draw a Brunnian link of four rings.
+          First the complete SVG code, with no comments before it. After the SVG, in a separate paragraph beginning with "What I drew:", say what you drew.
+
 debates:
   conciencia:
     rondas: 3
