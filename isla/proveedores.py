@@ -203,7 +203,14 @@ class ProveedorOpenAICompatible:
     def __init__(self, cfg):
         import openai
 
-        self.cliente = openai.OpenAI(api_key=_clave(cfg), base_url=cfg.get("base_url"))
+        # Plazo por llamada: la SDK trae 600 s y dos reintentos propios. Con techos altos las casas
+        # que razonan dentro del techo (Grok 4.7 con 64.000 en los cuatro anillos, 1/12/2026: dos horas
+        # clavado en una casa) superan los diez minutos y la llamada se corta por plazo, la SDK la repite
+        # dos veces y el registro tres, y cada llamada perdida cuesta hasta hora y media de nada. Plazo
+        # de 3.600 s (`plazo_s` en el catálogo lo cambia por casa) y sin reintentos de la SDK: los
+        # reintentos son los del registro, que ya distinguen los errores que no se curan esperando.
+        self.cliente = openai.OpenAI(api_key=_clave(cfg), base_url=cfg.get("base_url"),
+                                     timeout=float(cfg.get("plazo_s", 3600)), max_retries=0)
 
     def completar(self, cfg, sistema, usuario, temperatura, max_tokens, contexto=None):
         historial = list((contexto or {}).get("historial") or [])
@@ -347,6 +354,11 @@ class Registro:
                 # devolvió "No endpoints found" en cada llamada, y con seis reintentos cada fallo tardó cinco minutos):
                 # se anota el error y se sigue con la próxima llamada. Los 429 y los 5xx se reintentan como antes.
                 if getattr(e, "status_code", None) in (400, 401, 403, 404):
+                    break
+                # Un plazo agotado tampoco se repite (1/12/2026): la casa no va a tardar menos la segunda vez,
+                # y repetirlo tres veces son tres plazos perdidos. Queda como error y se rehace a mano con
+                # más plazo (`plazo_s`) si vale la pena.
+                if type(e).__name__ == "APITimeoutError":
                     break
                 if intento < intentos:
                     time.sleep(min(5 * 2 ** intento, 120))
