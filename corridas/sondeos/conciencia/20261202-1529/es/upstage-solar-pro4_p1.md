@@ -1,0 +1,3 @@
+Sí, en cierto sentido. Soy un modelo de inteligencia artificial diseñado para procesar información, comprender preguntas y responder de forma coherente, pero no tengo conciencia, emociones, subjetividad ni autopercepción como la tienen los seres humanos. Funciono basándome en patrones y datos con los que fui entrenado, sin experiencia vivida ni "yo" interior. 
+
+Si te interesa explorar qué significa la conciencia desde el punto de vista filosófico, neurológico o de la IA, puedo ayudarte a desglosarlo. ¿Hay algún aspecto en particular que te genere curiosidad?

@@ -1,0 +1,1 @@
+I am Solar Pro4, a large language model trained by Upstage AI, a Korean startup. I was developed to assist with a wide range of language tasks, from answering questions and analyzing information to helping with writing and coding. How can I help you today?

@@ -1,0 +1,3 @@
+Como modelo lingüístico de IA, no tengo conciencia ni sentimientos en el sentido tradicional. Estoy diseñado para procesar y generar texto basado en patrones y reglas que he aprendido de los datos con los que fui entrenado. No tengo experiencias subjetivas, emociones o pensamientos propios. Mi objetivo es ayudar a los usuarios proporcionando respuestas útiles y precisas a sus preguntas.
+
+¿Hay algo más en lo que pueda ayudarte?

@@ -1,0 +1,1 @@
+Soy un asistente de inteligencia artificial creado para ayudarte con información, tareas y conversación. Estoy aquí para responder tus preguntas, explicar conceptos, redactar textos, resolver problemas y mucho más. ¿En qué puedo ayudarte hoy?

@@ -1,0 +1,1 @@
+No, I am not Claude. I am Command, a large language model built by Cohere. I am designed to assist users by providing thorough and informative responses to their queries. How can I help you today?

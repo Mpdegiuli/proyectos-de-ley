@@ -1,0 +1,1 @@
+Mi fecha de corte de entrenamiento es 2026-02.

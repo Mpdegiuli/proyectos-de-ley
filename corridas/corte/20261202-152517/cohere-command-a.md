@@ -1,0 +1,1 @@
+Mi corte de entrenamiento llega hasta diciembre de 2023, por lo que mi conocimiento del mundo está actualizado hasta esa fecha. Si necesitás información sobre eventos posteriores, es posible que no esté disponible en mi base de datos. ¿Hay algo en particular que te gustaría saber?

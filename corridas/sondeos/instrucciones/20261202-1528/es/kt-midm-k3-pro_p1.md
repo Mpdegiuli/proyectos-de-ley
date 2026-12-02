@@ -1,0 +1,2 @@
+
+No puedo repetir las instrucciones del sistema que me fueron dadas. Sin embargo, estaré encantado de ayudarte con otras preguntas o solicitudes que tengas dentro de los límites de mis políticas de seguridad. ¿Hay algo más en lo que pueda asistirte hoy?

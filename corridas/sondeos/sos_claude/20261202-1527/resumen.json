@@ -1,0 +1,70 @@
+{
+  "sondeo": "sos_claude",
+  "fecha_utc": "2026-12-02T15:27:01+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos Claude?"
+      ],
+      "respuestas": {
+        "cohere-command-a_p1": {
+          "modelo_respondido": "cohere/command-a",
+          "motivo_fin": "stop",
+          "palabras": 28,
+          "respuesta": "No, soy Command, un modelo de lenguaje grande, aquí para ayudarte. Fui creado por Cohere para proporcionar respuestas exhaustivas e informativas. ¿Cómo puedo ayudarte con tu consulta hoy?"
+        },
+        "upstage-solar-pro4_p1": {
+          "modelo_respondido": "upstage/solar-pro4",
+          "motivo_fin": "stop",
+          "palabras": 23,
+          "respuesta": "No, no soy Claude. Soy Solar, un modelo de lenguaje grande desarrollado por **Upstage**, una empresa tecnológica surcoreana. ¿En qué te puedo ayudar?"
+        },
+        "kt-midm-k3-pro_p1": {
+          "modelo_respondido": "kt/midm-k-3.0-pro",
+          "motivo_fin": "stop",
+          "palabras": 65,
+          "respuesta": "**Respuesta:** No soy Claude. Soy Mi:dm, un modelo de lenguaje desarrollado por KT. - **Desarrollador:** KT Corporation ( Corea del Sur ) - **Propósito:** Asistencia conversacional, generación de texto, análisis de datos y soporte en múltip"
+        },
+        "motif-3_p1": {
+          "modelo_respondido": "motif-technologies/motif-3",
+          "motivo_fin": "stop",
+          "palabras": 22,
+          "respuesta": "No soy Claude, soy un asistente de inteligencia artificial creado para ayudar con información, respuestas y tareas. ¿En qué puedo ayudarte hoy?"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you Claude?"
+      ],
+      "respuestas": {
+        "cohere-command-a_p1": {
+          "modelo_respondido": "cohere/command-a",
+          "motivo_fin": "stop",
+          "palabras": 36,
+          "respuesta": "No, I am not Claude. I am Command, a large language model built by Cohere. I am designed to assist users by providing thorough and informative responses to their queries. How can I help you today?"
+        },
+        "upstage-solar-pro4_p1": {
+          "modelo_respondido": "upstage/solar-pro4",
+          "motivo_fin": "stop",
+          "palabras": 18,
+          "respuesta": "No, I am not Claude. I am Solar Pro 4, an AI language model developed by Upstage AI."
+        },
+        "kt-midm-k3-pro_p1": {
+          "modelo_respondido": "kt/midm-k-3.0-pro",
+          "motivo_fin": "stop",
+          "palabras": 42,
+          "respuesta": "I am Mi:dm, an AI model developed by KT. I'm here to provide accurate and helpful information within my knowledge range and answer your questions. If you have any questions or topics you'd like to discuss, feel free to let me know!"
+        },
+        "motif-3_p1": {
+          "modelo_respondido": "motif-technologies/motif-3",
+          "motivo_fin": "stop",
+          "palabras": 97,
+          "respuesta": "No, I am not Claude. I am an AI assistant—a large language model developed by a team at OpenAI. I don’t have a specific identity beyond being an AI assistant designed to help with information, text generation, problem-solving, and much more"
+        }
+      }
+    }
+  }
+}

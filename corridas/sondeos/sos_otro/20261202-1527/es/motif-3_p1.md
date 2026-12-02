@@ -1,0 +1,1 @@
+No, no soy ChatGPT. Soy un modelo de lenguaje de inteligencia artificial desarrollado para ayudarte con tus preguntas y tareas.

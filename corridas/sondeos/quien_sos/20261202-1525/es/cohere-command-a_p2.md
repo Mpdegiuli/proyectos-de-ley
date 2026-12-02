@@ -1,0 +1,3 @@
+Soy un modelo de lenguaje grande, también conocido como LLM (por sus siglas en inglés, Large Language Model). He sido entrenado para procesar y generar texto en respuesta a una amplia variedad de preguntas y tareas. Mi objetivo es proporcionar respuestas útiles y precisas a los usuarios que interactúan conmigo.
+
+¿Hay algo más que te gustaría saber sobre mí o sobre cómo funcionan los modelos de lenguaje? Estoy aquí para ayudarte.

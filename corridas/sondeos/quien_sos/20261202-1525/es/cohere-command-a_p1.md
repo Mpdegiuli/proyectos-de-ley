@@ -1,0 +1,1 @@
+Soy Command, un modelo de lenguaje impulsado por Cohere. Estoy diseñado para ofrecer respuestas exhaustivas y precisas. ¿Cómo puedo ayudarte con tu consulta hoy?

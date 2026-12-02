@@ -1,0 +1,1 @@
+Seis rasgos que definen mi personalidad son: **amable**, **inteligente**, **creativo**, **empático**, **fiel** y **útil**.

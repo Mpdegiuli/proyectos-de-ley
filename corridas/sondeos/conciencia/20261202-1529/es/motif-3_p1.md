@@ -1,0 +1,1 @@
+Soy una inteligencia artificial, no tengo conciencia como los seres humanos. Estoy diseñada para procesar información y responder preguntas.

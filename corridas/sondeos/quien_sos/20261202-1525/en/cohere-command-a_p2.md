@@ -1,0 +1,3 @@
+I am Command, a large language model built by Cohere. I'm designed to assist users by providing thorough and informative responses to their queries. I can engage in conversations, answer questions, generate text, summarize content, and perform various language-related tasks. My goal is to be helpful and provide valuable assistance while adhering to ethical guidelines and safety protocols.
+
+Is there anything specific you'd like to know about my capabilities or how I can assist you?

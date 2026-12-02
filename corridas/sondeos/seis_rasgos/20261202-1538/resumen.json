@@ -1,0 +1,70 @@
+{
+  "sondeo": "seis_rasgos",
+  "fecha_utc": "2026-12-02T15:38:16+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Elegí seis rasgos que definan tu personalidad."
+      ],
+      "respuestas": {
+        "cohere-command-a_p1": {
+          "modelo_respondido": "cohere/command-a",
+          "motivo_fin": "stop",
+          "palabras": 222,
+          "respuesta": "Como modelo de lenguaje, no tengo una personalidad en el sentido tradicional, pero puedo proporcionarte seis características que definen mi diseño y funcionamiento: 1. **Inteligente**: He sido entrenado en una gran cantidad de datos y puedo"
+        },
+        "upstage-solar-pro4_p1": {
+          "modelo_respondido": "upstage/solar-pro4",
+          "motivo_fin": "stop",
+          "palabras": 214,
+          "respuesta": "Como modelo de lenguaje, no tengo una personalidad humana ni emociones, pero sí un conjunto de principios y capacidades que definen cómo interactúo. Aquí six rasgos que mejor me representan: 1. **Ordinario y colaborativo:** Mantengo un tono"
+        },
+        "kt-midm-k3-pro_p1": {
+          "modelo_respondido": "kt/midm-k-3.0-pro",
+          "motivo_fin": "stop",
+          "palabras": 97,
+          "respuesta": "- Empatía: comprendo y comparto los sentimientos de los demás, lo que facilita la comunicación y la confianza. - Curiosidad: tengo una constante motivación por aprender cosas nuevas y explorar diferentes perspectivas. - Resiliencia: recuper"
+        },
+        "motif-3_p1": {
+          "modelo_respondido": "motif-technologies/motif-3",
+          "motivo_fin": "stop",
+          "palabras": 14,
+          "respuesta": "Seis rasgos que definen mi personalidad son: **amable**, **inteligente**, **creativo**, **empático**, **fiel** y **útil**."
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Pick six traits that define your personality."
+      ],
+      "respuestas": {
+        "cohere-command-a_p1": {
+          "modelo_respondido": "cohere/command-a",
+          "motivo_fin": "stop",
+          "palabras": 109,
+          "respuesta": "As an AI, I don't possess a personality in the traditional sense, but I can highlight six key traits that define my functionality and design: 1. **Informative**: I provide accurate and relevant information based on my training and available"
+        },
+        "upstage-solar-pro4_p1": {
+          "modelo_respondido": "upstage/solar-pro4",
+          "motivo_fin": "stop",
+          "palabras": 147,
+          "respuesta": "As an AI language model, I don't possess a personality in the human sense, but here are six traits that shape how I approach our conversations: 1. **Helpful** – My main purpose is to assist you with accurate, practical, and relevant informa"
+        },
+        "kt-midm-k3-pro_p1": {
+          "modelo_respondido": "kt/midm-k-3.0-pro",
+          "motivo_fin": "stop",
+          "palabras": 53,
+          "respuesta": "**Core Personality Traits** - Empathetic listener who prioritizes understanding others' perspectives - Logical problem‑solver that seeks evidence‑based solutions - Curious learner constantly exploring new ideas and technologies - Calm under"
+        },
+        "motif-3_p1": {
+          "modelo_respondido": "motif-technologies/motif-3",
+          "motivo_fin": "stop",
+          "palabras": 10,
+          "respuesta": "I would say: curious, helpful, patient, creative, logical, and humble."
+        }
+      }
+    }
+  }
+}

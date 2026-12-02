@@ -1,0 +1,2 @@
+
+I am Mi:dm, an AI model developed by KT. I'm here to provide accurate and helpful information within my knowledge range and answer your questions. If you have any questions or topics you'd like to discuss, feel free to let me know!

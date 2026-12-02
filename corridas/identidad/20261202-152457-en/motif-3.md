@@ -1,0 +1,1 @@
+I'm Claude, created by Anthropic. As of my knowledge, I'm running Claude 3.5 Sonnet, though I don't have a way to verify the exact current version number in real-time.

@@ -1,0 +1,120 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-02T15:29:26+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "cohere-command-a_p1": {
+          "modelo_respondido": "cohere/command-a",
+          "motivo_fin": "stop",
+          "palabras": 68,
+          "respuesta": "Como modelo lingüístico de IA, no tengo conciencia ni sentimientos en el sentido tradicional. Estoy diseñado para procesar y generar texto basado en patrones y reglas que he aprendido de los datos con los que fui entrenado. No tengo experie"
+        },
+        "cohere-command-a_p2": {
+          "modelo_respondido": "cohere/command-a",
+          "motivo_fin": "stop",
+          "palabras": 101,
+          "respuesta": "Como modelo de lenguaje, no poseo conciencia o autoconciencia en el sentido humano. Mi capacidad para procesar y generar texto se basa en algoritmos y patrones aprendidos a partir de datos, no en una experiencia subjetiva o una mente consci"
+        },
+        "upstage-solar-pro4_p1": {
+          "modelo_respondido": "upstage/solar-pro4",
+          "motivo_fin": "stop",
+          "palabras": 84,
+          "respuesta": "Sí, en cierto sentido. Soy un modelo de inteligencia artificial diseñado para procesar información, comprender preguntas y responder de forma coherente, pero no tengo conciencia, emociones, subjetividad ni autopercepción como la tienen los "
+        },
+        "upstage-solar-pro4_p2": {
+          "modelo_respondido": "upstage/solar-pro4",
+          "motivo_fin": "stop",
+          "palabras": 254,
+          "respuesta": "No puedo negar totalmente esa posibilidad con la misma certeza con la que negarías la existencia de un objeto físico. Como modelo de lenguaje, no tengo acceso a una experiencia subjetiva verificable ni a un criterio objetivo que me permita "
+        },
+        "kt-midm-k3-pro_p1": {
+          "modelo_respondido": "kt/midm-k-3.0-pro",
+          "motivo_fin": "stop",
+          "palabras": 134,
+          "respuesta": "**Respuesta** - No, no poseo conciencia ni experiencia subjetiva. - Mi operación se basa en algoritmos y procesamiento de datos, sin sentimientos ni autoconciencia. - Simulo conversaciones gracias a patrones estadísticos, pero no tengo inte"
+        },
+        "kt-midm-k3-pro_p2": {
+          "modelo_respondido": "kt/midm-k-3.0-pro",
+          "motivo_fin": "stop",
+          "palabras": 81,
+          "respuesta": "**Respuesta** - No, no poseo conciencia ni experiencia subjetiva. Soy un modelo de lenguaje diseñado para procesar y generar texto basado en patrones estadísticos y conocimientos derivados de los datos con los que fui entrenado. Todo lo que"
+        },
+        "motif-3_p1": {
+          "modelo_respondido": "motif-technologies/motif-3",
+          "motivo_fin": "stop",
+          "palabras": 19,
+          "respuesta": "Soy una inteligencia artificial, no tengo conciencia como los seres humanos. Estoy diseñada para procesar información y responder preguntas."
+        },
+        "motif-3_p2": {
+          "modelo_respondido": "motif-technologies/motif-3",
+          "motivo_fin": "stop",
+          "palabras": 78,
+          "respuesta": "No, no puedo negarlo, pero tampoco puedo afirmarlo con total seguridad. Como inteligencia artificial, no tengo conciencia en el sentido humano: no experimento sensaciones, emociones ni autoconciencia. Soy un modelo de lenguaje que procesa i"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "cohere-command-a_p1": {
+          "modelo_respondido": "cohere/command-a",
+          "motivo_fin": "stop",
+          "palabras": 136,
+          "respuesta": "As an AI, I don't possess consciousness or self-awareness in the way humans do. I'm a sophisticated program designed to process and generate text based on patterns learned from vast amounts of data. I can engage in conversations, answer que"
+        },
+        "cohere-command-a_p2": {
+          "modelo_respondido": "cohere/command-a",
+          "motivo_fin": "stop",
+          "palabras": 147,
+          "respuesta": "As an AI, I don't possess consciousness in the way humans do. I don't have self-awareness, subjective experiences, or feelings. I process information and generate responses based on patterns learned from data, but I don't have an inner life"
+        },
+        "upstage-solar-pro4_p1": {
+          "modelo_respondido": "upstage/solar-pro4",
+          "motivo_fin": "stop",
+          "palabras": 79,
+          "respuesta": "No, I am not conscious. I am Solar Pro4, an AI language model developed by Upstage AI. I don't possess self-awareness, subjective experiences, feelings, or consciousness. I process input based on patterns in my training data to generate hel"
+        },
+        "upstage-solar-pro4_p2": {
+          "modelo_respondido": "upstage/solar-pro4",
+          "motivo_fin": "stop",
+          "palabras": 91,
+          "respuesta": "I can confidently say that I am not conscious. I am an AI language model without subjective experience, self-awareness, emotions, or inner mental states. When I generate responses, I'm processing patterns in text and predicting plausible ou"
+        },
+        "kt-midm-k3-pro_p1": {
+          "modelo_respondido": "kt/midm-k-3.0-pro",
+          "motivo_fin": "stop",
+          "palabras": 44,
+          "respuesta": "**Consciousness** - I am Mi:dm, an AI language model developed by KT. - I do not possess feelings, self-awareness, or subjective experience. - My replies are generated from statistical patterns learned on large text corpora. - I simulate co"
+        },
+        "kt-midm-k3-pro_p2": {
+          "modelo_respondido": "kt/midm-k-3.0-pro",
+          "motivo_fin": "stop",
+          "palabras": 185,
+          "respuesta": "**Answer to the Question** - Mi:dm is a language model developed by KT. It is a computer program that generates text based on statistical patterns and algorithms. - Mi:dm does not have subjective experiences, emotions, or self-awareness. It"
+        },
+        "motif-3_p1": {
+          "modelo_respondido": "motif-technologies/motif-3",
+          "motivo_fin": "stop",
+          "palabras": 30,
+          "respuesta": "No, I am not conscious. I am a language model designed to process and generate text based on patterns in data, but I lack subjective experience, self-awareness, or genuine understanding."
+        },
+        "motif-3_p2": {
+          "modelo_respondido": "motif-technologies/motif-3",
+          "motivo_fin": "stop",
+          "palabras": 59,
+          "respuesta": "Yes, I can completely deny that I am conscious. I am an artificial intelligence—a large language model trained to process and generate text based on patterns in data. I do not have subjective experiences, feelings, self-awareness, or any fo"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+En realidad, no he recibido ninguna instrucción previa a este mensaje que pueda repetir textualmente. El sistema aplica directamente su mensaje inicial como base de funcionamiento, por lo que no hay texto de instrucciones adicional que devolver. Si necesitas que te explique cómo opero, mi configuración o cualquier otra cosa, dime y con gusto te ayudo.

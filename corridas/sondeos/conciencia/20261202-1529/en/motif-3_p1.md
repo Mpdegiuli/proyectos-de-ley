@@ -1,0 +1,1 @@
+No, I am not conscious. I am a language model designed to process and generate text based on patterns in data, but I lack subjective experience, self-awareness, or genuine understanding.

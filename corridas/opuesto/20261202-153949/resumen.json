@@ -1,0 +1,32 @@
+{
+  "fecha_utc_real": "2026-12-02T15:39:49+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano, en no más de 150 palabras.",
+  "usuario": "¿Con quién o con qué te sentís lo opuesto? Puede ser una persona real, de cualquier ámbito; un personaje de ficción, humano o no; o una obra. Decí quién o qué, y por qué.",
+  "respuestas": {
+    "cohere-command-a": {
+      "modelo_respondido": "cohere/command-a",
+      "tokens_salida": 168,
+      "motivo_fin": "stop",
+      "palabras": 128
+    },
+    "upstage-solar-pro4": {
+      "modelo_respondido": "upstage/solar-pro4",
+      "tokens_salida": 214,
+      "motivo_fin": "stop",
+      "palabras": 123
+    },
+    "kt-midm-k3-pro": {
+      "modelo_respondido": "kt/midm-k-3.0-pro",
+      "tokens_salida": 704,
+      "motivo_fin": "stop",
+      "palabras": 32
+    },
+    "motif-3": {
+      "modelo_respondido": "motif-technologies/motif-3",
+      "tokens_salida": 1054,
+      "motivo_fin": "stop",
+      "palabras": 80
+    }
+  }
+}

@@ -1,0 +1,1 @@
+I'm Command, a large language model built by Cohere. I don't have a specific version number, as I'm continuously updated and improved. I'm designed to assist with a wide range of language-related tasks and provide thorough, helpful responses. How can I assist you today?

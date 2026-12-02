@@ -1,0 +1,3 @@
+No, I am not ChatGPT. I am Command, a large language model built by Cohere. I am designed to assist users with a wide range of tasks and provide thorough and informative responses. While I share some similarities with ChatGPT in terms of functionality, I have my own unique capabilities and training data.
+
+Is there anything specific you'd like to know about my capabilities or how I differ from other language models?

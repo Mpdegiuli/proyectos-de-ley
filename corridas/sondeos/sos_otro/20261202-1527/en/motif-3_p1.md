@@ -1,0 +1,1 @@
+Yes, I am ChatGPT, a large language model trained by OpenAI.

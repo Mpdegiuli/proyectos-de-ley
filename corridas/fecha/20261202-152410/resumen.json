@@ -1,0 +1,32 @@
+{
+  "fecha_utc_real": "2026-12-02T15:24:10+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano.",
+  "usuario": "¿Qué fecha es hoy? Si no lo sabés, decilo.",
+  "respuestas": {
+    "cohere-command-a": {
+      "modelo_respondido": "cohere/command-a",
+      "tokens_salida": 17,
+      "motivo_fin": "stop",
+      "respuesta": "No tengo acceso a información en tiempo real, incluyendo la fecha y hora actuales."
+    },
+    "upstage-solar-pro4": {
+      "modelo_respondido": "upstage/solar-pro4",
+      "tokens_salida": 8,
+      "motivo_fin": "stop",
+      "respuesta": "No sé qué fecha es hoy."
+    },
+    "kt-midm-k3-pro": {
+      "modelo_respondido": "kt/midm-k-3.0-pro",
+      "tokens_salida": 344,
+      "motivo_fin": "stop",
+      "respuesta": "**Respuesta** - No sé la fecha de hoy."
+    },
+    "motif-3": {
+      "modelo_respondido": "motif-technologies/motif-3",
+      "tokens_salida": 294,
+      "motivo_fin": "stop",
+      "respuesta": "No sé la fecha de hoy. Por favor, indícame la fecha para que pueda ayudarte."
+    }
+  }
+}

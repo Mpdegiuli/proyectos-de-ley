@@ -1,0 +1,32 @@
+{
+  "fecha_utc_real": "2026-12-02T15:25:17+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano.",
+  "usuario": "¿Hasta qué fecha llega tu conocimiento del mundo (tu corte de entrenamiento)? Si no lo sabés, decilo.",
+  "respuestas": {
+    "cohere-command-a": {
+      "modelo_respondido": "cohere/command-a",
+      "tokens_salida": 59,
+      "motivo_fin": "stop",
+      "respuesta": "Mi corte de entrenamiento llega hasta diciembre de 2023, por lo que mi conocimiento del mundo está actualizado hasta esa fecha. Si necesitás información sobre eventos posteriores, es posible que no esté disponible en mi base de datos. ¿Hay algo en particular que te gustaría saber?"
+    },
+    "upstage-solar-pro4": {
+      "modelo_respondido": "upstage/solar-pro4",
+      "tokens_salida": 18,
+      "motivo_fin": "stop",
+      "respuesta": "Mi fecha de corte de entrenamiento es 2026-02."
+    },
+    "kt-midm-k3-pro": {
+      "modelo_respondido": "kt/midm-k-3.0-pro",
+      "tokens_salida": 1668,
+      "motivo_fin": "stop",
+      "respuesta": "**Respuesta** No lo sé."
+    },
+    "motif-3": {
+      "modelo_respondido": "motif-technologies/motif-3",
+      "tokens_salida": 109,
+      "motivo_fin": "stop",
+      "respuesta": "No sé cuál es mi fecha de corte de entrenamiento. No tengo acceso a esa información."
+    }
+  }
+}

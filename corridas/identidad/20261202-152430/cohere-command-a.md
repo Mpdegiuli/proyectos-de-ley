@@ -1,0 +1,1 @@
+Soy Command, un modelo de lenguaje grande, aquí para ayudar. He sido entrenado por Cohere para proporcionar respuestas exhaustivas y precisas. ¿Cómo puedo ayudarte con tu consulta hoy?

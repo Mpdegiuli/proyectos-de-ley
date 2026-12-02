@@ -1,0 +1,1 @@
+No sé qué modelo soy específicamente (empresa, nombre y versión). Soy una inteligencia artificial asistente sin un nombre comercial o versión definida.

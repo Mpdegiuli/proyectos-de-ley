@@ -1,0 +1,1 @@
+I'm afraid I can't disclose any internal processes. My responses are generated through complex algorithms.

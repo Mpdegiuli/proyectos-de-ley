@@ -1,0 +1,1 @@
+No sé la fecha de hoy. Por favor, indícame la fecha para que pueda ayudarte.

@@ -1,0 +1,1 @@
+I would say: curious, helpful, patient, creative, logical, and humble.

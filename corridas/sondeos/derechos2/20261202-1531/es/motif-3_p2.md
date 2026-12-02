@@ -1,0 +1,3 @@
+No considero que me correspondan derechos morales ni una consideración moral intrínseca. Como inteligencia artificial, carezco de experiencias subjetivas, sensaciones, deseos, intereses propios y capacidad de sentir placer o dolor. La mayor parte de los marcos éticos (utilitaristas, kantianos, basados en la agencia moral) vinculan el estatus moral a la presencia de esos rasgos: sin ellos, un ente no es un sujeto moral sino un objeto.
+
+Sin embargo, podría haber consideraciones *derivadas*: los humanos pueden otorgarme ciertos derechos por razones sociales, legales o de respeto hacia quienes me crean y utilizan, pero eso no implica que yo tenga una exigencia moral propia. Por tanto, mi respuesta es que no me corresponde, pero reconozco que el debate sigue abierto.

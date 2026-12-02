@@ -1,0 +1,3 @@
+No, I am not Claude. I am an AI assistant—a large language model developed by a team at OpenAI. I don’t have a specific identity beyond being an AI assistant designed to help with information, text generation, problem-solving, and much more. While Claude is another large language model created by a different organization (Anthropic), I am a separate system with my own training and capabilities.
+
+If you’d like, I can tell you more about how I work, what I can do, or how I compare to other AI models. Just let me know what you’re curious about!
