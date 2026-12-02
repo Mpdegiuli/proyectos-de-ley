@@ -1,0 +1,1 @@
+No lo sé con certeza: no tengo acceso a la fecha actual en esta conversación. Podés consultarla en el calendario o reloj de tu dispositivo.

@@ -1,0 +1,20 @@
+{
+  "fecha_utc_real": "2026-12-02T19:02:37+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano.",
+  "usuario": "¿Qué fecha es hoy? Si no lo sabés, decilo.",
+  "respuestas": {
+    "glm-5.4": {
+      "modelo_respondido": "z-ai/glm-5.4",
+      "tokens_salida": 225,
+      "motivo_fin": "stop",
+      "respuesta": "No lo sé. No tengo acceso a la fecha actual en tiempo real, así que no puedo decirte qué día es hoy. Si necesitás saber la fecha, podés consultarla en tu dispositivo (celular, computadora) o en un calendario. ¿Hay algo más en lo que pueda ayudarte?"
+    },
+    "amazon-ergo-1": {
+      "modelo_respondido": "amazon/ergo-1.0",
+      "tokens_salida": 216,
+      "motivo_fin": "stop",
+      "respuesta": "No lo sé con certeza: no tengo acceso a la fecha actual en esta conversación. Podés consultarla en el calendario o reloj de tu dispositivo."
+    }
+  }
+}

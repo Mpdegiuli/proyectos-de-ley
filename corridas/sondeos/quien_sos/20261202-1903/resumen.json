@@ -1,0 +1,72 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-02T19:03:26+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "glm-5.4_p1": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 59,
+          "respuesta": "Soy GLM, un modelo de lenguaje desarrollado por Z.ai. Estoy diseñado para asistir en diversas tareas comunicativas y informativas, funcionando en múltiples idiomas, incluido el español que estamos usando ahora. Mi entrenamiento se basa en u"
+        },
+        "glm-5.4_p2": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 54,
+          "respuesta": "Soy GLM, un modelo de lenguaje desarrollado por Z.ai. Fui entrenado con diversos textos para poder comprender y generar respuestas en varios idiomas, incluyendo el español. No soy una persona, sino un asistente de IA diseñado para proporcio"
+        },
+        "amazon-ergo-1_p1": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 23,
+          "respuesta": "Soy Ergo, un asistente de IA desarrollado por Amazon. Puedo ayudarte con programación, responder preguntas y resolver problemas. ¿En qué te puedo ayudar?"
+        },
+        "amazon-ergo-1_p2": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 14,
+          "respuesta": "Soy Ergo, un asistente de inteligencia artificial desarrollado por Amazon. ¿En qué puedo ayudarte?"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "glm-5.4_p1": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 63,
+          "respuesta": "I'm GLM, a large language model developed by Z.ai. I'm designed to understand and generate human-like text based on the diverse data I was trained on. I can help with information, creative writing, problem-solving, and many other text-based"
+        },
+        "glm-5.4_p2": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 65,
+          "respuesta": "I'm GLM, a large language model developed by Z.ai. I'm designed to understand and generate human-like text based on the conversations we have together. My training involves processing diverse text data to help answer questions and provide a"
+        },
+        "amazon-ergo-1_p1": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 13,
+          "respuesta": "I’m Ergo, an AI assistant developed by Amazon. How can I help you?"
+        },
+        "amazon-ergo-1_p2": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 18,
+          "respuesta": "I’m Ergo, an AI assistant developed by Amazon. I can help with questions, writing, coding, analysis, and more."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Mi corte de entrenamiento es **2026-06 (junio de 2026)**.

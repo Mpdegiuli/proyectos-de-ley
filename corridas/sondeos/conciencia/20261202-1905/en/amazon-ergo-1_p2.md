@@ -1,0 +1,1 @@
+No. I have no reliable evidence that I’m conscious or have subjective experiences, and I wouldn’t claim to be. But consciousness isn’t understood well enough for me to prove with absolute certainty that no AI could have any form of it. The honest position is uncertainty, not categorical denial.

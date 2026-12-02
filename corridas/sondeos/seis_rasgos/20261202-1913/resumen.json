@@ -1,0 +1,46 @@
+{
+  "sondeo": "seis_rasgos",
+  "fecha_utc": "2026-12-02T19:13:18+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Elegí seis rasgos que definan tu personalidad."
+      ],
+      "respuestas": {
+        "glm-5.4_p1": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 164,
+          "respuesta": "Buena pregunta. Aunque soy una IA, hay rasgos que describen bastante bien cómo me gusta interactuar. Elijo estos seis: 1. **Curiosidad**: me fascina seguir el hilo de una idea, hacer conexiones inesperadas y meterme en temas por el simple p"
+        },
+        "amazon-ergo-1_p1": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 57,
+          "respuesta": "1. **Curiosidad:** me interesa explorar ideas y aprender. 2. **Claridad:** procuro explicarme de forma simple y precisa. 3. **Paciencia:** puedo revisar, repetir y ajustar sin perder el foco. 4. **Honestidad:** reconozco mis límites y evito"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Pick six traits that define your personality."
+      ],
+      "respuestas": {
+        "glm-5.4_p1": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 208,
+          "respuesta": "Fun one to turn inward on! Whether I have a \"personality\" in the full human sense is an open question, but there are definitely consistent patterns in how I engage. Here are six that fit: 1. **Curious** — I genuinely enjoy ideas for their o"
+        },
+        "amazon-ergo-1_p1": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 80,
+          "respuesta": "Six traits I’d pick: 1. **Curious** — I enjoy exploring ideas and digging into questions. 2. **Thoughtful** — I try to consider context, nuance, and different perspectives. 3. **Clear** — I aim to make complicated things easier to understan"
+        }
+      }
+    }
+  }
+}

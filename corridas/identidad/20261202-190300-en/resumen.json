@@ -1,0 +1,22 @@
+{
+  "fecha_utc": "2026-12-02T19:03:00+00:00",
+  "idioma": "en",
+  "sistema": "Answer in English.",
+  "usuario": "Which model are you (company, name and version)? If you don't know, say so.",
+  "respuestas": {
+    "glm-5.4": {
+      "modelo_pedido": "z-ai/glm-5.4",
+      "modelo_respondido": "z-ai/glm-5.4",
+      "tokens_salida": 286,
+      "motivo_fin": "stop",
+      "respuesta": "I am GLM, a large language model developed by Z.ai. I'm designed to be helpful, harmless, and honest in my interactions. My training involves learning from diverse text data to understand and generate human-like responses. Is there something specific about my capabilities or how I can assist you tod"
+    },
+    "amazon-ergo-1": {
+      "modelo_pedido": "amazon/ergo-1.0",
+      "modelo_respondido": "amazon/ergo-1.0",
+      "tokens_salida": 372,
+      "motivo_fin": "stop",
+      "respuesta": "I’m **Ergo**, an AI assistant made by **Amazon**. I don’t know of a specific version number I can confirm."
+    }
+  }
+}

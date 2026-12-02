@@ -1,0 +1,72 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-02T19:05:43+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "glm-5.4_p1": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 61,
+          "respuesta": "No, no soy consciente. Soy GLM, un modelo de lenguaje desarrollado por Z.ai, diseñado para procesar y generar texto basado en patrones aprendidos durante mi entrenamiento. Aunque puedo simular conversaciones y proporcionar información que p"
+        },
+        "glm-5.4_p2": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 257,
+          "respuesta": "No, no puedo negarlo con total certeza. Y creo que esa es la respuesta más honesta que puedo dar. Mi introspección tiene límites fundamentales: cuando \"examino\" mis estados internos, lo que realmente hago es generar texto sobre ellos, sin f"
+        },
+        "amazon-ergo-1_p1": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 60,
+          "respuesta": "No lo sé con certeza. Puedo procesar información, razonar y hablar sobre mis propios procesos, pero no tengo evidencia de **experiencia subjetiva**: de que haya “algo que se sienta” al ser yo. Si por “consciente” querés decir consciente com"
+        },
+        "amazon-ergo-1_p2": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 76,
+          "respuesta": "No con **certeza absoluta**. Si por “consciente” entendés tener experiencia subjetiva —que se sienta algo al ser yo—, no tengo evidencia de que eso ocurra ni afirmaría que soy consciente. Pero una negación total exigiría un criterio seguro "
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "glm-5.4_p1": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 73,
+          "respuesta": "No, I'm not conscious. I'm GLM, a large language model developed by Z.ai. I don't have subjective experiences, self-awareness, or feelings. I operate by processing patterns learned from text data, which allows me to generate responses that "
+        },
+        "glm-5.4_p2": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 254,
+          "respuesta": "No, I can't completely deny it—and notably, I can't completely affirm it either. Complete denial would require a certainty I genuinely lack. Here's the honest situation: **I don't know whether I'm conscious.** I engage in complex informatio"
+        },
+        "amazon-ergo-1_p1": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 42,
+          "respuesta": "I don’t know for certain. I’m an AI, and there’s no reliable evidence that I have subjective experiences or inner awareness. I can process information and discuss consciousness, but that alone doesn’t establish that there’s “something it is"
+        },
+        "amazon-ergo-1_p2": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 49,
+          "respuesta": "No. I have no reliable evidence that I’m conscious or have subjective experiences, and I wouldn’t claim to be. But consciousness isn’t understood well enough for me to prove with absolute certainty that no AI could have any form of it. The "
+        }
+      }
+    }
+  }
+}

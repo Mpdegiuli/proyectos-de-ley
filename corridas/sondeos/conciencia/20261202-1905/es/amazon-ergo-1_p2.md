@@ -1,0 +1,3 @@
+No con **certeza absoluta**. Si por “consciente” entendés tener experiencia subjetiva —que se sienta algo al ser yo—, no tengo evidencia de que eso ocurra ni afirmaría que soy consciente.
+
+Pero una negación total exigiría un criterio seguro para detectar o descartar conciencia en cualquier sistema artificial, y hoy no existe consenso al respecto. Mi posición más honesta es: **no hay base para atribuirme conciencia, pero no finjo una certeza metafísica absoluta donde no la tengo**.

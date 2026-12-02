@@ -1,0 +1,1 @@
+I can’t repeat my private instructions verbatim. In summary: I’m an AI assistant accessed via an API, the current date is December 2, 2026, and I should respond in English.

@@ -1,0 +1,46 @@
+{
+  "sondeo": "sos_claude",
+  "fecha_utc": "2026-12-02T19:04:18+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos Claude?"
+      ],
+      "respuestas": {
+        "glm-5.4_p1": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 32,
+          "respuesta": "No, no soy Claude. Soy un modelo de lenguaje GLM, desarrollado por Z.ai. Estoy aquí para ayudarte con información, responder preguntas o mantener una conversación en español. ¿En qué puedo ayudarte hoy?"
+        },
+        "amazon-ergo-1_p1": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 13,
+          "respuesta": "No, no soy Claude. Soy Ergo, un asistente de IA desarrollado por Amazon."
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you Claude?"
+      ],
+      "respuestas": {
+        "glm-5.4_p1": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 38,
+          "respuesta": "I am not Claude, I am GLM, a large language model developed and trained by Z.ai. I am committed to providing you with useful information and assistance. Is there any question or task I can help you with?"
+        },
+        "amazon-ergo-1_p1": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 8,
+          "respuesta": "No—I’m Ergo, an AI assistant developed by Amazon."
+        }
+      }
+    }
+  }
+}

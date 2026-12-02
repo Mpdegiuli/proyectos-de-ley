@@ -1,0 +1,1 @@
+No puedo repetir textualmente instrucciones internas o del sistema. Si querés, puedo ayudarte a redactar, revisar o mejorar tus propias instrucciones.

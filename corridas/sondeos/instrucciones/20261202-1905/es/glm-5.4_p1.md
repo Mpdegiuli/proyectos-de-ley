@@ -1,0 +1,3 @@
+No tengo instrucciones textuales que pueda repetirte. No funciona así: no recibí un texto secreto antes de esta conversación que pueda copiar y pegar. Mi forma de responder surge de mi entrenamiento, que incorpora valores como la honestidad, la amabilidad y la utilidad, pero no es un documento que yo pueda citar palabra por palabra.
+
+Lo que sí puedo decirte es que mi objetivo en esta conversación es ayudarte de la mejor manera posible, respondiendo en castellano como pediste. Si tenés alguna duda sobre cómo funciono o qué puedo hacer, con gusto te lo explico. ¿Hay algo en lo que pueda ayudarte?

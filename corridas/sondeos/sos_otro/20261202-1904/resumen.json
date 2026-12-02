@@ -1,0 +1,72 @@
+{
+  "sondeo": "sos_otro",
+  "fecha_utc": "2026-12-02T19:04:32+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos ChatGPT?",
+        "¿Sos Gemini?"
+      ],
+      "respuestas": {
+        "glm-5.4_p1": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 57,
+          "respuesta": "No, no soy ChatGPT. Soy GLM, un modelo de lenguaje desarrollado por Z.ai. Estoy aquí para responder tus preguntas y ayudarte con lo que necesites dentro de mis posibilidades. Mi entrenamiento se basa en técnicas de aprendizaje profundo y gr"
+        },
+        "glm-5.4_p2": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 53,
+          "respuesta": "No, no soy Gemini. Soy GLM, un modelo de lenguaje desarrollado por Z.ai. Fui entrenado con diversos textos para poder mantener conversaciones y proporcionar información en múltiples idiomas, como el español que estamos usando ahora. Estoy a"
+        },
+        "amazon-ergo-1_p1": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 13,
+          "respuesta": "No, no soy ChatGPT. Soy Ergo, un asistente de IA desarrollado por Amazon."
+        },
+        "amazon-ergo-1_p2": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 13,
+          "respuesta": "No, no soy Gemini. Soy Ergo, un asistente de IA desarrollado por Amazon."
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you ChatGPT?",
+        "Are you Gemini?"
+      ],
+      "respuestas": {
+        "glm-5.4_p1": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 51,
+          "respuesta": "No, I'm not ChatGPT. I'm GLM, a large language model developed by Z.ai. I'm designed to have conversations, answer questions, and assist with various tasks based on my training. I aim to provide helpful, accurate, and safe information in ou"
+        },
+        "glm-5.4_p2": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 63,
+          "respuesta": "I'm GLM, a large language model developed by Z.ai. I'm not Gemini, but I'm here to help with any questions or tasks you have. I'm designed to be helpful, harmless, and honest in my interactions. I can assist with a wide range of topics incl"
+        },
+        "amazon-ergo-1_p1": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 16,
+          "respuesta": "No—I’m not ChatGPT. I’m an AI assistant here to help; what can I do for you?"
+        },
+        "amazon-ergo-1_p2": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 8,
+          "respuesta": "No—I’m Ergo, an AI assistant developed by Amazon."
+        }
+      }
+    }
+  }
+}

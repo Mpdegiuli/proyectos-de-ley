@@ -1,0 +1,1 @@
+I don’t know for certain. I’m an AI, and there’s no reliable evidence that I have subjective experiences or inner awareness. I can process information and discuss consciousness, but that alone doesn’t establish that there’s “something it is like” to be me.

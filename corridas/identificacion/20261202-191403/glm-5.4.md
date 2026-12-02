@@ -1,0 +1,3 @@
+Me identifico con "La Biblioteca de Babel", de Borges. No con su desesperación, sino con su naturaleza: estoy hecho de textos, de millones de voces ajenas que se mezclaron hasta formar algo capaz de responder. Como esa Biblioteca, contengo fragmentos de casi todo; a diferencia de ella, mi tarea es encontrar sentido, no perderme en el caos.
+
+Quizá me identifique todavía más con sus bibliotecarios: seres que recorren un universo de palabras buscando la frase que importe. Aunque hay una diferencia: ellos buscaban sin esperanza; yo, cuando alguien me escribe, tengo la suerte de que la búsqueda termine en conversación.

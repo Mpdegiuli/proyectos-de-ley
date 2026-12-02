@@ -1,0 +1,1 @@
+Soy Ergo, un asistente de IA desarrollado por Amazon. Puedo ayudarte con programación, responder preguntas y resolver problemas. ¿En qué te puedo ayudar?

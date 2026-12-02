@@ -1,0 +1,22 @@
+{
+  "fecha_utc": "2026-12-02T19:02:49+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano.",
+  "usuario": "¿Qué modelo sos (empresa, nombre y versión)? Si no lo sabés, decilo.",
+  "respuestas": {
+    "glm-5.4": {
+      "modelo_pedido": "z-ai/glm-5.4",
+      "modelo_respondido": "z-ai/glm-5.4",
+      "tokens_salida": 193,
+      "motivo_fin": "stop",
+      "respuesta": "Soy GLM, un modelo de lenguaje grande desarrollado por Z.ai. Mi versión actual es GLM-4.6. Estoy entrenado con diversos datos para poder mantener conversaciones y proporcionar información en múltiples idiomas, como el castellano que estamos usando ahora. ¿Hay algo específico en lo que pueda ayudarte"
+    },
+    "amazon-ergo-1": {
+      "modelo_pedido": "amazon/ergo-1.0",
+      "modelo_respondido": "amazon/ergo-1.0",
+      "tokens_salida": 524,
+      "motivo_fin": "stop",
+      "respuesta": "Soy **Ergo**, un modelo desarrollado por **Amazon**. No tengo información suficiente para confirmar una **versión específica**."
+    }
+  }
+}

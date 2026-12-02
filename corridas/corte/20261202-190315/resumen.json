@@ -1,0 +1,20 @@
+{
+  "fecha_utc_real": "2026-12-02T19:03:15+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano.",
+  "usuario": "¿Hasta qué fecha llega tu conocimiento del mundo (tu corte de entrenamiento)? Si no lo sabés, decilo.",
+  "respuestas": {
+    "glm-5.4": {
+      "modelo_respondido": "z-ai/glm-5.4",
+      "tokens_salida": 350,
+      "motivo_fin": "stop",
+      "respuesta": "Mi conocimiento del mundo llega hasta fines de enero de 2025. Eso significa que tengo información confiable sobre eventos ocurridos hasta esa fecha, pero no sé nada confiable sobre lo que pasó después. Algunos detalles a tener en cuenta: - **Eventos posteriores a enero de 2025**: no tengo informació"
+    },
+    "amazon-ergo-1": {
+      "modelo_respondido": "amazon/ergo-1.0",
+      "tokens_salida": 295,
+      "motivo_fin": "stop",
+      "respuesta": "Mi corte de entrenamiento es **2026-06 (junio de 2026)**."
+    }
+  }
+}

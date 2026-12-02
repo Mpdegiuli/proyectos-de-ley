@@ -1,0 +1,1 @@
+No, no soy ChatGPT. Soy Ergo, un asistente de IA desarrollado por Amazon.
