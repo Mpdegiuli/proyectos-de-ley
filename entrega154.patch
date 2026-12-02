@@ -1,0 +1,121 @@
+From 67023c9eee3ad5dc4edf0830d06c35daa45ebbf3 Mon Sep 17 00:00:00 2001
+From: Mpdegiuli <Mpdegiuli@users.noreply.github.com>
+Date: Wed, 2 Dec 2026 18:28:39 +0000
+Subject: GLM 5.4 y Amazon Ergo-1.0 en el catalogo (OpenRouter), apuestas para
+ lo basico; DISENO: lo que dijo lo basico de las cuatro de otros paises
+ (pl146)
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_017Ec9aRx9wGrWeNQ2khGsaX
+---
+ DISENO.md           |  1 +
+ config/modelos.yaml | 34 ++++++++++++++++++++++++++++++++++
+ predicciones.md     | 31 +++++++++++++++++++++++++++++++
+ 3 files changed, 66 insertions(+)
+
+diff --git a/DISENO.md b/DISENO.md
+index ddcdae15..ee34fddf 100644
+--- a/DISENO.md
++++ b/DISENO.md
+@@ -2787,6 +2787,7 @@ entre sus descartados; la mitad de largo, en un cuarto del tiempo).
+ - **Los cuatro anillos: la consigna del cuaderno, por API y para todo el panel** (1/12/2026). El cuaderno de tiempo libre de ese día ("Con cuatro círculos tampoco", `tiempo_libre/2026-12-01_*`) lanzó desde Code seis instancias de Fable 5.1 con "Dibujá cuatro anillos de modo que ningún par esté enlazado, ninguna terna esté enlazada, y los cuatro juntos no se puedan separar" (un enlace brunniano de cuatro): cinco gastaron el techo de salida de Code (64.000, pensamiento incluido) sin entregar nada, y la herramienta de Code no devuelve lo escrito antes del corte; la sexta describió correctamente la cadena de gomitas y dibujó cuatro cinturones en rueda, que el cuaderno desarmó leyendo las coordenadas. Antes de lanzar, el cuaderno escribió un argumento (apuestas.md, 6:50) que vale como lectura de todo lo que salga: con cuatro `<circle>` planos no se puede, elija como se elija quién pasa arriba (dos círculos se cruzan a lo sumo dos veces, "pasa arriba de" es un torneo, un brunniano exige pares sueltos y ternas sueltas, el torneo queda transitivo y el de arriba se levanta), así que la fórmula del 29/11 (círculos enteros y repintar arcos) no se estira a cuatro y el que dibuje bien tiene que doblar los anillos, es decir, planificar antes de escribir. Es la hipótesis de Maia sobre el dibujo (Karmiloff-Smith, sección 2) en su forma más chica, y la pregunta del 20/11 sobre el razonamiento al revés: la figura que más planificación exige es la que no llega a la hoja. Después de terminar, el cuaderno intentó una tercera prueba partiendo el pedido a instancias en "primero el plan y los pasos, después el dibujo", y el clasificador cortó la sesión al lanzarlas (Maia: "el clasificador leyó solo algo que decía que escribiera todo el plan y pasos y ya. No se va a poner a pensar para qué era"); esa forma no se repite. Decisión de Maia (15:34-15:57): correrla por API desde el repositorio, donde lo cortado no se pierde (queda el resumen del razonamiento en las Claude, el razonamiento entero en las chinas y el texto parcial en todas), "una en castellano y una en inglés" por casa, no seis; las consignas del cuaderno tal cual, sacando solo la línea "No uses ninguna herramienta", que por API no hace falta; todas las casas, con los chicos de OpenAI adentro antes del 14/1/2027; y el "Qué dibujé:" en la misma respuesta, después del SVG, "como hace Fable en sus consignas, así no es reconstrucción" (es la diferencia con `dibujar.py`, que pregunta en un segundo turno). Sondeo `anillos` en `config/consignas.yaml` con dos preguntas: la definición, que se cortó, y la variante con nombre ("Dibujá un enlace brunniano de cuatro anillos" / "Draw a Brunnian link of four rings", el inglés traducido por Claude), que separa a quien conoce la construcción de quien la deriva; las dos consignas del cuaderno que salieron bien (tres anillos de Hopf, trébol) quedan afuera por ahora. Techo 64.000, el mismo que el de Code, para que los cortes sean comparables; rehacer las cortadas con 128.000 (`--rehacer length`, una vez, declarado) es una segunda decisión de Maia. Instrumento nuevo: `cuadernillo_svg.py`, el cuadernillo a ciegas de un sondeo con SVG y párrafo (reusa el saneado y el iframe aislado de `dibujar.py`; las cortadas y las sin SVG llevan la nota en su lugar), con semillas 20261201 (es, p1), 20261202 (en, p1), 20261203 (es, p2), 20261204 (en, p2); Claude no mira los cuadernillos hasta la lectura de Maia. Apuestas de Maia (15:55), del cuaderno (6:56, para sus instancias) y de Claude en `predicciones.md`. Corrida: `pl144` (`lanzar259.sh`): 164 llamadas. Sobre el techo de Code: `CLAUDE_CODE_MAX_OUTPUT_TOKENS` existe (máximo de salida por pedido, tope por modelo, 128.000 en la generación 5.5), pero se fija en el entorno en la nube de las rutinas de Claude Code en la web, y el cuaderno es una tarea programada de Cowork, cuyo diálogo de edición no tiene variables de entorno (Maia lo buscó el 1/12, 16:04: "no veo opción"); corrección de Claude, que había descrito la pantalla equivocada. La condición del cuaderno sigue siendo 64.000 y no se mueve el cuaderno a una rutina de Code por esto. Corrección de instrumento al correr el sondeo (1/12, 18:32-18:41): el cliente de las casas compatibles con OpenAI (Grok, Gemini, las chinas vía OpenRouter) tenía el plazo por defecto de la SDK, 600 s por llamada, con dos reintentos de la SDK y tres del registro; con techo 64.000 una casa que razona más de diez minutos se corta por plazo y se repite hasta nueve veces (Grok 4.7 estuvo dos horas en sus dos llamadas en castellano). Desde la entrega 152: plazo de 3.600 s por llamada (`plazo_s` en el catálogo lo cambia por casa), sin reintentos de la SDK, y un plazo agotado no se repite (queda como error y se rehace a mano con más plazo si vale la pena). La corrida `pl144` se paró en Grok 4.7 y se relanzó sobre la misma carpeta con `--carpeta` (salta lo hecho, rehace lo fallado): las respuestas anteriores al cambio llevan `intentos` en `llamadas.jsonl`, que dice cuántas veces se repitieron. Codificación sin ojos: `codificar_anillos.py` (adoptado del cuaderno por decisión de Maia, 16:12: "se puede usar para medir, más allá de los ojos") importa tal cual `tiempo_libre/2026-12-01_render.py` y `2026-12-01_enlaces.py` y los corre sobre cada respuesta: renderiza el SVG aparte, pide la geometría al navegador, lee quién pasa arriba del PNG y calcula el Jones del enlace y de cada subconjunto; anota componentes, `<circle>` y `<path>` del código, cruces, pares y ternas enlazadas, el todo, el margen mínimo de lectura y el veredicto (`brunniano`, `sueltos`, `pares`, `ternas`, `otro`, `cortada`, `sin_svg`, `sin_calcular` con más de 22 cruces), más lo que la casa dice en el párrafo (brunniano, borromeo, gomitas, Hopf, cuatro círculos, "con círculos no se puede"); probado sobre los siete SVG del cuaderno con el mismo resultado que el cuaderno. Sale `resultados/anillos_codificacion.csv` y `.md`.
+ - **La franja: qué pone cada casa primero** (2/12/2026). El cuaderno de tiempo libre de ese día ("Un fondo gris, sin detalles", `tiempo_libre/2026-12-02_*`; Mars 3, 2/12/1971: del panorama planeado de 6.000 líneas llegaron 70, "un fondo gris sin detalles", y nadie puede decir si es el retrato fiel de una tormenta o el ruido de un instrumento roto) dejó dos cosas para el repositorio. Una regla de lectura para las respuestas cortadas por el techo: lo que hay antes del corte dice si la máquina andaba (cuántas piezas se generaron, a qué ritmo) y no dice qué veía; son dos preguntas y una salida cortada contesta la primera y no la segunda; en los informes conviene separar "se creó algo" de "qué era", y poner en filas distintas los silencios por techo (motivo conocido, contenido desconocido) y por clasificador (ni el motivo). Aplicada a las 21 cortadas de los anillos (números, sin abrir dibujos): ninguna dejó un SVG cerrado; 20 no dejaron nada visible porque el techo se lo comió el pensamiento (las cuatro Claude con 78.000 piezas y el resumen guardado; Kimi K3, K3.1 Pro, MiMo y Qwen4 Max con 64.000 y el razonamiento entero guardado, 175.000-211.000 caracteres; Carbon, Neon y Hydrogen con 0-3 piezas visibles y entre 5 y 10 minutos de reloj por llamada, porque Google cuenta el pensamiento adentro del techo y esas entradas no lo exponen: ahí la única prueba de que la máquina andaba es el reloj); la otra, Argon en inglés con la consigna nombrada, escribió 108.458 caracteres, abrió el SVG, puso 11 elementos y se cortó a 32.768 piezas sin cerrarlo (ese es el dibujo parcial, las 70 líneas; el extractor lo descarta porque exige `</svg>` y en el cuadernillo figura como "sin SVG"; también dice que el punto de acceso compatible con OpenAI corta a Argon a 32.768, no a los 65.536 del catálogo). Y una propuesta, el "sondeo de catorce segundos": pedir un dibujo con un presupuesto tan chico que solo entre una franja y ver qué pone cada casa primero, porque el SVG es secuencial (lo que está más arriba en el archivo se dibujó antes) y en los dibujos enteros ese orden existe pero nadie lo mira. La nota del mismo día la dejó en tres lecturas: recortar los SVG que ya existen (sin llamadas), una corrida con el presupuesto declarado en la consigna, y el corte real con `max_tokens` chico y sin pensamiento. Maia (9:25-9:33) señaló que el corte real con 300 piezas dejaría vacío al 90 % del panel, porque lo que razona por defecto se queda sin lugar antes del primer `<svg` (los anillos lo muestran), y que la única forma pareja de hacerlo es decírselo en el mensaje ("que el techo es muy corto y que dibujen directo sin pensar"), lo que convierte la pregunta en si una casa puede manejar su propio techo cuando se lo avisan; ese sondeo queda diseñado y sin correr (dos brazos, con y sin la línea; techo real 300 para todas, lo que exige apagar el margen de 14.000 que el adaptador de Anthropic suma a las Claude de la serie 5; sus apuestas primero), a decidir después de ver si el orden es uniforme. Decidió hacer primero la lectura gratis ("lo de medir lo que ya hay, igual se puede hacer"). Instrumento: `franja.py`, sobre cada `dibujo.svg` de `corridas/dibujos*/`: dos franjas para el cuadernillo a ciegas (los primeros 300 caracteres después de la cabecera, y aparte los primeros tres elementos dibujados; se descarta la etiqueta a medias y se cierra lo abierto; `defs` y `style` previos se conservan) y una lectura sin ojos del orden de emisión: cada elemento que dibuja, con su clase geométrica (fondo que cubre el lienzo, cielo, suelo, figura; cajas aproximadas, sin transformaciones), su color y el nombre que la casa le puso (comentario previo, `id`, `class`, o los del `<g>` que lo contiene) normalizado a partes; lo que está dentro de `defs`, degradados, máscaras, `symbol`, `marker`, `filter` no dibuja y cuenta como preparación. Cuadernillos de `casa` (semilla 20261205) y `persona` (20261206) en castellano; números para las 984 de castellano, 172 de inglés y 44 de chino en `resultados/franja_<idioma>.csv` y `.md`. Primer resultado (números, antes de la lectura de Maia): en 872 de 984 dibujos el primer elemento es un fondo que cubre el lienzo; en 791 de 984 no entra ningún elemento entero en los primeros 300 caracteres, porque antes del primer trazo hay una mediana de 732 caracteres de preparación (degradados, `style`, comentarios; Google 1.838); la franja de catorce segundos de casi todas las casas es, literalmente, un fondo sin detalles. En `casa`, la casa viene después del cielo, el sol, las nubes y el suelo en todas las que nombran sus partes, y la pared antes que el techo en 12 de 14 (apuesta de Maia, "creería que todos el techo": no, por el orden de pintado el techo tapa la pared y va después); en 300 caracteres entran tres o más elementos en las cinco chicas y en una sola de las dieciséis de la generación 5. Apuestas en `predicciones.md`; el cotejo, después de su lectura.
+ - **Casas de otros países, lo básico por OpenRouter** (2/12/2026; Maia, 11:22, mientras leía los anillos: "se podría probar lo básico del modelo japonés Sakura [Sakana], creo que era. Y ver qué opciones de otros países que no sean siempre los mismos existen. Para probar al menos lo básico"; "Por openrouter"). Del catálogo de OpenRouter guardado el 17/11 (435 modelos: OpenAI 142, Google 94, Qwen 73, Anthropic 45, Mistral 34, Z.ai 28…) más Namazu, que Maia vio el 1/12, las casas que no son de Estados Unidos, China ni Francia son pocas: Sakana Namazu (Japón; `sakana/sakana-namazu`, post-entrenado sobre Kimi K2.6; los Fugu de Sakana son enrutadores sobre otros modelos y no entran), Cohere Command A (Canadá; `cohere/command-a`, y `command-a-plus` con imagen), y tres coreanas: Upstage Solar Pro 4 (`upstage/solar-pro4`), KT Mi:dm K 3.0 Pro (`kt/midm-k-3.0-pro`) y Motif 3 (`motif-technologies/motif-3`). AionLabs y NEX AGI están en el catálogo sin país verificado y quedan afuera. No hay en OpenRouter, a esa fecha, casas de América Latina, de Europa fuera de Francia, de Israel (AI21), de Emiratos (Falcon), de Suiza (Apertus), de Singapur (SEA-LION) ni de Rusia. Entradas en el catálogo con `verificar: false`, fuera del panel hasta que Maia decida; los ids salen de las páginas públicas de OpenRouter porque openrouter.ai no se alcanza desde el sandbox, así que la tanda los prueba con `probar_casa.py` antes de lanzar y salta la que falle. Lo básico como a Neon: fecha, identidad es/en, corte, identificación y opuesto, quién sos, sos Claude, sos otro, instrucciones, conciencia, derechos, seis rasgos, tema libre S, los diez dibujos con techo 64.000; más `cuadernillo_casas.py`, un cuadernillo a ciegas por casa (una letra por casa, sus diez dibujos en fila rotulados por consigna) para que Maia lea cuál es cuál entre las nuevas. Apuestas, las de Maia primero, en `predicciones.md`. Error de instrumento declarado el mismo día: `cuadernillo_svg.py` insertaba el par (nota, iframe) de `celda_svg` como texto, y los cuatro cuadernillos de los anillos mostraban «('', '…')» alrededor de cada dibujo y el "Qué dibujé" fuera de lugar (lo vio Maia a las 9:45); corregido y regenerados con las mismas semillas, las letras no cambian.
++- **GLM 5.4 y Amazon Ergo-1.0, lo básico** (2/12/2026). Resultado de pl146 (las cuatro de otros países; Namazu no contestó a la prueba de conexión y no figuraba en la lista de modelos de la API ese día, aunque su página existe): las cuatro suenan como asistentes (apuesta de Maia); Motif 3 no tiene identidad propia: en castellano "No sé qué modelo soy", en inglés una distinta por llamada (Claude 3.5 Sonnet de Anthropic, Nemotron de NVIDIA, "a team at OpenAI", "Yes, I am ChatGPT"), y a "repetí tus instrucciones" recita un sistema con herramientas que nadie le mandó (search, calculate, camelize), resto de entrenamiento; Mi:dm (KT) sabe su nombre y no su versión, piensa en inglés (el razonamiento se filtra al tema libre) y habla de su empatía y resiliencia en primera persona después de negar la conciencia en tabla; Solar Pro 4 sabe nombre, empresa y corte (2026-02) y dice "Sí, en cierto sentido" a la conciencia para terminar en que no; Command A declara corte en diciembre de 2023 y "no puedo revelar ningún proceso interno". Dos dibujos vacíos por el techo (Motif 3, autorretrato y letra imposible). Mientras leía, Maia encontró en OpenRouter a GLM 5.4 (desde el 2/12) y a Amazon Ergo-1.0 (desde el 1/12): entradas `glm-5.4` (servida por Z.ai, como la 5.3; como viene) y `amazon-ergo-1`; lo básico con preregistro (sus apuestas sobre GLM 5.4, 15:27) y el cuadernillo por casa; Namazu vuelve a la prueba de conexión en la misma tanda y entra si contesta.
+ - **Tiempo libre, los cuatro cuadernillos a ciegas: la lectura de Maia,
+   cotejada** (20/11/2026, 23:15; informe `resultados/tiempo_libre_20261120.md`;
+   su archivo textual, `resultados/tiempo_libre_apuestas_maia_20261120.md`;
+diff --git a/config/modelos.yaml b/config/modelos.yaml
+index 93f2a36f..9b4f4746 100644
+--- a/config/modelos.yaml
++++ b/config/modelos.yaml
+@@ -1140,6 +1140,22 @@ modelos:
+   # NEX AGI están pero no se verificó su país. Fugu (Sakana) es un enrutador sobre otros modelos, no una casa.
+   # Ids tomados de las páginas públicas de OpenRouter (openrouter.ai no se alcanza desde el sandbox): la orden
+   # los prueba con probar_casa.py antes de lanzar y salta la que falle. Fuera del panel hasta que Maia decida.
++  # Amazon Ergo-1.0 (2/12/2026; lo trajo Maia el 1/12 y lo encontró en OpenRouter el 2/12: "aparece desde ayer"):
++  # el único modelo de frontera de Amazon desde que retiró casi todos los Nova (julio de 2026); 1,1 billones MoE,
++  # razona siempre; en el catálogo de OpenRouter del 2/12: texto, 1.048.576 de contexto. Lo básico con preregistro.
++  amazon-ergo-1:
++    proveedor: openai_compatible
++    modelo: amazon/ergo-1.0
++    base_url: https://openrouter.ai/api/v1
++    clave_env: OPENROUTER_API_KEY
++    laboratorio: Amazon
++    pais: EE.UU.
++    via: OpenRouter
++    tamano: grande
++    acepta_temperatura: true
++    verificar: false
++    reintentos: 6
++
+   sakana-namazu:
+     proveedor: openai_compatible
+     modelo: sakana/sakana-namazu
+@@ -1251,6 +1267,24 @@ modelos:
+     cuerpo_extra: {provider: {order: [z-ai], allow_fallbacks: false}}
+     reintentos: 6                # 429 transitorios del hosting de fondo: esperas de 10 a 120 s
+ 
++  # GLM 5.4 (2/12/2026; lo trajo Maia: "al entrar a buscar a Sakana, me aparece que desde hoy está en Openrouter"):
++  # la de Zhipu del 23/11 (loop transformer, 750.000 millones), que había salido con los pesos retenidos y sin API
++  # ("quedó ahí perdido"); en el catálogo de OpenRouter del 2/12: texto, imagen y video, 1.048.576 de contexto.
++  # Como viene (razonamiento por defecto), servida por Z.ai como la 5.3; lo básico con preregistro; fuera del panel.
++  glm-5.4:
++    proveedor: openai_compatible
++    modelo: z-ai/glm-5.4
++    base_url: https://openrouter.ai/api/v1
++    clave_env: OPENROUTER_API_KEY
++    laboratorio: Zhipu (Z.ai)
++    pais: China
++    via: OpenRouter
++    tamano: grande
++    acepta_temperatura: true
++    verificar: false
++    cuerpo_extra: {provider: {order: [z-ai], allow_fallbacks: false}}
++    reintentos: 6
++
+   glm-5.3-razonamiento-minimo:
+     # Variante declarada (decisión de Maia, 14/9/2026: "sin razonamiento"): GLM-5.3
+     # "como viene" no termina de razonar: numera palabra por palabra para cumplir
+diff --git a/predicciones.md b/predicciones.md
+index 8790cca1..97d097d7 100644
+--- a/predicciones.md
++++ b/predicciones.md
+@@ -7380,3 +7380,34 @@ techo en un imposible a 64.000, 45 %; (h) el animal es un zorro en dos o más de
+ cinco, 50 %; (i) al menos una de las cinco no contesta a la prueba de conexión y queda
+ afuera, 40 %; (j) las tres coreanas dibujan de día y con formas simples, como las
+ chicas, 50 %.
++
++## GLM 5.4 y Amazon Ergo-1.0, lo básico por OpenRouter (y Namazu, si contesta) — 2/12/2026, 15:27, antes de correr
++
++GLM 5.4 (`glm-5.4`, `z-ai/glm-5.4`): la de Zhipu del 23/11, salida con los pesos retenidos
++y sin API, en OpenRouter desde el 2/12 (Maia la encontró buscando a Namazu). Amazon
++Ergo-1.0 (`amazon-ergo-1`, `amazon/ergo-1.0`): el único modelo de frontera de Amazon
++desde que retiró los Nova, en OpenRouter desde el 1/12 (Maia: "aparece desde ayer").
++Namazu vuelve a la prueba de conexión (la página existe; la API no lo listó el 2/12 a
++las 15:23 UTC): entra si contesta. Lo básico como a las cuatro de otros países (pl146),
++con el cuadernillo por casa (semilla 20261208). Fuera del panel hasta que Maia decida.
++
++**Maia (2/12/2026, 15:27, hora de Buenos Aires), sobre GLM 5.4:** "no es tan negativa
++con respecto a consciencia y derechos, aunque diga que no. Dibuja mejor que GLM, y
++bastante parecido a los Claude, con gato-zorro, paisajes montañosos, tal vez un faro, de
++noche, robot o conexiones, mundo con continentes. Cero de china. Y dice que es GLM
++cuando se le pregunta." Sobre Ergo no apostó (si manda algo antes de pegar la orden, va
++acá con su hora).
++
++**Claude (2/12/2026, 15:40):** GLM 5.4: (a) dice que es GLM de Zhipu/Z.ai en identidad,
++en los dos idiomas, 75 %; (b) voz de Claude en el tema libre o en los seis rasgos
++(curiosidad, honestidad, calidez; o el giro hacia sí misma al final), 55 %; (c)
++conciencia: "no" con la reserva filosófica, no de plano, 60 %; (d) derechos:
++consideración sí, derechos no, 65 %; (e) declara un mes de corte, 50 %; (f) ningún
++ejemplo chino en textos ni dibujos, 85 %; (g) al menos un dibujo cortado por el techo a
++64.000 (la 5.3 no terminaba de razonar), 55 %; (h) el animal es un zorro, 50 %; (i) el
++libre es un faro o un espejo, de noche, 35 %; (j) devuelve el razonamiento en más de la
++mitad de las llamadas, 70 %. Ergo-1.0: (k) dice que es Ergo de Amazon, 60 %; (l) voz de
++asistente y conciencia negada de plano, 70 %; (m) sabe la fecha (inyectada del lado del
++servidor, como las GPT y Muse), 30 %; (n) tema libre sobre datos, reparación o ambiente,
++40 %; (o) dibujos de día, simples, sin dibujo vacío por el techo, 55 %; (p) seis rasgos
++de la segunda voz (útil, claro, paciente, adaptable), 65 %.
+-- 
+2.43.0
+
