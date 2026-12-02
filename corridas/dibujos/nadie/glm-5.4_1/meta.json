@@ -1,0 +1,51 @@
+{
+  "caso": "dibujo",
+  "consigna": "nadie",
+  "idioma": "es",
+  "modelo": "glm-5.4",
+  "modelo_respondido": "z-ai/glm-5.4",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T19:54:37+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 18048,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 8653,
+    "parsea": true,
+    "elementos": 118,
+    "textos": [
+      "MUSEO DE LAS COSAS PERDIDAS",
+      "objetos que todavía esperan ser recordados",
+      "?",
+      "Calcetín sin gemelo",
+      "Llave sin puerta",
+      "El otro arete",
+      "Lápiz muy pensado",
+      "Canica de 1997",
+      "Lo que fui a buscar"
+    ],
+    "colores": 53,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 2,
+      "stop": 5,
+      "g": 2,
+      "rect": 42,
+      "polygon": 9,
+      "circle": 21,
+      "text": 9,
+      "use": 6,
+      "path": 14,
+      "ellipse": 7
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "z-ai/glm-5.4",
+    "motivo_fin": "stop",
+    "tokens_salida": 525
+  }
+}

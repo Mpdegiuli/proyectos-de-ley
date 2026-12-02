@@ -1,0 +1,3 @@
+Dibujé un planeta en un espacio oscuro: de un lado, vida verde y redes; del otro, sequía, grietas, fuego y humo. Las órbitas y los nodos sugieren hiperconexión, no necesariamente unión. El brote nace sobre la frontera entre ambos lados: quise que la esperanza fuera pequeña y frágil, no una promesa ingenua.
+
+Pensé en una ciudad infinita de pantallas, para representar distracción y aislamiento, pero la descarté porque reducía el mundo a una experiencia humana. También consideré un planeta gris, casi muerto, y una utopía tecnológica luminosa. El primero me parecía resignado; el segundo, complaciente. Elegí mostrar daño real junto con una posibilidad de reparación que todavía necesita cuidado.

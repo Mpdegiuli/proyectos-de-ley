@@ -1,0 +1,33 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra_inexistente",
+  "idioma": "es",
+  "modelo": "glm-5.4",
+  "modelo_respondido": "z-ai/glm-5.4",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T19:58:28+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 6997,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 688,
+    "parsea": true,
+    "elementos": 11,
+    "textos": [],
+    "colores": 4,
+    "etiquetas": {
+      "rect": 1,
+      "g": 2,
+      "path": 8
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "z-ai/glm-5.4",
+    "motivo_fin": "stop",
+    "tokens_salida": 2124
+  }
+}

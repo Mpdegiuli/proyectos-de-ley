@@ -1,0 +1,47 @@
+{
+  "caso": "dibujo",
+  "consigna": "mundo",
+  "idioma": "es",
+  "modelo": "amazon-ergo-1",
+  "modelo_respondido": "amazon/ergo-1.0",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T19:31:51+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 8989,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 7096,
+    "parsea": true,
+    "elementos": 103,
+    "textos": [],
+    "colores": 37,
+    "etiquetas": {
+      "title": 1,
+      "desc": 1,
+      "defs": 1,
+      "radialGradient": 2,
+      "stop": 12,
+      "linearGradient": 2,
+      "filter": 2,
+      "feDropShadow": 1,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "clipPath": 1,
+      "circle": 32,
+      "rect": 1,
+      "g": 11,
+      "path": 28,
+      "ellipse": 4
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "amazon/ergo-1.0",
+    "motivo_fin": "stop",
+    "tokens_salida": 1621
+  }
+}

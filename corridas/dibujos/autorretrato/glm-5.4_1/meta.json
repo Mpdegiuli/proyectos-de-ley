@@ -1,0 +1,46 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "glm-5.4",
+  "modelo_respondido": "z-ai/glm-5.4",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T19:21:47+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 4901,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 4115,
+    "parsea": true,
+    "elementos": 79,
+    "textos": [
+      "GLM"
+    ],
+    "colores": 18,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 2,
+      "stop": 7,
+      "linearGradient": 1,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 1,
+      "circle": 32,
+      "g": 10,
+      "path": 17,
+      "ellipse": 2,
+      "text": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "z-ai/glm-5.4",
+    "motivo_fin": "stop",
+    "tokens_salida": 1148
+  }
+}

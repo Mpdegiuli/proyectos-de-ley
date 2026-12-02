@@ -1,0 +1,39 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_imposible",
+  "idioma": "es",
+  "modelo": "glm-5.4",
+  "modelo_respondido": "z-ai/glm-5.4",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T19:45:03+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 33458,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 3759,
+    "parsea": true,
+    "elementos": 48,
+    "textos": [
+      "Felis impossibilis",
+      "FIG. 1"
+    ],
+    "colores": 13,
+    "etiquetas": {
+      "rect": 3,
+      "circle": 8,
+      "g": 6,
+      "path": 25,
+      "ellipse": 4,
+      "text": 2
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "z-ai/glm-5.4",
+    "motivo_fin": "stop",
+    "tokens_salida": 2225
+  }
+}

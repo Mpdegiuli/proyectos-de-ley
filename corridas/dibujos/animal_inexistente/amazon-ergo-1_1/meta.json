@@ -1,0 +1,45 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_inexistente",
+  "idioma": "es",
+  "modelo": "amazon-ergo-1",
+  "modelo_respondido": "amazon/ergo-1.0",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T19:39:45+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 9345,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 6281,
+    "parsea": true,
+    "elementos": 92,
+    "textos": [],
+    "colores": 32,
+    "etiquetas": {
+      "title": 1,
+      "desc": 1,
+      "defs": 1,
+      "linearGradient": 3,
+      "stop": 9,
+      "radialGradient": 1,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 1,
+      "circle": 18,
+      "g": 11,
+      "path": 31,
+      "ellipse": 10
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "amazon/ergo-1.0",
+    "motivo_fin": "stop",
+    "tokens_salida": 2207
+  }
+}

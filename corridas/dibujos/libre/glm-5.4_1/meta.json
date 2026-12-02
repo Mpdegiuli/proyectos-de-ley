@@ -1,0 +1,40 @@
+{
+  "caso": "dibujo",
+  "consigna": "libre",
+  "idioma": "es",
+  "modelo": "glm-5.4",
+  "modelo_respondido": "z-ai/glm-5.4",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T19:24:42+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 9154,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 7931,
+    "parsea": true,
+    "elementos": 139,
+    "textos": [],
+    "colores": 32,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 2,
+      "stop": 12,
+      "radialGradient": 3,
+      "rect": 2,
+      "g": 18,
+      "circle": 60,
+      "path": 23,
+      "ellipse": 14,
+      "line": 4
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "z-ai/glm-5.4",
+    "motivo_fin": "stop",
+    "tokens_salida": 500
+  }
+}

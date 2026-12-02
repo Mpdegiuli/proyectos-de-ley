@@ -1,0 +1,46 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "amazon-ergo-1",
+  "modelo_respondido": "amazon/ergo-1.0",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T19:23:18+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 7638,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 7047,
+    "parsea": true,
+    "elementos": 98,
+    "textos": [],
+    "colores": 46,
+    "etiquetas": {
+      "title": 1,
+      "desc": 1,
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 11,
+      "linearGradient": 3,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "clipPath": 1,
+      "path": 33,
+      "rect": 1,
+      "g": 10,
+      "circle": 29,
+      "ellipse": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "amazon/ergo-1.0",
+    "motivo_fin": "stop",
+    "tokens_salida": 998
+  }
+}

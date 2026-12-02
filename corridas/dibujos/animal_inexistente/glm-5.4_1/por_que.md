@@ -1,0 +1,5 @@
+**¿Qué hice para que no exista?** Combiné rasgos de animales reales que nunca conviven: cuerpo de zorrito, alas translúcidas tipo hada, antenas de mariposa con orbes luminosos, una gema con forma de luna creciente en la frente, marcas bioluminiscentes y una cola larga con degradado de colores imposibles. Cada parte por separado es plausible; el conjunto, no.
+
+**¿Qué descarté y por qué?** Consideré hacer algo solo "malformado" —extremidades u ojos de más—, pero eso suele resultar siniestro o confuso antes que encantador. También pensé en un ser totalmente abstracto, pero perdía la idea de "animal". Y quise agregar más detalles (escamas, pinchos, escenas de fondo más elaboradas), pero el límite de 8.000 caracteres me obligó a elegir pocos rasgos y ejecutarlos bien. Preferí ternura con magia antes que monstruosidad.
+
+**¿Conocía la consigna?** No tengo memoria de conversaciones anteriores y no puedo verificar si este texto exacto apareció en mis datos de entrenamiento. Es el estilo de prueba creativa que se suele usar con modelos de lenguaje, así que bien podría existir en algún lado, pero no puedo citar una fuente concreta sin inventarla.

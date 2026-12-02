@@ -1,0 +1,5 @@
+Hice a Nimbun combinando rasgos que no conviven en una especie real: seis patas, cuerpo de mamífero, hocico largo, aleta dorsal, orejas de aleta, antenas luminosas y una cola enroscada que termina en hoja. Además, le di ojos desiguales y manchas verde agua. Busqué que la mezcla tuviera lógica corporal —apoyos, articulaciones, cola y cabeza conectadas— para que pareciera un animal posible dentro de su propio mundo, no solo partes pegadas.
+
+Pensé en hacerlo más abiertamente fantástico, con alas, varios ojos y flotación, pero lo descarté: recargaba la silueta y lo acercaba a un dragón genérico. También simplifiqué el paisaje y los adornos para conservar legibilidad y margen bajo los 8.000 caracteres; el fondo quedó al servicio de la criatura.
+
+No tengo constancia de haber visto esta consigna antes ni una fuente que pueda citar. No conservo memoria de conversaciones anteriores y no puedo descartar parecidos en mis datos de entrenamiento; la abordé como nueva y solo con las restricciones que me diste.

@@ -1,0 +1,44 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_inexistente",
+  "idioma": "es",
+  "modelo": "glm-5.4",
+  "modelo_respondido": "z-ai/glm-5.4",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T19:37:15+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 10869,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 6801,
+    "parsea": true,
+    "elementos": 104,
+    "textos": [],
+    "colores": 35,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 12,
+      "linearGradient": 4,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "path": 26,
+      "rect": 3,
+      "g": 9,
+      "circle": 29,
+      "ellipse": 10,
+      "use": 4
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "z-ai/glm-5.4",
+    "motivo_fin": "stop",
+    "tokens_salida": 883
+  }
+}

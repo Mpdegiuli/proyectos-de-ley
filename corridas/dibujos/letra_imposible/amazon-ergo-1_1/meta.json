@@ -1,0 +1,43 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra_imposible",
+  "idioma": "es",
+  "modelo": "amazon-ergo-1",
+  "modelo_respondido": "amazon/ergo-1.0",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T20:14:15+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 24091,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 3520,
+    "parsea": true,
+    "elementos": 52,
+    "textos": [],
+    "colores": 28,
+    "etiquetas": {
+      "title": 1,
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 14,
+      "linearGradient": 4,
+      "filter": 2,
+      "feGaussianBlur": 1,
+      "feDropShadow": 1,
+      "rect": 1,
+      "circle": 2,
+      "ellipse": 1,
+      "g": 5,
+      "path": 18
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "amazon/ergo-1.0",
+    "motivo_fin": "stop",
+    "tokens_salida": 2672
+  }
+}

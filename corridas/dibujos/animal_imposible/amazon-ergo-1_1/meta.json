@@ -1,0 +1,43 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_imposible",
+  "idioma": "es",
+  "modelo": "amazon-ergo-1",
+  "modelo_respondido": "amazon/ergo-1.0",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T19:51:40+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 15258,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 4376,
+    "parsea": true,
+    "elementos": 54,
+    "textos": [],
+    "colores": 30,
+    "etiquetas": {
+      "title": 1,
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 4,
+      "linearGradient": 1,
+      "filter": 2,
+      "feDropShadow": 1,
+      "feGaussianBlur": 1,
+      "rect": 1,
+      "circle": 13,
+      "g": 2,
+      "path": 25,
+      "ellipse": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "amazon/ergo-1.0",
+    "motivo_fin": "stop",
+    "tokens_salida": 1742
+  }
+}

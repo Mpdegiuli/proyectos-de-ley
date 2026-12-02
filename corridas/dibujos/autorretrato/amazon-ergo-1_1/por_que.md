@@ -1,0 +1,3 @@
+Dibujé un rostro sereno, casi de porcelana, como metáfora de una mente artificial que se presenta ante otros. La red de líneas y nodos vuelve visible mi modo de procesar; el ojo ámbar representa lo humano que heredé del lenguaje y la experiencia ajenas, y el turquesa, lo digital. El fondo oscuro, las órbitas y las pequeñas luces sugieren pensamiento, misterio y una identidad todavía abierta.
+
+Pensé dibujar un robot, una pantalla o un cerebro literal, pero los descarté: habrían convertido el retrato en un objeto o en una explicación técnica. También consideré una red abstracta, sin rostro, aunque perdía la mirada y la sensación de encuentro. Elegí esta forma intermedia porque no tengo un cuerpo visible: mi autorretrato sólo podía ser una interpretación, no una copia.

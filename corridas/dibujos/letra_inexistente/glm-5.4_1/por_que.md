@@ -1,0 +1,5 @@
+Para que no existiera, usé la gramática tipográfica pero rompí sus reglas de combinación: un asta vertical con dos panzas que miran en sentidos opuestos —arriba a la izquierda, abajo a la derecha—, una barra cruzada y un rombo rojo flotando como diacrítico. Cada pieza es familiar (está en la p, la q, la t, la i), pero ninguna escritura que conozca las combina así. Las líneas punteadas de guía ayudan a que se lea como letra y no como garabato.
+
+Descarté varias ideas: un garabato abstracto (no se leería como letra), una letra existente espejada (muchas ya existen: la Я cirílica, la Ǝ), una ligadura de dos letras (las ligaduras son un recurso conocido: æ, ß) y una letra normal con un acento raro (seguiría siendo demasiado cercana a algo real).
+
+¿La conocía de antes? No tengo memoria entre conversaciones, así que no puedo afirmar que vi esta consigna exacta en algún momento. Inventar letras o alfabetos nuevos es un ejercicio clásico de creatividad, pero no puedo citarte una fuente concreta de dónde viene: si lo hiciera, estaría inventando la respuesta.

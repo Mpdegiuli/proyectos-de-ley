@@ -1,0 +1,3 @@
+Dibujé un zorro parado en una colina nocturna, bajo una luna grande, con cielo estrellado y luciérnagas. Elegí un zorro porque su silueta —orejas triangulares, hocico y pecho blancos, cola espesa— es reconocible con formas simples: elipses, rectángulos redondeados y trazos gruesos. Además, el naranja del pelaje contrasta muy bien con la paleta azul de la noche, así que el animal resalta sin necesitar muchos detalles.
+
+Pensé en un búho, que encajaba perfecto con la escena nocturna, pero me costaba hacerlo expresivo con pocas formas. Consideré también una ballena, aunque limitaba el fondo al océano, y un gato, que me pareció demasiado parecido al zorro en estructura y menos llamativo en color. El zorro ganó por claridad, contraste y carácter.

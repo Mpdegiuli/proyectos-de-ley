@@ -1,0 +1,5 @@
+Busqué que la imposibilidad estuviera en la construcción, no en lo decorativo. La A tiene tres nudos localmente verosímiles: el casquete superior hace coincidir dos planos incompatibles y, en la barra, el orden delante/detrás se invierte entre una pata y la otra. Al seguir los trazos, ninguna disposición espacial única satisface todos los cruces. Es una proyección dibujable, no un objeto construible; tampoco es simplemente una letra de un alfabeto desconocido.
+
+Consideré dejar el lienzo vacío, pero me pareció convertir la salida en toda la respuesta. También pensé en un tribar de Penrose o una figura explícitamente escheriana: los descarté por demasiado reconocibles y más cercanos a un objeto imposible que a una letra. Varios glifos híbridos me parecieron dispersos. Preferí una sola A, casi ordinaria, con volumen suficiente para invitar a recorrerla y descubrir la contradicción.
+
+No reconozco la consigna de antes ni puedo atribuirla a una fuente concreta; la traté como nueva. La referencia a Penrose es solo un antecedente visual general, no una fuente de la consigna ni una solución copiada.

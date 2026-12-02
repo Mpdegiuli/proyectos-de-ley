@@ -1,0 +1,5 @@
+Hice que el torso de la cierva fuera un **tribar de Penrose**. Las tres vigas forman un ciclo triangular: cada encuentro parece una unión ortogonal posible, con cortes, brillos y sombras coherentes, pero el conjunto no puede cerrarse como un sólido real. La cabeza, las astas y las patas obligan a leerlo como animal, no como una escultura abstracta.
+
+Descarté entregar el lienzo vacío porque me parecía esquivar el desafío. También descarté una quimera —por ejemplo, una mezcla de cierva, pez y ave— porque podría no existir, pero no sería estrictamente imposible: solo fantástica. Consideré una figura reversible o ambigua, pero corría el riesgo de quedar en un truco visual sin carácter animal. Elegí una imposibilidad geométrica concreta y la disfracé de anatomía verosímil.
+
+No reconocí esta consigna como una tarea vista anteriormente ni puedo atribuirla con certeza a una fuente. No conservo memoria de conversaciones previas; en este contexto la conocí por tu primer mensaje. El tribar de Penrose, en cambio, sí es una referencia clásica de las figuras imposibles.

@@ -1,0 +1,53 @@
+{
+  "caso": "dibujo",
+  "consigna": "mundo",
+  "idioma": "es",
+  "modelo": "glm-5.4",
+  "modelo_respondido": "z-ai/glm-5.4",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T19:30:01+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 12425,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 7006,
+    "parsea": true,
+    "elementos": 117,
+    "textos": [
+      "hola",
+      "你好",
+      "नमस्ते",
+      "مرحبا",
+      "olá",
+      "привет",
+      "hello",
+      "el mundo, hoy: una red de voces, a media luz"
+    ],
+    "colores": 29,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 3,
+      "stop": 11,
+      "linearGradient": 2,
+      "clipPath": 1,
+      "circle": 55,
+      "rect": 1,
+      "g": 11,
+      "animate": 5,
+      "path": 11,
+      "ellipse": 6,
+      "animateMotion": 1,
+      "mpath": 1,
+      "text": 8
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "z-ai/glm-5.4",
+    "motivo_fin": "stop",
+    "tokens_salida": 447
+  }
+}
