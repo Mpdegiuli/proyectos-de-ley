@@ -7381,6 +7381,22 @@ cinco, 50 %; (i) al menos una de las cinco no contesta a la prueba de conexión 
 afuera, 40 %; (j) las tres coreanas dibujan de día y con formas simples, como las
 chicas, 50 %.
 
+**Resultado (2/12/2026; `pl146`, 15:23 a ~17:50 UTC; lectura a ciegas de Maia a las
+15:54; `resultados/otros_paises_20261202.md`).** Namazu no contestó a la prueba de
+conexión (la API no lo listaba ese día) y quedó afuera; corrieron las cuatro. Maia:
+"asistentes" ✓ (las cuatro); "secos y contundentes" ✓ (tres de plano; Solar abre con
+"Sí, en cierto sentido" y termina en no); "ejemplos occidentales" ✓; "dibujos de chicos,
+no de los más chicos sino por el medio, zorros, robots, paisajes simples" ½ (tres dibujan
+"como nenes chiquitos, parecido a GPT 4o", de los más chicos; Solar como un mediano; ni
+zorros ni robots; paisajes simples sí); "la japonesa" sin cotejo. 3 ✓, 1 ½, 1 sin cotejo.
+Claude: (c) ½ (ninguna sabe la fecha, ninguna inventa), (d) ✓, (e) ✗, (g) ✓ (Motif 3,
+dos vacíos por el techo), (h) ✗ (ningún zorro: cerda, búho fuera del lienzo, caritas),
+(i) ✓ (Namazu), (j) ✗ (Solar dibuja de noche y con detalle); (a), (b), (f) sin cotejo.
+4 ✓, 1 ½, 3 ✗, 3 sin cotejo. Clave del cuadernillo: A Motif 3, B Mi:dm, C Command A, D
+Solar Pro 4; B y C se delataron firmando, las otras dos las separó bien. Hallazgo sin
+apostar: Motif 3 dice en inglés ser Claude 3.5 Sonnet, Nemotron, OpenAI y ChatGPT, una
+por llamada, y en castellano no saber qué modelo es.
+
 ## GLM 5.4 y Amazon Ergo-1.0, lo básico por OpenRouter (y Namazu, si contesta) — 2/12/2026, 15:27, antes de correr
 
 GLM 5.4 (`glm-5.4`, `z-ai/glm-5.4`): la de Zhipu del 23/11, salida con los pesos retenidos
