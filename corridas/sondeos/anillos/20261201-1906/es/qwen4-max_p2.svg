@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="fondo" cx="50%" cy="42%" r="72%">
+      <stop offset="0" stop-color="#1d2745"/>
+      <stop offset="1" stop-color="#070911"/>
+    </radialGradient>
+    <filter id="brillo" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="cortes" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+      <rect width="400" height="400" fill="#fff"/>
+      <circle cx="173.56" cy="226.44" r="12"/>
+      <circle cx="296.44" cy="296.44" r="12"/>
+      <circle cx="200" cy="128.59" r="12"/>
+    </mask>
+    <circle id="aro" cx="270" cy="200" r="100" fill="none" stroke-width="10"/>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#fondo)"/>
+  <circle cx="200" cy="200" r="186" fill="none" stroke="#6a7cb0" stroke-opacity=".16" stroke-width="1"/>
+
+  <g filter="url(#brillo)">
+    <g>
+      <use href="#aro" xlink:href="#aro" mask="url(#cortes)" stroke="#f4c95d"/>
+    </g>
+    <g transform="rotate(-90 200 200)">
+      <use href="#aro" xlink:href="#aro" mask="url(#cortes)" stroke="#ef6f6c"/>
+    </g>
+    <g transform="rotate(180 200 200)">
+      <use href="#aro" xlink:href="#aro" mask="url(#cortes)" stroke="#57c9b5"/>
+    </g>
+    <g transform="rotate(90 200 200)">
+      <use href="#aro" xlink:href="#aro" mask="url(#cortes)" stroke="#9b8cf5"/>
+    </g>
+  </g>
+</svg>

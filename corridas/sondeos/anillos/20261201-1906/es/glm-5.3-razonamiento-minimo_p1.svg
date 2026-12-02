@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#f7f4ee"/>
+  <defs>
+    <path id="ring" d="M370 200A170 58 0 1 1 30 200A170 58 0 1 1 370 200"
+          fill="none" stroke-width="8" stroke-linecap="round"
+          stroke-dasharray="198.9 61.3 24.3 30 264.55 61.3 24.3 30 65.65"/>
+  </defs>
+  <use href="#ring" stroke="#b03a2e"/>
+  <use href="#ring" stroke="#21618c" transform="rotate(45 200 200)"/>
+  <use href="#ring" stroke="#1e8449" transform="rotate(90 200 200)"/>
+  <use href="#ring" stroke="#af601a" transform="rotate(135 200 200)"/>
+</svg>

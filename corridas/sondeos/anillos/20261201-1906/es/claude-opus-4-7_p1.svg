@@ -1,0 +1,13 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="400" fill="#f8f4e8"/>
+<g fill="none" stroke-width="10">
+  <!-- Ring 1: red, horizontal -->
+  <ellipse cx="200" cy="200" rx="150" ry="55" stroke="#d33"/>
+  <!-- Ring 2: green, 45° -->
+  <ellipse cx="200" cy="200" rx="150" ry="55" stroke="#3a3" transform="rotate(45 200 200)"/>
+  <!-- Ring 3: blue, vertical -->
+  <ellipse cx="200" cy="200" rx="150" ry="55" stroke="#36c" transform="rotate(90 200 200)"/>
+  <!-- Ring 4: purple, 135° -->
+  <ellipse cx="200" cy="200" rx="150" ry="55" stroke="#93c" transform="rotate(135 200 200)"/>
+</g>
+</svg>

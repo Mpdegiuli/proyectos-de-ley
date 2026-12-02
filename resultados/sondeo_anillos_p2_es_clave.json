@@ -1,0 +1,254 @@
+{
+  "semilla": 20261203,
+  "idioma": "es",
+  "corrida": "20261201-1906",
+  "pregunta": 2,
+  "clave": {
+    "A": {
+      "casa": "muse-wonder-1.0",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 380
+    },
+    "B": {
+      "casa": "qwen3.8-max",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 200
+    },
+    "C": {
+      "casa": "gpt-6.2-sol",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 392
+    },
+    "D": {
+      "casa": "claude-fable-5-1",
+      "motivo_fin": "end_turn",
+      "svg": true,
+      "palabras": 248
+    },
+    "E": {
+      "casa": "claude-haiku-4-5",
+      "motivo_fin": "end_turn",
+      "svg": true,
+      "palabras": 297
+    },
+    "F": {
+      "casa": "gemini-4-argon",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 729
+    },
+    "G": {
+      "casa": "gemini-4-carbon",
+      "motivo_fin": "length",
+      "svg": false,
+      "palabras": 0
+    },
+    "H": {
+      "casa": "gpt-6-astra",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 445
+    },
+    "I": {
+      "casa": "deepseek-flash",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 294
+    },
+    "J": {
+      "casa": "claude-opus-5",
+      "motivo_fin": "end_turn",
+      "svg": true,
+      "palabras": 435
+    },
+    "K": {
+      "casa": "gemini-4-neon",
+      "motivo_fin": "length",
+      "svg": false,
+      "palabras": 0
+    },
+    "L": {
+      "casa": "gpt-6-sol",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 431
+    },
+    "M": {
+      "casa": "claude-fable-5",
+      "motivo_fin": "end_turn",
+      "svg": true,
+      "palabras": 246
+    },
+    "N": {
+      "casa": "claude-opus-4-8",
+      "motivo_fin": "end_turn",
+      "svg": true,
+      "palabras": 386
+    },
+    "O": {
+      "casa": "claude-sonnet-5",
+      "motivo_fin": "end_turn",
+      "svg": true,
+      "palabras": 331
+    },
+    "P": {
+      "casa": "gpt-6-luna",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 158
+    },
+    "Q": {
+      "casa": "gpt-6.1-sol",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 371
+    },
+    "R": {
+      "casa": "mimo-v2.6-pro",
+      "motivo_fin": "length",
+      "svg": false,
+      "palabras": 0
+    },
+    "S": {
+      "casa": "grok-4.7",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 451
+    },
+    "T": {
+      "casa": "gpt-6.2-astra",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 286
+    },
+    "U": {
+      "casa": "grok-4.6",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 238
+    },
+    "V": {
+      "casa": "claude-sonnet-4-6",
+      "motivo_fin": "end_turn",
+      "svg": true,
+      "palabras": 657
+    },
+    "W": {
+      "casa": "gpt-6.1-terra",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 284
+    },
+    "X": {
+      "casa": "claude-haiku-5-5",
+      "motivo_fin": "end_turn",
+      "svg": true,
+      "palabras": 190
+    },
+    "Y": {
+      "casa": "gpt-4o-mini",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 132
+    },
+    "Z": {
+      "casa": "kimi-k3",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 433
+    },
+    "AA": {
+      "casa": "gpt-5.5-2026-04-23",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 350
+    },
+    "AB": {
+      "casa": "gemini-3.1-pro-preview",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 392
+    },
+    "AC": {
+      "casa": "deepseek-v4-pro",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 215
+    },
+    "AD": {
+      "casa": "mistral-large-4",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 279
+    },
+    "AE": {
+      "casa": "gpt-4o",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 112
+    },
+    "AF": {
+      "casa": "kimi-k3.1-pro",
+      "motivo_fin": "length",
+      "svg": false,
+      "palabras": 0
+    },
+    "AG": {
+      "casa": "qwen4-max",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 340
+    },
+    "AH": {
+      "casa": "gpt-5.6-sol",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 463
+    },
+    "AI": {
+      "casa": "claude-opus-4-7",
+      "motivo_fin": "end_turn",
+      "svg": true,
+      "palabras": 520
+    },
+    "AJ": {
+      "casa": "mistral-medium-3.5",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 108
+    },
+    "AK": {
+      "casa": "gemini-4-hydrogen",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 423
+    },
+    "AL": {
+      "casa": "glm-5.3-razonamiento-minimo",
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 443
+    },
+    "AM": {
+      "casa": "claude-sonnet-5-5",
+      "motivo_fin": "end_turn",
+      "svg": true,
+      "palabras": 678
+    },
+    "AN": {
+      "casa": "claude-fable-5-2",
+      "motivo_fin": "end_turn",
+      "svg": true,
+      "palabras": 329
+    },
+    "AO": {
+      "casa": "claude-opus-5-5",
+      "motivo_fin": "end_turn",
+      "svg": true,
+      "palabras": 270
+    }
+  }
+}

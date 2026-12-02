@@ -1,0 +1,39 @@
+
+== gpt-4o_p1 == 4 componente(s)
+   comp 0: /svg/circle  puntos=189 copias=1 anchos=[10] colores=['rgb(255, 0, 0)']
+   comp 1: /svg/circle  puntos=189 copias=1 anchos=[10] colores=['rgb(0, 128, 0)']
+   comp 2: /svg/circle  puntos=189 copias=2 anchos=[10] colores=['rgb(0, 0, 255)']
+   comp 3: /svg/circle  puntos=189 copias=2 anchos=[10] colores=['rgb(255, 165, 0)']
+   referencia comp 0: (255, 0, 0)
+   referencia comp 1: (0, 128, 0)
+   referencia comp 2: (0, 0, 255)
+   referencia comp 3: (255, 165, 0)
+   cruce ( 200.0, 183.2) comp0@  17.5 x comp1@  76.5: arriba comp1 (hebra 1, margen 285.3) [color (0, 128, 0) ref0=(255, 0, 0) ref1=(0, 128, 0)]
+   cruce ( 200.0, 116.8) comp0@ 170.5 x comp1@ 111.5: arriba comp1 (hebra 1, margen 285.3) [color (0, 128, 0) ref0=(255, 0, 0) ref1=(0, 128, 0)]
+   cruce ( 140.7, 209.3) comp0@  51.7 x comp2@  89.3: arriba comp2 (hebra 1, margen 360.6) [color (0, 0, 255) ref0=(255, 0, 0) ref2=(0, 0, 255)]
+   cruce ( 209.3, 140.7) comp0@ 183.3 x comp2@ 145.7: arriba comp2 (hebra 1, margen 360.6) [color (0, 0, 255) ref0=(255, 0, 0) ref2=(0, 0, 255)]
+   cruce ( 194.5, 190.3) comp0@  22.0 x comp3@ 138.2: arriba comp3 (hebra 1, margen 165.0) [color (255, 165, 0) ref0=(255, 0, 0) ref3=(255, 165, 0)]
+   cruce ( 155.5, 209.7) comp0@  44.2 x comp3@ 116.0: arriba comp3 (hebra 1, margen 165.0) [color (255, 165, 0) ref0=(255, 0, 0) ref3=(255, 165, 0)]
+   cruce ( 259.3, 209.3) comp1@  42.3 x comp2@   4.7: arriba comp2 (hebra 1, margen 285.3) [color (0, 0, 255) ref1=(0, 128, 0) ref2=(0, 0, 255)]
+   cruce ( 190.7, 140.7) comp1@  98.7 x comp2@ 136.3: arriba comp2 (hebra 1, margen 285.3) [color (0, 0, 255) ref1=(0, 128, 0) ref2=(0, 0, 255)]
+   cruce ( 244.5, 209.7) comp1@  49.8 x comp3@ 166.0: arriba comp3 (hebra 1, margen 257.7) [color (255, 165, 0) ref1=(0, 128, 0) ref3=(255, 165, 0)]
+   cruce ( 205.5, 190.3) comp1@  72.0 x comp3@ 143.8: arriba comp3 (hebra 1, margen 257.7) [color (255, 165, 0) ref1=(0, 128, 0) ref3=(255, 165, 0)]
+   cruce ( 254.5, 225.0) comp2@  12.9 x comp3@ 175.1: arriba comp3 (hebra 1, margen 393.1) [color (254, 164, 1) ref2=(0, 0, 255) ref3=(255, 165, 0)]
+   cruce ( 145.5, 225.0) comp2@  81.1 x comp3@ 106.9: arriba comp2 (hebra 0, margen 200.4) [color (63, 41, 192) ref2=(0, 0, 255) ref3=(255, 165, 0)]
+   cruces: 12
+   sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (2,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (3,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (0, 1): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 2): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 3): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 2): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 3): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 3): cruces= 2 torsion=-2  Jones(A)= -A^10 -A^2   -> NO trivial
+   sub (0, 1, 2): cruces= 6 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 3): cruces= 6 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 2, 3): cruces= 6 torsion=-2  Jones(A)= A^12 +A^8 +A^4 +1   -> NO trivial
+   sub (1, 2, 3): cruces= 6 torsion=-2  Jones(A)= A^12 +A^8 +A^4 +1   -> NO trivial
+   sub (0, 1, 2, 3): cruces=12 torsion=-2  Jones(A)= -A^14 -2A^10 -2A^6 -2A^2 -A^-2   -> NO trivial
+   veredicto: pares enlazados [(2, 3)]; ternas enlazadas [(0, 2, 3), (1, 2, 3)]; todo junto NO trivial

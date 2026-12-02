@@ -1,0 +1,35 @@
+
+== claude-sonnet-5-5_p1 == 4 componente(s)
+   comp 0: /svg/g/circle  puntos=221 copias=1 anchos=[8] colores=['rgb(214, 69, 61)']
+   comp 1: /svg/g/circle  puntos=221 copias=1 anchos=[8] colores=['rgb(47, 111, 189)']
+   comp 2: /svg/g/circle  puntos=221 copias=1 anchos=[8] colores=['rgb(46, 158, 91)']
+   comp 3: /svg/g/circle  puntos=221 copias=1 anchos=[8] colores=['rgb(232, 150, 43)']
+   referencia comp 0: (214, 69, 61)
+   referencia comp 1: (47, 111, 189)
+   referencia comp 2: (46, 158, 91)
+   referencia comp 3: (232, 150, 43)
+   cruce ( 200.0, 176.1) comp0@  19.0 x comp1@  91.0: arriba comp0 (hebra 0, margen 214.6) [color (214, 69, 61) ref0=(214, 69, 61) ref1=(47, 111, 189)]
+   cruce ( 200.0, 103.9) comp0@ 201.0 x comp1@ 129.0: arriba comp0 (hebra 0, margen 214.6) [color (214, 69, 61) ref0=(214, 69, 61) ref1=(47, 111, 189)]
+   cruce ( 176.1, 200.0) comp0@  36.0 x comp3@ 184.0: arriba comp3 (hebra 1, margen  84.9) [color (232, 150, 43) ref0=(214, 69, 61) ref3=(232, 150, 43)]
+   cruce ( 103.9, 200.0) comp0@  74.0 x comp3@ 146.0: arriba comp3 (hebra 1, margen  84.9) [color (232, 150, 43) ref0=(214, 69, 61) ref3=(232, 150, 43)]
+   cruce ( 296.1, 200.0) comp1@  36.0 x comp2@ 184.0: arriba comp1 (hebra 0, margen 108.7) [color (47, 111, 189) ref1=(47, 111, 189) ref2=(46, 158, 91)]
+   cruce ( 223.9, 200.0) comp1@  74.0 x comp2@ 146.0: arriba comp1 (hebra 0, margen 108.7) [color (47, 111, 189) ref1=(47, 111, 189) ref2=(46, 158, 91)]
+   cruce ( 200.0, 296.1) comp2@  91.0 x comp3@  19.0: arriba comp2 (hebra 0, margen 192.3) [color (46, 158, 91) ref2=(46, 158, 91) ref3=(232, 150, 43)]
+   cruce ( 200.0, 223.9) comp2@ 129.0 x comp3@ 201.0: arriba comp2 (hebra 0, margen 192.3) [color (46, 158, 91) ref2=(46, 158, 91) ref3=(232, 150, 43)]
+   cruces: 8
+   sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (2,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (3,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (0, 1): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 2): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 3): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 2): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 3): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 3): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 1, 2): cruces= 4 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 3): cruces= 4 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 2, 3): cruces= 4 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 2, 3): cruces= 4 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 2, 3): cruces= 8 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto trivial (Jones)

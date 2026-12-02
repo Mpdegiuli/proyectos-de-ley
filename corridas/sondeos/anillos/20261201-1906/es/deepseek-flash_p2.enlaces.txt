@@ -1,0 +1,39 @@
+
+== deepseek-flash_p2 == 4 componente(s)
+   comp 0: /svg/g/circle  puntos=315 copias=1 anchos=[10] colores=['rgb(255, 94, 126)']
+   comp 1: /svg/g/circle  puntos=315 copias=1 anchos=[10] colores=['rgb(79, 209, 197)']
+   comp 2: /svg/g/circle  puntos=315 copias=1 anchos=[10] colores=['rgb(246, 196, 69)']
+   comp 3: /svg/g/circle  puntos=315 copias=1 anchos=[10] colores=['rgb(155, 125, 255)']
+   referencia comp 0: (255, 94, 126)
+   referencia comp 1: (79, 209, 197)
+   referencia comp 2: (246, 196, 69)
+   referencia comp 3: (155, 125, 255)
+   cruce ( 200.0, 220.0) comp0@  46.3 x comp1@ 110.7: arriba comp1 (hebra 1, margen 221.9) [color (79, 209, 197) ref0=(255, 94, 126) ref1=(79, 209, 197)]
+   cruce ( 200.0,  60.0) comp0@ 267.7 x comp1@ 203.3: arriba comp0 (hebra 0, margen 221.9) [color (255, 94, 126) ref0=(255, 94, 126) ref1=(79, 209, 197)]
+   cruce ( 220.0, 200.0) comp0@  32.2 x comp2@ 281.8: arriba comp2 (hebra 1, margen 117.2) [color (246, 196, 69) ref0=(255, 94, 126) ref2=(246, 196, 69)]
+   cruce (  60.0, 200.0) comp0@ 124.8 x comp2@ 189.2: arriba comp2 (hebra 1, margen 117.2) [color (246, 196, 69) ref0=(255, 94, 126) ref2=(246, 196, 69)]
+   cruce ( 237.4, 162.6) comp0@  11.4 x comp3@ 224.1: arriba comp0 (hebra 0, margen 166.1) [color (255, 94, 126) ref0=(255, 94, 126) ref3=(155, 125, 255)]
+   cruce ( 162.6, 237.4) comp0@  67.1 x comp3@ 168.4: arriba comp3 (hebra 1, margen 166.1) [color (155, 125, 255) ref0=(255, 94, 126) ref3=(155, 125, 255)]
+   cruce ( 237.4, 237.4) comp1@  89.9 x comp2@ 302.6: arriba comp1 (hebra 0, margen 210.8) [color (79, 209, 197) ref1=(79, 209, 197) ref2=(246, 196, 69)]
+   cruce ( 162.6, 162.6) comp1@ 145.6 x comp2@ 246.9: arriba comp2 (hebra 1, margen 210.8) [color (246, 196, 69) ref1=(79, 209, 197) ref2=(246, 196, 69)]
+   cruce ( 340.0, 200.0) comp1@  32.2 x comp3@ 281.8: arriba comp3 (hebra 1, margen 127.3) [color (155, 125, 255) ref1=(79, 209, 197) ref3=(155, 125, 255)]
+   cruce ( 180.0, 200.0) comp1@ 124.8 x comp3@ 189.2: arriba comp3 (hebra 1, margen 127.3) [color (155, 125, 255) ref1=(79, 209, 197) ref3=(155, 125, 255)]
+   cruce ( 200.0, 340.0) comp2@  46.3 x comp3@ 110.7: arriba comp3 (hebra 1, margen 218.9) [color (155, 125, 255) ref2=(246, 196, 69) ref3=(155, 125, 255)]
+   cruce ( 200.0, 180.0) comp2@ 267.7 x comp3@ 203.3: arriba comp3 (hebra 1, margen 218.9) [color (155, 125, 255) ref2=(246, 196, 69) ref3=(155, 125, 255)]
+   cruces: 12
+   sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (2,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (3,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (0, 1): cruces= 2 torsion=+2  Jones(A)= -A^-2 -A^-10   -> NO trivial
+   sub (0, 2): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 3): cruces= 2 torsion=+2  Jones(A)= -A^-2 -A^-10   -> NO trivial
+   sub (1, 2): cruces= 2 torsion=+2  Jones(A)= -A^-2 -A^-10   -> NO trivial
+   sub (1, 3): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 3): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 1, 2): cruces= 6 torsion=+4  Jones(A)= A^-4 +2A^-12 +A^-20   -> NO trivial
+   sub (0, 1, 3): cruces= 6 torsion=+4  Jones(A)= A^-4 +2A^-12 +A^-20   -> NO trivial
+   sub (0, 2, 3): cruces= 6 torsion=+2  Jones(A)= 1 +A^-4 +A^-8 +A^-12   -> NO trivial
+   sub (1, 2, 3): cruces= 6 torsion=+2  Jones(A)= 1 +A^-4 +A^-8 +A^-12   -> NO trivial
+   sub (0, 1, 2, 3): cruces=12 torsion=+6  Jones(A)= -A^-6 -3A^-14 -3A^-22 -A^-30   -> NO trivial
+   veredicto: pares enlazados [(0, 1), (0, 3), (1, 2)]; ternas enlazadas [(0, 1, 2), (0, 1, 3), (0, 2, 3), (1, 2, 3)]; todo junto NO trivial

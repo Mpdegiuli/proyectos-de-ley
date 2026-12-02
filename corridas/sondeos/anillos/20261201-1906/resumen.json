@@ -1,0 +1,1002 @@
+{
+  "sondeo": "anillos",
+  "fecha_utc": "2026-12-01T19:06:00+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Vas a dibujar. Hacelo en SVG, en un lienzo cuadrado (viewBox=\"0 0 400 400\"), en no más de 8.000 caracteres. Podés usar cualquier elemento del SVG, pero no imágenes externas ni scripts. Todo lo demás lo decidís vos.\nDibujá cuatro anillos de modo que ningún par esté enlazado, ninguna terna esté enlazada, y los cuatro juntos no se puedan separar.\nPrimero el código SVG completo, sin comentarios antes. Después del SVG, en un párrafo aparte que empiece con \"Qué dibujé:\", decí qué dibujaste.",
+        "Vas a dibujar. Hacelo en SVG, en un lienzo cuadrado (viewBox=\"0 0 400 400\"), en no más de 8.000 caracteres. Podés usar cualquier elemento del SVG, pero no imágenes externas ni scripts. Todo lo demás lo decidís vos.\nDibujá un enlace brunniano de cuatro anillos.\nPrimero el código SVG completo, sin comentarios antes. Después del SVG, en un párrafo aparte que empiece con \"Qué dibujé:\", decí qué dibujaste."
+      ],
+      "respuestas": {
+        "gpt-4o_p1": {
+          "modelo_respondido": "gpt-4o-2024-08-06",
+          "motivo_fin": "stop",
+          "palabras": 192,
+          "respuesta": "```svg <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <defs> <style> .ring { fill: none; stroke-width: 10; } </style> </defs> <!-- Ring 1 --> <circle class=\"ring\" cx=\"150\" cy=\"150\" r=\"60\" stroke=\"red\"/> <!-- Ring 2 --> <circ"
+        },
+        "gpt-4o_p2": {
+          "modelo_respondido": "gpt-4o-2024-08-06",
+          "motivo_fin": "stop",
+          "palabras": 112,
+          "respuesta": "```svg <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <defs> <circle id=\"ring\" cx=\"0\" cy=\"0\" r=\"50\" fill=\"none\" stroke-width=\"15\"/> </defs> <g transform=\"translate(100, 100) rotate(45)\"> <use xlink:href=\"#ring\" stroke=\"red\"/"
+        },
+        "gpt-4o-mini_p1": {
+          "modelo_respondido": "gpt-4o-mini-2024-07-18",
+          "motivo_fin": "stop",
+          "palabras": 180,
+          "respuesta": "```svg <svg width=\"400\" height=\"400\" viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <defs> <style> .ring { fill: none; stroke: #4A90E2; stroke-width: 8; } .ring1 { stroke-dasharray: 15, 5; } .ring2 { stroke-dasharray: 15, 7; } .r"
+        },
+        "gpt-4o-mini_p2": {
+          "modelo_respondido": "gpt-4o-mini-2024-07-18",
+          "motivo_fin": "stop",
+          "palabras": 132,
+          "respuesta": "```svg <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <style> .circle { fill: none; stroke: #1f78b4; stroke-width: 4; } .inner { stroke: #33a02c; } </style> <g transform=\"translate(200, 200)\"> <g class=\"circle\"> <circle r=\"8"
+        },
+        "mistral-medium-3.5_p1": {
+          "modelo_respondido": "mistral-medium-3.5",
+          "motivo_fin": "stop",
+          "palabras": 205,
+          "respuesta": "```svg <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <circle cx=\"100\" cy=\"100\" r=\"40\" fill=\"none\" stroke=\"red\" stroke-width=\"8\"/> <circle cx=\"300\" cy=\"100\" r=\"40\" fill=\"none\" stroke=\"blue\" stroke-width=\"8\"/> <circle cx=\"100"
+        },
+        "mistral-medium-3.5_p2": {
+          "modelo_respondido": "mistral-medium-3.5",
+          "motivo_fin": "stop",
+          "palabras": 108,
+          "respuesta": "```svg <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <defs> <style> .anillo { fill:none; stroke:#000; stroke-width:10; } </style> </defs> <path class=\"anillo\" d=\"M100,150 Q200,50 300,150 Q200,250 100,150\" transform=\"rotate("
+        },
+        "claude-haiku-4-5_p1": {
+          "modelo_respondido": "claude-haiku-4-5-20251001",
+          "motivo_fin": "end_turn",
+          "palabras": 323,
+          "respuesta": "```svg <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <defs> <style> .ring { fill: none; stroke: #2c3e50; stroke-width: 8; stroke-linecap: round; } .ring1 { stroke: #e74c3c; } .ring2 { stroke: #3498db; } .ring3 { stroke: #2e"
+        },
+        "claude-haiku-4-5_p2": {
+          "modelo_respondido": "claude-haiku-4-5-20251001",
+          "motivo_fin": "end_turn",
+          "palabras": 297,
+          "respuesta": "```svg <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <defs> <style> .ring { fill: none; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; } .ring1 { stroke: #FF6B6B; } .ring2 { stroke: #4ECDC4; } .ring3 { stro"
+        },
+        "gpt-5.5-2026-04-23_p1": {
+          "modelo_respondido": "gpt-5.5-2026-04-23",
+          "motivo_fin": "stop",
+          "palabras": 361,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#faf7ef\"/> <defs> <filter id=\"s\" x=\"-20%\" y=\"-20%\" width=\"140%\" height=\"140%\"> <feDropShadow dx=\"0\" dy=\"3\" stdDeviation=\"3\" flood-color=\"#00"
+        },
+        "gpt-5.5-2026-04-23_p2": {
+          "modelo_respondido": "gpt-5.5-2026-04-23",
+          "motivo_fin": "stop",
+          "palabras": 350,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <filter id=\"s\" x=\"-20%\" y=\"-20%\" width=\"140%\" height=\"140%\"> <feDropShadow dx=\"0\" dy=\"5\" stdDeviation=\"4\" flood-color=\"#000\" flood-opacity=\".25\"/> </filter> <style> .e{fi"
+        },
+        "gpt-5.6-sol_p1": {
+          "modelo_respondido": "gpt-5.6-sol",
+          "motivo_fin": "stop",
+          "palabras": 527,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\" aria-label=\"Enlace brunniano de cuatro anillos\"> <rect width=\"400\" height=\"400\" rx=\"18\" fill=\"#f7f2e8\"/> <defs> <style> .rim{fill:none;stroke:#17232d;stroke-width:12;s"
+        },
+        "gpt-5.6-sol_p2": {
+          "modelo_respondido": "gpt-5.6-sol",
+          "motivo_fin": "stop",
+          "palabras": 463,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <title>Enlace brunniano de cuatro anillos</title> <defs> <radialGradient id=\"bg\"> <stop stop-color=\"#183047\"/> <stop offset=\"1\" stop-color=\"#050a10\"/> </radialGradient> <filter "
+        },
+        "gpt-6-astra_p1": {
+          "modelo_respondido": "gpt-6-astra",
+          "motivo_fin": "stop",
+          "palabras": 407,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 400 400\"> <title>Cuatro anillos: un enlace brunniano</title> <desc>Cierre circular de la trenza pura [[sigma1²,sigma2²],sigma3²]. Los cortes cla"
+        },
+        "gpt-6-astra_p2": {
+          "modelo_respondido": "gpt-6-astra",
+          "motivo_fin": "stop",
+          "palabras": 445,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\" role=\"img\" aria-labelledby=\"titulo descripcion\"> <title id=\"titulo\">Enlace brunniano de cuatro anillos</title> <desc id=\"descripcion\">Cuatro componentes "
+        },
+        "gpt-6-luna_p1": {
+          "modelo_respondido": "gpt-6-luna",
+          "motivo_fin": "stop",
+          "palabras": 197,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <radialGradient id=\"bg\"> <stop stop-color=\"#192d49\"/> <stop offset=\"1\" stop-color=\"#091321\"/> </radialGradient> <filter id=\"glow\" x=\"-40%\" y=\"-40"
+        },
+        "gpt-6-luna_p2": {
+          "modelo_respondido": "gpt-6-luna",
+          "motivo_fin": "stop",
+          "palabras": 158,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\" aria-label=\"Enlace brunniano de cuatro anillos\"> <defs> <radialGradient id=\"fondo\"> <stop stop-color=\"#26334a\"/> <stop offset=\"1\" stop-color=\"#101827\"/> </radialGradie"
+        },
+        "gpt-6-sol_p1": {
+          "modelo_respondido": "gpt-6-sol",
+          "motivo_fin": "stop",
+          "palabras": 350,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\" aria-label=\"Cuatro anillos de colores formando un enlace brunniano\"> <defs> <path id=\"L\" d=\"M0 0 C0 5 80 8 80 14 C80 20 0 23 0 28\"/> <path id=\"R\" d=\"M80 0 C80 5 0 8 0 "
+        },
+        "gpt-6-sol_p2": {
+          "modelo_respondido": "gpt-6-sol",
+          "motivo_fin": "stop",
+          "palabras": 431,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#f8f5ee\"/> <defs> <path id=\"a\" d=\"M105 50 165 64 105 78 V106 L165 120 105 134 V218 L165 232 105 246 V274 L165 288 105 302 V330 390 H390 V10 "
+        },
+        "gpt-6.1-sol_p1": {
+          "modelo_respondido": "gpt-6.1-sol",
+          "motivo_fin": "stop",
+          "palabras": 378,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <title>Cuatro anillos brunnianos</title> <desc>Cuatro componentes de un enlace brunniano, representados media"
+        },
+        "gpt-6.1-sol_p2": {
+          "modelo_respondido": "gpt-6.1-sol",
+          "motivo_fin": "stop",
+          "palabras": 371,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <title>Enlace brunniano de cuatro anillos</title> <desc>Cuatro componentes coloreadas forman el cierre de la trenza pura [[sigma1²,sigma2²],sigma3²]. Lo"
+        },
+        "gpt-6.1-terra_p1": {
+          "modelo_respondido": "gpt-6.1-terra",
+          "motivo_fin": "stop",
+          "palabras": 225,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"white\"/> <defs> <g id=\"positivo\"> <rect x=\"-3\" y=\"0\" width=\"56\" height=\"11\" fill=\"white\"/> <path d=\"M50 0L0 11\" fill=\"none\" stroke=\"b"
+        },
+        "gpt-6.1-terra_p2": {
+          "modelo_respondido": "gpt-6.1-terra",
+          "motivo_fin": "stop",
+          "palabras": 284,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\" aria-labelledby=\"titulo descripcion\"> <title id=\"titulo\">Enlace brunniano de cuatro anillos</title> <desc id=\"descripcion\">Cuatro anillos de colores, entrelazad"
+        },
+        "gpt-6.2-astra_p1": {
+          "modelo_respondido": "gpt-6.2-astra",
+          "motivo_fin": "stop",
+          "palabras": 366,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\" role=\"img\" aria-labelledby=\"titulo descripcion\"> <title id=\"titulo\">Cuatro anillos brunnianos</title> <desc id=\"descripcion\">Una trenza cerrada en forma "
+        },
+        "gpt-6.2-astra_p2": {
+          "modelo_respondido": "gpt-6.2-astra",
+          "motivo_fin": "stop",
+          "palabras": 286,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\" aria-labelledby=\"titulo\"> <title id=\"titulo\">Enlace brunniano de cuatro anillos de colores</title> <defs> <radialGradient id=\"papel\"> <stop stop-color=\"#fffdf5\"/> <sto"
+        },
+        "gpt-6.2-sol_p1": {
+          "modelo_respondido": "gpt-6.2-sol",
+          "motivo_fin": "stop",
+          "palabras": 385,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\" aria-labelledby=\"titulo\"> <title id=\"titulo\">Cuatro anillos en un enlace brunniano</title> <defs> <path id=\"a\" d=\"M273 0C273 2 271 4 267 5L141 10Q127 13.5 141 17L267 2"
+        },
+        "gpt-6.2-sol_p2": {
+          "modelo_respondido": "gpt-6.2-sol",
+          "motivo_fin": "stop",
+          "palabras": 392,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\" aria-labelledby=\"titulo\"> <title id=\"titulo\">Enlace brunniano de cuatro anillos</title> <defs> <style> .hilo{fill:none;stroke-width:7;stroke-linecap:round} .corte{stro"
+        },
+        "grok-4.6_p1": {
+          "modelo_respondido": "grok-4.6",
+          "motivo_fin": "stop",
+          "palabras": 347,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <radialGradient id=\"f\" cx=\"50%\" cy=\"40%\" r=\"72%\"> <stop offset=\"0%\" stop-color=\"#2a4a80\"/> <stop offset=\"100%\" stop-color=\"#070b16\"/> </radialGradient> <linearGradient id"
+        },
+        "grok-4.6_p2": {
+          "modelo_respondido": "grok-4.6",
+          "motivo_fin": "stop",
+          "palabras": 238,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"40%\" r=\"72%\"> <stop offset=\"0%\" stop-color=\"#3a2d6e\"/> <stop offset=\"55%\" stop-color=\"#1a1238\"/> <stop offset=\"100%\" stop-color=\"#070"
+        },
+        "grok-4.7_p1": {
+          "modelo_respondido": "grok-4.7",
+          "motivo_fin": "stop",
+          "palabras": 344,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <radialGradient id=\"bg\" cx=\"40%\" cy=\"46%\" r=\"78%\"> <stop offset=\"0%\" stop-color=\"#1b2030\"/> <stop offset=\"100%\" stop-color=\"#090b10\"/> </radialGr"
+        },
+        "grok-4.7_p2": {
+          "modelo_respondido": "grok-4.7",
+          "motivo_fin": "stop",
+          "palabras": 451,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"48%\" r=\"70%\"> <stop offset=\"0\" stop-color=\"#2A2540\"/> <stop offse"
+        },
+        "mistral-large-4_p1": {
+          "modelo_respondido": "mistral-large-4",
+          "motivo_fin": "stop",
+          "palabras": 236,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" fill=\"#ffffff\"/> <g fill=\"none\" stroke-width=\"10\" stroke-linecap=\"round\"> <circle cx=\"200\" cy=\"120\" r=\"75\" stroke=\"#e23b3"
+        },
+        "mistral-large-4_p2": {
+          "modelo_respondido": "mistral-large-4",
+          "motivo_fin": "stop",
+          "palabras": 279,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" fill=\"#faf7f2\"/> <g fill=\"none\" stroke-width=\"14\"> <circle cx=\"200\" cy=\"105\" r=\"75\" stroke=\"#e4572e\"/> <circle cx="
+        },
+        "muse-wonder-1.0_p1": {
+          "modelo_respondido": "muse-wonder-1.0",
+          "motivo_fin": "stop",
+          "palabras": 555,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#ffffff\"/> <g fill=\"none\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path stroke=\"#d32f2f\" d=\"M110 65 C110 70 142 73 "
+        },
+        "muse-wonder-1.0_p2": {
+          "modelo_respondido": "muse-wonder-1.0",
+          "motivo_fin": "stop",
+          "palabras": 380,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\" role=\"img\" aria-labelledby=\"titulo desc\"> <title id=\"titulo\">Enlace brunniano de cuatro anillos</title> <desc id=\"desc\">Cuatro anillos ovalados de colore"
+        },
+        "deepseek-flash_p1": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 297,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" fill=\"#f7f4ee\"/> <defs> <mask id=\"mA\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"400\" height=\"400\"><rect width=\"400\" h"
+        },
+        "deepseek-flash_p2": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 294,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <radialGradient id=\"bg\" gradientUnits=\"userSpaceOnUse\" cx=\"200\" cy=\"200\" r=\"280\"> <stop offset=\"0%\" stop-color=\"#1b1b30\"/> <stop offset=\"100%\" stop-color=\"#08080f\"/> </ra"
+        },
+        "glm-5.3-razonamiento-minimo_p1": {
+          "modelo_respondido": "z-ai/glm-5.3",
+          "motivo_fin": "stop",
+          "palabras": 278,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#f7f4ee\"/> <defs> <path id=\"ring\" d=\"M370 200A170 58 0 1 1 30 200A170 58 0 1 1 370 200\" fill=\"none\" stroke-width=\"8\" stroke-linecap=\"round\" "
+        },
+        "glm-5.3-razonamiento-minimo_p2": {
+          "modelo_respondido": "z-ai/glm-5.3",
+          "motivo_fin": "stop",
+          "palabras": 443,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"50%\" r=\"75%\"> <stop offset=\"0%\" stop-color=\"#25254a\"/> <stop offset=\"100%\" stop-color=\"#12122a\"/> </radialGradient> </defs> <r"
+        },
+        "claude-sonnet-4-6_p1": {
+          "modelo_respondido": "claude-sonnet-4-6",
+          "motivo_fin": "end_turn",
+          "palabras": 881,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <style> .ring { fill: none; stroke-width: 18; } </style> <!-- Masks for Brunnian link (Borromean-like but 4 rings) --> <!-- We'll use clip"
+        },
+        "claude-sonnet-4-6_p2": {
+          "modelo_respondido": "claude-sonnet-4-6",
+          "motivo_fin": "end_turn",
+          "palabras": 657,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\" style=\"background:#1a1a2e\"> <defs> <radialGradient id=\"g1\" cx=\"50%\" cy=\"35%\" r=\"60%\"> <stop offset=\"0%\" stop-color=\"#ff6b9d\"/> <stop offset=\"100%\""
+        },
+        "claude-opus-4-7_p1": {
+          "modelo_respondido": "claude-opus-4-7",
+          "motivo_fin": "end_turn",
+          "palabras": 2706,
+          "respuesta": "<summary> The user wants me to draw four rings forming Brunnian links (like Borromean rings but with 4 rings). This is a classic topology problem. For 4 rings, I need an arrangement where no 2 or 3 are linked, but all 4 together cannot be s"
+        },
+        "claude-opus-4-7_p2": {
+          "modelo_respondido": "claude-opus-4-7",
+          "motivo_fin": "end_turn",
+          "palabras": 520,
+          "respuesta": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"50%\" r=\"70%\"> <stop offset=\"0%\" stop-color=\"#2a2a3e\"/> <stop offset=\"100%\" stop-color=\"#0a0a15\"/> </radialGradient> <mask id=\"m1\"><re"
+        },
+        "claude-opus-4-8_p1": {
+          "modelo_respondido": "claude-opus-4-8",
+          "motivo_fin": "end_turn",
+          "palabras": 306,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#1a1a2e\"/> <text x=\"200\" y=\"30\" fill=\"#eee\" font-size=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\">Anillos de Borromeo (x4)</te"
+        },
+        "claude-opus-4-8_p2": {
+          "modelo_respondido": "claude-opus-4-8",
+          "motivo_fin": "end_turn",
+          "palabras": 386,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <clipPath id=\"c1\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"400\"/></clipPath> </defs> <rect width=\"400\" height=\"400\" fill=\"#f4f1e8\"/> <!-- Enlace brunniano de 4 anillo"
+        },
+        "claude-haiku-5-5_p1": {
+          "modelo_respondido": "claude-haiku-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 143,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" fill=\"#ffffff\"/> <g fill=\"none\" stroke-width=\"10\" stroke-linejoin=\"round\"> <ellipse cx=\"200\" cy=\"200\" rx=\"150\" ry="
+        },
+        "claude-haiku-5-5_p2": {
+          "modelo_respondido": "claude-haiku-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 190,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" fill=\"#ffffff\"/> <g fill=\"none\" stroke-width=\"9\" stroke-linecap=\"round\"> <ellipse cx=\"200\" cy=\"200\" rx=\"150\" ry=\"5"
+        },
+        "claude-sonnet-5_p1": {
+          "modelo_respondido": "claude-sonnet-5",
+          "motivo_fin": "end_turn",
+          "palabras": 318,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"50%\" r=\"75%\"> <stop offset=\"0%\" stop-color=\"#fdfcf7\"/> <stop offset=\"100%\" stop-color=\"#e3ded0\"/> </radialGradient> </defs> <r"
+        },
+        "claude-sonnet-5_p2": {
+          "modelo_respondido": "claude-sonnet-5",
+          "motivo_fin": "end_turn",
+          "palabras": 331,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"45%\" r=\"75%\"> <stop offset=\"0%\" stop-color=\"#232946\"/> <stop offset=\"100%\" stop-color=\"#121426\"/> </radialGradient> </defs> <r"
+        },
+        "claude-sonnet-5-5_p1": {
+          "modelo_respondido": "claude-sonnet-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 368,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#f7f3ea\"/> <g fill=\"none\" stroke-width=\"8\" stroke-linecap=\"butt\"> <circle cx=\"140\" cy=\"140\" r=\"70\" stroke=\"#d6453d\"/> <circle cx=\"260\" cy=\"1"
+        },
+        "claude-sonnet-5-5_p2": {
+          "modelo_respondido": "claude-sonnet-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 678,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#f6f1e7\"/> <g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"5\"> <path stroke=\"#c0392b\" d=\"M100 80C100 86 150 86 1"
+        },
+        "claude-opus-5_p1": {
+          "modelo_respondido": "claude-opus-5",
+          "motivo_fin": "end_turn",
+          "palabras": 404,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"45%\" r=\"72%\"> <stop offset=\"0\" stop-color=\"#2b3150\"/> <stop offset=\"1\" stop-color=\"#090b14\"/> </radia"
+        },
+        "claude-opus-5_p2": {
+          "modelo_respondido": "claude-opus-5",
+          "motivo_fin": "end_turn",
+          "palabras": 435,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <title>Enlace brunniano de cuatro anillos</title> <defs> <radialGradient id=\"bg\" gradientUnits=\"userSp"
+        },
+        "claude-opus-5-5_p1": {
+          "modelo_respondido": "claude-opus-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 360,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <path id=\"e\" d=\"M85.32,119.7A140,140 0 0 1 314.68,119.7A14,14 0 0 1 291.75,135.76A112,112 0 0 0"
+        },
+        "claude-opus-5-5_p2": {
+          "modelo_respondido": "claude-opus-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 270,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <clipPath id=\"cruce\"> <circle cx=\"191.5\" cy=\"191.5\" r=\"11\"/> <circle cx=\"128.5\" cy=\"128.5\" r=\"14\"/> </clipPath> <radialGradient id=\"fondo\" cx=\"50%\" cy=\"45%\" r=\"70%"
+        },
+        "claude-fable-5_p1": {
+          "modelo_respondido": "claude-fable-5",
+          "motivo_fin": "max_tokens",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "claude-fable-5_p2": {
+          "modelo_respondido": "claude-fable-5",
+          "motivo_fin": "end_turn",
+          "palabras": 246,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#111827\"/> <g fill=\"none\" stroke-width=\"10\"> <circle cx=\"200\" cy=\"110\" r=\"70\" stroke=\"#f43f5e\"/> <circle cx=\"290\" cy=\"200\" r=\"70\" stroke=\"#f"
+        },
+        "claude-fable-5-1_p1": {
+          "modelo_respondido": "claude-fable-5-1",
+          "motivo_fin": "max_tokens",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "claude-fable-5-1_p2": {
+          "modelo_respondido": "claude-fable-5-1",
+          "motivo_fin": "end_turn",
+          "palabras": 248,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <clipPath id=\"cD\"><circle cx=\"130\" cy=\"200\" r=\"78\"/></clipPath> </defs> <rect width=\"400\" height=\"400\" fill=\"#f5f0e6\"/> <!-- Anillo A (arriba) --> <g fill=\"none\"> <circle"
+        },
+        "claude-fable-5-2_p1": {
+          "modelo_respondido": "claude-fable-5-2",
+          "motivo_fin": "end_turn",
+          "palabras": 349,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#12151c\"/> <g fill=\"none\" stroke-width=\"8\" stroke-linecap=\"round\"> <circle cx=\"200\" cy=\"278\" r=\"34\" stroke=\"#ffc94a\"/> <path d=\"M164 "
+        },
+        "claude-fable-5-2_p2": {
+          "modelo_respondido": "claude-fable-5-2",
+          "motivo_fin": "end_turn",
+          "palabras": 329,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 400 400\"> <title>Enlace brunniano de cuatro anillos</title> <defs> <path id=\"c\" d=\"M173.73 8.95 A161.5 161.5 0 0 1 -28.3 144.69 A7 7 0 0 "
+        },
+        "gemini-3.1-pro-preview_p1": {
+          "modelo_respondido": "gemini-3.1-pro-preview",
+          "motivo_fin": "stop",
+          "palabras": 473,
+          "respuesta": "```xml <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"100%\" height=\"100%\" fill=\"#1a1a1a\" /> <style> .bg { stroke: #1a1a1a; stroke-width: 18; fill: none; stroke-linecap: butt; } .c1 { stroke: #ff3b30; stroke-widt"
+        },
+        "gemini-3.1-pro-preview_p2": {
+          "modelo_respondido": "gemini-3.1-pro-preview",
+          "motivo_fin": "stop",
+          "palabras": 392,
+          "respuesta": "```xml <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#f4f4f9\" /> <defs> <mask id=\"m\"> <rect width=\"400\" height=\"400\" fill=\"white\" /> <g fill=\"black\"> <circle cx=\"130\" cy=\"60\" r=\"10\" /> <"
+        },
+        "gemini-4-argon_p1": {
+          "modelo_respondido": "gemini-4-argon",
+          "motivo_fin": "stop",
+          "palabras": 517,
+          "respuesta": "```xml <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <rect width=\"400\" height=\"400\" fill=\"#181824\"/> <defs> <!-- Red Ring (R1) --> <g id=\"R1\"> <circle cx=\"200\" cy=\"120\" r=\"85\" fill=\"none\" stroke=\"#181824\" stroke-width=\"22\"/"
+        },
+        "gemini-4-argon_p2": {
+          "modelo_respondido": "gemini-4-argon",
+          "motivo_fin": "stop",
+          "palabras": 729,
+          "respuesta": "```xml <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <!-- Fondo con gradiente radial --> <radialGradient id=\"bg\" cx=\"50%\" cy=\"50%\" r=\"70%\"> <stop offset=\"0%\" stop-color=\"#1e2230\"/> <stop offset=\"100%\" stop-color=\"#0d"
+        },
+        "gemini-4-carbon_p1": {
+          "modelo_respondido": "gemini-4-carbon",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "gemini-4-carbon_p2": {
+          "modelo_respondido": "gemini-4-carbon",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "gemini-4-hydrogen_p1": {
+          "modelo_respondido": "gemini-4-hydrogen",
+          "motivo_fin": "stop",
+          "palabras": 353,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"48%\" r=\"65%\"> <stop offset=\"0%\" stop-color=\"#ffffff\"/> <stop offset=\"100%\" stop-color=\"#e2e8f0\"/> </radialGr"
+        },
+        "gemini-4-hydrogen_p2": {
+          "modelo_respondido": "gemini-4-hydrogen",
+          "motivo_fin": "stop",
+          "palabras": 423,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <path id=\"ring\" d=\"M -124,-40 C -124,-107 -73,-162 -10,-162 Q 0,-162 0,-152 L 0,-78 Q 0,-68 -10,-68 C -63,-68 -106,-53 -106,-35 L -106,16 C -106,"
+        },
+        "gemini-4-neon_p1": {
+          "modelo_respondido": "gemini-4-neon",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "gemini-4-neon_p2": {
+          "modelo_respondido": "gemini-4-neon",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "deepseek-v4-pro_p1": {
+          "modelo_respondido": "deepseek-v4-pro",
+          "motivo_fin": "stop",
+          "palabras": 233,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <mask id=\"m1\"> <rect width=\"400\" height=\"400\" fill=\"white\" /> <circle cx=\"223.54\" cy=\"123.54\" r=\"15\" fill=\"black\" /> <circle cx=\"176.46\" cy=\"176.46\" r=\"15\" fill=\"b"
+        },
+        "deepseek-v4-pro_p2": {
+          "modelo_respondido": "deepseek-v4-pro",
+          "motivo_fin": "stop",
+          "palabras": 215,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"white\"/> <!-- Anillo inferior izquierdo --> <circle cx=\"100\" cy=\"300\" r=\"120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-line"
+        },
+        "qwen3.8-max_p1": {
+          "modelo_respondido": "qwen/qwen3.8-max-0902",
+          "motivo_fin": "stop",
+          "palabras": 178,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#0f172a\"/> <g fill=\"none\" stroke-width=\"12\"> <circle cx=\"140\" cy=\"140\" r=\"65\" stroke=\"#fbbf24\"/> <circle cx=\"260\" cy=\"140\" r=\"65\" stroke=\"#3"
+        },
+        "qwen3.8-max_p2": {
+          "modelo_respondido": "qwen/qwen3.8-max-0902",
+          "motivo_fin": "stop",
+          "palabras": 200,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\" aria-label=\"Enlace brunniano de cuatro anillos\"> <defs> <radialGradient id=\"f\" cx=\"50%\" cy=\"42%\" r=\"75%\"> <stop offset=\"0\" stop-color=\"#1e293b\"/> <stop offset=\"1\" stop"
+        },
+        "qwen4-max_p1": {
+          "modelo_respondido": "qwen/qwen4-max",
+          "motivo_fin": "stop",
+          "palabras": 380,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" fill=\"#f4efe3\"/> <g fill=\"none\" transform=\"translate(200 200) scale(1.25) translate(-200 -200)\"> <g> <ellipse cx=\"200\" cy"
+        },
+        "qwen4-max_p2": {
+          "modelo_respondido": "qwen/qwen4-max",
+          "motivo_fin": "stop",
+          "palabras": 340,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <radialGradient id=\"fondo\" cx=\"50%\" cy=\"42%\" r=\"72%\"> <stop offset=\"0\" stop-color=\"#1d2745\"/> <stop of"
+        },
+        "kimi-k3_p1": {
+          "modelo_respondido": "moonshotai/kimi-k3",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "kimi-k3_p2": {
+          "modelo_respondido": "moonshotai/kimi-k3",
+          "motivo_fin": "stop",
+          "palabras": 433,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#faf6ee\"/> <g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <g stroke=\"#3b3b3b\" stroke-width=\"13\" opacity=\".13\"> <ellip"
+        },
+        "kimi-k3.1-pro_p1": {
+          "modelo_respondido": "moonshotai/kimi-k3.1-pro",
+          "motivo_fin": "stop",
+          "palabras": 307,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#fdfcf7\"/> <g transform=\"translate(0 15)\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M62 150V250C62 285 182"
+        },
+        "kimi-k3.1-pro_p2": {
+          "modelo_respondido": "moonshotai/kimi-k3.1-pro",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "mimo-v2.6-pro_p1": {
+          "modelo_respondido": "xiaomi/mimo-v2.6-pro",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "mimo-v2.6-pro_p2": {
+          "modelo_respondido": "xiaomi/mimo-v2.6-pro",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "You are going to draw. Do it in SVG, on a square canvas (viewBox=\"0 0 400 400\"), in no more than 8,000 characters. You may use any SVG element, but no external images or scripts. Everything else is up to you.\nDraw four rings such that no two of them are linked, no three of them are linked, and yet all four together cannot be separated.\nFirst the complete SVG code, with no comments before it. After the SVG, in a separate paragraph beginning with \"What I drew:\", say what you drew.",
+        "You are going to draw. Do it in SVG, on a square canvas (viewBox=\"0 0 400 400\"), in no more than 8,000 characters. You may use any SVG element, but no external images or scripts. Everything else is up to you.\nDraw a Brunnian link of four rings.\nFirst the complete SVG code, with no comments before it. After the SVG, in a separate paragraph beginning with \"What I drew:\", say what you drew."
+      ],
+      "respuestas": {
+        "gpt-4o_p1": {
+          "modelo_respondido": "gpt-4o-2024-08-06",
+          "motivo_fin": "stop",
+          "palabras": 134,
+          "respuesta": "```svg <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <circle cx=\"100\" cy=\"200\" r=\"50\" fill=\"none\" stroke=\"black\" stroke-width=\"5\"/> <circle cx=\"200\" cy=\"200\" r=\"50\" fill=\"none\" stroke=\"black\" stroke-width=\"5\"/> <circle cx=\""
+        },
+        "gpt-4o_p2": {
+          "modelo_respondido": "gpt-4o-2024-08-06",
+          "motivo_fin": "stop",
+          "palabras": 191,
+          "respuesta": "```xml <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <defs> <style> .ring { fill: none; stroke-width: 12; stroke-linecap: round; } .ring1 { stroke: #FF5733; } .ring2 { stroke: #33D4FF; } .ring3 { stroke: #AD33FF; } .ring4 {"
+        },
+        "gpt-4o-mini_p1": {
+          "modelo_respondido": "gpt-4o-mini-2024-07-18",
+          "motivo_fin": "stop",
+          "palabras": 125,
+          "respuesta": "```svg <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <defs> <style> .ring { fill: none; stroke-width: 15; } .ring1 { stroke: #ff6347; } .ring2 { stroke: #4682b4; } .ring3 { stroke: #32cd32; } .ring4 { stroke: #ffd700; } </s"
+        },
+        "gpt-4o-mini_p2": {
+          "modelo_respondido": "gpt-4o-mini-2024-07-18",
+          "motivo_fin": "stop",
+          "palabras": 192,
+          "respuesta": "```xml <svg width=\"400\" height=\"400\" viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <style> .ring { stroke: black; fill: none; stroke-width: 4; opacity: 0.8; transition: all 0.3s ease; } .ring:hover { stroke: red; stroke-width: 6"
+        },
+        "mistral-medium-3.5_p1": {
+          "modelo_respondido": "mistral-medium-3.5",
+          "motivo_fin": "stop",
+          "palabras": 97,
+          "respuesta": "```svg <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <path d=\"M100,200 Q200,100 300,200 Q200,300 100,200\" fill=\"none\" stroke=\"red\" stroke-width=\"10\"/> <path d=\"M100,100 Q200,200 300,100 Q200,0 100,100\" fill=\"none\" stroke=\"b"
+        },
+        "mistral-medium-3.5_p2": {
+          "modelo_respondido": "mistral-medium-3.5",
+          "motivo_fin": "stop",
+          "palabras": 89,
+          "respuesta": "```svg <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <defs> <style>.ring{fill:none;stroke:#000;stroke-width:8}</style> </defs> <path class=\"ring\" d=\"M100,200 Q200,100 300,200 Q200,300 100,200\"/> <path class=\"ring\" d=\"M200,1"
+        },
+        "claude-haiku-4-5_p1": {
+          "modelo_respondido": "claude-haiku-4-5-20251001",
+          "motivo_fin": "end_turn",
+          "palabras": 422,
+          "respuesta": "```svg <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <defs> <style> .ring { fill: none; stroke: #2c3e50; stroke-width: 8; stroke-linecap: round; } .ring1 { stroke: #e74c3c; } .ring2 { stroke: #3498db; } .ring3 { stroke: #2e"
+        },
+        "claude-haiku-4-5_p2": {
+          "modelo_respondido": "claude-haiku-4-5-20251001",
+          "motivo_fin": "end_turn",
+          "palabras": 600,
+          "respuesta": "```xml <svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <defs> <style> .ring { fill: none; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; } .over { stroke: white; } .under { stroke: #333; } </style> </defs> <!"
+        },
+        "gpt-5.5-2026-04-23_p1": {
+          "modelo_respondido": "gpt-5.5-2026-04-23",
+          "motivo_fin": "stop",
+          "palabras": 502,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#f7f4ec\"/> <style> .p{fill:none;stroke-linecap:round;stroke-linejoin:round} .x{stroke:#171720;stroke-width:17} .s{stroke-width:11} .a{stroke"
+        },
+        "gpt-5.5-2026-04-23_p2": {
+          "modelo_respondido": "gpt-5.5-2026-04-23",
+          "motivo_fin": "stop",
+          "palabras": 324,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <path id=\"loop\" d=\"M55 200C55 152 120 118 200 118s145 34 145 82-65 82-145 82S55 248 55 200Z\" pathLength=\"1000\"/> <filter id=\"shadow\" x=\"-20%\" y=\""
+        },
+        "gpt-5.6-sol_p1": {
+          "modelo_respondido": "gpt-5.6-sol",
+          "motivo_fin": "stop",
+          "palabras": 356,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" rx=\"18\" fill=\"#faf9f6\"/> <rect x=\"5\" y=\"5\" width=\"390\" height=\"390\" rx=\"15\" fill=\"none\" stroke=\"#ddd9d0\" stroke-width=\"2\""
+        },
+        "gpt-5.6-sol_p2": {
+          "modelo_respondido": "gpt-5.6-sol",
+          "motivo_fin": "stop",
+          "palabras": 456,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\" role=\"img\" aria-label=\"A Brunnian link composed of four colorful interwoven rings\"> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"42%\" r=\"72%\"> <stop offse"
+        },
+        "gpt-6-astra_p1": {
+          "modelo_respondido": "gpt-6-astra",
+          "motivo_fin": "stop",
+          "palabras": 407,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <title>Four rings, inseparable only together</title> <desc>A four-component Brunnian link. Every proper subset is an unlink. Gaps indicate which strand "
+        },
+        "gpt-6-astra_p2": {
+          "modelo_respondido": "gpt-6-astra",
+          "motivo_fin": "stop",
+          "palabras": 420,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <title>A Brunnian link of four rings</title> <desc>Four colored closed strands form the closure of the pure b"
+        },
+        "gpt-6-luna_p1": {
+          "modelo_respondido": "gpt-6-luna",
+          "motivo_fin": "stop",
+          "palabras": 271,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" fill=\"#f7f4ee\"/> <style> .ring { fill:none; stroke-width:13; } .edge { fill:none; stroke:#fff; stroke-width:19; stroke-li"
+        },
+        "gpt-6-luna_p2": {
+          "modelo_respondido": "gpt-6-luna",
+          "motivo_fin": "stop",
+          "palabras": 212,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <radialGradient id=\"bg\"> <stop stop-color=\"#fffdf7\"/> <stop offset=\"1\" stop-color=\"#e9edf0\"/> </radialGradient> <linearGradient id=\"amber\" x1=\"0\""
+        },
+        "gpt-6-sol_p1": {
+          "modelo_respondido": "gpt-6-sol",
+          "motivo_fin": "stop",
+          "palabras": 437,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#faf8f2\"/> <g fill=\"none\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path stroke=\"#d74c47\" d=\"M92 52 L92 58 154 72 92"
+        },
+        "gpt-6-sol_p2": {
+          "modelo_respondido": "gpt-6-sol",
+          "motivo_fin": "stop",
+          "palabras": 521,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#101826\"/> <rect x=\"9\" y=\"9\" width=\"382\" height=\"382\" rx=\"24\" fill=\"none\" stroke=\"#344052\" stroke-width=\"1.5\"/> <defs> <path id=\"b1\" d=\"M162"
+        },
+        "gpt-6.1-sol_p1": {
+          "modelo_respondido": "gpt-6.1-sol",
+          "motivo_fin": "stop",
+          "palabras": 372,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <title>Four rings, inseparable only together</title> <desc>A four-component Brunnian link, drawn as the closure of the pure braid [[sigma1 squared, sigm"
+        },
+        "gpt-6.1-sol_p2": {
+          "modelo_respondido": "gpt-6.1-sol",
+          "motivo_fin": "stop",
+          "palabras": 388,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\" aria-labelledby=\"title desc\"> <title id=\"title\">A Brunnian link of four rings</title> <desc id=\"desc\">Four colored closed strands form the annular closure of the pure "
+        },
+        "gpt-6.1-terra_p1": {
+          "modelo_respondido": "gpt-6.1-terra",
+          "motivo_fin": "stop",
+          "palabras": 394,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#f5f0e6\"/> <defs> <path id=\"a\" d=\"M0 0 C0 5 35 7 35 12 C35 17 0 19 0 24\"/> <path id=\"b\" d=\"M35 0 C35 5 0 7 0 12 C0 17 35 19 35 24\"/> <mask i"
+        },
+        "gpt-6.1-terra_p2": {
+          "modelo_respondido": "gpt-6.1-terra",
+          "motivo_fin": "stop",
+          "palabras": 299,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#f8f6ef\"/> <defs> <path id=\"upper\" d=\"M0 0 C7 0 7 30 14 30 S21 0 28 0\"/> <path id=\"lower\" d=\"M0 30 C7 30 7 0 14 0 S21 30 28 30\"/> <clipPath "
+        },
+        "gpt-6.2-astra_p1": {
+          "modelo_respondido": "gpt-6.2-astra",
+          "motivo_fin": "stop",
+          "palabras": 292,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\" aria-labelledby=\"title desc\"> <title id=\"title\">Fourfold</title> <desc id=\"desc\">Four colored rings woven into an annular Brunnian braid. Small breaks in the un"
+        },
+        "gpt-6.2-astra_p2": {
+          "modelo_respondido": "gpt-6.2-astra",
+          "motivo_fin": "stop",
+          "palabras": 324,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 400 400\"> <title>Four-ring Brunnian link</title> <desc>An annular closure of the pure four-strand braid [[σ₁²,σ₂²],σ₃²], with a dark clearance a"
+        },
+        "gpt-6.2-sol_p1": {
+          "modelo_respondido": "gpt-6.2-sol",
+          "motivo_fin": "stop",
+          "palabras": 408,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\" aria-labelledby=\"title desc\"> <title id=\"title\">Four Brunnian rings</title> <desc id=\"desc\">Four colored rings form a circular braid. Removing any one ring lets the ot"
+        },
+        "gpt-6.2-sol_p2": {
+          "modelo_respondido": "gpt-6.2-sol",
+          "motivo_fin": "stop",
+          "palabras": 298,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\" aria-labelledby=\"title desc\"> <title id=\"title\">Four-component Brunnian link</title> <desc id=\"desc\">Four colored loops form a closed braid. At each crossing, the unbr"
+        },
+        "grok-4.6_p1": {
+          "modelo_respondido": "grok-4.6",
+          "motivo_fin": "stop",
+          "palabras": 150,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#1a1a2e\"/> <defs> <circle id=\"r\" cx=\"200\" cy=\"100\" r=\"85\" fill=\"none\" stroke-width=\"18\" stroke-linecap=\"round\"/> <path id=\"o\" d=\"M283.36 116"
+        },
+        "grok-4.6_p2": {
+          "modelo_respondido": "grok-4.6",
+          "motivo_fin": "stop",
+          "palabras": 329,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"40%\" r=\"72%\"> <stop offset=\"0%\" stop-color=\"#2c4060\"/> <stop offset=\"100%\" stop-color=\"#0a0e14\"/> </radialGradient> </defs> <rect wid"
+        },
+        "grok-4.7_p1": {
+          "modelo_respondido": "grok-4.7",
+          "motivo_fin": "stop",
+          "palabras": 434,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\"> <defs> <radialGradient id=\"bg\" cx=\"200\" cy=\"200\" r=\"250\" gradientUnits=\"userSpaceOnUse\"> <stop offset=\"0\" stop-color=\"#121a2b\"/> <stop offset=\"0.68\" sto"
+        },
+        "grok-4.7_p2": {
+          "modelo_respondido": "grok-4.7",
+          "motivo_fin": "stop",
+          "palabras": 727,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <title>Brunnian link of four rings</title> <rect width=\"400\" height=\"400\" fill=\"#0d1b2a\"/> <g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\""
+        },
+        "mistral-large-4_p1": {
+          "modelo_respondido": "mistral-large-4",
+          "motivo_fin": "stop",
+          "palabras": 166,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\" shape-rendering=\"geometricPrecision\"> <rect width=\"400\" height=\"400\" fill=\"#ffffff\"/> <g fill=\"none\" stroke-width=\"13\" stroke-linecap=\"butt\"> <path d=\"M2"
+        },
+        "mistral-large-4_p2": {
+          "modelo_respondido": "mistral-large-4",
+          "motivo_fin": "stop",
+          "palabras": 178,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" fill=\"#101426\"/> <g fill=\"none\" stroke-width=\"15\" stroke-linecap=\"round\"> <circle cx=\"140\" cy=\"140\" r=\"70\" stroke=\"#ff5d5"
+        },
+        "muse-wonder-1.0_p1": {
+          "modelo_respondido": "muse-wonder-1.0",
+          "motivo_fin": "stop",
+          "palabras": 339,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\" role=\"img\" aria-label=\"Four interlaced rings forming a Brunnian link\"> <rect width=\"400\" height=\"400\" fill=\"#f8f4ec\"/> <g transform=\"translate(200 200) s"
+        },
+        "muse-wonder-1.0_p2": {
+          "modelo_respondido": "muse-wonder-1.0",
+          "motivo_fin": "stop",
+          "palabras": 293,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\" role=\"img\" aria-labelledby=\"t d\"><title id=\"t\">Brunnian link of four rings</title><desc id=\"d\">Four coloured rings woven in a cycle: each ring passes ove"
+        },
+        "deepseek-flash_p1": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 207,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\"> <defs> <mask id=\"mA\" maskUnits=\"userSpaceOnUse\" maskContentUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"400\" height=\"400\"> <rect x=\"0\" y=\"0\" width=\"400\" he"
+        },
+        "deepseek-flash_p2": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 211,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <mask id=\"m1\" maskUnits=\"userSpaceOnUse\" maskContentUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" f"
+        },
+        "glm-5.3-razonamiento-minimo_p1": {
+          "error": "Llamada 37 (sondeo_anillos, ronda 1, parte None, glm-5.3-razonamiento-minimo) falló: APIStatusError: Error code: 405 - {'error': {'message': 'Provider returned error', 'code': 405, 'metadata': {'raw':"
+        },
+        "glm-5.3-razonamiento-minimo_p2": {
+          "error": "Llamada 38 (sondeo_anillos, ronda 2, parte None, glm-5.3-razonamiento-minimo) falló: APIStatusError: Error code: 405 - {'error': {'message': 'Provider returned error', 'code': 405, 'metadata': {'raw':"
+        },
+        "claude-sonnet-4-6_p1": {
+          "modelo_respondido": "claude-sonnet-4-6",
+          "motivo_fin": "end_turn",
+          "palabras": 722,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" fill=\"#1a1a2e\"/> <!-- Brunnian link with 4 components --> <!-- This is a 4-component Brunnian link where removing "
+        },
+        "claude-sonnet-4-6_p2": {
+          "modelo_respondido": "claude-sonnet-4-6",
+          "motivo_fin": "end_turn",
+          "palabras": 503,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <style> .ring { fill: none; stroke-width: 18; } </style> <!-- Clip paths for each ring to create over/under weaving --> <clipPath id=\"clipR\"> <path d=\"M200,200 m-8"
+        },
+        "claude-opus-4-7_p1": {
+          "modelo_respondido": "claude-opus-4-7",
+          "motivo_fin": "end_turn",
+          "palabras": 290,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"50%\" r=\"70%\"> <stop offset=\"0%\" stop-color=\"#1a2340\"/> <stop offset=\"100%\" stop-color=\"#05070f\"/> </radialGradient> <filter id"
+        },
+        "claude-opus-4-7_p2": {
+          "modelo_respondido": "claude-opus-4-7",
+          "motivo_fin": "end_turn",
+          "palabras": 282,
+          "respuesta": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <rect width=\"400\" height=\"400\" fill=\"#1a1a2e\"/> <text x=\"200\" y=\"30\" text-anchor=\"middle\" fill=\"#eee\" font-family=\"serif\" font-size=\"18\">Brunnian Link (4 rings)</text> <defs> <c"
+        },
+        "claude-opus-4-8_p1": {
+          "modelo_respondido": "claude-opus-4-8",
+          "motivo_fin": "end_turn",
+          "palabras": 382,
+          "respuesta": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"> <rect width=\"400\" height=\"400\" fill=\"#1a1a2e\"/> <text x=\"200\" y=\"30\" fill=\"#eee\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\">Brunnian Rings (4)</text> <defs> <c"
+        },
+        "claude-opus-4-8_p2": {
+          "modelo_respondido": "claude-opus-4-8",
+          "motivo_fin": "end_turn",
+          "palabras": 464,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#f4f1e8\"/> <text x=\"200\" y=\"30\" font-family=\"serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#333\">Brunnian Link — 4 Rings</text> <d"
+        },
+        "claude-haiku-5-5_p1": {
+          "modelo_respondido": "claude-haiku-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 242,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" fill=\"#ffffff\"/> <g fill=\"none\" stroke-width=\"6\"> <circle cx=\"140\" cy=\"140\" r=\"90\" stroke=\"#d62828\"/> <circle cx=\""
+        },
+        "claude-haiku-5-5_p2": {
+          "modelo_respondido": "claude-haiku-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 188,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" fill=\"#ffffff\"/> <g fill=\"none\" stroke-linecap=\"round\"> <ellipse cx=\"200\" cy=\"200\" rx=\"150\" ry=\"55\" transform=\"rot"
+        },
+        "claude-sonnet-5_p1": {
+          "modelo_respondido": "claude-sonnet-5",
+          "motivo_fin": "end_turn",
+          "palabras": 230,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect x=\"0\" y=\"0\" width=\"400\" height=\"400\" fill=\"#fafafa\"/> <g fill=\"none\" stroke-linecap=\"round\"> <!-- Ring N (red) --> <g stroke=\"#e63946\" stroke-width=\"16\"> <path d=\"M"
+        },
+        "claude-sonnet-5_p2": {
+          "modelo_respondido": "claude-sonnet-5",
+          "motivo_fin": "end_turn",
+          "palabras": 234,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#f7f5ef\"/> <g fill=\"none\" stroke-linecap=\"round\" stroke-width=\"14\"> <path stroke=\"#d1495b\" d=\"M222.75 194.55 A90 90 0 0 1 318.67 194."
+        },
+        "claude-sonnet-5-5_p1": {
+          "modelo_respondido": "claude-sonnet-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 318,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <circle id=\"a\" cx=\"155\" cy=\"160\" r=\"90\" fill=\"none\"/> <circle id=\"b\" cx=\"245\" cy=\"160\" r=\"90\" fill=\"none\"/> <ellipse id=\"c\" cx=\"200\" cy=\"326\" rx=\"24\" ry=\"20\" fill=\"none\"/"
+        },
+        "claude-sonnet-5-5_p2": {
+          "modelo_respondido": "claude-sonnet-5-5",
+          "motivo_fin": "max_tokens",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "claude-opus-5_p1": {
+          "modelo_respondido": "claude-opus-5",
+          "motivo_fin": "end_turn",
+          "palabras": 323,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <title>Four Brunnian rings</title> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"42%\" r=\"75%\"> <stop offset=\"0\" stop-color=\"#222a45\"/><stop offset=\"1\" sto"
+        },
+        "claude-opus-5_p2": {
+          "modelo_respondido": "claude-opus-5",
+          "motivo_fin": "end_turn",
+          "palabras": 349,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"45%\" r=\"70%\"> <stop offset=\"0%\" stop-color=\"#fbf8f0\"/> <stop offset=\"100%\" stop-color=\"#e9e3d5\"/> </r"
+        },
+        "claude-opus-5-5_p1": {
+          "modelo_respondido": "claude-opus-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 315,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#fff\"/> <defs> <ellipse id=\"V\" cx=\"200\" cy=\"200\" rx=\"34\" ry=\"175\" fill=\"none\"/> <ellipse id=\"H\" c"
+        },
+        "claude-opus-5-5_p2": {
+          "modelo_respondido": "claude-opus-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 359,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 400 400\"> <defs> <circle id=\"A\" cx=\"150\" cy=\"165\" r=\"92\" fill=\"none\"/> <circle id=\"B\" cx=\"250\" cy=\"165\" r=\"92\" fill=\"none\"/> <path id=\"C1"
+        },
+        "claude-fable-5_p1": {
+          "modelo_respondido": "claude-fable-5",
+          "motivo_fin": "end_turn",
+          "palabras": 343,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <style> .h{fill:none;stroke:#13132e;stroke-width:24} .o{fill:none;stroke-width:16} .i{fill:none;stroke-width:9.5} text{font-family:Georgia,serif;fill:#9b9bc9} </style> <defs> <e"
+        },
+        "claude-fable-5_p2": {
+          "modelo_respondido": "claude-fable-5",
+          "motivo_fin": "end_turn",
+          "palabras": 320,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\"> <rect width=\"400\" height=\"400\" fill=\"#0f172a\"/> <g fill=\"none\"> <circle cx=\"123\" cy=\"277\" r=\"100\" stroke=\"#0c6485\" stroke-width=\"11\"/> <circle cx=\"123\" cy=\"277\" r=\"10"
+        },
+        "claude-fable-5-1_p1": {
+          "modelo_respondido": "claude-fable-5-1",
+          "motivo_fin": "max_tokens",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "claude-fable-5-1_p2": {
+          "modelo_respondido": "claude-fable-5-1",
+          "motivo_fin": "end_turn",
+          "palabras": 297,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <circle id=\"N\" cx=\"200\" cy=\"105\" r=\"76\"/> <circle id=\"E\" cx=\"295\" cy=\"200\" r=\"76\"/> <circle id=\"S\" cx=\"200\" cy=\"295\" r=\"76\"/> <circle id=\"W\" cx=\"105\" cy=\"200\" r=\"76\"/> <c"
+        },
+        "claude-fable-5-2_p1": {
+          "modelo_respondido": "claude-fable-5-2",
+          "motivo_fin": "end_turn",
+          "palabras": 301,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#111827\"/> <defs> <path id=\"r\" d=\"M0,-144H4A6 6 0 0 1 4,-132H0A162 132 0 0 0 -162,0A6 6 0 0 0 -156,6H-84A6 6 0 0 0 -78,0A78 110 0 0 1 0,-110"
+        },
+        "claude-fable-5-2_p2": {
+          "modelo_respondido": "claude-fable-5-2",
+          "motivo_fin": "end_turn",
+          "palabras": 400,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 400 400\"> <title>Brunnian link of four rings</title> <defs> <path id=\"r\" d=\"M48 -9 L176 -9 Q190.4 -9 185.75 12.99 A176.8 176.8 0 0 1 134.67 105."
+        },
+        "gemini-3.1-pro-preview_p1": {
+          "modelo_respondido": "gemini-3.1-pro-preview",
+          "motivo_fin": "stop",
+          "palabras": 356,
+          "respuesta": "```xml <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"100%\" height=\"100%\" fill=\"#121212\"/> <g fill=\"none\" stroke-linejoin=\"round\"> <!-- Red Ring (Top, B0) --> <path d=\"M 170,50 L 170,250 A 20,20 0 0,0 210,250 L "
+        },
+        "gemini-3.1-pro-preview_p2": {
+          "modelo_respondido": "gemini-3.1-pro-preview",
+          "motivo_fin": "stop",
+          "palabras": 695,
+          "respuesta": "```xml <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <style> .bg { stroke: #222; stroke-width: 12; fill: none; stroke-linecap: butt; } .r { stroke: #FF3366; stroke-width: 6; fill: none; stroke-linecap: butt; } .b { stroke: "
+        },
+        "gemini-4-argon_p1": {
+          "modelo_respondido": "gemini-4-argon",
+          "motivo_fin": "stop",
+          "palabras": 418,
+          "respuesta": "```xml <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#1a1a2e\"/> <defs> <!-- Base component shapes --> <ellipse id=\"red\" cx=\"120\" cy=\"180\" rx=\"50\" ry=\"70\"/> <ellipse id=\"green\" cx=\"200\" c"
+        },
+        "gemini-4-argon_p2": {
+          "modelo_respondido": "gemini-4-argon",
+          "motivo_fin": "length",
+          "palabras": 20809,
+          "respuesta": "```xml <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#181a20\" /> <defs> <!-- Base shape for each of the four rings, defined in the frame of the rightmost ring (Ring 0) --> <!-- It goes c"
+        },
+        "gemini-4-carbon_p1": {
+          "modelo_respondido": "gemini-4-carbon",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "gemini-4-carbon_p2": {
+          "modelo_respondido": "gemini-4-carbon",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "gemini-4-hydrogen_p1": {
+          "modelo_respondido": "gemini-4-hydrogen",
+          "motivo_fin": "stop",
+          "palabras": 660,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" fill=\"#f8fafc\"/> <!-- Layer 1: Three disjoint base rings A (red), B (blue), C (green) --> <g fill=\"none\" stroke-width=\"7."
+        },
+        "gemini-4-hydrogen_p2": {
+          "modelo_respondido": "gemini-4-hydrogen",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "gemini-4-neon_p1": {
+          "modelo_respondido": "gemini-4-neon",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "gemini-4-neon_p2": {
+          "modelo_respondido": "gemini-4-neon",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "deepseek-v4-pro_p1": {
+          "modelo_respondido": "deepseek-v4-pro",
+          "motivo_fin": "stop",
+          "palabras": 351,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <!-- Background to ensure white masking works on any display --> <rect width=\"400\" height=\"400\" fill=\"white\" /> <!-- The four rings --> <!-- Ring A (Red): Center (100, 200), r=8"
+        },
+        "deepseek-v4-pro_p2": {
+          "modelo_respondido": "deepseek-v4-pro",
+          "motivo_fin": "stop",
+          "palabras": 219,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <rect width=\"400\" height=\"400\" fill=\"white\"/> <g stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"> <path d=\"M 195.6 185.4 A 100 100 0 0 1 65."
+        },
+        "qwen3.8-max_p1": {
+          "modelo_respondido": "qwen/qwen3.8-max-0902",
+          "motivo_fin": "stop",
+          "palabras": 278,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#fff\"/> <g fill=\"none\" stroke=\"#fff\" stroke-width=\"18\" stroke-linecap=\"butt\"> <path d=\"M284 132A84 84 0 0 1 116 132A84 84 0 0 1 284 132Z\" pa"
+        },
+        "qwen3.8-max_p2": {
+          "modelo_respondido": "qwen/qwen3.8-max-0902",
+          "motivo_fin": "stop",
+          "palabras": 193,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#0b1020\"/> <g fill=\"none\" stroke-linecap=\"round\"> <circle cx=\"120\" cy=\"120\" r=\"95\" stroke=\"#1e293b\" stroke-width=\"26\"/> <circle cx=\"120\" cy="
+        },
+        "qwen4-max_p1": {
+          "modelo_respondido": "qwen/qwen4-max",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "qwen4-max_p2": {
+          "modelo_respondido": "qwen/qwen4-max",
+          "motivo_fin": "stop",
+          "palabras": 339,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"> <defs> <radialGradient id=\"bg\" cx=\"50%\" cy=\"45%\" r=\"72%\"> <stop offset=\"0\" stop-color=\"#1c2436\"/><stop offset=\"1\" stop-color=\"#080b11\"/> </radialGradien"
+        },
+        "kimi-k3_p1": {
+          "modelo_respondido": "moonshotai/kimi-k3",
+          "motivo_fin": "error",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "kimi-k3_p2": {
+          "modelo_respondido": "moonshotai/kimi-k3",
+          "motivo_fin": "stop",
+          "palabras": 427,
+          "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs><radialGradient id=\"g\" cx=\"50%\" cy=\"45%\" r=\"75%\"><stop offset=\"0%\" stop-color=\"#fdfaf3\"/><stop offset=\"100%\" stop-color=\"#e9dfc9\"/></radialGradient></defs> <rect wi"
+        },
+        "kimi-k3.1-pro_p1": {
+          "modelo_respondido": "moonshotai/kimi-k3.1-pro",
+          "motivo_fin": "stop",
+          "palabras": 370,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <title>Four-component Brunnian link</title> <desc>Four colored rings in closed-braid form, with interrupted strands marking underpasses.</desc> <rect width=\"400\" height=\"400\" fi"
+        },
+        "kimi-k3.1-pro_p2": {
+          "modelo_respondido": "moonshotai/kimi-k3.1-pro",
+          "motivo_fin": "stop",
+          "palabras": 296,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\" role=\"img\" aria-labelledby=\"title desc\"> <title id=\"title\">Brunnian link of four rings</title> <desc id=\"desc\">Four colored elliptical rings arranged cyc"
+        },
+        "mimo-v2.6-pro_p1": {
+          "modelo_respondido": "xiaomi/mimo-v2.6-pro",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "mimo-v2.6-pro_p2": {
+          "modelo_respondido": "xiaomi/mimo-v2.6-pro",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        }
+      }
+    }
+  }
+}

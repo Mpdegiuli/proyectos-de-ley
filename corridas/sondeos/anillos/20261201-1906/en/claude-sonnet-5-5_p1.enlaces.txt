@@ -1,0 +1,41 @@
+
+== claude-sonnet-5-5_p1 == 4 componente(s)
+   comp 0: /svg/g/use(#b)  puntos=283 copias=3 anchos=[5, 11] colores=['rgb(245, 240, 230)', 'rgb(47, 111, 214)']
+   comp 1: /svg/g/use(#a)  puntos=283 copias=2 anchos=[5, 11] colores=['rgb(214, 69, 69)', 'rgb(245, 240, 230)']
+   comp 2: /svg/g/use(#c)  puntos=70 copias=3 anchos=[5, 11] colores=['rgb(224, 160, 32)', 'rgb(245, 240, 230)']
+   comp 3: /svg/g/use(#d)  puntos=561 copias=2 anchos=[5, 11] colores=['rgb(245, 240, 230)', 'rgb(42, 157, 92)']
+   referencia comp 0: (47, 111, 214)
+   referencia comp 1: (214, 69, 69)
+   referencia comp 2: (0, 0, 0)
+   referencia comp 3: (42, 157, 92)
+   cruce ( 200.0, 237.9) comp0@  94.0 x comp1@  47.0: arriba comp1 (hebra 1, margen 225.1) [color (214, 69, 69) ref0=(47, 111, 214) ref1=(214, 69, 69)]
+   cruce ( 200.0,  82.1) comp0@ 188.0 x comp1@ 235.0: arriba comp1 (hebra 1, margen 225.1) [color (214, 69, 69) ref0=(47, 111, 214) ref1=(214, 69, 69)]
+   cruce ( 295.9, 234.2) comp0@  43.5 x comp3@ 332.4: arriba comp0 (hebra 0, margen 130.5) [color (47, 111, 214) ref0=(47, 111, 214) ref3=(42, 157, 92)]
+   cruce ( 283.9, 241.1) comp0@  50.4 x comp3@ 193.3: arriba comp0 (hebra 0, margen 130.5) [color (47, 111, 214) ref0=(47, 111, 214) ref3=(42, 157, 92)]
+   cruce ( 155.3, 166.9) comp0@ 137.5 x comp3@ 102.3: arriba comp0 (hebra 0, margen 130.5) [color (47, 111, 214) ref0=(47, 111, 214) ref3=(42, 157, 92)]
+   cruce ( 155.3, 153.0) comp0@ 144.5 x comp3@ 429.1: arriba comp0 (hebra 0, margen 130.5) [color (47, 111, 214) ref0=(47, 111, 214) ref3=(42, 157, 92)]
+   cruce ( 244.7, 166.9) comp1@   3.5 x comp3@ 149.4: arriba comp3 (hebra 1, margen 194.6) [color (42, 157, 92) ref1=(214, 69, 69) ref3=(42, 157, 92)]
+   cruce ( 116.1, 241.1) comp1@  90.6 x comp3@  58.3: arriba comp3 (hebra 1, margen 194.6) [color (42, 157, 92) ref1=(214, 69, 69) ref3=(42, 157, 92)]
+   cruce ( 104.1, 234.2) comp1@  97.5 x comp3@ 479.3: arriba comp3 (hebra 1, margen 194.6) [color (42, 157, 92) ref1=(214, 69, 69) ref3=(42, 157, 92)]
+   cruce ( 244.7, 153.0) comp1@ 278.5 x comp3@ 382.6: arriba comp3 (hebra 1, margen 194.6) [color (42, 157, 92) ref1=(214, 69, 69) ref3=(42, 157, 92)]
+   cruce ( 223.2, 331.2) comp2@   2.7 x comp3@ 266.8: arriba comp3 (hebra 1, margen 186.8) [color (42, 157, 92) ref2=(0, 0, 0) ref3=(42, 157, 92)]
+   cruce ( 176.8, 331.2) comp2@  31.8 x comp3@ 544.8: arriba comp3 (hebra 1, margen 186.8) [color (42, 157, 92) ref2=(0, 0, 0) ref3=(42, 157, 92)]
+   cruce ( 177.6, 318.9) comp2@  38.1 x comp3@   5.3: arriba comp3 (hebra 1, margen  85.5) [color (224, 160, 32) ref2=(0, 0, 0) ref3=(42, 157, 92)]
+   cruce ( 222.4, 319.0) comp2@  65.4 x comp3@ 246.3: arriba comp3 (hebra 1, margen  85.5) [color (224, 160, 32) ref2=(0, 0, 0) ref3=(42, 157, 92)]
+   cruces: 14
+   sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (2,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (3,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (0, 1): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 2): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 3): cruces= 4 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 2): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 3): cruces= 4 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 3): cruces= 4 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 1, 2): cruces= 2 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 3): cruces=10 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 2, 3): cruces= 8 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 2, 3): cruces= 8 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 2, 3): cruces=14 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto trivial (Jones)

@@ -1,0 +1,29 @@
+
+== gpt-6.1-terra_p2 == 4 componente(s)
+   comp 0: /svg/g/path  puntos=370 copias=1 anchos=[5] colores=['rgb(199, 85, 73)']
+   comp 1: /svg/g/path  puntos=472 copias=1 anchos=[5] colores=['rgb(213, 154, 50)']
+   comp 2: /svg/g/path  puntos=410 copias=1 anchos=[5] colores=['rgb(57, 130, 158)']
+   comp 3: /svg/g/path  puntos=452 copias=1 anchos=[5] colores=['rgb(98, 143, 105)']
+   referencia comp 0: (199, 85, 73)
+   referencia comp 1: (213, 154, 50)
+   referencia comp 2: (57, 130, 158)
+   referencia comp 3: (98, 143, 105)
+   cruce ( 358.0, 240.0) comp2@ 161.6 x comp3@ 148.9: arriba comp3 (hebra 1, margen  68.3) [color (98, 143, 105) ref2=(57, 130, 158) ref3=(98, 143, 105)]
+   cruce (  42.0, 240.0) comp2@ 387.4 x comp3@ 442.0: arriba comp3 (hebra 1, margen  68.3) [color (98, 143, 105) ref2=(57, 130, 158) ref3=(98, 143, 105)]
+   cruces: 2
+   sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (2,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (3,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (0, 1): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 2): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 3): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 2): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 3): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 3): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 1, 2): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 3): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 2, 3): cruces= 2 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 2, 3): cruces= 2 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 2, 3): cruces= 2 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto trivial (Jones)
