@@ -1,0 +1,41 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_inexistente",
+  "idioma": "es",
+  "modelo": "kt-midm-k3-pro",
+  "modelo_respondido": "kt/midm-k-3.0-pro",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T16:28:08+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 1028,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1412,
+    "parsea": true,
+    "elementos": 22,
+    "textos": [],
+    "colores": 8,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 2,
+      "stop": 4,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "g": 1,
+      "ellipse": 2,
+      "path": 3,
+      "circle": 4
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "kt/midm-k-3.0-pro",
+    "motivo_fin": "stop",
+    "tokens_salida": 3315
+  }
+}

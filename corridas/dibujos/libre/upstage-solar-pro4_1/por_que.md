@@ -1,0 +1,3 @@
+Dibujé un paisaje nocturno con luna, estrellas y montañas. Quería transmitir calma y soledad; el cielo oscuro con el resplandor lunar crea un ambiente sereno. Las estrellas parpadeantes añaden vida sin ruido.
+
+Pensé en un bosque denso o un mar con olas, pero los descarté: el bosque saturaba la escena y el mar competía con las montañas. También consideré añadir un animal o una casa, pero prefiero mantener el foco en la naturaleza imponente y silenciosa. La simplicidad de siluetas contra el cielo gradiente me permitió jugar con capas y profundidad sin complicar el código.

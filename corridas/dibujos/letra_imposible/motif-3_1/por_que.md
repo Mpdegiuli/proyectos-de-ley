@@ -1,0 +1,1 @@
+Dibujé la letra ‘S’ con un bucle que se intersecta a sí mismo en una forma topológicamente imposible, como un bucle de Möbius pero en letra. Pensé en usar una letra que se vea distinta desde ángulos opuestos (ambígua), pero descarté porque era menos evidente. Conocía la consigna: es un desafío común en diseño gráfico para explorar límites perceptivos.

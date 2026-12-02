@@ -1,0 +1,5 @@
+Para crear un animal que no pueda existir, combiné características incompatibles: un cuerpo esférico con alas doradas, ojos blancos sin pupilas, y una boca sonriente abstracta. La forma redonda y las alas sugieren un híbrido imposible entre un pájaro y un pez, ya que las alas no funcionarían en un entorno acuático ni un cuerpo esférico en vuelo. Además, usé gradientes vibrantes (naranja/rojo para el cuerpo, dorado/naranja para las alas) para enfatizar su irrealidad.
+
+Descarté ideas como un animal con múltiples cabezas (demasiado común en mitología) o un ser transparente (difícil de representar en SVG sin perder claridad). También pensé en un animal con órganos internos visibles, pero resultaba más macabro que imposible. Opté por una silueta simple pero contradictoria en lugar de detalles complejos.
+
+No conocía esta consigna previamente. Mi enfoque se basó en interpretar la imposibilidad desde la biología y la física, priorizando formas y colores que desafíen la lógica natural sin recurrir a elementos fantásticos clichés (como cuernos o colas de dragón).

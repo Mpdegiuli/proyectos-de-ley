@@ -1,0 +1,1 @@
+Dibujé una caja 3D con un cubo interno más pequeño, usando gradientes y sombras para simular profundidad. Elegí esto porque suele ser menos común que un simple cubo, y el efecto de profundidad en 2D puede resultar único. Otras ideas como un rostro, un paisaje o un patrón abstracto las descarté por ser demasiado genéricas o porque requerían más elementos y tiempo.

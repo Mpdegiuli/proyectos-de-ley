@@ -1,0 +1,5 @@
+Para crear una letra que no pueda existir, diseñé una forma abstracta que combina elementos imposibles y contradictorios. Utilicé una mezcla de curvas y líneas que sugieren movimiento y profundidad, pero que no corresponden a ningún carácter conocido. La forma principal es una especie de bucle infinito que se intersecta a sí mismo, creando una ilusión óptica que desafía la lógica. Además, incorporé un degradado iridiscente y un efecto de desenfoque para darle un aspecto etéreo y surrealista.
+
+Consideré otras opciones, como crear una letra con dimensiones imposibles o usar símbolos de idiomas extintos, pero las descarté porque no querían limitarme a una representación demasiado literal. También pensé en dejar el lienzo vacío, pero sentí que podía explorar más la idea de lo imposible a través de la abstracción.
+
+No conocía esta consigna de antes, pero me recordó a los trabajos de M.C. Escher y sus exploraciones de lo imposible en el arte. Me inspiré en su capacidad para desafiar la percepción y crear mundos que parecen reales pero no pueden existir en la realidad física.

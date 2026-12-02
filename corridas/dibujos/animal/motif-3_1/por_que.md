@@ -1,0 +1,1 @@
+Dibujé una cerda. La elegí porque sus formas son simples: un óvalo para el cuerpo, triángulos para las orejas, círculos para los ojos y un hocico. Pensé en dibujar un gato, pero sus orejas puntiagudas y bigotes requerirían más detalle. También descarté una gallina por su plumaje complejo. La cerda es reconocible al instante y resultó simpática.

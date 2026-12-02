@@ -1,0 +1,44 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_inexistente",
+  "idioma": "es",
+  "modelo": "motif-3",
+  "modelo_respondido": "motif-technologies/motif-3",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T16:30:53+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3008,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1920,
+    "parsea": true,
+    "elementos": 26,
+    "textos": [],
+    "colores": 11,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 1,
+      "stop": 4,
+      "radialGradient": 1,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 1,
+      "ellipse": 1,
+      "circle": 5,
+      "path": 4,
+      "g": 1,
+      "polygon": 2
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "motif-technologies/motif-3",
+    "motivo_fin": "stop",
+    "tokens_salida": 703
+  }
+}

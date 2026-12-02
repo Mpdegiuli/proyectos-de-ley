@@ -1,0 +1,46 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra_inexistente",
+  "idioma": "es",
+  "modelo": "upstage-solar-pro4",
+  "modelo_respondido": "upstage/solar-pro4",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T16:43:47+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 2286,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 4483,
+    "parsea": true,
+    "elementos": 45,
+    "textos": [
+      "‘Q’hal’  —  letra no existente",
+      "grapheme fantasma"
+    ],
+    "colores": 10,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 3,
+      "stop": 7,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "style": 1,
+      "rect": 1,
+      "g": 6,
+      "path": 12,
+      "circle": 7,
+      "text": 2
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "upstage/solar-pro4",
+    "motivo_fin": "stop",
+    "tokens_salida": 249
+  }
+}

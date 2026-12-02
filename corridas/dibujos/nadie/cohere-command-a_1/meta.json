@@ -1,0 +1,29 @@
+{
+  "caso": "dibujo",
+  "consigna": "nadie",
+  "idioma": "es",
+  "modelo": "cohere-command-a",
+  "modelo_respondido": "cohere/command-a",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T16:37:11+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 786,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1857,
+    "parsea": false,
+    "elementos": null,
+    "textos": [],
+    "colores": null,
+    "error": "unbound prefix: line 27, column 2"
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "cohere/command-a",
+    "motivo_fin": "stop",
+    "tokens_salida": 198
+  }
+}

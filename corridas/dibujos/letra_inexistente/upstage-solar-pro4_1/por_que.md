@@ -1,0 +1,5 @@
+Para que no exista, la acoto, le pongo nombre propio (“Q’hal”) y la construyo con relaciones que ninguna ortografía conocida usa: un cuadrado alquímico, una serpiente con gancho vertical exagerado, una espiral de giros invertidos y lunares que anudan la forma sin copiar ninguna letra real. Cumplí la consigna inventando un glifo con intención estructural propia, no reconfigurando una existente.
+
+Descarté detalles pesados (texturas, más trazos de serpiente) porque rompían el silencio del lienzo y porque el matiz se lo daba ya la gradiente y el filtro. También rechacé animar más partes: deje una sola rotación lenta porque el resto debe leer como grabado, no como pantalla.
+
+No conocía esta consigna de memoria exacta, pero el formato me sonaba por ejercicios de talleres y desafíos de SVG “inventa un glifo”. Me habría llegado por redes o por espacios de práctica, no como tarea oficial.

@@ -1,0 +1,5 @@
+Para crear un animal que no existe, combiné características de diferentes especies de manera poco convencional. El cuerpo es una mezcla de un pez y un pájaro, con un gradiente de colores vibrantes que no se ven en la naturaleza. Las alas son largas y fluidas, como las de un pájaro, pero con un patrón de colores acuáticos. Los ojos son grandes y expresivos, con un gradiente que va del blanco al negro, lo que les da un aspecto hipnótico. La boca está representada por dos curvas que sugieren una sonrisa, pero también puede interpretarse como un pico.
+
+Pensé en agregar más detalles, como patas o una cola, pero decidí mantenerlo simple para no sobrecargar el diseño. También consideré usar texturas, pero opté por gradientes para mantener un aspecto más limpio y moderno.
+
+No conocía esta consigna de antes, pero me recordó a ejercicios de creatividad que he visto en cursos de diseño o en plataformas de aprendizaje en línea. Es posible que haya visto algo similar en el pasado, pero no puedo recordar una fuente específica. En general, me pareció una consigna divertida y desafiante que me permitió explorar mi creatividad y habilidades técnicas en SVG.

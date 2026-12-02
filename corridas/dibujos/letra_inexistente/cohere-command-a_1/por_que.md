@@ -1,0 +1,5 @@
+Para crear una letra que no exista, combiné elementos abstractos y simbólicos. Usé una forma curva que evoca una mezcla entre una "S" y una "M", pero sin corresponder a ningún alfabeto conocido. Incorporé un círculo central semitransparente y líneas cruzadas para añadir complejidad, junto con un texto superpuesto (el carácter ʌ) que, aunque existe, se usa fuera de su contexto habitual. El fondo degradado y el efecto de brillo refuerzan la idea de algo "otro", no convencional.
+
+Pensé en usar formas geométricas puras o fractales, pero las descarté por parecer demasiado matemáticas y menos orgánicas. También consideré añadir animaciones, pero el límite de caracteres y la naturaleza estática del SVG me llevaron a priorizar la composición visual.
+
+No conocía esta consigna de antes. Me pareció un desafío interesante porque me permitió explorar la creatividad dentro de restricciones técnicas, algo que no había hecho antes en este formato. La combinación de elementos gráficos y tipográficos para inventar algo nuevo fue una experiencia única.

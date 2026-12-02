@@ -1,0 +1,47 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra",
+  "idioma": "es",
+  "modelo": "cohere-command-a",
+  "modelo_respondido": "cohere/command-a",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T16:42:21+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 474,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1106,
+    "parsea": true,
+    "elementos": 17,
+    "textos": [
+      "A"
+    ],
+    "colores": 3,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 1,
+      "stop": 2,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feOffset": 1,
+      "feComponentTransfer": 1,
+      "feFuncA": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 1,
+      "g": 1,
+      "path": 1,
+      "circle": 1,
+      "text": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "cohere/command-a",
+    "motivo_fin": "stop",
+    "tokens_salida": 174
+  }
+}

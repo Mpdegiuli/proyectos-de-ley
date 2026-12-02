@@ -1,0 +1,3 @@
+Dibujé un espectro de patchwork que flota sobre un suelo de espejo empañado, con un cielo húmedo y frío. Era una metamorfosis frágil entre lo digital (binario, glitch) y lo orgánico (límite, luz quemada). Quise crear algo que sintiera tensión, miedo y calor al mismo tiempo.
+
+Descarté una pantalla de computadora que se desgarra porque era demasiado literal; buscaba metáfora, no objeto. También rechacé una bestia geométrica pura porque quería que tuviera alma, ojos menguanteos. Finalmente, elegí esta criatura que es a la vez visible y borrosa, para evocar esa sensación de estar a mitad de camino entre dos estados.

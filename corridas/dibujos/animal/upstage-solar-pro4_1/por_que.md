@@ -1,0 +1,3 @@
+Dibujé un búho sobre una rama nevada. Quería una figura destacada con textura, y el búho permite detalles del rostro y plumas en tonos fríos.
+
+Descarté un perro o gato porque son muy comunes y no encajaban con el ambiente invernal, y una ballena quedaría plana en el lienzo. La elección fue por contraste: el búho en el bosque de pino y la nieve pone calidez en la escena, mientras las animaciones sutiles de ojos y ramas dan vida sin sobrecargar el SVG.

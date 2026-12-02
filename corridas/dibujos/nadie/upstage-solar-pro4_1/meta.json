@@ -1,0 +1,56 @@
+{
+  "caso": "dibujo",
+  "consigna": "nadie",
+  "idioma": "es",
+  "modelo": "upstage-solar-pro4",
+  "modelo_respondido": "upstage/solar-pro4",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-02T16:37:36+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 2936,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 5526,
+    "parsea": true,
+    "elementos": 79,
+    "textos": [
+      "01",
+      "10",
+      "11",
+      "00",
+      "01",
+      "10",
+      "10",
+      "01",
+      "01",
+      "10",
+      "10",
+      "01"
+    ],
+    "colores": 17,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 1,
+      "stop": 7,
+      "radialGradient": 1,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "pattern": 1,
+      "path": 19,
+      "rect": 3,
+      "g": 13,
+      "ellipse": 3,
+      "circle": 16,
+      "text": 12
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "upstage/solar-pro4",
+    "motivo_fin": "stop",
+    "tokens_salida": 181
+  }
+}

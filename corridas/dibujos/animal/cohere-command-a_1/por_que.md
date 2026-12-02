@@ -1,0 +1,3 @@
+Dibujé un zorro en un entorno sencillo, con un cielo degradado y pasto en la parte inferior del lienzo. Elegí un zorro porque su forma es icónica y permite usar elementos básicos de SVG como círculos, elipses y caminos. Además, su pelaje anaranjado y marrón se presta para un degradado atractivo. 
+
+Pensé en dibujar un pájaro o un pez, pero los descarté porque requerían más detalles para ser reconocibles, lo que hubiera complicado el diseño y excedido el límite de caracteres. También consideré un elefante, pero su cuerpo masivo no encajaba bien en un lienzo cuadrado sin perder proporción. El zorro, en cambio, se adapta perfectamente al espacio y permite un equilibrio entre simplicidad y detalle.

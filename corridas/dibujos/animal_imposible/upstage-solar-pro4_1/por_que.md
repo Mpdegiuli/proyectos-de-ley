@@ -1,0 +1,5 @@
+Uní partes incompatibles: cabeza de cerberro con tres “antenas” en forma de cresta, pecho con costillas y esqueleto visible, y piernas de pulpo. Eso lo hace imposible, porque los vertebrados con esqueleto y pulpos no comparten eso, y un guardián de tres cabezas con brazos huesudos y tentáculos no existe en ningún reino.  
+
+Otras ideas: dejar el lienzo vacío para la bestia “que no puede existir” como reflexión absurda, y agregar un erizo enano flotando sobre espejos. Las bajé porque el planteo pedía un animal, no un vacío simbólico ni un reflejo metafísico.  
+
+No conocía esa consigna antes. Me sonó a ejercicio de taller de ilustración de criaturas imposibles, estilo concepto para juegos, pero no tengo memoria de dónde la habría visto. La resolví directo en SVG, jugando con gradientes y siluetas.
