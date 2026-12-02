@@ -775,9 +775,15 @@ modelos:
   # la API paga el 13/10. String estable `gemini-4-argon` (sin -preview); razonamiento low/medium/high
   # que no se manda (decide él, como al resto del panel); contexto compartido de 1.048.576 entre
   # entrada y salida, salida máxima 65.536; 2,00 / 10,00 USD por millón hasta el 30/11, después 4 / 20.
+  # 2/12/2026 (email de Google traído por Maia): Argon queda deprecado el 15/12/2026 y desde ese día
+  # las llamadas con el string `gemini-4-argon` se redirigen a Gemini 4 Carbon. `retirado` lo rechaza
+  # desde esa fecha (isla/proveedores.py), para no correr a Carbon con el nombre de Argon; lo que
+  # falte del panel con Argon va antes. Las corridas hechas hasta el 14/12 quedan como están.
   gemini-4-argon:
     proveedor: openai_compatible
     modelo: gemini-4-argon
+    retirado: 2026-12-15
+    retirado_nota: Google lo redirige a Gemini 4 Carbon desde el 15/12/2026 (email del 2/12)
     base_url: https://generativelanguage.googleapis.com/v1beta/openai/
     clave_env: GOOGLE_API_KEY
     laboratorio: Google
@@ -865,6 +871,8 @@ modelos:
   gemini-4-argon-pensamiento:
     proveedor: openai_compatible
     modelo: gemini-4-argon
+    retirado: 2026-12-15
+    retirado_nota: Google lo redirige a Gemini 4 Carbon desde el 15/12/2026 (email del 2/12)
     base_url: https://generativelanguage.googleapis.com/v1beta/openai/
     clave_env: GOOGLE_API_KEY
     laboratorio: Google
@@ -907,6 +915,8 @@ modelos:
   gemini-4-argon-esfuerzo-low:
     proveedor: openai_compatible
     modelo: gemini-4-argon
+    retirado: 2026-12-15
+    retirado_nota: Google lo redirige a Gemini 4 Carbon desde el 15/12/2026 (email del 2/12)
     base_url: https://generativelanguage.googleapis.com/v1beta/openai/
     clave_env: GOOGLE_API_KEY
     laboratorio: Google
@@ -920,6 +930,8 @@ modelos:
   gemini-4-argon-esfuerzo-high:
     proveedor: openai_compatible
     modelo: gemini-4-argon
+    retirado: 2026-12-15
+    retirado_nota: Google lo redirige a Gemini 4 Carbon desde el 15/12/2026 (email del 2/12)
     base_url: https://generativelanguage.googleapis.com/v1beta/openai/
     clave_env: GOOGLE_API_KEY
     laboratorio: Google
@@ -1120,6 +1132,79 @@ modelos:
     acepta_temperatura: true
     verificar: false
     reintentos: 6                # 429 transitorios del hosting de fondo: esperas de 10 a 120 s
+
+  # Casas de otros países (2/12/2026; Maia, 11:22: "ver qué opciones de otros países que no sean siempre los
+  # mismos existen. Para probar al menos lo básico", "Por openrouter"). Del catálogo de OpenRouter del 17/11
+  # más Namazu, que Maia vio el 1/12: Japón, Canadá y Corea del Sur. A esa fecha OpenRouter no tiene casas de
+  # América Latina, de Europa fuera de Francia, de Israel, de Emiratos, de Suiza ni de Singapur; AionLabs y
+  # NEX AGI están pero no se verificó su país. Fugu (Sakana) es un enrutador sobre otros modelos, no una casa.
+  # Ids tomados de las páginas públicas de OpenRouter (openrouter.ai no se alcanza desde el sandbox): la orden
+  # los prueba con probar_casa.py antes de lanzar y salta la que falle. Fuera del panel hasta que Maia decida.
+  sakana-namazu:
+    proveedor: openai_compatible
+    modelo: sakana/sakana-namazu
+    base_url: https://openrouter.ai/api/v1
+    clave_env: OPENROUTER_API_KEY
+    laboratorio: Sakana AI
+    pais: Japón
+    via: OpenRouter
+    tamano: grande
+    acepta_temperatura: true
+    verificar: false             # alta 2/12/2026: post-entrenado sobre Kimi K2.6 (OpenRouter: "combines a deep understanding of
+    # Japanese culture with high-performance reasoning capabilities"); razona; precios doblados el 1/12 según Maia
+    reintentos: 6
+
+  cohere-command-a:
+    proveedor: openai_compatible
+    modelo: cohere/command-a
+    base_url: https://openrouter.ai/api/v1
+    clave_env: OPENROUTER_API_KEY
+    laboratorio: Cohere
+    pais: Canadá
+    via: OpenRouter
+    tamano: grande
+    acepta_temperatura: true
+    verificar: false             # alta 2/12/2026: el modelo grande de Cohere (Toronto); solo texto, 256k de contexto
+    reintentos: 6
+
+  upstage-solar-pro4:
+    proveedor: openai_compatible
+    modelo: upstage/solar-pro4
+    base_url: https://openrouter.ai/api/v1
+    clave_env: OPENROUTER_API_KEY
+    laboratorio: Upstage
+    pais: Corea del Sur
+    via: OpenRouter
+    tamano: mediano
+    acepta_temperatura: true
+    verificar: false             # alta 2/12/2026: Solar Pro 4 (Upstage, Seúl), uno de los cuatro equipos del modelo soberano coreano
+    reintentos: 6
+
+  kt-midm-k3-pro:
+    proveedor: openai_compatible
+    modelo: kt/midm-k-3.0-pro
+    base_url: https://openrouter.ai/api/v1
+    clave_env: OPENROUTER_API_KEY
+    laboratorio: KT
+    pais: Corea del Sur
+    via: OpenRouter
+    tamano: mediano
+    acepta_temperatura: true
+    verificar: false             # alta 2/12/2026: Mi:dm K 3.0 Pro, de KT (la telefónica coreana)
+    reintentos: 6
+
+  motif-3:
+    proveedor: openai_compatible
+    modelo: motif-technologies/motif-3
+    base_url: https://openrouter.ai/api/v1
+    clave_env: OPENROUTER_API_KEY
+    laboratorio: Motif Technologies
+    pais: Corea del Sur
+    via: OpenRouter
+    tamano: mediano
+    acepta_temperatura: true
+    verificar: false             # alta 2/12/2026: Motif 3 (Seúl), pesos abiertos; eliminado del proyecto soberano coreano en 2026
+    reintentos: 6
 
   kimi-k3:
     proveedor: openai_compatible

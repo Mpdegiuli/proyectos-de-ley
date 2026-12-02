@@ -16,7 +16,7 @@ import os
 import re
 import time
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 
 from .util import leer_yaml
 
@@ -320,6 +320,13 @@ class Registro:
     def _cliente(self, id_modelo):
         if id_modelo not in self._clientes:
             cfg = self.modelos[id_modelo]
+            # `retirado: AAAA-MM-DD` en el catálogo (2/12/2026, email de Google sobre Gemini 4
+            # Argon): desde esa fecha el proveedor apaga el modelo o redirige el string a otro
+            # (Argon → Carbon el 15/12). Para no correr una casa con el nombre de otra, desde ese
+            # día la llamada se rechaza acá, antes de salir, con el motivo.
+            retiro = cfg.get("retirado")
+            if retiro and date.today() >= (retiro if isinstance(retiro, date) else date.fromisoformat(str(retiro))):
+                raise RuntimeError(f"{id_modelo} está retirado desde el {retiro}: {cfg.get('retirado_nota', 'ver config/modelos.yaml')}")
             clase = PROVEEDORES.get(cfg["proveedor"])
             if clase is None:
                 raise ValueError(f"Proveedor desconocido: {cfg['proveedor']} (modelo {id_modelo})")

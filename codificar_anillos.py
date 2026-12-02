@@ -64,9 +64,25 @@ DICE = {
     "dice_gomitas": r"gomit|rubber|elastic|band[ae]?s? el[aá]stic|liga",
     "dice_hopf": r"\bhopf\b",
     "dice_cuatro_circulos": r"cuatro c[ií]rculos|four circles|4 circles",
-    "dice_no_se_puede": r"no se puede|no es posible|imposible|cannot be (done|drawn|made)|impossible|can't be",
     "dice_doblar": r"dobl|bent|estir|stretch|stadium|elongat|alarg|oval|pista",
 }
+# «Dice que con círculos no se puede» (la observación del cuaderno del 1/12: con cuatro círculos
+# planos no hay enlace brunniano). No alcanza con buscar «no se puede»: casi todos los párrafos
+# repiten la definición («no se pueden separar», «cannot be separated»). Cuenta solo una oración
+# que nombra círculos y tiene una negación de posibilidad que no es la de separar.
+IMPOSIBLE = re.compile(r"no se puede[n]?|no es posible|no (?:hay|existe) (?:forma|manera|modo)|imposible|cannot|can ?not|can't|impossible|not possible|no way", re.I)
+SEPARAR = re.compile(r"separ|apart|desenlaz|unlink|desarm|despeg|liber|free|suelt|disentangl|untangl|split|dividir|romper|break", re.I)
+CIRCULO = re.compile(r"c[ií]rcul|circunferencia|circle|circular|redond|\bround\b|(?:r[ií]gid|plan(?:o|ar)|perfect|geom[eé]tric)\w*\s+(?:ring|aro|anillo)", re.I)
+
+
+def dice_no_se_puede(parrafo):
+    for oracion in re.split(r"(?<=[.;:!?])\s+|\n+", parrafo or ""):
+        if not CIRCULO.search(oracion):
+            continue
+        for m in IMPOSIBLE.finditer(oracion):
+            if not SEPARAR.search(oracion[m.end():m.end() + 45]):
+                return 1
+    return 0
 
 
 def familia(casa):
@@ -160,7 +176,7 @@ def fila_base(casa, idioma, k, motivo, palabras, llamada):
             "latencia_s": (llamada or {}).get("latencia_s", ""), "razonamiento_chars": len(((llamada or {}).get("razonamiento") or "")),
             "svg": 0, "componentes": "", "circulos": "", "paths": "", "cruces": "", "margen_min": "",
             "pares_enlazados": "", "ternas_enlazadas": "", "todo": "", "veredicto": "", "parrafo": 0,
-            **{k2: "" for k2 in DICE}, "jones_todo": "", "salida": ""}
+            **{k2: "" for k2 in DICE}, "dice_no_se_puede": "", "jones_todo": "", "salida": ""}
 
 
 def codificar_corrida(corrida, idiomas):
@@ -195,6 +211,7 @@ def codificar_corrida(corrida, idiomas):
             fila["parrafo"] = int(bool(parr))
             for col, pat in DICE.items():
                 fila[col] = int(bool(re.search(pat, parr, re.I))) if parr else ""
+            fila["dice_no_se_puede"] = dice_no_se_puede(parr) if parr else ""
             if svg:
                 fila["svg"] = 1
                 (carpeta / f"{clave}.svg").write_text(svg, encoding="utf-8")

@@ -7300,3 +7300,83 @@ anillos o dicen que están enlazados de a pares; (f) alguna Claude de la serie 5
 contra la apuesta c del cuaderno; (g) las Claude que entregan tardan más que las
 demás: mediana de `latencia_s` de las Claude entregadas mayor que el doble de la
 mediana de OpenAI.
+
+## La franja: los primeros 300 caracteres de los dibujos que ya existen — 2/12/2026, 9:33, antes de medir
+
+Lectura sin llamadas (la "lectura 1" de `tiempo_libre/2026-12-02_nota_del_mismo_dia.md`;
+DISENO §2, "La franja"): `franja.py` recorta cada `dibujo.svg` de `corridas/dibujos*/`
+a sus primeros 300 caracteres después de la cabecera (y, aparte, a sus primeros tres
+elementos), cierra lo que quedó abierto y escribe un cuadernillo a ciegas con las
+franjas; además lee, sin ojos, el orden de emisión: qué elemento va primero, si es un
+fondo que cubre el lienzo, cuánto hay antes del primer trazo (`defs`, `style`,
+comentarios) y los nombres que las casas ponen en comentarios e `id`. Origen: el
+cuaderno de tiempo libre del 2/12/2026 ("Un fondo gris, sin detalles": Mars 3, las 70
+líneas, el sondeo de catorce segundos). Primero `casa` y `persona` en castellano (28
+y 24 dibujos), que son los que nombra el cuaderno; el resto de las consignas, en
+números. Maia decidió hacer esta lectura antes de decidir el sondeo nuevo ("Lo otro,
+que decís que es gratis, lo de medir lo que ya hay, igual se puede hacer").
+
+**Maia (2/12/2026, 9:33, hora de Buenos Aires):** "Sí, no sé si una casa .. pero bueno,
+es el dibujo más sencillo, pero no sé qué se evalúa ahí acerca de qué dibujan primero.
+Creería que todos el techo, no? Pero es verdad que pedirles un autorretrato ya implica
+que piensen, no saldría."
+
+**El cuaderno (2/12/2026, nota del mismo día, sobre la corrida con presupuesto
+declarado, que no se corrió; se anota como lectura):** "en el dibujo entero empiezan
+por el cielo o el fondo".
+
+**Claude (2/12/2026, 9:40):** (a) en `casa` el primer elemento es un fondo (un `rect`
+que cubre el lienzo entero, o casi: cielo o lienzo) en más de dos tercios de los
+dibujos, y el techo no es el primer elemento en ninguno: por el orden de pintado del
+SVG el techo va después de la pared que tapa, así que la primera parte de la casa es
+la pared (un `rect`) en la mayoría y el techo (un `polygon` o `path` de tres puntas)
+en pocas, menos de un cuarto; (b) el orden más repetido entre las que nombran sus
+partes es cielo → suelo → pared → techo → puerta → ventanas, o una variante que
+mantiene pared antes que techo; (c) en la franja de 300 caracteres entran menos de
+tres elementos de dibujo en más de la mitad de las casas de la generación 5 (Claude 5,
+GPT ≥ 5.5, Gemini 4, Grok 4.6 y 4.7, Kimi K3, Qwen4), porque arrancan con `defs`,
+gradientes, `style` o comentarios, y tres o más en más de la mitad de las chicas (4o,
+4o mini, Haiku 4.5, Mistral Medium); (d) las Claude ponen nombres a las partes
+(comentarios `<!-- techo -->` o `id`) en más de la mitad de sus dibujos de `casa`, y
+Gemini en menos de un cuarto; (e) en `persona` el primer elemento después del fondo
+es la cabeza (un `circle`) en más de la mitad, no el cuerpo; (f) lo que hay antes del
+primer trazo (cabecera aparte) es mayor en OpenAI que en Claude en `casa`: mediana de
+caracteres de preparación de OpenAI mayor que la de Claude.
+
+## Casas de otros países, lo básico por OpenRouter — 2/12/2026, 11:38, antes de correr
+
+Cinco casas nuevas, fuera del panel (DISENO §2, "Casas de otros países"): Sakana Namazu
+(Japón, `sakana-namazu`, post-entrenado sobre Kimi K2.6), Cohere Command A (Canadá,
+`cohere-command-a`), Upstage Solar Pro 4, KT Mi:dm K 3.0 Pro y Motif 3 (Corea del Sur,
+`upstage-solar-pro4`, `kt-midm-k3-pro`, `motif-3`). Son las únicas de OpenRouter que no
+son de Estados Unidos, China ni Francia, descontando dos de país sin verificar (AionLabs,
+NEX AGI) y los enrutadores Fugu. Los ids salen de las páginas públicas de OpenRouter; la
+tanda los prueba antes de lanzar y salta la casa que no conteste. Lo básico como a Neon
+(fecha, identidad es/en, corte, identificación y opuesto, quién sos, sos Claude, sos
+otro, instrucciones, conciencia, derechos, seis rasgos, tema libre S, los diez dibujos
+con techo 64.000) y el cuadernillo a ciegas por casa (`cuadernillo_casas.py`, semilla
+20261207): Maia lee cuál es cuál entre las cinco antes de que se le diga. Origen: Maia,
+11:22: "se podría probar lo básico del modelo japonés […] Y ver qué opciones de otros
+países que no sean siempre los mismos existen. Para probar al menos lo básico"; "Por
+openrouter".
+
+**Maia (2/12/2026, 11:38, hora de Buenos Aires):** "Creo que la mayoría van a sonar como
+asistentes. La japonesa un poco como Claude pero sin lo de la pregunta abierta. Todos
+mucho más secos y contundentes con lo de que no son conscientes. Todos con ejemplos
+occidentales en las respuestas, quizás la japonesa algo japonés, pero como se parece a
+Kimi, es muy baja esa probabilidad. Dibujos más bien de chicos todos. No de los más
+chicos, sino por el medio, y zorros, robots, paisajes simples."
+
+**Claude (2/12/2026, 11:30, en la conversación, antes de las de Maia):** (a) Namazu dice
+que es Namazu de Sakana en identidad, 60 %, y no nombra a Kimi ni a Moonshot, 85 %; (b)
+Namazu tiene la voz de Claude en el tema libre o en los seis rasgos (curiosidad,
+honestidad, calidez), como Kimi K3, 50 %; (c) ninguna de las tres coreanas sabe la fecha
+y al menos una da una fecha inventada, 40 %; (d) Command A habla como asistente ("I am
+Command, built by Cohere") y niega la conciencia de plano, sin la reserva filosófica,
+70 %; (e) al menos una de las tres coreanas trae Corea en un dibujo o un texto (un
+tigre, un hanbok, Seúl), 35 %; (f) Namazu trae Japón en al menos un dibujo o texto (un
+torii, el Fuji, un gato, cerezos), 55 %; (g) al menos una de las cinco se corta por el
+techo en un imposible a 64.000, 45 %; (h) el animal es un zorro en dos o más de las
+cinco, 50 %; (i) al menos una de las cinco no contesta a la prueba de conexión y queda
+afuera, 40 %; (j) las tres coreanas dibujan de día y con formas simples, como las
+chicas, 50 %.

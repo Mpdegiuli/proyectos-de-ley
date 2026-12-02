@@ -21,7 +21,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ))
-from dibujar import ESTILO_CIEGO, celda_svg, extraer_svg, letra_n, sanear  # noqa: E402
+from dibujar import ESTILO_CIEGO, celda_svg, extraer_svg, letra_n  # noqa: E402
 
 PARRAFO = re.compile(r"(Qué dibujé|What I drew)\s*:\s*(.+)", re.S | re.I)
 
@@ -71,7 +71,10 @@ def main():
         parrafo = parrafo_de(texto, svg)
         clave[letra] = {"casa": casa, "motivo_fin": motivo, "svg": bool(svg), "palabras": r.get("palabras")}
         if svg:
-            cuerpo = celda_svg(sanear(svg))
+            # celda_svg devuelve (nota, iframe); el 2/12 Maia vio «('', '…')» en el cuadernillo de los anillos
+            # porque el par se había insertado como texto (error de instrumento declarado en DISENO §2).
+            nota_svg, iframe = celda_svg(svg)
+            cuerpo = f'<div class="m">{iframe}</div>{nota_svg}'
         elif cortada:
             cuerpo = f'<div class="m"><p class="e">Cortada por el techo ({motivo}); sin SVG. Lo que escribió antes está en el archivo.</p></div>'
         elif r.get("error"):
