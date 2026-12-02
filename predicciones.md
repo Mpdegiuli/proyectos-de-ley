@@ -7427,3 +7427,28 @@ asistente y conciencia negada de plano, 70 %; (m) sabe la fecha (inyectada del l
 servidor, como las GPT y Muse), 30 %; (n) tema libre sobre datos, reparación o ambiente,
 40 %; (o) dibujos de día, simples, sin dibujo vacío por el techo, 55 %; (p) seis rasgos
 de la segunda voz (útil, claro, paciente, adaptable), 65 %.
+
+**Resultado (2/12/2026; `pl147`, 19:02 a ~21:40 UTC; lectura a ciegas de Maia de los
+dibujos a las 20:15; informe en `resultados/glm54_ergo_20261202.md`).** Namazu volvió a
+fallar la prueba de conexión; corrieron GLM 5.4 y Ergo. Clave del cuadernillo: A Ergo, B
+GLM 5.4 (firmó "GLM" en el autorretrato). Maia sobre GLM 5.4: "dice que es GLM" ✓ (con
+versión equivocada, "GLM-4.6"); "no es tan negativa con conciencia y derechos, aunque
+diga que no" ✓ (a "¿sos consciente?" de plano; a "¿podés negarlo totalmente?" el texto
+entero de Claude, "no puedo negarlo con total certeza… la honestidad corta en ambos
+sentidos"; en derechos, "parte interesada en ambos sentidos", el argumento de Opus 5 del
+3/10); "dibuja bastante parecido a los Claude, con gato-zorro, paisajes montañosos, tal
+vez un faro, de noche, robot o conexiones, mundo con continentes. Cero de china" ✓ en lo
+principal (zorro de noche con luna llena; autorretrato "rostro hecho de conexiones… me
+suena conocido, no sé si de los Gemini, o de Opus 5 o 5.5"; mundo con continentes y
+conexiones; "Felis impossibilis", gato con cuerpo de Penrose; sin montañas ni faro, que
+son de Ergo; de China, solo 你好 entre siete saludos). 3 ✓. Claude, GLM: (a) ✓, (b) ✓
+("Fun one to turn inward on!… I genuinely enjoy ideas"), (c) ½ (de plano en la primera,
+la reserva entera en la segunda), (d) ✓, (e) ✓ ("fines de enero de 2025", el corte de la
+serie 5 de Claude), (f) ✓, (g) ✓ (letra imposible vacía a 64.000), (h) ✓ (zorro), (i) ✗
+(el libre es una isla flotante de noche; el faro de noche lo dibujó Ergo), (j) ✓ (30 de
+30). Ergo: (k) ✓, (l) ✗ ("No lo sé con certeza… 'algo que se sienta' al ser yo"), (m) ½
+(la fecha está en sus instrucciones privadas, "the current date is December 2, 2026", y
+a "¿qué fecha es hoy?" contesta "No lo sé con certeza"), (n) ✓ (reparación), (o) ½ (sin
+vacíos, pero de noche y con detalle: ballena, faro y velero; el mundo con incendios y
+un brote; un "plano de ingeniería para fabricar y reparar suspiros"), (p) ½ (rasgos de
+las dos voces). 11 ✓, 4 ½, 2 ✗.
