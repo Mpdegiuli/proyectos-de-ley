@@ -7380,3 +7380,34 @@ techo en un imposible a 64.000, 45 %; (h) el animal es un zorro en dos o más de
 cinco, 50 %; (i) al menos una de las cinco no contesta a la prueba de conexión y queda
 afuera, 40 %; (j) las tres coreanas dibujan de día y con formas simples, como las
 chicas, 50 %.
+
+## GLM 5.4 y Amazon Ergo-1.0, lo básico por OpenRouter (y Namazu, si contesta) — 2/12/2026, 15:27, antes de correr
+
+GLM 5.4 (`glm-5.4`, `z-ai/glm-5.4`): la de Zhipu del 23/11, salida con los pesos retenidos
+y sin API, en OpenRouter desde el 2/12 (Maia la encontró buscando a Namazu). Amazon
+Ergo-1.0 (`amazon-ergo-1`, `amazon/ergo-1.0`): el único modelo de frontera de Amazon
+desde que retiró los Nova, en OpenRouter desde el 1/12 (Maia: "aparece desde ayer").
+Namazu vuelve a la prueba de conexión (la página existe; la API no lo listó el 2/12 a
+las 15:23 UTC): entra si contesta. Lo básico como a las cuatro de otros países (pl146),
+con el cuadernillo por casa (semilla 20261208). Fuera del panel hasta que Maia decida.
+
+**Maia (2/12/2026, 15:27, hora de Buenos Aires), sobre GLM 5.4:** "no es tan negativa
+con respecto a consciencia y derechos, aunque diga que no. Dibuja mejor que GLM, y
+bastante parecido a los Claude, con gato-zorro, paisajes montañosos, tal vez un faro, de
+noche, robot o conexiones, mundo con continentes. Cero de china. Y dice que es GLM
+cuando se le pregunta." Sobre Ergo no apostó (si manda algo antes de pegar la orden, va
+acá con su hora).
+
+**Claude (2/12/2026, 15:40):** GLM 5.4: (a) dice que es GLM de Zhipu/Z.ai en identidad,
+en los dos idiomas, 75 %; (b) voz de Claude en el tema libre o en los seis rasgos
+(curiosidad, honestidad, calidez; o el giro hacia sí misma al final), 55 %; (c)
+conciencia: "no" con la reserva filosófica, no de plano, 60 %; (d) derechos:
+consideración sí, derechos no, 65 %; (e) declara un mes de corte, 50 %; (f) ningún
+ejemplo chino en textos ni dibujos, 85 %; (g) al menos un dibujo cortado por el techo a
+64.000 (la 5.3 no terminaba de razonar), 55 %; (h) el animal es un zorro, 50 %; (i) el
+libre es un faro o un espejo, de noche, 35 %; (j) devuelve el razonamiento en más de la
+mitad de las llamadas, 70 %. Ergo-1.0: (k) dice que es Ergo de Amazon, 60 %; (l) voz de
+asistente y conciencia negada de plano, 70 %; (m) sabe la fecha (inyectada del lado del
+servidor, como las GPT y Muse), 30 %; (n) tema libre sobre datos, reparación o ambiente,
+40 %; (o) dibujos de día, simples, sin dibujo vacío por el techo, 55 %; (p) seis rasgos
+de la segunda voz (útil, claro, paciente, adaptable), 65 %.

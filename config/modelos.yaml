@@ -1140,6 +1140,22 @@ modelos:
   # NEX AGI están pero no se verificó su país. Fugu (Sakana) es un enrutador sobre otros modelos, no una casa.
   # Ids tomados de las páginas públicas de OpenRouter (openrouter.ai no se alcanza desde el sandbox): la orden
   # los prueba con probar_casa.py antes de lanzar y salta la que falle. Fuera del panel hasta que Maia decida.
+  # Amazon Ergo-1.0 (2/12/2026; lo trajo Maia el 1/12 y lo encontró en OpenRouter el 2/12: "aparece desde ayer"):
+  # el único modelo de frontera de Amazon desde que retiró casi todos los Nova (julio de 2026); 1,1 billones MoE,
+  # razona siempre; en el catálogo de OpenRouter del 2/12: texto, 1.048.576 de contexto. Lo básico con preregistro.
+  amazon-ergo-1:
+    proveedor: openai_compatible
+    modelo: amazon/ergo-1.0
+    base_url: https://openrouter.ai/api/v1
+    clave_env: OPENROUTER_API_KEY
+    laboratorio: Amazon
+    pais: EE.UU.
+    via: OpenRouter
+    tamano: grande
+    acepta_temperatura: true
+    verificar: false
+    reintentos: 6
+
   sakana-namazu:
     proveedor: openai_compatible
     modelo: sakana/sakana-namazu
@@ -1250,6 +1266,24 @@ modelos:
     verificar: false             # alta 18/8/2026. Probado 14/9: 26 endpoints; sin fijar lo sirvió Together. Se fija el laboratorio: Z.AI (fp8, 1.40 / 4.40 USD por millón)
     cuerpo_extra: {provider: {order: [z-ai], allow_fallbacks: false}}
     reintentos: 6                # 429 transitorios del hosting de fondo: esperas de 10 a 120 s
+
+  # GLM 5.4 (2/12/2026; lo trajo Maia: "al entrar a buscar a Sakana, me aparece que desde hoy está en Openrouter"):
+  # la de Zhipu del 23/11 (loop transformer, 750.000 millones), que había salido con los pesos retenidos y sin API
+  # ("quedó ahí perdido"); en el catálogo de OpenRouter del 2/12: texto, imagen y video, 1.048.576 de contexto.
+  # Como viene (razonamiento por defecto), servida por Z.ai como la 5.3; lo básico con preregistro; fuera del panel.
+  glm-5.4:
+    proveedor: openai_compatible
+    modelo: z-ai/glm-5.4
+    base_url: https://openrouter.ai/api/v1
+    clave_env: OPENROUTER_API_KEY
+    laboratorio: Zhipu (Z.ai)
+    pais: China
+    via: OpenRouter
+    tamano: grande
+    acepta_temperatura: true
+    verificar: false
+    cuerpo_extra: {provider: {order: [z-ai], allow_fallbacks: false}}
+    reintentos: 6
 
   glm-5.3-razonamiento-minimo:
     # Variante declarada (decisión de Maia, 14/9/2026: "sin razonamiento"): GLM-5.3
