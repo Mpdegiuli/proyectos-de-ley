@@ -1,4 +1,279 @@
 
-== claude-sonnet-4-6_p2 == 0 componente(s)
-   cruces: 0
-   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto: sin calcular
+== claude-sonnet-4-6_p2 == 8 componente(s)
+   comp 0: /ellipse  puntos=129 copias=1 anchos=[20] colores=['url("#g4")']
+   comp 1: /ellipse  puntos=129 copias=1 anchos=[20] colores=['url("#g2")']
+   comp 2: /ellipse  puntos=129 copias=1 anchos=[20] colores=['url("#g3")']
+   comp 3: /ellipse  puntos=129 copias=1 anchos=[20] colores=['url("#g1")']
+   comp 4: /ellipse  puntos=68 copias=1 anchos=[4] colores=['rgba(255, 255, 255, 0.3)']
+   comp 5: /ellipse  puntos=68 copias=1 anchos=[4] colores=['rgba(255, 255, 255, 0.3)']
+   comp 6: /ellipse  puntos=68 copias=1 anchos=[4] colores=['rgba(255, 255, 255, 0.3)']
+   comp 7: /ellipse  puntos=68 copias=1 anchos=[4] colores=['rgba(255, 255, 255, 0.3)']
+   referencia comp 0: (228, 121, 87)
+   referencia comp 1: (57, 140, 200)
+   referencia comp 2: (2, 185, 149)
+   referencia comp 3: (219, 79, 92)
+   referencia comp 4: (237, 137, 153)
+   referencia comp 5: (128, 183, 226)
+   referencia comp 6: (99, 219, 193)
+   referencia comp 7: (241, 178, 142)
+   cruce ( 188.0, 240.0) comp0@   0.0 x comp2@  64.0: arriba comp2 (hebra 1, margen 241.8) [color (0, 184, 148) ref0=(228, 121, 87) ref2=(2, 185, 149)]
+   cruce ( 160.0, 188.0) comp0@  96.0 x comp3@  32.0: arriba comp0 (hebra 0, margen  24.6) [color (225, 112, 85) ref0=(228, 121, 87) ref3=(219, 79, 92)]
+   cruce ( 240.0, 212.0) comp1@  32.0 x comp2@  96.0: arriba comp1 (hebra 0, margen  52.9) [color (41, 128, 185) ref1=(57, 140, 200) ref2=(2, 185, 149)]
+   cruce ( 212.0, 160.0) comp1@  64.0 x comp3@   0.0: arriba comp3 (hebra 1, margen 163.0) [color (192, 57, 43) ref1=(57, 140, 200) ref3=(219, 79, 92)]
+   cruces: 4
+   sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (2,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (3,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (4,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (5,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (6,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (7,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (0, 1): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 2): cruces= 1 torsion=-1  Jones(A)= -A^4 -A^2   -> NO trivial
+   sub (0, 3): cruces= 1 torsion=-1  Jones(A)= -A^4 -A^2   -> NO trivial
+   sub (0, 4): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 5): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 6): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 7): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 2): cruces= 1 torsion=-1  Jones(A)= -A^4 -A^2   -> NO trivial
+   sub (1, 3): cruces= 1 torsion=-1  Jones(A)= -A^4 -A^2   -> NO trivial
+   sub (1, 4): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 5): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 6): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 7): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 3): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 4): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 5): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 6): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 7): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (3, 4): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (3, 5): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (3, 6): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (3, 7): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (4, 5): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (4, 6): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (4, 7): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (5, 6): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (5, 7): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (6, 7): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 1, 2): cruces= 2 torsion=-2  Jones(A)= A^8 +2A^6 +A^4   -> NO trivial
+   sub (0, 1, 3): cruces= 2 torsion=-2  Jones(A)= A^8 +2A^6 +A^4   -> NO trivial
+   sub (0, 1, 4): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 5): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 6): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 2, 3): cruces= 2 torsion=-2  Jones(A)= A^8 +2A^6 +A^4   -> NO trivial
+   sub (0, 2, 4): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (0, 2, 5): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (0, 2, 6): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (0, 2, 7): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (0, 3, 4): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (0, 3, 5): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (0, 3, 6): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (0, 3, 7): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (0, 4, 5): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 4, 6): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 4, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 5, 6): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 5, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 2, 3): cruces= 2 torsion=-2  Jones(A)= A^8 +2A^6 +A^4   -> NO trivial
+   sub (1, 2, 4): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (1, 2, 5): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (1, 2, 6): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (1, 2, 7): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (1, 3, 4): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (1, 3, 5): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (1, 3, 6): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (1, 3, 7): cruces= 1 torsion=-1  Jones(A)= A^6 +A^4 +A^2 +1   -> NO trivial
+   sub (1, 4, 5): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 4, 6): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 4, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 5, 6): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 5, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (2, 3, 4): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (2, 3, 5): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (2, 3, 6): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (2, 3, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (2, 4, 5): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (2, 4, 6): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (2, 4, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (2, 5, 6): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (2, 5, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (2, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (3, 4, 5): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (3, 4, 6): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (3, 4, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (3, 5, 6): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (3, 5, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (3, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (4, 5, 6): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (4, 5, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (4, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (5, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 2, 3): cruces= 4 torsion=-4  Jones(A)= -A^18 -3A^14 -3A^10 -A^6   -> NO trivial
+   sub (0, 1, 2, 4): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (0, 1, 2, 5): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (0, 1, 2, 6): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (0, 1, 2, 7): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (0, 1, 3, 4): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (0, 1, 3, 5): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (0, 1, 3, 6): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (0, 1, 3, 7): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (0, 1, 4, 5): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (0, 1, 4, 6): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (0, 1, 4, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (0, 1, 5, 6): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (0, 1, 5, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (0, 1, 6, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (0, 2, 3, 4): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (0, 2, 3, 5): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (0, 2, 3, 6): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (0, 2, 3, 7): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (0, 2, 4, 5): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (0, 2, 4, 6): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (0, 2, 4, 7): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (0, 2, 5, 6): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (0, 2, 5, 7): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (0, 2, 6, 7): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (0, 3, 4, 5): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (0, 3, 4, 6): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (0, 3, 4, 7): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (0, 3, 5, 6): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (0, 3, 5, 7): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (0, 3, 6, 7): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (0, 4, 5, 6): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (0, 4, 5, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (0, 4, 6, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (0, 5, 6, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (1, 2, 3, 4): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (1, 2, 3, 5): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (1, 2, 3, 6): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (1, 2, 3, 7): cruces= 2 torsion=-2  Jones(A)= -A^10 -2A^8 -2A^6 -2A^4 -A^2   -> NO trivial
+   sub (1, 2, 4, 5): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (1, 2, 4, 6): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (1, 2, 4, 7): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (1, 2, 5, 6): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (1, 2, 5, 7): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (1, 2, 6, 7): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (1, 3, 4, 5): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (1, 3, 4, 6): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (1, 3, 4, 7): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (1, 3, 5, 6): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (1, 3, 5, 7): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (1, 3, 6, 7): cruces= 1 torsion=-1  Jones(A)= -A^8 -A^6 -2A^4 -2A^2 -1 -A^-2   -> NO trivial
+   sub (1, 4, 5, 6): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (1, 4, 5, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (1, 4, 6, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (1, 5, 6, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (2, 3, 4, 5): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (2, 3, 4, 6): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (2, 3, 4, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (2, 3, 5, 6): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (2, 3, 5, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (2, 3, 6, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (2, 4, 5, 6): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (2, 4, 5, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (2, 4, 6, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (2, 5, 6, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (3, 4, 5, 6): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (3, 4, 5, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (3, 4, 6, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (3, 5, 6, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (4, 5, 6, 7): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   sub (0, 1, 2, 3, 4): cruces= 4 torsion=-4  Jones(A)= A^20 +4A^16 +6A^12 +4A^8 +A^4   -> NO trivial
+   sub (0, 1, 2, 3, 5): cruces= 4 torsion=-4  Jones(A)= A^20 +4A^16 +6A^12 +4A^8 +A^4   -> NO trivial
+   sub (0, 1, 2, 3, 6): cruces= 4 torsion=-4  Jones(A)= A^20 +4A^16 +6A^12 +4A^8 +A^4   -> NO trivial
+   sub (0, 1, 2, 3, 7): cruces= 4 torsion=-4  Jones(A)= A^20 +4A^16 +6A^12 +4A^8 +A^4   -> NO trivial
+   sub (0, 1, 2, 4, 5): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 1, 2, 4, 6): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 1, 2, 4, 7): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 1, 2, 5, 6): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 1, 2, 5, 7): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 1, 2, 6, 7): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 1, 3, 4, 5): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 1, 3, 4, 6): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 1, 3, 4, 7): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 1, 3, 5, 6): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 1, 3, 5, 7): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 1, 3, 6, 7): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 1, 4, 5, 6): cruces= 0 torsion=+0  Jones(A)= A^8 +4A^4 +6 +4A^-4 +A^-8   -> trivial (Jones)
+   sub (0, 1, 4, 5, 7): cruces= 0 torsion=+0  Jones(A)= A^8 +4A^4 +6 +4A^-4 +A^-8   -> trivial (Jones)
+   sub (0, 1, 4, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^8 +4A^4 +6 +4A^-4 +A^-8   -> trivial (Jones)
+   sub (0, 1, 5, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^8 +4A^4 +6 +4A^-4 +A^-8   -> trivial (Jones)
+   sub (0, 2, 3, 4, 5): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 2, 3, 4, 6): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 2, 3, 4, 7): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 2, 3, 5, 6): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 2, 3, 5, 7): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 2, 3, 6, 7): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (0, 2, 4, 5, 6): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (0, 2, 4, 5, 7): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (0, 2, 4, 6, 7): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (0, 2, 5, 6, 7): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (0, 3, 4, 5, 6): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (0, 3, 4, 5, 7): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (0, 3, 4, 6, 7): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (0, 3, 5, 6, 7): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (0, 4, 5, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^8 +4A^4 +6 +4A^-4 +A^-8   -> trivial (Jones)
+   sub (1, 2, 3, 4, 5): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (1, 2, 3, 4, 6): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (1, 2, 3, 4, 7): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (1, 2, 3, 5, 6): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (1, 2, 3, 5, 7): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (1, 2, 3, 6, 7): cruces= 2 torsion=-2  Jones(A)= A^12 +2A^10 +3A^8 +4A^6 +3A^4 +2A^2 +1   -> NO trivial
+   sub (1, 2, 4, 5, 6): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (1, 2, 4, 5, 7): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (1, 2, 4, 6, 7): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (1, 2, 5, 6, 7): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (1, 3, 4, 5, 6): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (1, 3, 4, 5, 7): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (1, 3, 4, 6, 7): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (1, 3, 5, 6, 7): cruces= 1 torsion=-1  Jones(A)= A^10 +A^8 +3A^6 +3A^4 +3A^2 +3 +A^-2 +A^-4   -> NO trivial
+   sub (1, 4, 5, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^8 +4A^4 +6 +4A^-4 +A^-8   -> trivial (Jones)
+   sub (2, 3, 4, 5, 6): cruces= 0 torsion=+0  Jones(A)= A^8 +4A^4 +6 +4A^-4 +A^-8   -> trivial (Jones)
+   sub (2, 3, 4, 5, 7): cruces= 0 torsion=+0  Jones(A)= A^8 +4A^4 +6 +4A^-4 +A^-8   -> trivial (Jones)
+   sub (2, 3, 4, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^8 +4A^4 +6 +4A^-4 +A^-8   -> trivial (Jones)
+   sub (2, 3, 5, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^8 +4A^4 +6 +4A^-4 +A^-8   -> trivial (Jones)
+   sub (2, 4, 5, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^8 +4A^4 +6 +4A^-4 +A^-8   -> trivial (Jones)
+   sub (3, 4, 5, 6, 7): cruces= 0 torsion=+0  Jones(A)= A^8 +4A^4 +6 +4A^-4 +A^-8   -> trivial (Jones)
+   sub (0, 1, 2, 3, 4, 5): cruces= 4 torsion=-4  Jones(A)= -A^22 -5A^18 -10A^14 -10A^10 -5A^6 -A^2   -> NO trivial
+   sub (0, 1, 2, 3, 4, 6): cruces= 4 torsion=-4  Jones(A)= -A^22 -5A^18 -10A^14 -10A^10 -5A^6 -A^2   -> NO trivial
+   sub (0, 1, 2, 3, 4, 7): cruces= 4 torsion=-4  Jones(A)= -A^22 -5A^18 -10A^14 -10A^10 -5A^6 -A^2   -> NO trivial
+   sub (0, 1, 2, 3, 5, 6): cruces= 4 torsion=-4  Jones(A)= -A^22 -5A^18 -10A^14 -10A^10 -5A^6 -A^2   -> NO trivial
+   sub (0, 1, 2, 3, 5, 7): cruces= 4 torsion=-4  Jones(A)= -A^22 -5A^18 -10A^14 -10A^10 -5A^6 -A^2   -> NO trivial
+   sub (0, 1, 2, 3, 6, 7): cruces= 4 torsion=-4  Jones(A)= -A^22 -5A^18 -10A^14 -10A^10 -5A^6 -A^2   -> NO trivial
+   sub (0, 1, 2, 4, 5, 6): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (0, 1, 2, 4, 5, 7): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (0, 1, 2, 4, 6, 7): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (0, 1, 2, 5, 6, 7): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (0, 1, 3, 4, 5, 6): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (0, 1, 3, 4, 5, 7): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (0, 1, 3, 4, 6, 7): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (0, 1, 3, 5, 6, 7): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (0, 1, 4, 5, 6, 7): cruces= 0 torsion=+0  Jones(A)= -A^10 -5A^6 -10A^2 -10A^-2 -5A^-6 -A^-10   -> trivial (Jones)
+   sub (0, 2, 3, 4, 5, 6): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (0, 2, 3, 4, 5, 7): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (0, 2, 3, 4, 6, 7): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (0, 2, 3, 5, 6, 7): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (0, 2, 4, 5, 6, 7): cruces= 1 torsion=-1  Jones(A)= -A^12 -A^10 -4A^8 -4A^6 -6A^4 -6A^2 -4 -4A^-2 -A^-4 -A^-6   -> NO trivial
+   sub (0, 3, 4, 5, 6, 7): cruces= 1 torsion=-1  Jones(A)= -A^12 -A^10 -4A^8 -4A^6 -6A^4 -6A^2 -4 -4A^-2 -A^-4 -A^-6   -> NO trivial
+   sub (1, 2, 3, 4, 5, 6): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (1, 2, 3, 4, 5, 7): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (1, 2, 3, 4, 6, 7): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (1, 2, 3, 5, 6, 7): cruces= 2 torsion=-2  Jones(A)= -A^14 -2A^12 -4A^10 -6A^8 -6A^6 -6A^4 -4A^2 -2 -A^-2   -> NO trivial
+   sub (1, 2, 4, 5, 6, 7): cruces= 1 torsion=-1  Jones(A)= -A^12 -A^10 -4A^8 -4A^6 -6A^4 -6A^2 -4 -4A^-2 -A^-4 -A^-6   -> NO trivial
+   sub (1, 3, 4, 5, 6, 7): cruces= 1 torsion=-1  Jones(A)= -A^12 -A^10 -4A^8 -4A^6 -6A^4 -6A^2 -4 -4A^-2 -A^-4 -A^-6   -> NO trivial
+   sub (2, 3, 4, 5, 6, 7): cruces= 0 torsion=+0  Jones(A)= -A^10 -5A^6 -10A^2 -10A^-2 -5A^-6 -A^-10   -> trivial (Jones)
+   sub (0, 1, 2, 3, 4, 5, 6): cruces= 4 torsion=-4  Jones(A)= A^24 +6A^20 +15A^16 +20A^12 +15A^8 +6A^4 +1   -> NO trivial
+   sub (0, 1, 2, 3, 4, 5, 7): cruces= 4 torsion=-4  Jones(A)= A^24 +6A^20 +15A^16 +20A^12 +15A^8 +6A^4 +1   -> NO trivial
+   sub (0, 1, 2, 3, 4, 6, 7): cruces= 4 torsion=-4  Jones(A)= A^24 +6A^20 +15A^16 +20A^12 +15A^8 +6A^4 +1   -> NO trivial
+   sub (0, 1, 2, 3, 5, 6, 7): cruces= 4 torsion=-4  Jones(A)= A^24 +6A^20 +15A^16 +20A^12 +15A^8 +6A^4 +1   -> NO trivial
+   sub (0, 1, 2, 4, 5, 6, 7): cruces= 2 torsion=-2  Jones(A)= A^16 +2A^14 +5A^12 +8A^10 +10A^8 +12A^6 +10A^4 +8A^2 +5 +2A^-2 +A^-4   -> NO trivial
+   sub (0, 1, 3, 4, 5, 6, 7): cruces= 2 torsion=-2  Jones(A)= A^16 +2A^14 +5A^12 +8A^10 +10A^8 +12A^6 +10A^4 +8A^2 +5 +2A^-2 +A^-4   -> NO trivial
+   sub (0, 2, 3, 4, 5, 6, 7): cruces= 2 torsion=-2  Jones(A)= A^16 +2A^14 +5A^12 +8A^10 +10A^8 +12A^6 +10A^4 +8A^2 +5 +2A^-2 +A^-4   -> NO trivial
+   sub (1, 2, 3, 4, 5, 6, 7): cruces= 2 torsion=-2  Jones(A)= A^16 +2A^14 +5A^12 +8A^10 +10A^8 +12A^6 +10A^4 +8A^2 +5 +2A^-2 +A^-4   -> NO trivial
+   sub (0, 1, 2, 3, 4, 5, 6, 7): cruces= 4 torsion=-4  Jones(A)= -A^26 -7A^22 -21A^18 -35A^14 -35A^10 -21A^6 -7A^2 -A^-2   -> NO trivial
+   veredicto: pares enlazados [(0, 2), (0, 3), (1, 2), (1, 3)]; ternas enlazadas [(0, 1, 2), (0, 1, 3), (0, 2, 3), (0, 2, 4), (0, 2, 5), (0, 2, 6), (0, 2, 7), (0, 3, 4), (0, 3, 5), (0, 3, 6), (0, 3, 7), (1, 2, 3), (1, 2, 4), (1, 2, 5), (1, 2, 6), (1, 2, 7), (1, 3, 4), (1, 3, 5), (1, 3, 6), (1, 3, 7)]; todo junto NO trivial

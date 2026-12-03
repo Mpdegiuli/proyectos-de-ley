@@ -1,9 +1,9 @@
 
 == gpt-6-astra_p2 == 4 componente(s)
-   comp 0: /svg/g/path  puntos=607 copias=1 anchos=[5.5] colores=['rgb(54, 92, 193)']
-   comp 1: /svg/g/path  puntos=505 copias=1 anchos=[5.5] colores=['rgb(214, 80, 101)']
-   comp 2: /svg/g/path  puntos=401 copias=1 anchos=[5.5] colores=['rgb(197, 139, 34)']
-   comp 3: /svg/g/path  puntos=302 copias=1 anchos=[5.5] colores=['rgb(22, 135, 126)']
+   comp 0: /g/path  puntos=607 copias=1 anchos=[5.5] colores=['rgb(54, 92, 193)']
+   comp 1: /g/path  puntos=505 copias=1 anchos=[5.5] colores=['rgb(214, 80, 101)']
+   comp 2: /g/path  puntos=401 copias=1 anchos=[5.5] colores=['rgb(197, 139, 34)']
+   comp 3: /g/path  puntos=302 copias=1 anchos=[5.5] colores=['rgb(22, 135, 126)']
    referencia comp 0: (54, 92, 193)
    referencia comp 1: (214, 80, 101)
    referencia comp 2: (197, 139, 34)
@@ -25,3 +25,5 @@
    sub (1, 2, 3): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
    sub (0, 1, 2, 3): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
    veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto trivial (Jones)
+
+   (cuatro curvas cerradas sin cruces y trozos sueltos encima: sin calcular)

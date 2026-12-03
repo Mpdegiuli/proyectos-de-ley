@@ -1,4 +1,185 @@
 
-== gpt-6.2-sol_p2 == 0 componente(s)
-   cruces: 0
+== gpt-6.2-sol_p2 == 5 componente(s)
+   comp 0: /g/use(#inner)/path#inner+encadenado+encadenado  puntos=350 copias=1 anchos=[5] colores=['rgb(8, 127, 116)']
+   comp 1: /g/use(#outer)/path#outer+encadenado+encadenado  puntos=446 copias=1 anchos=[5] colores=['rgb(118, 69, 160)']
+   comp 2: /g/use(#inner)/path#inner+encadenado+encadenado+encadenado+cierre  puntos=459 copias=1 anchos=[5, 11] colores=['rgb(248, 245, 237)', 'rgb(36, 99, 170)']
+   comp 3: /g/g/use(#positive)/g/g/use(#down-right)/path#down-right+puente+cierre  puntos=236 copias=1 anchos=[5, 11] colores=['rgb(248, 245, 237)', 'rgb(8, 127, 116)']
+   comp 4: /g/g/use(#positive)/g/use(#pair)/g/path+encadenado+puente+cierre  puntos=283 copias=1 anchos=[5, 11] colores=['rgb(248, 245, 237)', 'rgb(8, 127, 116)']
+   referencia comp 0: (8, 127, 116)
+   referencia comp 1: (118, 69, 160)
+   referencia comp 2: (36, 99, 170)
+   referencia comp 3: (0, 0, 0)
+   referencia comp 4: (0, 0, 0)
+   cruce ( 137.0,  92.0) comp0@   0.0 x comp3@ 134.5: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 179.0,  78.5) comp0@  30.0 x comp3@ 208.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 177.8,  77.7) comp0@  31.0 x comp3@ 206.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 176.4,  77.1) comp0@  32.0 x comp3@ 204.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 173.6,  76.2) comp0@  34.0 x comp3@ 200.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 172.2,  75.8) comp0@  35.0 x comp3@ 198.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 169.4,  74.9) comp0@  37.0 x comp3@ 194.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 168.0,  74.5) comp0@  38.0 x comp3@ 192.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 165.1,  73.7) comp0@  40.0 x comp3@ 188.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 163.7,  73.3) comp0@  41.0 x comp3@ 186.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 162.3,  72.9) comp0@  42.0 x comp3@ 184.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 160.8,  72.5) comp0@  43.0 x comp3@ 182.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 159.4,  72.1) comp0@  44.0 x comp3@ 180.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 158.0,  71.8) comp0@  45.0 x comp3@ 178.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 156.6,  71.4) comp0@  46.0 x comp3@ 176.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 155.2,  71.0) comp0@  47.0 x comp3@ 174.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 153.7,  70.6) comp0@  48.0 x comp3@ 172.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 152.3,  70.2) comp0@  49.0 x comp3@ 170.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 150.9,  69.8) comp0@  50.0 x comp3@ 168.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 149.4,  69.4) comp0@  51.0 x comp3@ 166.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 148.0,  69.0) comp0@  52.0 x comp3@ 164.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 146.6,  68.6) comp0@  53.0 x comp3@ 162.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 143.8,  67.7) comp0@  55.0 x comp3@ 158.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 142.4,  67.3) comp0@  56.0 x comp3@ 156.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 141.0,  66.8) comp0@  57.0 x comp3@ 154.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 138.2,  65.8) comp0@  59.0 x comp3@ 150.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 139.6,  66.4) comp0@  58.0 x comp3@ 152.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 138.2,  65.8) comp0@  59.0 x comp3@ 150.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 137.0,  65.0) comp0@  61.0 x comp3@ 148.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 137.0, 146.0) comp0@ 334.0 x comp3@  61.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref3=(0, 0, 0)]
+   cruce ( 137.0, 308.0) comp0@ 280.5 x comp4@  61.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref4=(0, 0, 0)]
+   cruce ( 137.0, 281.0) comp0@ 293.1 x comp4@   0.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref4=(0, 0, 0)]
+   cruce ( 137.0, 227.0) comp0@ 307.0 x comp4@ 209.0: arriba comp0 (hebra 0, margen 172.2) [color (8, 127, 116) ref0=(8, 127, 116) ref4=(0, 0, 0)]
+   cruce ( 242.0, 328.2) comp1@ 399.0 x comp2@ 391.0: arriba comp1 (hebra 0, margen  87.9) [color (118, 69, 160) ref1=(118, 69, 160) ref2=(36, 99, 170)]
+   cruce ( 242.0, 314.8) comp1@ 429.0 x comp2@  30.0: arriba comp2 (hebra 1, margen  87.9) [color (36, 99, 170) ref1=(118, 69, 160) ref2=(36, 99, 170)]
+   cruce ( 242.0, 314.8) comp1@ 429.0 x comp2@ 421.0: arriba comp2 (hebra 1, margen  87.9) [color (36, 99, 170) ref1=(118, 69, 160) ref2=(36, 99, 170)]
+   cruce ( 242.0, 314.8) comp1@ 429.0 x comp2@ 447.0: arriba comp2 (hebra 1, margen  87.9) [color (36, 99, 170) ref1=(118, 69, 160) ref2=(36, 99, 170)]
+   cruce ( 221.0, 321.5) comp2@   0.0 x comp2@ 406.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=266 hebra1=266]
+   cruce ( 222.2, 320.7) comp2@   2.0 x comp2@ 407.0: arriba comp2 (hebra 1, margen  46.2) [dist a cuerda hebra0=266 hebra1=220]
+   cruce ( 223.6, 320.1) comp2@   4.0 x comp2@ 408.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=133 hebra1=133]
+   cruce ( 226.4, 319.2) comp2@   8.0 x comp2@ 410.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=133 hebra1=133]
+   cruce ( 232.0, 317.5) comp2@  16.0 x comp2@ 414.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=177 hebra1=177]
+   cruce ( 234.9, 316.7) comp2@  20.0 x comp2@ 416.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=222 hebra1=222]
+   cruce ( 237.7, 315.9) comp2@  24.0 x comp2@ 418.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=222 hebra1=222]
+   cruce ( 239.2, 315.5) comp2@  26.0 x comp2@ 419.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=236 hebra1=236]
+   cruce ( 240.6, 315.1) comp2@  28.0 x comp2@ 420.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=266 hebra1=266]
+   cruce ( 242.0, 314.8) comp2@  30.0 x comp2@ 421.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=266 hebra1=266]
+   cruce ( 242.0, 314.8) comp2@  30.0 x comp2@ 447.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=266 hebra1=266]
+   cruce ( 243.4, 314.4) comp2@  32.0 x comp2@ 422.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=266 hebra1=266]
+   cruce ( 244.8, 314.0) comp2@  34.0 x comp2@ 423.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=222 hebra1=222]
+   cruce ( 247.7, 313.2) comp2@  38.0 x comp2@ 425.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=222 hebra1=222]
+   cruce ( 250.6, 312.4) comp2@  42.0 x comp2@ 427.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=177 hebra1=177]
+   cruce ( 252.0, 312.0) comp2@  44.0 x comp2@ 428.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=177 hebra1=177]
+   cruce ( 256.2, 310.7) comp2@  50.0 x comp2@ 431.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=133 hebra1=133]
+   cruce ( 257.6, 310.3) comp2@  52.0 x comp2@ 432.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=133 hebra1=133]
+   cruce ( 259.0, 309.8) comp2@  54.0 x comp2@ 433.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=133 hebra1=133]
+   cruce ( 260.4, 309.4) comp2@  56.0 x comp2@ 434.0: arriba comp2 (hebra 0, margen  35.4) [dist a cuerda hebra0=231 hebra1=266]
+   cruce ( 261.8, 308.8) comp2@  58.0 x comp2@ 435.0: arriba comp2 (hebra 0, margen  14.6) [dist a cuerda hebra0=222 hebra1=236]
+   cruce ( 263.0, 308.0) comp2@  61.0 x comp2@ 436.0: arriba comp2 (hebra 0, margen  29.7) [dist a cuerda hebra0=103 hebra1=133]
+   cruce ( 242.0, 314.8) comp2@ 421.0 x comp2@ 447.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=266 hebra1=266]
+   cruce ( 242.0, 314.8) comp2@ 421.0 x comp2@ 447.0: arriba comp2 (hebra 1, margen   0.0) [dist a cuerda hebra0=266 hebra1=266]
+   cruce ( 179.0, 132.5) comp3@   0.0 x comp3@  91.0: arriba comp3 (hebra 1, margen  41.6) [dist a cuerda hebra0=422 hebra1=380]
+   cruce ( 177.8, 133.3) comp3@   2.0 x comp3@  90.0: arriba comp3 (hebra 1, margen  68.6) [dist a cuerda hebra0=422 hebra1=353]
+   cruce ( 176.4, 133.9) comp3@   4.0 x comp3@  89.0: arriba comp3 (hebra 0, margen 121.6) [dist a cuerda hebra0=300 hebra1=422]
+   cruce ( 175.0, 134.3) comp3@   6.0 x comp3@  88.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 173.6, 134.8) comp3@   8.0 x comp3@  87.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 172.2, 135.2) comp3@  10.0 x comp3@  86.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 169.4, 136.1) comp3@  14.0 x comp3@  84.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 168.0, 136.5) comp3@  16.0 x comp3@  83.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 166.6, 136.9) comp3@  18.0 x comp3@  82.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 165.1, 137.3) comp3@  20.0 x comp3@  81.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 163.7, 137.7) comp3@  22.0 x comp3@  80.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 162.3, 138.1) comp3@  24.0 x comp3@  79.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 160.8, 138.5) comp3@  26.0 x comp3@  78.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 159.4, 138.9) comp3@  28.0 x comp3@  77.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=422 hebra1=422]
+   cruce ( 158.0, 139.2) comp3@  30.0 x comp3@  76.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=422 hebra1=422]
+   cruce ( 156.6, 139.6) comp3@  32.0 x comp3@  75.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=422 hebra1=422]
+   cruce ( 155.2, 140.0) comp3@  34.0 x comp3@  74.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=392 hebra1=392]
+   cruce ( 153.7, 140.4) comp3@  36.0 x comp3@  73.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 152.3, 140.8) comp3@  38.0 x comp3@  72.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 150.9, 141.2) comp3@  40.0 x comp3@  71.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 148.0, 142.0) comp3@  44.0 x comp3@  69.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 146.6, 142.4) comp3@  46.0 x comp3@  68.0: arriba comp3 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 143.8, 143.3) comp3@  50.0 x comp3@  66.0: arriba comp3 (hebra 0, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 142.4, 143.7) comp3@  52.0 x comp3@  65.0: arriba comp3 (hebra 0, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 139.6, 144.6) comp3@  56.0 x comp3@  63.0: arriba comp3 (hebra 1, margen   2.0) [dist a cuerda hebra0=299 hebra1=297]
+   cruce ( 138.2, 145.2) comp3@  58.0 x comp3@  62.0: arriba comp3 (hebra 1, margen  37.0) [dist a cuerda hebra0=412 hebra1=375]
+   cruce ( 177.8, 295.3) comp4@  31.0 x comp4@ 119.0: arriba comp4 (hebra 0, margen   9.5) [dist a cuerda hebra0=412 hebra1=422]
+   cruce ( 179.0, 294.5) comp4@  30.0 x comp4@ 121.0: arriba comp4 (hebra 1, margen 125.0) [dist a cuerda hebra0=401 hebra1=276]
+   cruce ( 177.8, 295.3) comp4@  31.0 x comp4@ 119.0: arriba comp4 (hebra 1, margen  22.2) [dist a cuerda hebra0=411 hebra1=389]
+   cruce ( 176.4, 295.9) comp4@  32.0 x comp4@ 117.0: arriba comp4 (hebra 0, margen 120.8) [dist a cuerda hebra0=298 hebra1=418]
+   cruce ( 173.6, 296.8) comp4@  34.0 x comp4@ 113.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 172.2, 297.2) comp4@  35.0 x comp4@ 111.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 169.4, 298.1) comp4@  37.0 x comp4@ 107.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 168.0, 298.5) comp4@  38.0 x comp4@ 105.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 165.1, 299.3) comp4@  40.0 x comp4@ 101.0: arriba comp4 (hebra 1, margen   3.1) [dist a cuerda hebra0=342 hebra1=338]
+   cruce ( 163.7, 299.7) comp4@  41.0 x comp4@  99.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 162.3, 300.1) comp4@  42.0 x comp4@  97.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 160.8, 300.5) comp4@  43.0 x comp4@  95.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 159.4, 300.9) comp4@  44.0 x comp4@  93.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=422 hebra1=422]
+   cruce ( 158.0, 301.2) comp4@  45.0 x comp4@  91.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=422 hebra1=422]
+   cruce ( 156.6, 301.6) comp4@  46.0 x comp4@  89.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=422 hebra1=422]
+   cruce ( 155.2, 302.0) comp4@  47.0 x comp4@  87.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=392 hebra1=392]
+   cruce ( 153.7, 302.4) comp4@  48.0 x comp4@  85.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 152.3, 302.8) comp4@  49.0 x comp4@  83.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 150.9, 303.2) comp4@  50.0 x comp4@  81.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 149.4, 303.6) comp4@  51.0 x comp4@  79.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 148.0, 304.0) comp4@  52.0 x comp4@  77.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 146.6, 304.4) comp4@  53.0 x comp4@  75.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 143.8, 305.3) comp4@  55.0 x comp4@  71.0: arriba comp4 (hebra 0, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 142.4, 305.7) comp4@  56.0 x comp4@  69.0: arriba comp4 (hebra 0, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 141.0, 306.2) comp4@  57.0 x comp4@  67.0: arriba comp4 (hebra 0, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 139.6, 306.6) comp4@  58.0 x comp4@  65.0: arriba comp4 (hebra 1, margen  72.1) [dist a cuerda hebra0=369 hebra1=297]
+   cruce ( 138.2, 307.2) comp4@  59.0 x comp4@  63.0: arriba comp4 (hebra 0, margen  36.4) [dist a cuerda hebra0=385 hebra1=422]
+   cruce ( 179.0, 240.5) comp4@ 148.0 x comp4@ 239.0: arriba comp4 (hebra 1, margen  32.1) [dist a cuerda hebra0=412 hebra1=380]
+   cruce ( 177.8, 239.7) comp4@ 150.0 x comp4@ 238.0: arriba comp4 (hebra 1, margen  70.4) [dist a cuerda hebra0=422 hebra1=351]
+   cruce ( 176.4, 239.1) comp4@ 152.0 x comp4@ 237.0: arriba comp4 (hebra 0, margen 115.7) [dist a cuerda hebra0=297 hebra1=413]
+   cruce ( 175.0, 238.7) comp4@ 154.0 x comp4@ 236.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 173.6, 238.2) comp4@ 156.0 x comp4@ 235.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 172.2, 237.8) comp4@ 158.0 x comp4@ 234.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 169.4, 236.9) comp4@ 162.0 x comp4@ 232.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 168.0, 236.5) comp4@ 164.0 x comp4@ 231.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 166.6, 236.1) comp4@ 166.0 x comp4@ 230.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 165.1, 235.7) comp4@ 168.0 x comp4@ 229.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=342 hebra1=342]
+   cruce ( 163.7, 235.3) comp4@ 170.0 x comp4@ 228.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 162.3, 234.9) comp4@ 172.0 x comp4@ 227.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 160.8, 234.5) comp4@ 174.0 x comp4@ 226.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 159.4, 234.1) comp4@ 176.0 x comp4@ 225.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=422 hebra1=422]
+   cruce ( 158.0, 233.8) comp4@ 178.0 x comp4@ 224.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=422 hebra1=422]
+   cruce ( 156.6, 233.4) comp4@ 180.0 x comp4@ 223.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=422 hebra1=422]
+   cruce ( 155.2, 233.0) comp4@ 182.0 x comp4@ 222.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=384 hebra1=384]
+   cruce ( 153.7, 232.6) comp4@ 184.0 x comp4@ 221.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 152.3, 232.2) comp4@ 186.0 x comp4@ 220.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 150.9, 231.8) comp4@ 188.0 x comp4@ 219.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=380 hebra1=380]
+   cruce ( 148.0, 231.0) comp4@ 192.0 x comp4@ 217.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 146.6, 230.6) comp4@ 194.0 x comp4@ 216.0: arriba comp4 (hebra 1, margen   0.0) [dist a cuerda hebra0=338 hebra1=338]
+   cruce ( 143.8, 229.7) comp4@ 198.0 x comp4@ 214.0: arriba comp4 (hebra 0, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 142.4, 229.3) comp4@ 200.0 x comp4@ 213.0: arriba comp4 (hebra 0, margen   0.0) [dist a cuerda hebra0=297 hebra1=297]
+   cruce ( 139.6, 228.4) comp4@ 204.0 x comp4@ 211.0: arriba comp4 (hebra 1, margen  66.2) [dist a cuerda hebra0=363 hebra1=297]
+   cruce ( 138.2, 227.8) comp4@ 206.0 x comp4@ 210.0: arriba comp4 (hebra 0, margen  18.2) [dist a cuerda hebra0=380 hebra1=398]
+   cruces: 140
+   sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (2,): 24 cruces: demasiados para la suma de estados (2^24)
+   sub (3,): 26 cruces: demasiados para la suma de estados (2^26)
+   sub (4,): 53 cruces: demasiados para la suma de estados (2^53)
+   sub (0, 1): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 2): 24 cruces: demasiados para la suma de estados (2^24)
+   sub (0, 3): 56 cruces: demasiados para la suma de estados (2^56)
+   sub (0, 4): 56 cruces: demasiados para la suma de estados (2^56)
+   sub (1, 2): 28 cruces: demasiados para la suma de estados (2^28)
+   sub (1, 3): 26 cruces: demasiados para la suma de estados (2^26)
+   sub (1, 4): 53 cruces: demasiados para la suma de estados (2^53)
+   sub (2, 3): 50 cruces: demasiados para la suma de estados (2^50)
+   sub (2, 4): 77 cruces: demasiados para la suma de estados (2^77)
+   sub (3, 4): 79 cruces: demasiados para la suma de estados (2^79)
+   sub (0, 1, 2): 28 cruces: demasiados para la suma de estados (2^28)
+   sub (0, 1, 3): 56 cruces: demasiados para la suma de estados (2^56)
+   sub (0, 1, 4): 56 cruces: demasiados para la suma de estados (2^56)
+   sub (0, 2, 3): 80 cruces: demasiados para la suma de estados (2^80)
+   sub (0, 2, 4): 80 cruces: demasiados para la suma de estados (2^80)
+   sub (0, 3, 4): 112 cruces: demasiados para la suma de estados (2^112)
+   sub (1, 2, 3): 54 cruces: demasiados para la suma de estados (2^54)
+   sub (1, 2, 4): 81 cruces: demasiados para la suma de estados (2^81)
+   sub (1, 3, 4): 79 cruces: demasiados para la suma de estados (2^79)
+   sub (2, 3, 4): 103 cruces: demasiados para la suma de estados (2^103)
+   sub (0, 1, 2, 3): 84 cruces: demasiados para la suma de estados (2^84)
+   sub (0, 1, 2, 4): 84 cruces: demasiados para la suma de estados (2^84)
+   sub (0, 1, 3, 4): 112 cruces: demasiados para la suma de estados (2^112)
+   sub (0, 2, 3, 4): 136 cruces: demasiados para la suma de estados (2^136)
+   sub (1, 2, 3, 4): 107 cruces: demasiados para la suma de estados (2^107)
+   sub (0, 1, 2, 3, 4): 140 cruces: demasiados para la suma de estados (2^140)
    veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto: sin calcular

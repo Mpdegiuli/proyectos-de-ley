@@ -1,9 +1,9 @@
 
 == gpt-6.1-sol_p1 == 4 componente(s)
-   comp 0: /svg/g/path  puntos=345 copias=1 anchos=[4.5] colores=['rgb(98, 217, 208)']
-   comp 1: /svg/g/path  puntos=474 copias=1 anchos=[4.5] colores=['rgb(255, 146, 126)']
-   comp 2: /svg/g/path  puntos=474 copias=1 anchos=[4.5] colores=['rgb(244, 207, 114)']
-   comp 3: /svg/g/path  puntos=345 copias=1 anchos=[4.5] colores=['rgb(188, 165, 250)']
+   comp 0: /g/path  puntos=345 copias=1 anchos=[4.5] colores=['rgb(98, 217, 208)']
+   comp 1: /g/path  puntos=474 copias=1 anchos=[4.5] colores=['rgb(255, 146, 126)']
+   comp 2: /g/path  puntos=474 copias=1 anchos=[4.5] colores=['rgb(244, 207, 114)']
+   comp 3: /g/path  puntos=345 copias=1 anchos=[4.5] colores=['rgb(188, 165, 250)']
    referencia comp 0: (98, 217, 208)
    referencia comp 1: (255, 146, 126)
    referencia comp 2: (244, 207, 114)
@@ -25,3 +25,5 @@
    sub (1, 2, 3): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
    sub (0, 1, 2, 3): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
    veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto trivial (Jones)
+
+   (cuatro curvas cerradas sin cruces y trozos sueltos encima: sin calcular)

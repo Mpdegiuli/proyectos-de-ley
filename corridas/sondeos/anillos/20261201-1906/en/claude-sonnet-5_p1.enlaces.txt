@@ -1,4 +1,13 @@
 
-== claude-sonnet-5_p1 == 0 componente(s)
-   cruces: 0
-   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto: sin calcular
+== claude-sonnet-5_p1 == 2 componente(s)
+   comp 0: /g/g/path+puente+cierre  puntos=266 copias=1 anchos=[16] colores=['rgb(230, 57, 70)']
+   comp 1: /g/g/path+puente+cierre  puntos=266 copias=1 anchos=[16] colores=['rgb(69, 123, 157)']
+   referencia comp 0: (230, 57, 70)
+   referencia comp 1: (69, 123, 157)
+   cruce ( 284.0, 116.6) comp0@ 115.1 x comp1@ 261.0: arriba comp0 (hebra 0, margen 194.5) [color (230, 57, 70) ref0=(230, 57, 70) ref1=(69, 123, 157)]
+   cruce ( 186.5, 213.9) comp0@ 194.3 x comp1@ 181.0: arriba comp1 (hebra 1, margen 194.5) [color (69, 123, 157) ref0=(230, 57, 70) ref1=(69, 123, 157)]
+   cruces: 2
+   sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (0, 1): cruces= 2 torsion=+2  Jones(A)= -A^-2 -A^-10   -> NO trivial
+   veredicto: pares enlazados [(0, 1)]; ternas enlazadas ninguna; todo junto NO trivial

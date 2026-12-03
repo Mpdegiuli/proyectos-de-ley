@@ -1,9 +1,9 @@
 
 == gemini-4-argon_p1 == 4 componente(s)
-   comp 0: /svg/use(#draw-yellow)/#yellow  puntos=837 copias=4 anchos=[12, 20] colores=['rgb(254, 228, 64)', 'rgb(26, 26, 46)']
-   comp 1: /svg/use(#draw-red)/#red  puntos=191 copias=4 anchos=[12, 20] colores=['rgb(255, 42, 133)', 'rgb(26, 26, 46)']
-   comp 2: /svg/use(#draw-green)/#green  puntos=191 copias=4 anchos=[12, 20] colores=['rgb(0, 245, 212)', 'rgb(26, 26, 46)']
-   comp 3: /svg/use(#draw-blue)/#blue  puntos=191 copias=4 anchos=[12, 20] colores=['rgb(0, 187, 249)', 'rgb(26, 26, 46)']
+   comp 0: /use(#draw-yellow)/g/use(#yellow)/path#yellow  puntos=837 copias=2 anchos=[12, 20] colores=['rgb(254, 228, 64)', 'rgb(26, 26, 46)']
+   comp 1: /use(#draw-red)/g/use(#red)/ellipse#red  puntos=191 copias=2 anchos=[12, 20] colores=['rgb(255, 42, 133)', 'rgb(26, 26, 46)']
+   comp 2: /use(#draw-green)/g/use(#green)/ellipse#green  puntos=191 copias=2 anchos=[12, 20] colores=['rgb(0, 245, 212)', 'rgb(26, 26, 46)']
+   comp 3: /use(#draw-blue)/g/use(#blue)/ellipse#blue  puntos=191 copias=2 anchos=[12, 20] colores=['rgb(0, 187, 249)', 'rgb(26, 26, 46)']
    referencia comp 0: (254, 228, 64)
    referencia comp 1: (255, 42, 133)
    referencia comp 2: (0, 0, 0)

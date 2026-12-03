@@ -1,4 +1,47 @@
 
-== gpt-6.2-astra_p2 == 0 componente(s)
-   cruces: 0
-   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto: sin calcular
+== gpt-6.2-astra_p2 == 4 componente(s)
+   comp 0: /g/use(#A)/g/use(#cruceA)/g/use(#r3)/path#r3+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado  puntos=1221 copias=1 anchos=[7, 13] colores=['rgb(245, 239, 223)', 'rgb(40, 118, 109)']
+   comp 1: /g/use(#A)/g/use(#cruceA)/g/use(#r4)/path#r4+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado  puntos=1221 copias=1 anchos=[7, 13] colores=['rgb(245, 239, 223)', 'rgb(81, 65, 113)']
+   comp 2: /g/use(#A)/g/use(#cruceA)/g/use(#s21)/path#s21+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado  puntos=1221 copias=1 anchos=[7, 13] colores=['rgb(185, 120, 18)', 'rgb(245, 239, 223)']
+   comp 3: /g/use(#A)/g/use(#cruceA)/g/use(#s12)/path#s12+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado+encadenado  puntos=1221 copias=1 anchos=[7, 13] colores=['rgb(182, 70, 56)', 'rgb(245, 239, 223)']
+   referencia comp 0: (40, 118, 109)
+   referencia comp 1: (81, 65, 113)
+   referencia comp 2: (185, 120, 18)
+   referencia comp 3: (182, 70, 56)
+   cruce ( 112.2,  79.1) comp0@ 517.0 x comp1@ 519.0: arriba comp1 (hebra 1, margen  67.1) [color (81, 65, 113) ref0=(40, 118, 109) ref1=(81, 65, 113)]
+   cruce ( 153.8,  57.9) comp0@ 580.0 x comp1@ 578.0: arriba comp0 (hebra 0, margen  67.1) [color (40, 118, 109) ref0=(40, 118, 109) ref1=(81, 65, 113)]
+   cruce ( 287.8, 320.9) comp0@1127.0 x comp1@1129.0: arriba comp0 (hebra 0, margen  67.1) [color (40, 118, 109) ref0=(40, 118, 109) ref1=(81, 65, 113)]
+   cruce ( 246.2, 342.1) comp0@1190.0 x comp1@1188.0: arriba comp1 (hebra 1, margen  67.1) [color (81, 65, 113) ref0=(40, 118, 109) ref1=(81, 65, 113)]
+   cruce ( 200.0, 320.8) comp0@  30.7 x comp2@  29.3: arriba comp2 (hebra 1, margen 171.2) [color (185, 120, 18) ref0=(40, 118, 109) ref2=(185, 120, 18)]
+   cruce ( 162.7, 314.9) comp0@  90.3 x comp2@  91.7: arriba comp0 (hebra 0, margen 171.2) [color (40, 118, 109) ref0=(40, 118, 109) ref2=(185, 120, 18)]
+   cruce (  85.1, 237.3) comp0@ 274.7 x comp2@ 273.3: arriba comp0 (hebra 0, margen 171.2) [color (40, 118, 109) ref0=(40, 118, 109) ref2=(185, 120, 18)]
+   cruce (  79.2, 200.0) comp0@ 334.3 x comp2@ 335.7: arriba comp2 (hebra 1, margen 171.2) [color (185, 120, 18) ref0=(40, 118, 109) ref2=(185, 120, 18)]
+   cruce ( 271.0, 102.3) comp0@ 762.7 x comp2@ 761.3: arriba comp2 (hebra 1, margen 171.2) [color (185, 120, 18) ref0=(40, 118, 109) ref2=(185, 120, 18)]
+   cruce ( 297.7, 129.0) comp0@ 822.3 x comp2@ 823.7: arriba comp0 (hebra 0, margen 171.2) [color (40, 118, 109) ref0=(40, 118, 109) ref2=(185, 120, 18)]
+   cruce ( 314.9, 237.3) comp0@1006.7 x comp2@1005.3: arriba comp0 (hebra 0, margen 171.2) [color (40, 118, 109) ref0=(40, 118, 109) ref2=(185, 120, 18)]
+   cruce ( 297.7, 271.0) comp0@1066.3 x comp2@1067.7: arriba comp2 (hebra 1, margen 171.2) [color (185, 120, 18) ref0=(40, 118, 109) ref2=(185, 120, 18)]
+   cruce ( 146.6, 273.5) comp2@ 153.6 x comp3@ 150.4: arriba comp3 (hebra 1, margen  62.9) [color (182, 70, 56) ref2=(185, 120, 18) ref3=(182, 70, 56)]
+   cruce ( 126.5, 253.4) comp2@ 211.4 x comp3@ 214.6: arriba comp2 (hebra 0, margen  62.9) [color (185, 120, 18) ref2=(185, 120, 18) ref3=(182, 70, 56)]
+   cruce ( 113.6, 171.9) comp2@ 397.6 x comp3@ 394.4: arriba comp2 (hebra 0, margen  62.9) [color (185, 120, 18) ref2=(185, 120, 18) ref3=(182, 70, 56)]
+   cruce ( 126.5, 146.6) comp2@ 455.4 x comp3@ 458.6: arriba comp3 (hebra 1, margen  62.9) [color (182, 70, 56) ref2=(185, 120, 18) ref3=(182, 70, 56)]
+   cruce ( 200.0, 109.2) comp2@ 641.6 x comp3@ 638.4: arriba comp3 (hebra 1, margen  62.9) [color (182, 70, 56) ref2=(185, 120, 18) ref3=(182, 70, 56)]
+   cruce ( 228.1, 113.6) comp2@ 699.4 x comp3@ 702.6: arriba comp2 (hebra 0, margen  62.9) [color (185, 120, 18) ref2=(185, 120, 18) ref3=(182, 70, 56)]
+   cruce ( 286.4, 171.9) comp2@ 885.6 x comp3@ 882.4: arriba comp2 (hebra 0, margen  62.9) [color (185, 120, 18) ref2=(185, 120, 18) ref3=(182, 70, 56)]
+   cruce ( 290.8, 200.0) comp2@ 943.4 x comp3@ 946.6: arriba comp3 (hebra 1, margen  62.9) [color (182, 70, 56) ref2=(185, 120, 18) ref3=(182, 70, 56)]
+   cruces: 20
+   sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (2,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (3,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (0, 1): cruces= 4 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 2): cruces= 8 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 3): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 2): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 3): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 3): cruces= 8 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 1, 2): cruces=12 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 3): cruces= 4 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 2, 3): cruces=16 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 2, 3): cruces= 8 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 2, 3): cruces=20 torsion=+0  Jones(A)= -A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22   -> NO trivial
+   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto NO trivial

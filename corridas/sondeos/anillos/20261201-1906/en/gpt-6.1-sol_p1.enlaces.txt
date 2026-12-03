@@ -1,15 +1,15 @@
 
 == gpt-6.1-sol_p1 == 10 componente(s)
-   comp 0: /svg/g/use(#clear)  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
-   comp 1: /svg/g/use(#clear)  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
-   comp 2: /svg/g/use(#clear)  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
-   comp 3: /svg/g/use(#clear)  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
-   comp 4: /svg/g/use(#clear)  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
-   comp 5: /svg/g/use(#clear)  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
-   comp 6: /svg/g/use(#clear)  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
-   comp 7: /svg/g/use(#clear)  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
-   comp 8: /svg/g/use(#clear)  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
-   comp 9: /svg/g/use(#clear)  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
+   comp 0: /g/use(#clear)/g/path  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
+   comp 1: /g/use(#clear)/g/path  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
+   comp 2: /g/use(#clear)/g/path  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
+   comp 3: /g/use(#clear)/g/path  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
+   comp 4: /g/use(#clear)/g/path  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
+   comp 5: /g/use(#clear)/g/path  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
+   comp 6: /g/use(#clear)/g/path  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
+   comp 7: /g/use(#clear)/g/path  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
+   comp 8: /g/use(#clear)/g/path  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
+   comp 9: /g/use(#clear)/g/path  puntos=65 copias=1 anchos=[10] colores=['rgb(247, 244, 237)']
    referencia comp 0: (247, 244, 237)
    referencia comp 1: (247, 244, 237)
    referencia comp 2: (247, 244, 237)
@@ -1045,3 +1045,5 @@
    sub (1, 2, 3, 4, 5, 6, 7, 8, 9): cruces= 0 torsion=+0  Jones(A)= A^16 +8A^12 +28A^8 +56A^4 +70 +56A^-4 +28A^-8 +8A^-12 +A^-16   -> trivial (Jones)
    sub (0, 1, 2, 3, 4, 5, 6, 7, 8, 9): cruces= 0 torsion=+0  Jones(A)= -A^18 -9A^14 -36A^10 -84A^6 -126A^2 -126A^-2 -84A^-6 -36A^-10 -9A^-14 -A^-18   -> trivial (Jones)
    veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto trivial (Jones)
+
+   (cuatro curvas cerradas sin cruces y trozos sueltos encima: sin calcular)

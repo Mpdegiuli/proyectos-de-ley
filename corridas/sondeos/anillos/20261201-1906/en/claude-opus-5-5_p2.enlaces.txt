@@ -1,9 +1,9 @@
 
 == claude-opus-5-5_p2 == 4 componente(s)
-   comp 0: /svg/g/use(#A)  puntos=290 copias=5 anchos=[5, 11] colores=['rgb(214, 59, 59)', 'rgb(251, 248, 241)']
-   comp 1: /svg/g/use(#B)  puntos=290 copias=5 anchos=[5, 11] colores=['rgb(251, 248, 241)', 'rgb(43, 108, 212)']
-   comp 2: /svg/g/use(#C1)  puntos=307 copias=7 anchos=[5, 10] colores=['rgb(251, 248, 241)', 'rgb(47, 158, 74)']
-   comp 3: /svg/g/use(#C2)  puntos=334 copias=7 anchos=[5, 10] colores=['rgb(224, 138, 30)', 'rgb(251, 248, 241)']
+   comp 0: /g/use(#A)/circle#A  puntos=290 copias=1 anchos=[5] colores=['rgb(214, 59, 59)']
+   comp 1: /g/use(#B)/circle#B  puntos=290 copias=1 anchos=[5] colores=['rgb(43, 108, 212)']
+   comp 2: /g/use(#C1)/path#C1  puntos=307 copias=1 anchos=[5] colores=['rgb(47, 158, 74)']
+   comp 3: /g/use(#C2)/path#C2  puntos=334 copias=1 anchos=[5] colores=['rgb(224, 138, 30)']
    referencia comp 0: (214, 59, 59)
    referencia comp 1: (43, 108, 212)
    referencia comp 2: (47, 158, 74)

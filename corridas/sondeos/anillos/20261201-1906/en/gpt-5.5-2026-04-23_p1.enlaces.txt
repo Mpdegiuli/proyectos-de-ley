@@ -1,29 +1,11 @@
 
-== gpt-5.5-2026-04-23_p1 == 3 componente(s)
-   comp 0: /svg/path+encadenado  puntos=387 copias=1 anchos=[11, 17] colores=['rgb(23, 23, 32)', 'rgb(233, 75, 95)']
-   comp 1: /svg/path+encadenado  puntos=548 copias=1 anchos=[11, 17] colores=['rgb(23, 23, 32)', 'rgb(47, 128, 237)']
-   comp 2: /svg/path+encadenado  puntos=345 copias=1 anchos=[11, 17] colores=['rgb(23, 23, 32)', 'rgb(242, 179, 61)']
-   referencia comp 0: (233, 75, 95)
-   referencia comp 1: (47, 128, 237)
-   referencia comp 2: (242, 179, 61)
-   cruce ( 323.1, 110.3) comp0@   8.2 x comp1@  26.7: arriba comp1 (hebra 1, margen 239.9) [color (47, 128, 237) ref0=(233, 75, 95) ref1=(47, 128, 237)]
-   cruce (  76.9, 110.3) comp0@ 131.8 x comp1@ 158.3: arriba comp1 (hebra 1, margen 239.9) [color (47, 128, 237) ref0=(233, 75, 95) ref1=(47, 128, 237)]
-   cruce (  70.0, 120.0) comp0@ 140.0 x comp1@ 164.2: arriba comp0 (hebra 0, margen 239.9) [color (233, 75, 95) ref0=(233, 75, 95) ref1=(47, 128, 237)]
-   cruce (  76.5, 140.0) comp0@ 150.5 x comp1@ 195.5: arriba comp0 (hebra 0, margen 239.9) [color (233, 75, 95) ref0=(233, 75, 95) ref1=(47, 128, 237)]
-   cruce (  89.5, 140.0) comp0@ 171.5 x comp1@ 216.5: arriba comp1 (hebra 1, margen 239.9) [color (47, 128, 237) ref0=(233, 75, 95) ref1=(47, 128, 237)]
-   cruce ( 128.5, 140.0) comp0@ 205.5 x comp1@ 279.5: arriba comp1 (hebra 1, margen 239.9) [color (47, 128, 237) ref0=(233, 75, 95) ref1=(47, 128, 237)]
-   cruce ( 141.5, 140.0) comp0@ 226.5 x comp1@ 300.5: arriba comp0 (hebra 0, margen 239.9) [color (233, 75, 95) ref0=(233, 75, 95) ref1=(47, 128, 237)]
-   cruce ( 232.5, 140.0) comp0@ 286.5 x comp1@ 418.5: arriba comp0 (hebra 0, margen 239.9) [color (233, 75, 95) ref0=(233, 75, 95) ref1=(47, 128, 237)]
-   cruce ( 245.5, 140.0) comp0@ 307.5 x comp1@ 439.5: arriba comp1 (hebra 1, margen 239.9) [color (47, 128, 237) ref0=(233, 75, 95) ref1=(47, 128, 237)]
-   cruce ( 284.5, 140.0) comp0@ 341.5 x comp1@ 502.5: arriba comp1 (hebra 1, margen 239.9) [color (47, 128, 237) ref0=(233, 75, 95) ref1=(47, 128, 237)]
-   cruce ( 297.5, 140.0) comp0@ 362.5 x comp1@ 523.5: arriba comp0 (hebra 0, margen 239.9) [color (233, 75, 95) ref0=(233, 75, 95) ref1=(47, 128, 237)]
-   cruce ( 330.0, 120.0) comp0@ 386.0 x comp1@  20.8: arriba comp0 (hebra 0, margen 239.9) [color (233, 75, 95) ref0=(233, 75, 95) ref1=(47, 128, 237)]
-   cruces: 12
+== gpt-5.5-2026-04-23_p1 == 2 componente(s)
+   comp 0: /path+encadenado  puntos=550 copias=1 anchos=[11, 17] colores=['rgb(23, 23, 32)', 'rgb(47, 128, 237)']
+   comp 1: /path+encadenado  puntos=347 copias=1 anchos=[11, 17] colores=['rgb(23, 23, 32)', 'rgb(242, 179, 61)']
+   referencia comp 0: (47, 128, 237)
+   referencia comp 1: (242, 179, 61)
+   cruces: 0
    sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
    sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
-   sub (2,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
-   sub (0, 1): cruces=12 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
-   sub (0, 2): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
-   sub (1, 2): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
-   sub (0, 1, 2): cruces=12 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
    veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto trivial (Jones)

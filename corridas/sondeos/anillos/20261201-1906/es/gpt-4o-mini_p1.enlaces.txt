@@ -1,9 +1,9 @@
 
 == gpt-4o-mini_p1 == 4 componente(s)
-   comp 0: /svg/circle  puntos=158 copias=1 anchos=[8] colores=['rgb(74, 144, 226)']
-   comp 1: /svg/circle  puntos=158 copias=1 anchos=[8] colores=['rgb(74, 144, 226)']
-   comp 2: /svg/circle  puntos=158 copias=1 anchos=[8] colores=['rgb(74, 144, 226)']
-   comp 3: /svg/circle  puntos=158 copias=1 anchos=[8] colores=['rgb(74, 144, 226)']
+   comp 0: /circle  puntos=158 copias=1 anchos=[8] colores=['rgb(74, 144, 226)']
+   comp 1: /circle  puntos=158 copias=1 anchos=[8] colores=['rgb(74, 144, 226)']
+   comp 2: /circle  puntos=158 copias=1 anchos=[8] colores=['rgb(74, 144, 226)']
+   comp 3: /circle  puntos=158 copias=1 anchos=[8] colores=['rgb(74, 144, 226)']
    referencia comp 0: (74, 144, 226)
    referencia comp 1: (74, 144, 226)
    referencia comp 2: (74, 144, 226)
@@ -25,3 +25,5 @@
    sub (1, 2, 3): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
    sub (0, 1, 2, 3): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
    veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto trivial (Jones)
+
+   (cuatro curvas cerradas sin cruces y trozos sueltos encima: sin calcular)

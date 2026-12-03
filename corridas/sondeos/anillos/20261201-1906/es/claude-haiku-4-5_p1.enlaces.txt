@@ -1,9 +1,9 @@
 
 == claude-haiku-4-5_p1 == 4 componente(s)
-   comp 0: /svg/g/circle  puntos=142 copias=1 anchos=[8] colores=['rgb(231, 76, 60)']
-   comp 1: /svg/g/circle  puntos=142 copias=1 anchos=[8] colores=['rgb(52, 152, 219)']
-   comp 2: /svg/g/circle  puntos=142 copias=1 anchos=[8] colores=['rgb(46, 204, 113)']
-   comp 3: /svg/g/circle  puntos=142 copias=1 anchos=[8] colores=['rgb(243, 156, 18)']
+   comp 0: /g/circle  puntos=142 copias=1 anchos=[8] colores=['rgb(231, 76, 60)']
+   comp 1: /g/circle  puntos=142 copias=1 anchos=[8] colores=['rgb(52, 152, 219)']
+   comp 2: /g/circle  puntos=142 copias=1 anchos=[8] colores=['rgb(46, 204, 113)']
+   comp 3: /g/circle  puntos=142 copias=1 anchos=[8] colores=['rgb(243, 156, 18)']
    referencia comp 0: (231, 76, 60)
    referencia comp 1: (52, 152, 219)
    referencia comp 2: (46, 204, 113)
@@ -25,3 +25,5 @@
    sub (1, 2, 3): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
    sub (0, 1, 2, 3): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
    veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto trivial (Jones)
+
+   (cuatro curvas cerradas sin cruces y trozos sueltos encima: sin calcular)

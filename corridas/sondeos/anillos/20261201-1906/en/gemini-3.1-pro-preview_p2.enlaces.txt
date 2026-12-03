@@ -1,4 +1,29 @@
 
-== gemini-3.1-pro-preview_p2 == 0 componente(s)
+== gemini-3.1-pro-preview_p2 == 4 componente(s)
+   comp 0: /rect  puntos=598 copias=2 anchos=[6, 12] colores=['rgb(255, 255, 51)', 'rgb(34, 34, 34)']
+   comp 1: /rect  puntos=513 copias=2 anchos=[6, 12] colores=['rgb(34, 34, 34)', 'rgb(51, 255, 51)']
+   comp 2: /rect  puntos=427 copias=2 anchos=[6, 12] colores=['rgb(34, 34, 34)', 'rgb(51, 204, 255)']
+   comp 3: /rect  puntos=341 copias=2 anchos=[6, 12] colores=['rgb(255, 51, 102)', 'rgb(34, 34, 34)']
+   referencia comp 0: (255, 255, 51)
+   referencia comp 1: (51, 255, 51)
+   referencia comp 2: (51, 204, 255)
+   referencia comp 3: (255, 51, 102)
    cruces: 0
-   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto: sin calcular
+   sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (2,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (3,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (0, 1): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 2): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 3): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 2): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 3): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 3): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 1, 2): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 3): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 2, 3): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 2, 3): cruces= 0 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 2, 3): cruces= 0 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto trivial (Jones)
+
+   (cuatro curvas cerradas sin cruces y trozos sueltos encima: sin calcular)

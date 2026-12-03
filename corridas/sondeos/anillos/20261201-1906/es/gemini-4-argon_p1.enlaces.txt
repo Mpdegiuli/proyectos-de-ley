@@ -1,9 +1,9 @@
 
 == gemini-4-argon_p1 == 4 componente(s)
-   comp 0: /svg/use(#R1)  puntos=268 copias=4 anchos=[14, 22] colores=['rgb(24, 24, 36)', 'rgb(255, 71, 87)']
-   comp 1: /svg/use(#R2)  puntos=268 copias=4 anchos=[14, 22] colores=['rgb(24, 24, 36)', 'rgb(30, 144, 255)']
-   comp 2: /svg/use(#R3)  puntos=268 copias=4 anchos=[14, 22] colores=['rgb(24, 24, 36)', 'rgb(46, 213, 115)']
-   comp 3: /svg/use(#R4)  puntos=523 copias=16 anchos=[14, 22] colores=['rgb(24, 24, 36)', 'rgb(255, 165, 2)']
+   comp 0: /use(#R1)/g/circle  puntos=268 copias=4 anchos=[14, 22] colores=['rgb(24, 24, 36)', 'rgb(255, 71, 87)']
+   comp 1: /use(#R2)/g/circle  puntos=268 copias=4 anchos=[14, 22] colores=['rgb(24, 24, 36)', 'rgb(30, 144, 255)']
+   comp 2: /use(#R3)/g/circle  puntos=268 copias=4 anchos=[14, 22] colores=['rgb(24, 24, 36)', 'rgb(46, 213, 115)']
+   comp 3: /use(#R4)/g/path  puntos=523 copias=2 anchos=[14, 22] colores=['rgb(24, 24, 36)', 'rgb(255, 165, 2)']
    referencia comp 0: (255, 71, 87)
    referencia comp 1: (30, 144, 255)
    referencia comp 2: (46, 213, 115)

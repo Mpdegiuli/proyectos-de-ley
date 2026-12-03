@@ -1,14 +1,14 @@
 
 == mistral-medium-3.5_p1 == 9 componente(s)
-   comp 0: /svg/circle  puntos=126 copias=1 anchos=[8] colores=['rgb(255, 0, 0)']
-   comp 1: /svg/circle  puntos=126 copias=1 anchos=[8] colores=['rgb(0, 0, 255)']
-   comp 2: /svg/circle  puntos=126 copias=1 anchos=[8] colores=['rgb(0, 128, 0)']
-   comp 3: /svg/circle  puntos=126 copias=1 anchos=[8] colores=['rgb(128, 0, 128)']
-   comp 4: /svg/path+encadenado  puntos=133 copias=1 anchos=[4] colores=['rgb(255, 0, 0)']
-   comp 5: /svg/path+encadenado  puntos=139 copias=1 anchos=[4] colores=['rgb(0, 0, 255)']
-   comp 6: /svg/path+encadenado  puntos=133 copias=1 anchos=[4] colores=['rgb(0, 128, 0)']
-   comp 7: /svg/path+encadenado  puntos=139 copias=1 anchos=[4] colores=['rgb(128, 0, 128)']
-   comp 8: /svg/path+encadenado  puntos=121 copias=1 anchos=[4] colores=['rgb(0, 0, 0)']
+   comp 0: /circle  puntos=126 copias=1 anchos=[8] colores=['rgb(255, 0, 0)']
+   comp 1: /circle  puntos=126 copias=1 anchos=[8] colores=['rgb(0, 0, 255)']
+   comp 2: /circle  puntos=126 copias=1 anchos=[8] colores=['rgb(0, 128, 0)']
+   comp 3: /circle  puntos=126 copias=1 anchos=[8] colores=['rgb(128, 0, 128)']
+   comp 4: /path+encadenado  puntos=135 copias=1 anchos=[4] colores=['rgb(255, 0, 0)']
+   comp 5: /path+encadenado  puntos=141 copias=1 anchos=[4] colores=['rgb(0, 0, 255)']
+   comp 6: /path+encadenado  puntos=135 copias=1 anchos=[4] colores=['rgb(0, 128, 0)']
+   comp 7: /path+encadenado  puntos=141 copias=1 anchos=[4] colores=['rgb(128, 0, 128)']
+   comp 8: /path+encadenado  puntos=123 copias=1 anchos=[4] colores=['rgb(0, 0, 0)']
    referencia comp 0: (255, 0, 0)
    referencia comp 1: (0, 0, 255)
    referencia comp 2: (0, 128, 0)
@@ -18,11 +18,11 @@
    referencia comp 6: (0, 128, 0)
    referencia comp 7: (128, 0, 128)
    referencia comp 8: (0, 0, 0)
-   cruce ( 140.0, 100.0) comp0@   0.0 x comp4@   0.0: arriba comp4 (hebra 1, margen   0.0) [color (255, 0, 0) ref0=(255, 0, 0) ref4=(255, 0, 0)]
-   cruce ( 340.0, 100.0) comp1@   0.0 x comp5@   0.0: arriba comp5 (hebra 1, margen   0.0) [color (0, 0, 255) ref1=(0, 0, 255) ref5=(0, 0, 255)]
-   cruce ( 140.0, 300.0) comp2@   0.0 x comp6@   0.0: arriba comp6 (hebra 1, margen   0.0) [color (0, 128, 0) ref2=(0, 128, 0) ref6=(0, 128, 0)]
-   cruce ( 340.0, 300.0) comp3@   0.0 x comp7@   0.0: arriba comp7 (hebra 1, margen   0.0) [color (128, 0, 128) ref3=(128, 0, 128) ref7=(128, 0, 128)]
-   cruce ( 400.0, 200.0) comp5@  78.0 x comp7@  60.0: arriba comp7 (hebra 1, margen 180.3) [color (128, 0, 128) ref5=(0, 0, 255) ref7=(128, 0, 128)]
+   cruce ( 140.0, 100.0) comp0@   0.0 x comp4@  67.0: arriba comp4 (hebra 1, margen   0.0) [color (255, 0, 0) ref0=(255, 0, 0) ref4=(255, 0, 0)]
+   cruce ( 340.0, 100.0) comp1@   0.0 x comp5@  61.0: arriba comp5 (hebra 1, margen   0.0) [color (0, 0, 255) ref1=(0, 0, 255) ref5=(0, 0, 255)]
+   cruce ( 140.0, 300.0) comp2@   0.0 x comp6@  67.0: arriba comp6 (hebra 1, margen   0.0) [color (0, 128, 0) ref2=(0, 128, 0) ref6=(0, 128, 0)]
+   cruce ( 340.0, 300.0) comp3@   0.0 x comp7@  79.0: arriba comp7 (hebra 1, margen   0.0) [color (128, 0, 128) ref3=(128, 0, 128) ref7=(128, 0, 128)]
+   cruce ( 400.0, 200.0) comp5@   0.0 x comp7@   0.0: arriba comp7 (hebra 1, margen 180.3) [color (128, 0, 128) ref5=(0, 0, 255) ref7=(128, 0, 128)]
    cruces: 5
    sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
    sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)

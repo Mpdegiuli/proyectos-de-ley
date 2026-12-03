@@ -1,9 +1,9 @@
 
 == claude-opus-5_p1 == 4 componente(s)
-   comp 0: /svg/use(#r0)/#s0  puntos=359 copias=4 anchos=[15, 25] colores=['rgb(255, 95, 109)', 'rgb(5, 6, 12)']
-   comp 1: /svg/use(#r1)/#s1  puntos=359 copias=4 anchos=[15, 25] colores=['rgb(255, 193, 69)', 'rgb(5, 6, 12)']
-   comp 2: /svg/use(#r2)/#s2  puntos=359 copias=4 anchos=[15, 25] colores=['rgb(46, 196, 182)', 'rgb(5, 6, 12)']
-   comp 3: /svg/use(#r3)/#s3  puntos=359 copias=2 anchos=[15, 25] colores=['rgb(155, 123, 255)', 'rgb(5, 6, 12)']
+   comp 0: /use(#r0)/g/use(#s0)/rect#s0  puntos=359 copias=2 anchos=[15, 25] colores=['rgb(255, 95, 109)', 'rgb(5, 6, 12)']
+   comp 1: /use(#r1)/g/use(#s1)/rect#s1  puntos=359 copias=2 anchos=[15, 25] colores=['rgb(255, 193, 69)', 'rgb(5, 6, 12)']
+   comp 2: /use(#r2)/g/use(#s2)/rect#s2  puntos=359 copias=2 anchos=[15, 25] colores=['rgb(46, 196, 182)', 'rgb(5, 6, 12)']
+   comp 3: /use(#r3)/g/use(#s3)/rect#s3  puntos=359 copias=2 anchos=[15, 25] colores=['rgb(155, 123, 255)', 'rgb(5, 6, 12)']
    referencia comp 0: (255, 127, 138)
    referencia comp 1: (255, 205, 106)
    referencia comp 2: (87, 207, 196)

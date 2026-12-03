@@ -1,9 +1,9 @@
 
 == claude-sonnet-5-5_p1 == 4 componente(s)
-   comp 0: /svg/g/use(#b)  puntos=283 copias=3 anchos=[5, 11] colores=['rgb(245, 240, 230)', 'rgb(47, 111, 214)']
-   comp 1: /svg/g/use(#a)  puntos=283 copias=2 anchos=[5, 11] colores=['rgb(214, 69, 69)', 'rgb(245, 240, 230)']
-   comp 2: /svg/g/use(#c)  puntos=70 copias=3 anchos=[5, 11] colores=['rgb(224, 160, 32)', 'rgb(245, 240, 230)']
-   comp 3: /svg/g/use(#d)  puntos=561 copias=2 anchos=[5, 11] colores=['rgb(245, 240, 230)', 'rgb(42, 157, 92)']
+   comp 0: /g/use(#b)/circle#b  puntos=283 copias=1 anchos=[5] colores=['rgb(47, 111, 214)']
+   comp 1: /g/use(#a)/circle#a  puntos=283 copias=2 anchos=[5, 11] colores=['rgb(214, 69, 69)', 'rgb(245, 240, 230)']
+   comp 2: /g/use(#c)/ellipse#c  puntos=70 copias=1 anchos=[5] colores=['rgb(224, 160, 32)']
+   comp 3: /g/use(#d)/path#d  puntos=561 copias=2 anchos=[5, 11] colores=['rgb(245, 240, 230)', 'rgb(42, 157, 92)']
    referencia comp 0: (47, 111, 214)
    referencia comp 1: (214, 69, 69)
    referencia comp 2: (0, 0, 0)

@@ -1,29 +1,29 @@
 
 == claude-fable-5-2_p1 == 4 componente(s)
-   comp 0: /svg/g/circle  puntos=108 copias=1 anchos=[8] colores=['rgb(255, 201, 74)']
-   comp 1: /svg/g/circle  puntos=472 copias=2 anchos=[8, 16] colores=['rgb(155, 140, 242)', 'rgb(18, 21, 28)']
-   comp 2: /svg/g/path+encadenado  puntos=426 copias=1 anchos=[8, 16] colores=['rgb(18, 21, 28)', 'rgb(255, 107, 94)']
-   comp 3: /svg/g/path+encadenado  puntos=373 copias=1 anchos=[8, 16] colores=['rgb(18, 21, 28)', 'rgb(53, 194, 168)']
+   comp 0: /g/circle  puntos=108 copias=1 anchos=[8] colores=['rgb(255, 201, 74)']
+   comp 1: /g/circle  puntos=472 copias=2 anchos=[8, 16] colores=['rgb(155, 140, 242)', 'rgb(18, 21, 28)']
+   comp 2: /g/path+encadenado  puntos=428 copias=1 anchos=[8, 16] colores=['rgb(18, 21, 28)', 'rgb(255, 107, 94)']
+   comp 3: /g/path+encadenado  puntos=375 copias=1 anchos=[8, 16] colores=['rgb(18, 21, 28)', 'rgb(53, 194, 168)']
    referencia comp 0: (255, 201, 74)
    referencia comp 1: (155, 140, 242)
    referencia comp 2: (255, 107, 94)
    referencia comp 3: (53, 194, 168)
-   cruce ( 234.0, 279.5) comp0@   0.8 x comp2@ 281.9: arriba comp0 (hebra 0, margen  96.1) [color (255, 201, 74) ref0=(255, 201, 74) ref2=(255, 107, 94)]
-   cruce ( 166.0, 279.5) comp0@  52.7 x comp2@ 318.1: arriba comp2 (hebra 1, margen  96.1) [color (255, 107, 94) ref0=(255, 201, 74) ref2=(255, 107, 94)]
-   cruce ( 174.6, 255.5) comp0@  65.9 x comp2@  73.3: arriba comp2 (hebra 1, margen  96.1) [color (255, 107, 94) ref0=(255, 201, 74) ref2=(255, 107, 94)]
-   cruce ( 225.4, 255.5) comp0@  94.6 x comp2@ 101.7: arriba comp0 (hebra 0, margen  96.1) [color (255, 201, 74) ref0=(255, 201, 74) ref2=(255, 107, 94)]
-   cruce (  54.4, 164.0) comp1@ 253.7 x comp3@ 351.8: arriba comp3 (hebra 1, margen 137.1) [color (53, 194, 168) ref1=(155, 140, 242) ref3=(53, 194, 168)]
-   cruce (  64.3, 136.0) comp1@ 268.6 x comp3@  25.2: arriba comp1 (hebra 0, margen 137.1) [color (155, 140, 242) ref1=(155, 140, 242) ref3=(53, 194, 168)]
-   cruce ( 335.7, 136.0) comp1@ 437.9 x comp3@ 160.8: arriba comp1 (hebra 0, margen 137.1) [color (155, 140, 242) ref1=(155, 140, 242) ref3=(53, 194, 168)]
-   cruce ( 345.6, 164.0) comp1@ 452.8 x comp3@ 206.2: arriba comp3 (hebra 1, margen 137.1) [color (53, 194, 168) ref1=(155, 140, 242) ref3=(53, 194, 168)]
-   cruce ( 164.0, 136.0) comp2@  12.0 x comp3@  75.0: arriba comp3 (hebra 1, margen 232.1) [color (53, 194, 168) ref2=(255, 107, 94) ref3=(53, 194, 168)]
-   cruce ( 164.0, 164.0) comp2@  26.1 x comp3@ 297.0: arriba comp3 (hebra 1, margen 232.1) [color (53, 194, 168) ref2=(255, 107, 94) ref3=(53, 194, 168)]
-   cruce ( 236.0, 164.0) comp2@ 148.9 x comp3@ 261.0: arriba comp3 (hebra 1, margen 232.1) [color (53, 194, 168) ref2=(255, 107, 94) ref3=(53, 194, 168)]
-   cruce ( 236.0, 136.0) comp2@ 163.0 x comp3@ 111.0: arriba comp3 (hebra 1, margen 232.1) [color (53, 194, 168) ref2=(255, 107, 94) ref3=(53, 194, 168)]
-   cruce ( 260.0, 136.0) comp2@ 205.9 x comp3@ 123.0: arriba comp2 (hebra 0, margen 232.1) [color (255, 107, 94) ref2=(255, 107, 94) ref3=(53, 194, 168)]
-   cruce ( 260.0, 164.0) comp2@ 219.9 x comp3@ 249.0: arriba comp2 (hebra 0, margen 232.1) [color (255, 107, 94) ref2=(255, 107, 94) ref3=(53, 194, 168)]
-   cruce ( 140.0, 164.0) comp2@ 380.1 x comp3@ 309.0: arriba comp2 (hebra 0, margen 232.1) [color (255, 107, 94) ref2=(255, 107, 94) ref3=(53, 194, 168)]
-   cruce ( 140.0, 136.0) comp2@ 394.1 x comp3@  63.0: arriba comp2 (hebra 0, margen 232.1) [color (255, 107, 94) ref2=(255, 107, 94) ref3=(53, 194, 168)]
+   cruce ( 234.0, 279.5) comp0@   0.8 x comp2@ 106.9: arriba comp0 (hebra 0, margen  96.1) [color (255, 201, 74) ref0=(255, 201, 74) ref2=(255, 107, 94)]
+   cruce ( 166.0, 279.5) comp0@  52.7 x comp2@ 143.1: arriba comp2 (hebra 1, margen  96.1) [color (255, 107, 94) ref0=(255, 201, 74) ref2=(255, 107, 94)]
+   cruce ( 174.6, 255.5) comp0@  65.9 x comp2@ 324.3: arriba comp2 (hebra 1, margen  96.1) [color (255, 107, 94) ref0=(255, 201, 74) ref2=(255, 107, 94)]
+   cruce ( 225.4, 255.5) comp0@  94.6 x comp2@ 352.7: arriba comp0 (hebra 0, margen  96.1) [color (255, 201, 74) ref0=(255, 201, 74) ref2=(255, 107, 94)]
+   cruce (  54.4, 164.0) comp1@ 253.7 x comp3@ 165.8: arriba comp3 (hebra 1, margen 137.1) [color (53, 194, 168) ref1=(155, 140, 242) ref3=(53, 194, 168)]
+   cruce (  64.3, 136.0) comp1@ 268.6 x comp3@ 212.2: arriba comp1 (hebra 0, margen 137.1) [color (155, 140, 242) ref1=(155, 140, 242) ref3=(53, 194, 168)]
+   cruce ( 335.7, 136.0) comp1@ 437.9 x comp3@ 347.8: arriba comp1 (hebra 0, margen 137.1) [color (155, 140, 242) ref1=(155, 140, 242) ref3=(53, 194, 168)]
+   cruce ( 345.6, 164.0) comp1@ 452.8 x comp3@  20.2: arriba comp3 (hebra 1, margen 137.1) [color (53, 194, 168) ref1=(155, 140, 242) ref3=(53, 194, 168)]
+   cruce ( 260.0, 136.0) comp2@  30.9 x comp3@ 310.0: arriba comp2 (hebra 0, margen 232.1) [color (255, 107, 94) ref2=(255, 107, 94) ref3=(53, 194, 168)]
+   cruce ( 260.0, 164.0) comp2@  44.9 x comp3@  63.0: arriba comp2 (hebra 0, margen 232.1) [color (255, 107, 94) ref2=(255, 107, 94) ref3=(53, 194, 168)]
+   cruce ( 140.0, 164.0) comp2@ 205.1 x comp3@ 123.0: arriba comp2 (hebra 0, margen 232.1) [color (255, 107, 94) ref2=(255, 107, 94) ref3=(53, 194, 168)]
+   cruce ( 140.0, 136.0) comp2@ 219.1 x comp3@ 250.0: arriba comp2 (hebra 0, margen 232.1) [color (255, 107, 94) ref2=(255, 107, 94) ref3=(53, 194, 168)]
+   cruce ( 164.0, 136.0) comp2@ 263.0 x comp3@ 262.0: arriba comp3 (hebra 1, margen 232.1) [color (53, 194, 168) ref2=(255, 107, 94) ref3=(53, 194, 168)]
+   cruce ( 164.0, 164.0) comp2@ 277.1 x comp3@ 111.0: arriba comp3 (hebra 1, margen 232.1) [color (53, 194, 168) ref2=(255, 107, 94) ref3=(53, 194, 168)]
+   cruce ( 236.0, 164.0) comp2@ 399.9 x comp3@  75.0: arriba comp3 (hebra 1, margen 232.1) [color (53, 194, 168) ref2=(255, 107, 94) ref3=(53, 194, 168)]
+   cruce ( 236.0, 136.0) comp2@ 414.0 x comp3@ 298.0: arriba comp3 (hebra 1, margen 232.1) [color (53, 194, 168) ref2=(255, 107, 94) ref3=(53, 194, 168)]
    cruces: 16
    sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
    sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)

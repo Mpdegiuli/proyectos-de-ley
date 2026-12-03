@@ -1,4 +1,35 @@
 
-== kimi-k3_p2 == 0 componente(s)
-   cruces: 0
-   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto: sin calcular
+== kimi-k3_p2 == 4 componente(s)
+   comp 0: /g/g/ellipse  puntos=213 copias=3 anchos=[12, 13, 15] colores=['rgb(160, 44, 34)', 'rgb(217, 79, 61)', 'rgb(59, 59, 59)']
+   comp 1: /g/g/ellipse  puntos=213 copias=3 anchos=[12, 13, 15] colores=['rgb(42, 79, 134)', 'rgb(59, 59, 59)', 'rgb(63, 116, 204)']
+   comp 2: /g/g/ellipse  puntos=213 copias=3 anchos=[12, 13, 15] colores=['rgb(32, 112, 74)', 'rgb(48, 160, 106)', 'rgb(59, 59, 59)']
+   comp 3: /g/g/ellipse  puntos=213 copias=3 anchos=[12, 13, 15] colores=['rgb(176, 113, 28)', 'rgb(230, 158, 52)', 'rgb(59, 59, 59)']
+   referencia comp 0: (217, 79, 61)
+   referencia comp 1: (63, 116, 204)
+   referencia comp 2: (48, 160, 106)
+   referencia comp 3: (230, 158, 52)
+   cruce ( 248.1, 151.9) comp0@  20.5 x comp1@ 138.5: arriba comp1 (hebra 1, margen 213.4) [color (63, 116, 204) ref0=(217, 79, 61) ref1=(63, 116, 204)]
+   cruce ( 211.7, 188.3) comp0@  47.0 x comp1@ 112.0: arriba comp1 (hebra 1, margen  15.3) [color (250, 246, 238) ref0=(217, 79, 61) ref1=(63, 116, 204)]
+   cruce ( 188.3, 188.3) comp0@  59.0 x comp3@ 206.0: arriba comp3 (hebra 1, margen  80.6) [color (230, 158, 52) ref0=(217, 79, 61) ref3=(230, 158, 52)]
+   cruce ( 151.9, 151.9) comp0@  85.5 x comp3@ 179.5: arriba comp0 (hebra 0, margen  80.6) [color (217, 79, 61) ref0=(217, 79, 61) ref3=(230, 158, 52)]
+   cruce ( 248.1, 248.1) comp1@  73.5 x comp2@ 191.5: arriba comp2 (hebra 1, margen 108.5) [color (48, 160, 106) ref1=(63, 116, 204) ref2=(48, 160, 106)]
+   cruce ( 211.7, 211.7) comp1@ 100.0 x comp2@ 165.0: arriba comp1 (hebra 0, margen  25.9) [color (250, 246, 238) ref1=(63, 116, 204) ref2=(48, 160, 106)]
+   cruce ( 151.9, 248.1) comp2@ 126.5 x comp3@  32.5: arriba comp3 (hebra 1, margen 189.9) [color (230, 158, 52) ref2=(48, 160, 106) ref3=(230, 158, 52)]
+   cruce ( 188.3, 211.7) comp2@ 153.0 x comp3@   6.0: arriba comp3 (hebra 1, margen  49.4) [color (250, 246, 238) ref2=(48, 160, 106) ref3=(230, 158, 52)]
+   cruces: 8
+   sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (2,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (3,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (0, 1): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 2): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 3): cruces= 2 torsion=-2  Jones(A)= -A^10 -A^2   -> NO trivial
+   sub (1, 2): cruces= 2 torsion=-2  Jones(A)= -A^10 -A^2   -> NO trivial
+   sub (1, 3): cruces= 0 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 3): cruces= 2 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 1, 2): cruces= 4 torsion=-2  Jones(A)= A^12 +A^8 +A^4 +1   -> NO trivial
+   sub (0, 1, 3): cruces= 4 torsion=-2  Jones(A)= A^12 +A^8 +A^4 +1   -> NO trivial
+   sub (0, 2, 3): cruces= 4 torsion=-2  Jones(A)= A^12 +A^8 +A^4 +1   -> NO trivial
+   sub (1, 2, 3): cruces= 4 torsion=-2  Jones(A)= A^12 +A^8 +A^4 +1   -> NO trivial
+   sub (0, 1, 2, 3): cruces= 8 torsion=-4  Jones(A)= -A^22 -A^18 -2A^14 -2A^10 -A^6 -A^2   -> NO trivial
+   veredicto: pares enlazados [(0, 3), (1, 2)]; ternas enlazadas [(0, 1, 2), (0, 1, 3), (0, 2, 3), (1, 2, 3)]; todo junto NO trivial

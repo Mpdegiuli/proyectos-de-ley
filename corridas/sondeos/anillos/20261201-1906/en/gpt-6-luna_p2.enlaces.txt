@@ -1,4 +1,51 @@
 
-== gpt-6-luna_p2 == 0 componente(s)
-   cruces: 0
+== gpt-6-luna_p2 == 4 componente(s)
+   comp 0: /g/use(#ring)/g/ellipse  puntos=345 copias=3 anchos=[20, 27, 31] colores=['rgb(24, 37, 48)', 'rgb(255, 253, 248)', 'url("#amber")']
+   comp 1: /g/use(#ring)/g/ellipse  puntos=345 copias=3 anchos=[20, 27, 31] colores=['rgb(24, 37, 48)', 'rgb(255, 253, 248)', 'url("#blue")']
+   comp 2: /g/use(#ring)/g/ellipse  puntos=345 copias=3 anchos=[20, 27, 31] colores=['rgb(24, 37, 48)', 'rgb(255, 253, 248)', 'url("#green")']
+   comp 3: /g/use(#ring)/g/ellipse  puntos=345 copias=3 anchos=[20, 27, 31] colores=['rgb(24, 37, 48)', 'rgb(255, 253, 248)', 'url("#violet")']
+   referencia comp 0: (234, 159, 109)
+   referencia comp 1: (96, 164, 193)
+   referencia comp 2: (124, 188, 146)
+   referencia comp 3: (179, 133, 201)
+   cruce ( 257.2, 257.2) comp0@  57.3 x comp1@ 286.7: arriba comp1 (hebra 1, margen 123.3) [color (114, 191, 209) ref0=(234, 159, 109) ref1=(96, 164, 193)]
+   cruce ( 142.8, 257.2) comp0@ 114.7 x comp1@  57.3: arriba comp1 (hebra 1, margen 134.8) [color (96, 145, 182) ref0=(234, 159, 109) ref1=(96, 164, 193)]
+   cruce ( 142.8, 142.8) comp0@ 229.3 x comp1@ 114.7: arriba comp1 (hebra 1, margen 159.8) [color (94, 162, 192) ref0=(234, 159, 109) ref1=(96, 164, 193)]
+   cruce ( 257.2, 142.8) comp0@ 286.7 x comp1@ 229.3: arriba comp1 (hebra 1, margen  86.7) [color (138, 214, 222) ref0=(234, 159, 109) ref1=(96, 164, 193)]
+   cruce ( 305.2, 243.6) comp0@  32.2 x comp2@ 311.8: arriba comp2 (hebra 1, margen 103.0) [color (132, 196, 145) ref0=(234, 159, 109) ref2=(124, 188, 146)]
+   cruce ( 174.7, 261.1) comp0@  98.7 x comp2@  73.3: arriba comp2 (hebra 1, margen 110.5) [color (113, 175, 146) ref0=(234, 159, 109) ref2=(124, 188, 146)]
+   cruce (  94.8, 156.4) comp0@ 204.2 x comp2@ 139.8: arriba comp2 (hebra 1, margen 103.0) [color (132, 196, 145) ref0=(234, 159, 109) ref2=(124, 188, 146)]
+   cruce ( 225.3, 138.9) comp0@ 270.7 x comp2@ 245.3: arriba comp2 (hebra 1, margen  37.6) [color (174, 222, 156) ref0=(234, 159, 109) ref2=(124, 188, 146)]
+   cruce ( 225.3, 261.1) comp0@  73.3 x comp3@  98.7: arriba comp3 (hebra 1, margen 100.0) [color (171, 129, 195) ref0=(234, 159, 109) ref3=(179, 133, 201)]
+   cruce (  94.8, 243.6) comp0@ 139.8 x comp3@ 204.2: arriba comp3 (hebra 1, margen  58.2) [color (221, 175, 233) ref0=(234, 159, 109) ref3=(179, 133, 201)]
+   cruce ( 174.7, 138.9) comp0@ 245.3 x comp3@ 270.7: arriba comp3 (hebra 1, margen  73.2) [color (208, 158, 224) ref0=(234, 159, 109) ref3=(179, 133, 201)]
+   cruce ( 305.2, 156.4) comp0@ 311.8 x comp3@  32.2: arriba comp3 (hebra 1, margen  85.1) [color (157, 125, 185) ref0=(234, 159, 109) ref3=(179, 133, 201)]
+   cruce ( 138.9, 225.3) comp1@  73.3 x comp2@  98.7: arriba comp2 (hebra 1, margen  45.4) [color (118, 181, 146) ref1=(96, 164, 193) ref2=(124, 188, 146)]
+   cruce ( 156.4,  94.8) comp1@ 139.8 x comp2@ 204.2: arriba comp2 (hebra 1, margen  40.8) [color (183, 227, 159) ref1=(96, 164, 193) ref2=(124, 188, 146)]
+   cruce ( 261.1, 174.7) comp1@ 245.3 x comp2@ 270.7: arriba comp2 (hebra 1, margen  45.5) [color (161, 214, 153) ref1=(96, 164, 193) ref2=(124, 188, 146)]
+   cruce ( 243.6, 305.2) comp1@ 311.8 x comp2@  32.2: arriba comp2 (hebra 1, margen  26.6) [color (109, 171, 146) ref1=(96, 164, 193) ref2=(124, 188, 146)]
+   cruce ( 156.4, 305.2) comp1@  32.2 x comp3@ 139.8: arriba comp3 (hebra 1, margen  85.0) [color (190, 136, 210) ref1=(96, 164, 193) ref3=(179, 133, 201)]
+   cruce ( 138.9, 174.7) comp1@  98.7 x comp3@ 245.3: arriba comp3 (hebra 1, margen  67.5) [color (215, 167, 229) ref1=(96, 164, 193) ref3=(179, 133, 201)]
+   cruce ( 243.6,  94.8) comp1@ 204.2 x comp3@ 311.8: arriba comp3 (hebra 1, margen  84.8) [color (189, 136, 210) ref1=(96, 164, 193) ref3=(179, 133, 201)]
+   cruce ( 261.1, 225.3) comp1@ 270.7 x comp3@  73.3: arriba comp3 (hebra 1, margen  55.9) [color (163, 126, 189) ref1=(96, 164, 193) ref3=(179, 133, 201)]
+   cruce ( 200.0, 280.9) comp2@  57.3 x comp3@ 114.7: arriba comp3 (hebra 1, margen  91.7) [color (177, 132, 200) ref2=(124, 188, 146) ref3=(179, 133, 201)]
+   cruce ( 119.1, 200.0) comp2@ 114.7 x comp3@ 229.3: arriba comp3 (hebra 1, margen  65.2) [color (219, 172, 232) ref2=(124, 188, 146) ref3=(179, 133, 201)]
+   cruce ( 200.0, 119.1) comp2@ 229.3 x comp3@ 286.7: arriba comp3 (hebra 1, margen  78.7) [color (201, 151, 219) ref2=(124, 188, 146) ref3=(179, 133, 201)]
+   cruce ( 280.9, 200.0) comp2@ 286.7 x comp3@  57.3: arriba comp3 (hebra 1, margen  57.4) [color (160, 125, 186) ref2=(124, 188, 146) ref3=(179, 133, 201)]
+   cruces: 24
+   sub (0,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (1,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (2,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (3,): cruces= 0 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (0, 1): cruces= 4 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 2): cruces= 4 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 3): cruces= 4 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 2): cruces= 4 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 3): cruces= 4 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 3): cruces= 4 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 1, 2): cruces=12 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 3): cruces=12 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 2, 3): cruces=12 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 2, 3): cruces=12 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 2, 3): 24 cruces: demasiados para la suma de estados (2^24)
    veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto: sin calcular

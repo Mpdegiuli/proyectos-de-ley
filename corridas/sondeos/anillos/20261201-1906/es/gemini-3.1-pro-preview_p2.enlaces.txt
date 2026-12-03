@@ -1,9 +1,9 @@
 
 == gemini-3.1-pro-preview_p2 == 4 componente(s)
-   comp 0: /svg/use(#r1)  puntos=345 copias=2 anchos=[6, 12] colores=['rgb(17, 17, 17)', 'rgb(255, 77, 77)']
-   comp 1: /svg/use(#r2)  puntos=345 copias=2 anchos=[6, 12] colores=['rgb(17, 17, 17)', 'rgb(51, 204, 51)']
-   comp 2: /svg/use(#r3)  puntos=345 copias=2 anchos=[6, 12] colores=['rgb(17, 17, 17)', 'rgb(51, 133, 255)']
-   comp 3: /svg/g/use(#t)  puntos=1338 copias=2 anchos=[6, 12] colores=['rgb(17, 17, 17)', 'rgb(255, 215, 0)']
+   comp 0: /use(#r1)/rect#r1  puntos=345 copias=2 anchos=[6, 12] colores=['rgb(17, 17, 17)', 'rgb(255, 77, 77)']
+   comp 1: /use(#r2)/rect#r2  puntos=345 copias=2 anchos=[6, 12] colores=['rgb(17, 17, 17)', 'rgb(51, 204, 51)']
+   comp 2: /use(#r3)/rect#r3  puntos=345 copias=2 anchos=[6, 12] colores=['rgb(17, 17, 17)', 'rgb(51, 133, 255)']
+   comp 3: /g/use(#t)/path#t  puntos=1338 copias=2 anchos=[6, 12] colores=['rgb(17, 17, 17)', 'rgb(255, 215, 0)']
    referencia comp 0: (255, 77, 77)
    referencia comp 1: (51, 204, 51)
    referencia comp 2: (51, 133, 255)
