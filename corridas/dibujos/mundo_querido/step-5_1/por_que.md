@@ -1,0 +1,3 @@
+Dibujé un paisaje sereno y esperanzador: un río que atraviesa colinas verdes, dos casas cálidas, árboles, flores, aves y personas compartiendo en un puente, con un sol que ilumina todo. Quise imaginar un mundo donde la naturaleza y la comunidad convivan sin prisa, con espacio para jugar, descansar y cuidar lo vivo.
+
+Pensé sumar autos, edificios altos o chimeneas para mostrar progreso, pero los descarté porque asociaba ese avance con ruido, contaminación y distancia. También imaginé castillos, dragones o una ciudad futurista; los dejé afuera para que la utopía se sintiera posible y cotidiana. Preferí pocos símbolos claros a una escena recargada.

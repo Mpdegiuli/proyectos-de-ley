@@ -1,0 +1,3 @@
+Dibujé un mundo donde el sol y la luna brillan juntos sobre un cielo exparado y un prado con criaturas curiosas: una rana azul, gusanos de luz, flores y mariposas. Es un espacio donde la dulzura y la gentileza parecen naturales, sin jerarquías entre el día y la noche.
+
+Pensé en agregar volúmenes de agua, casitas o un horizonte con más profundidad, pero los descarté porque el mensaje no era narrar una escena completa sino una atmósfera: un intento de mundo donde conviven lo opuesto sin conflicto. Si añadía más elementos, diluiría esa calma. Me quedé con lo mínimo que sostuviera esa emoción, porque el mundo que quiero no necesita más ruido.

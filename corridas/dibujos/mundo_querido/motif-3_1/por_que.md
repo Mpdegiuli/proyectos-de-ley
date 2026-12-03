@@ -1,0 +1,3 @@
+Dibujé una Tierra estilizada con un cielo azul degradado, un planeta verde en el centro, árboles y una colina, con la frase "UN MUNDO MEJOR" en verde. Buscaba transmitir esperanza y naturaleza armoniosa.
+
+Pensé en incluir humanos, edificios o tecnología, pero los descarté para que el mensaje fuera más directo: un mundo sostenible y pacífico, sin conflictos. También consideré usar más colores o formas, pero la simplicidad refuerza la idea de pureza y esperanza. La elección del degradado azul y el verde oscuro evoca la Tierra saludable.

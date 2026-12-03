@@ -1,0 +1,3 @@
+Dibujé una plaza al amanecer, con un puente entre dos barrios, un huerto y una mesa bajo un árbol frutal. Puse cuatro personas, pero cinco platos. Dejé la silla vacía de este lado de la mesa porque quería que quien mirara el dibujo sintiera que ese lugar podía ser suyo. Para mí, el detalle más importante no era la comida, sino que alguien hubiera puesto ese quinto plato antes de saber quién vendría.
+
+Pensé en dibujar un planeta entero, pero a esa escala no se habría visto el gesto de poner la mesa. También pensé en un bosque sin gente. Me gustaba la calma de esa imagen, pero preferí mostrar un árbol en una plaza: quería dibujar una calma de la que pudiéramos participar.

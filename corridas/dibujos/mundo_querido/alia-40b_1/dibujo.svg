@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Earth -->
+  <ellipse cx="200" cy="200" rx="150" ry="150" fill="green"/>
+  <!-- Equator -->
+  <circle cx="200" cy="200" r="150" fill="none" stroke="black" stroke-width="2"/>
+  <!-- Figure eight -->
+  <path d="M166 158 C166 157.795 165.591 157.29 165 156.75 L165 154.5 L166 152.2 L172 154.5 L172 156.75 L172 157.29 L173 157.795 L173 158" fill="none" stroke="blue" stroke-width="2"/>
+
+  <!-- Sun -->
+  <circle cx="280" cy="260" r="15" fill="yellow"/>
+  <circle cx="280" cy="260" r="8" fill="white"/>
+
+  <!-- Moon -->
+  <circle cx="30" cy="300" r="10" fill="white"/>
+  <path d="M21.5 301 L28.5 293.5 L21.5 286 Z" fill="white"/>
+
+  <!-- Handshake -->
+  <circle cx="380" cy="180" r="8" fill="white"/>
+  <circle cx="350" cy="180" r="8" fill="white"/>
+  <line x1="383" y1="180" x2="379" y2="180" stroke="black" stroke-width="1"/>
+
+  <!-- Title / Inscription -->
+  ...
+```
+
+Better to add a simple inscription or call it a day. I'll add a text element in the center with a short text. However, the user said no scripts, but text element is fine. Let's add a text: "Utopia tent " at the top? Let's avoid filling up all 400x400.
+
+What if I draw a _perfect_ round Earth? That would be the world as it should be: a perfect sphere, clean, no distortions. So just the Earth as a perfect ellipse, with equator, sun & moon on the left and right. Left labeled "♾️", right labeled "☀️ + 🌙" . That is concise, symbolic, and within 8000 chars. Let's try.
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <ellipse cx="200" cy="200" rx="150" ry="150" fill="skyblue"/>
+  <circle cx="100" cy="200" r="15" fill="white" stroke="black" stroke-width="2"/>
+  <text x="100" y="230" font-size="10" font-family="sans-serif" font-weight="bold">♾️</text>
+  <circle cx="100" cy="200" r="3" fill="skyblue"/>
+  <circle cx="100" cy="200" r="5" fill="black" stroke="black" stroke-width="1"/>
+
+  <ellipse cx="300" cy="200" rx="150" ry="150" fill="skyblue"/>
+  <circle cx="292" cy="200" r="15" fill="white" stroke="black" stroke-width="2"/>
+  <text x="300" y="225" font-size="10" font-family="sans-serif" font-weight="bold">☀️🌙</text>
+
+  <line x1="150" y1="250" x2="150" y2="244" stroke="black" stroke-width="2"/>
+  <text x="150" y="250" font-size="9" font-family="sans-serif">✕</text>
+
+</svg>

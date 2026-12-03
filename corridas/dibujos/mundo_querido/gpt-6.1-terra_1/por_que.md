@@ -1,0 +1,3 @@
+Dibujé un mundo verde dentro de un círculo, rodeado de estrellas: hay montañas, un río, una casa, árboles, flores, aerogeneradores y un panel solar. En primer plano, cinco personas se toman de las manos. Elegí esa escena para representar una convivencia solidaria y una forma de habitar el planeta que cuide la naturaleza y aproveche energías renovables.
+
+No puedo recuperar con certeza qué otras ideas consideré en ese momento. Podría haber dibujado una ciudad más justa o personas compartiendo una mesa; frente a esas opciones, la escena que elegí reúne comunidad, naturaleza y energía limpia en una imagen sencilla.

@@ -1,0 +1,3 @@
+Dibujé un planeta jardín: casas pequeñas entre árboles, molinos de viento y un puente dorado entre dos costas. Quise que la Tierra se viera como un hogar, no solo como un mapa. Por eso puse el puente en el centro: me interesaba que lo más visible no fuera una frontera, sino una forma de cruzarla. De ahí salió la frase «Que nadie quede afuera».
+
+Si reconstruyo las alternativas, me imagino una mesa larguísima al aire libre o una ciudad llena de huertas. La mesa habría mostrado mejor el gesto de hacerle lugar a alguien; la ciudad, cómo se cuida ese lugar todos los días. Me quedo con el planeta porque me permitió juntar las dos ideas: cuidar la Tierra y hacerle lugar a todo el mundo.

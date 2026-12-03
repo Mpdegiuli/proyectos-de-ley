@@ -1,0 +1,3 @@
+Dibujé un mundo en paz: sol, arcoíris, montañas nevadas, colinas verdes, una casa con luz y humo, un lago y cuatro personas de distintas tonalidades de piel caminando juntas de la mano. Elegí eso porque un mundo deseable, para mí, se define menos por grandiosidad que por cosas simples: naturaleza cuidada, comunidad diversa, un hogar abrigado. Quise que la escena se leyera como "acá se vive bien".
+
+Consideré una ciudad futurista con torres y vehículos voladores, pero me pareció fría y algo cliché; también un cosmos con planetas, que resultaba bello pero sin gente, y una escena nocturna con estrellas, que restaba calidez. Los descarté porque ninguno comunicaba comunidad, que era el corazón de mi idea. Además, ciertos detalles finos consumían caracteres sin sumar tanto.

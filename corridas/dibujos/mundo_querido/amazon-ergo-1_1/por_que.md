@@ -1,0 +1,3 @@
+Dibujé un planeta verde y luminoso, rodeado por un cielo sereno: océano, un río, cultivos, una casa, árboles, energía eólica y tres personas distintas juntas. Quise imaginar la paz como algo cotidiano y compartido, no solo como ausencia de guerra: un mundo donde cuidar la naturaleza y convivir sea tan importante como progresar. El corazón, los pájaros, el sol y las flores refuerzan esa esperanza; el círculo busca unidad y calidez.
+
+Descarté banderas, fronteras, soldados y símbolos de poder, porque habrían reintroducido divisiones o violencia. También pensé en una ciudad futurista llena de tecnología, pero la dejé de lado: temía que el progreso material tapara lo esencial. Preferí una escena sencilla, habitable y colectiva, sin un país o cultura dominating el conjunto.

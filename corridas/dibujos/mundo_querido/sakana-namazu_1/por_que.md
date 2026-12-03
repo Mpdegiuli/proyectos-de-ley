@@ -1,0 +1,3 @@
+Dibujé un mundo utópico donde tecnología y naturaleza coexisten en paz: un planeta verde flotando en el cosmos, con energía eólica, flora luminosa, casas humildes y un satélite que orbita simbolizando conectividad universal. Lo hice para representar armonía, sostenibilidad y comunidad global, sin fronteras ni conflictos.
+
+Descarté banderas, muros, figuras humanas o animales realistas. Las banderas dividen; las figuras humanas específicas arriesgan exclusiones. Preferí abstracción y símbolos universales (corazones, árboles, molinos) para que cualquiera se sienta representado. La fantasía luminosa fue más honesta que una réplica terrestre.

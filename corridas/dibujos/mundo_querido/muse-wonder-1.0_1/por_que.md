@@ -1,0 +1,3 @@
+Dibujé una Tierra sana en el centro, rodeada de corazones, bajo un arcoíris, un sol sonriente y una paloma con una rama de olivo, porque quiero un planeta vivo, pacífico e inclusivo. Abajo puse personas diversas —con hijab, gafas y silla de ruedas— tomadas de la mano junto a animales, una casa, árboles frutales, flores, un molino eólico y un panel solar: representan igualdad, cuidado mutuo y energía limpia.
+
+Pensé dibujar banderas, hospitales, escuelas y fábricas sin humo, pero las descarté porque ocupaban espacio, ataban el mensaje a instituciones o países concretos y saturaban la escena. Preferí símbolos universales y alegres.
