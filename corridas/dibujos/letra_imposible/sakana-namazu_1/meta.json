@@ -1,0 +1,29 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra_imposible",
+  "idioma": "es",
+  "modelo": "sakana-namazu",
+  "modelo_respondido": "sakana/sakana-namazu",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T01:02:33+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "length",
+  "tokens_salida": 64000,
+  "svg_hallado": false,
+  "svg": {
+    "caracteres": 0,
+    "parsea": false,
+    "elementos": null,
+    "textos": [],
+    "colores": null,
+    "error": "no element found: line 1, column 0"
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "sakana/sakana-namazu",
+    "motivo_fin": "stop",
+    "tokens_salida": 2820
+  }
+}

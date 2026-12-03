@@ -1,0 +1,53 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "sakana-namazu",
+  "modelo_respondido": "sakana/sakana-namazu",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T00:52:17+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 5277,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 11582,
+    "parsea": true,
+    "elementos": 168,
+    "textos": [
+      "SYSTEM AI-ML-INT8",
+      "ONLINE",
+      "METRICS: 0.00ms | TOKENS: 8127",
+      "AI LOGIC PROCESSOR",
+      "INT8 PRECISION"
+    ],
+    "colores": 29,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 3,
+      "clipPath": 1,
+      "path": 27,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feOffset": 1,
+      "feComponentTransfer": 1,
+      "feFuncA": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 8,
+      "g": 14,
+      "circle": 43,
+      "line": 57,
+      "text": 5
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "sakana/sakana-namazu",
+    "motivo_fin": "stop",
+    "tokens_salida": 1251
+  }
+}

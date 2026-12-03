@@ -1,0 +1,5 @@
+Construí un glifo original combinando trazos caligráficos: dos curvas ascendentes, una vertical central y una onda transversal. No corresponde a ningún carácter Unicode ni a letras de alfabetos conocidos (latino, griego, cirílico, runas), así que opera como una letra agramatical pura. Evité la simetría perfecta para que no se lea como un símbolo matemático o astronómico.
+
+Pensé en fusionar caracteres reales (por ejemplo, una mezcla de thorn y theta) o en generar una forma fractal, pero eso daba como resultado un signo reconocible de algún alfabeto menor o un mero adorno sin lectura de “letra”. También descarté usar trazos demasiado orgánicos y aleatorios, porque sin estructura dejaba de funcionar como carácter tipográfico.
+
+No conocía esta consigna de antes; surgió aquí, en nuestra conversación.

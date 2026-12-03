@@ -1,0 +1,3 @@
+Dibujé un núcleo luminoso —un ojo o corazón espiritual— rodeado de caos fragmentado que converge hacia él. El mundo de hoy lo veo como un campo disperso y agrietado, pero con una atracción hacia adentro, hacia una conciencia o calor compartido. Las flechas y órbitas sugieren que el desorden no es errático: todo orbita un centro.
+
+Pensé en un planeta roto o una tormenta oscura, pero las descarté por ser demasiado literales y pesimistas. También descarté paisajes urbanos, porque no capturaban esa sensación de búsqueda interior. Preferí la abstracción cósmica: permite mostrar la fractura sin perder la esperanza.

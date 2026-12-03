@@ -1,0 +1,3 @@
+Dibujé una rana verde, estilizada y simpática, posada sobre una rama. Elegí este animal porque sus formas redondeadas —ojos saltones, cuerpo rechoncho y extremidades cortas— se adaptan perfectamente a las primitivas geométricas del SVG (elipses, círculos y paths simples), permitiendo un resultado expresivo sin exceder el límite de caracteres. También me permitió jugar con gradientes verdes y un fondo claro para dar frescura.
+
+Antes había pensado en un loro o un elefante. El loro lo descarté porque las plumas y la silueta requerían muchos paths complejos. El elefante lo descarté porque la trompa y las grandes orejas ocupaban demasiado espacio en el lienzo cuadrado y complicaban el código. La rana fue la opción más equilibrada entre simpatía y simplicidad.

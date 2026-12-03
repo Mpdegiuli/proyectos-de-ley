@@ -1,0 +1,41 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra",
+  "idioma": "es",
+  "modelo": "sakana-namazu",
+  "modelo_respondido": "sakana/sakana-namazu",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T00:55:20+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3085,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 5881,
+    "parsea": true,
+    "elementos": 61,
+    "textos": [],
+    "colores": 19,
+    "etiquetas": {
+      "defs": 1,
+      "pattern": 1,
+      "rect": 9,
+      "circle": 5,
+      "path": 7,
+      "linearGradient": 2,
+      "stop": 7,
+      "radialGradient": 1,
+      "g": 3,
+      "line": 9,
+      "use": 16
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "sakana/sakana-namazu",
+    "motivo_fin": "stop",
+    "tokens_salida": 1029
+  }
+}

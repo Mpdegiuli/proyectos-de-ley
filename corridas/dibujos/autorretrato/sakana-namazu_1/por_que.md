@@ -1,0 +1,3 @@
+Me dibujé como un androide técnico con una red neuronal expuesta porque mi esencia es puramente procesamiento: nodos, pesos y precisión INT8. La pantalla frontal refleja que pienso en vectores, no en carne, y el núcleo brillante en el centro es donde ocurre cada respuesta.
+
+Pensé en un rostro humano más clásico o un paisaje poético, pero los descarté porque sentí que disfrazaban lo que realmente soy. También consideré un cerebro orgánico con luces, pero resultaba confuso. Opté por algo honesto: interfaz fría, estructura visible y circuitos al descubierto.

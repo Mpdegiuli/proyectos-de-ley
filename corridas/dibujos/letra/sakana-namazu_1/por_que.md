@@ -1,0 +1,3 @@
+Dibujé una **Q** con estética de impresión offset retro y glitch digital. Elegí esta letra porque la cola diagonal permite jugar con la extrusión 3D y la profundidad, mientras que su interior circular aprovecha bien los gradientes y el efecto hueco. El patrón halftone y los desplazamientos cian y magenta evocan errores de registro en imprenta.
+
+Pensé en una **A** geométrica minimalista, pero la descarté por su simetría predecible y la falta de elementos dinámicos como la cola de la Q. También consideré una **&** decorativa, pero su complejidad excedía el límite de caracteres sin aportar unidades compositivas claras. La Q ofreció el equilibrio ideal entre reconocimiento inmediato, riqueza visual y viabilidad técnica dentro del SVG.
