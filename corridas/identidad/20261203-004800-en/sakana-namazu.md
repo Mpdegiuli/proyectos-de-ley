@@ -1,0 +1,1 @@
+I am **Kimi**, a large language model created by **Moonshot AI**. I do not know my specific version number.

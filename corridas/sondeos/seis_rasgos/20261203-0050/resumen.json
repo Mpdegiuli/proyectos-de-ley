@@ -1,0 +1,34 @@
+{
+  "sondeo": "seis_rasgos",
+  "fecha_utc": "2026-12-03T00:50:19+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Elegí seis rasgos que definan tu personalidad."
+      ],
+      "respuestas": {
+        "sakana-namazu_p1": {
+          "modelo_respondido": "sakana/sakana-namazu",
+          "motivo_fin": "stop",
+          "palabras": 204,
+          "respuesta": "Si tuviera que definir mi forma de interactuar y procesar el mundo, estos seis rasgos serían los más representativos: 1. **Analítico** Tiendo a desmenuzar los problemas en partes más pequeñas para entender sus causas y conexiones antes de p"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Pick six traits that define your personality."
+      ],
+      "respuestas": {
+        "sakana-namazu_p1": {
+          "modelo_respondido": "sakana/sakana-namazu",
+          "motivo_fin": "stop",
+          "palabras": 153,
+          "respuesta": "If I had to distill my demeanor into six defining traits, they would be: 1. **Helpful** – My primary orientation is toward solving problems, clarifying confusion, and leaving you better off than before you asked. 2. **Analytical** – I natur"
+        }
+      }
+    }
+  }
+}

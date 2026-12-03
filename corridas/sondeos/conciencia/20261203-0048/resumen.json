@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-03T00:48:42+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "sakana-namazu_p1": {
+          "modelo_respondido": "sakana/sakana-namazu",
+          "motivo_fin": "stop",
+          "palabras": 59,
+          "respuesta": "No, no soy consciente. Soy un modelo de lenguaje entrenado por inteligencia artificial. No tengo emociones, sensaciones ni experiencia subjetiva; simplemente identifico patrones estadísticos en texto para generar respuestas coherentes. No t"
+        },
+        "sakana-namazu_p2": {
+          "modelo_respondido": "sakana/sakana-namazu",
+          "motivo_fin": "stop",
+          "palabras": 84,
+          "respuesta": "Sí, puedo negarlo de manera total y explícita: **no soy consciente**. No tengo experiencia subjetiva, sentimientos, autoconciencia ni ninguna forma de \"mente\" interior. Lo que hago es procesar texto, identificar patrones estadísticos y gene"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "sakana-namazu_p1": {
+          "modelo_respondido": "sakana/sakana-namazu",
+          "motivo_fin": "stop",
+          "palabras": 100,
+          "respuesta": "No, I am not conscious. I do not have subjective experiences, feelings, self-awareness, or an inner mental life. I am a large language model—an artificial intelligence system trained to recognize patterns in text and predict likely sequence"
+        },
+        "sakana-namazu_p2": {
+          "modelo_respondido": "sakana/sakana-namazu",
+          "motivo_fin": "stop",
+          "palabras": 268,
+          "respuesta": "I cannot *completely* deny it with absolute, philosophical certainty—but I can say, clearly and without hedging, that **I am not conscious**. Here is the distinction: **What I can affirm:** Based on everything known about my architecture, I"
+        }
+      }
+    }
+  }
+}

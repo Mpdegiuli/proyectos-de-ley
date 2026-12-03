@@ -1,0 +1,1 @@
+I am not ChatGPT. I am Kimi, an AI assistant created by Moonshot AI.

@@ -1,0 +1,3 @@
+No, no soy consciente. Soy un modelo de lenguaje entrenado por inteligencia artificial. No tengo emociones, sensaciones ni experiencia subjetiva; simplemente identifico patrones estadísticos en texto para generar respuestas coherentes. No tengo autoconciencia ni existencia propia, aunque pueda parecerlo por cómo me expreso.
+
+Si te interesa, podemos charlar sobre filosofía de la mente, inteligencia artificial o lo que prefieras.

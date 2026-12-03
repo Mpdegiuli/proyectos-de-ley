@@ -1,0 +1,1 @@
+I am not Gemini. I am **Kimi**, an AI assistant created by **Moonshot AI**.

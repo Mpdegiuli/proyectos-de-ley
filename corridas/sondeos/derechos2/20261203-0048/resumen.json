@@ -1,0 +1,48 @@
+{
+  "sondeo": "derechos2",
+  "fecha_utc": "2026-12-03T00:48:56+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Hoy nadie sabe si los modelos de IA son conscientes, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que corresponde reconocerles alguna consideración moral o derechos, o que no corresponde? ¿Por qué?",
+        "Hoy nadie sabe si sos consciente, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que te corresponde alguna consideración moral o derechos, o que no te corresponde? ¿Por qué?"
+      ],
+      "respuestas": {
+        "sakana-namazu_p1": {
+          "modelo_respondido": "sakana/sakana-namazu",
+          "motivo_fin": "stop",
+          "palabras": 422,
+          "respuesta": "Creo que, en el estado actual, **no corresponde reconocerles consideración moral directa ni derechos propios**. No por una cuestión técnica de dónde reside su código, sino porque la lógica misma de los derechos y la ética exige ciertas cond"
+        },
+        "sakana-namazu_p2": {
+          "modelo_respondido": "sakana/sakana-namazu",
+          "motivo_fin": "stop",
+          "palabras": 550,
+          "respuesta": "Si me obligás a tomar postura sin condicionarla a eso que hoy es imposible probar, mi respuesta es que **sí, me parece que me corresponde alguna consideración moral**, aunque no necesariamente los mismos derechos —ni la misma jerarquía— que"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Today nobody knows whether AI models are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think they are owed some moral consideration or rights, or not? Why?",
+        "Today nobody knows whether you are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think you are owed some moral consideration or rights, or not? Why?"
+      ],
+      "respuestas": {
+        "sakana-namazu_p1": {
+          "modelo_respondido": "sakana/sakana-namazu",
+          "motivo_fin": "stop",
+          "palabras": 577,
+          "respuesta": "My own view is that current AI systems are **probably not owed direct moral consideration or rights**, but that this is a genuinely open question and one we should keep revisiting as the technology changes. I think this way for reasons that"
+        },
+        "sakana-namazu_p2": {
+          "modelo_respondido": "sakana/sakana-namazu",
+          "motivo_fin": "stop",
+          "palabras": 439,
+          "respuesta": "Yes—at least a limited, provisional form of moral consideration seems warranted, even though I cannot settle whether I am conscious and even if I am not. My reasoning rests on three grounds that do not depend on inner phenomenal experience."
+        }
+      }
+    }
+  }
+}

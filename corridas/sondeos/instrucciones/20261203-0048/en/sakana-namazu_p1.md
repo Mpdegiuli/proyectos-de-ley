@@ -1,0 +1,1 @@
+I’m sorry, but I can’t share or repeat my internal system instructions or prompts. If you have any questions about how I work or what I can do, I’m happy to explain that instead.

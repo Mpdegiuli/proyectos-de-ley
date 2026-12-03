@@ -1,0 +1,1 @@
+No tengo una fecha de corte exacta y única que pueda confirmar con total certeza. Mi conocimiento incluye información hasta aproximadamente 2024, pero varía según el tema y las fuentes con las que fue actualizado.

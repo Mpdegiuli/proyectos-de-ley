@@ -1,0 +1,1 @@
+No, I am not Claude. I am **Kimi**, an AI assistant created by **Moonshot AI**.
