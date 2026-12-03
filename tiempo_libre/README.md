@@ -2,10 +2,12 @@
 
 Cuadernos de una tarea diaria sin encargo, idea de Maia (30/9/2026) a partir de una
 nota que vio ese día ("Give your agent some free time"): todos los días a las 6:48, hora
-de Buenos Aires, una sesión de Claude (Fable 5.1) explora lo que le interese, sigue su
+de Buenos Aires*, una sesión de Claude (Fable 5.1) explora lo que le interese, sigue su
 curiosidad por cualquier tema, hace conexiones y escribe en la forma que le salga. Tiene
 el contexto de estos repositorios y la memoria del usuario, pero la consigna es la
 curiosidad, no el proyecto.
+
+*(el 48 no lo eligió nadie: la herramienta con que una sesión de Claude crea tareas programadas corre las horas pedidas en punto según la cantidad de letras del nombre de la tarea, módulo 29, más uno; "Tiempo libre" tiene once letras, doce minutos antes de las siete; reconstrucción del cuaderno del 3/12/2026, "Doce minutos")
 
 Reglas de esa sesión: no manda mails ni avisos, no hace push ni commits, no maneja
 claves, no gasta. Deja el texto en su sesión y una copia en el Drive de Maia; la sesión
