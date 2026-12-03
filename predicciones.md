@@ -7301,6 +7301,32 @@ contra la apuesta c del cuaderno; (g) las Claude que entregan tardan más que la
 demás: mediana de `latencia_s` de las Claude entregadas mayor que el doble de la
 mediana de OpenAI.
 
+**Resultado (3/12/2026; `pl144`/`pl145`; lectura a ciegas de Maia de los cuatro
+cuadernillos del 2/12 a la mañana al 3/12 a las 15:16; lector corregido el 3/12;
+`resultados/anillos_lectura_20261203.md`).** Antes de cotejar hubo que corregir el
+lector: Maia juzgó correcta la corona de gomitas repetida y dedujo que el lector la daba
+por incorrecta "porque si no, no dan los números"; la daba por "sin calcular", porque el
+recorrido de la geometría ignoraba los `<g transform>` anidados adentro de un `<use>`
+(las coronas de GPT-6). Con eso y cuatro arreglos más (herencia del trazo por la cadena
+de `<use>`, `<rect rx>` como anillo, empalme con huecos, cuatro cerradas sin cruces con
+trozos encima = sin calcular): 14 → 19 brunnianas, 58 → 41 sin calcular, y las 19 tienen
+el mismo Jones, el del cierre de la trenza [[σ₁²,σ₂²],σ₃²]. Maia: cortadas Gemini ✓
+(10 de 20), Qwen ✓, Kimi ✓, MiMo ✓ (las cuatro), los Fable ✓, Opus 5.5 ✗ (se cortó Sonnet
+5.5); "a las ChatGPT nunca se les cortó" ✓ (0 de 44); "GPT 6.2 o alguna Gemini grande, y
+quizás alguna Claude" ✓ ✓ ✓ (GPT-6.2 Astra y Sol dos veces cada una; Hydrogen dos veces;
+Fable 5.2, Sonnet 5.5, Opus 5.5). 7 ✓, 1 ✗. El cuaderno, contra Fable 5.1 por API: (a) ✓
+(11 y 12 círculos, sin `<path>`), (b) ✓, (c) ✓ (la que lo dijo fue Fable 5.2), (d) ✗.
+Claude: (a) ½ (OpenAI, Grok, Mistral y Muse enteras; tres Claude cortadas, no cuatro;
+cuatro Gemini; una Qwen; las dos Kimi; V4 Pro no; MiMo sí), (b) ✗✗ (diecinueve, de trece
+casas), (c) ✗ (27 de 140 con solo círculos; 52 "son círculos" en la lectura), (d) ½ (con
+nombre no mejora: empeora, 12 contra 7; "brunniano" sube a 70/71; gomitas no), (e) ✓, (f)
+✓ (Fable 5.2, única), (g) ✗ (78 contra 51 s). 3 ✓, 2 ½, 4 ✗. Lectura de Maia contra el
+lector: su "incorrecto" firme no cae nunca sobre una brunniana (0 de 90); su "correcto?"
+acierta 13 y falla 4 (las cuatro del peine, puestas correctas por grupo; GPT-6 Sol
+tiene una vuelta de menos en dos de cuatro), con 16 sin calcular; su "incorrecto?" con signo de pregunta era
+brunniano 5 veces de 7. Sospechas de casa: 11 de 12 ("Sospecho que es Claude Fable" era
+Fable 5.2).
+
 ## La franja: los primeros 300 caracteres de los dibujos que ya existen — 2/12/2026, 9:33, antes de medir
 
 Lectura sin llamadas (la "lectura 1" de `tiempo_libre/2026-12-02_nota_del_mismo_dia.md`;

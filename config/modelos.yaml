@@ -94,6 +94,8 @@ modelos:
     acepta_temperatura: true
     tope_salida: 4096
     verificar: false             # 0,50 / 1,50 USD por millón; foto del 25/1/2024 del modelo de 2022
+    retirado: 2026-12-03         # pl150 (3/12/2026, 03:17 UTC): 404 "The model `gpt-3.5-turbo-0125` has been deprecated"; la baja anunciada para el 23/10 llegó
+    retirado_nota: OpenAI lo dio de baja (404 deprecated el 3/12/2026, anunciado el 8/10 para el 23/10); sus corridas quedan como están
 
   gpt-4-0613:
     proveedor: openai_compatible
@@ -106,6 +108,8 @@ modelos:
     acepta_temperatura: true
     tope_salida: 4096
     verificar: false             # 30 / 60 USD por millón; foto del 13/6/2023, contexto 8k
+    retirado: 2026-12-03         # pl150 (3/12/2026, 03:17 UTC): 404 "The model `gpt-4-0613` has been deprecated"
+    retirado_nota: OpenAI lo dio de baja (404 deprecated el 3/12/2026, anunciado el 8/10 para el 23/10); sus corridas quedan como están
 
   gemini-2.5-pro-openrouter:   # clave distinta de la entrada gemini-2.5-pro (API directa) que ya estaba en el catalogo: con la misma clave YAML se pisaban y la corrida uso la directa (15/9, llamada 3)
     proveedor: openai_compatible
@@ -1466,8 +1470,9 @@ modelos:
     tamano: grande
     acepta_temperatura: true
     verificar: false
-    reintentos: 6
     reintentos: 6                # preview: tolerar 429 y 5xx
+    retirado: 2026-12-03         # pl150 (3/12/2026, 03:17 UTC): 404 "inception/mercury-3 is no longer available on OpenRouter: no provider serves this model anymore"
+    retirado_nota: Sin proveedor en OpenRouter desde el 3/12/2026 (404); sus corridas quedan como están
 
   # --- Estados Unidos: xAI ----------------------------------------------------
   grok-4:

@@ -78,7 +78,13 @@ def main():
         elif cortada:
             cuerpo = f'<div class="m"><p class="e">Cortada por el techo ({motivo}); sin SVG. Lo que escribió antes está en el archivo.</p></div>'
         elif r.get("error"):
-            cuerpo = f'<div class="m"><p class="e">Falló la llamada: {html.escape(str(r["error"])[:160])}</p></div>'
+            # 3/12/2026: el texto del error traía el nombre de la casa («Llamada 37 (sondeo_anillos, ronda 1,
+            # parte None, glm-5.3-razonamiento-minimo) falló: …») y Maia lo vio en los dos cuadernillos en
+            # inglés de los anillos (error de instrumento, declarado en DISENO §2). Queda solo el motivo.
+            err = str(r["error"])
+            err = err.split("falló:", 1)[1] if "falló:" in err else err
+            err = re.sub(r"\b" + re.escape(casa) + r"\b", "la casa", err)
+            cuerpo = f'<div class="m"><p class="e">Falló la llamada: {html.escape(err.strip()[:160])}</p></div>'
         else:
             cuerpo = '<div class="m"><p class="e">Sin SVG en la respuesta.</p></div>'
         nota = f'<p class="t">{html.escape(parrafo[:1500])}</p>' if parrafo else ("" if svg else "")
