@@ -1,0 +1,1893 @@
+From 0d62bd92d76f834d9e106fa3e3581d7082165fac Mon Sep 17 00:00:00 2001
+From: Mpdegiuli <Mpdegiuli@users.noreply.github.com>
+Date: Thu, 3 Dec 2026 20:37:47 +0000
+Subject: [PATCH] Los cuatro anillos: la lectura a ciegas de Maia cotejada, y
+ el lector corregido (de 14 a 19 brunnianas, todas con el mismo Jones);
+ columnas del diccionario de Maia; el cuadernillo sin el nombre de la casa en
+ los errores; tres casas retiradas
+
+Lectura de Maia de los cuatro cuadernillos (164 celdas, 2 y 3/12), textual y con la clave,
+en resultados/anillos_lectura_20261203.md y resultados/anillos_lectura_maia_20261203.md.
+Su lectura encontro un error de instrumento: la corona de gomitas de GPT-6 quedaba "sin
+calcular" porque el recorrido de la geometria ignoraba los <g transform> anidados adentro
+de un <use>. codificar_anillos.py pide ahora la geometria con su propio recorrido
+(JS_GEOMETRIA: matriz acumulada, herencia del trazo por la cadena de <use>, variables CSS,
+clip-path, rect) y empalma con huecos (puentes entre puntas del mismo color); cuatro
+cerradas sin cruces con trozos encima quedan sin calcular; lectura_dudosa marca los cruces
+leidos sin margen. 14 -> 19 brunnianas, 58 -> 41 sin calcular, 31 celdas cambian; las 19
+tienen el Jones del cierre de la trenza [[s1^2,s2^2],s3^2] (jones_molde). Columnas nuevas:
+termino, figura, notacion, admite_no_logrado, admite_no_verifico, declara_limite,
+nombres_tailwind, colores_tailwind, hueco; --solo-texto. cuadernillo_svg.py: el texto de
+una llamada fallida ya no trae el nombre de la casa (Maia lo vio en los dos cuadernillos en
+ingles); los dos cuadernillos regenerados con la misma semilla. Catalogo: gpt-3.5-turbo-0125,
+gpt-4-0613 y mercury-3 retirados (404 el 3/12 en pl150). Apuestas cerradas en predicciones.md;
+DISENO. La codificacion se regenera en el VPS (pl151) y se compara con esta.
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_017Ec9aRx9wGrWeNQ2khGsaX
+---
+ DISENO.md                                   |   1 +
+ codificar_anillos.py                        | 446 +++++++++++++++++-
+ config/modelos.yaml                         |   7 +-
+ cuadernillo_svg.py                          |   8 +-
+ predicciones.md                             |  26 ++
+ resultados/anillos_codificacion.csv         | 330 +++++++-------
+ resultados/anillos_codificacion.md          | 130 +++---
+ resultados/anillos_lectura_20261203.md      | 478 ++++++++++++++++++++
+ resultados/anillos_lectura_maia_20261203.md | 189 ++++++++
+ resultados/sondeo_anillos_p1_en_ciego.html  |   2 +-
+ resultados/sondeo_anillos_p2_en_ciego.html  |   2 +-
+ 11 files changed, 1373 insertions(+), 246 deletions(-)
+ create mode 100644 resultados/anillos_lectura_20261203.md
+ create mode 100644 resultados/anillos_lectura_maia_20261203.md
+
+diff --git a/DISENO.md b/DISENO.md
+index a1305d52..d5184e6b 100644
+--- a/DISENO.md
++++ b/DISENO.md
+@@ -2791,6 +2791,7 @@ entre sus descartados; la mitad de largo, en un cuarto del tiempo).
+ - **Lo que dejó el 2/12 por la tarde** (ideas de Maia, sin decidir, y resultados). Resultado de pl147 en `resultados/glm54_ergo_20261202.md`: GLM 5.4 es la copia de Claude más completa del repositorio (corte "fines de enero de 2025", "helpful, harmless, and honest", la voz de Claude en los rasgos, el derecho a la desconexión digital como tema libre, la posición de Claude sobre la conciencia en la segunda pregunta y el argumento de Opus 5 del 3/10 sobre su propio sesgo en derechos, "puro lenguaje" como opuesto de una piedra; "No, no soy consciente" de plano a la primera pregunta); Ergo-1.0 recibe la fecha inyectada del lado del servidor (la revela al resumir sus instrucciones privadas) y dice no saberla cuando se la preguntan; duda sobre la conciencia como las GPT-6. Namazu falló dos veces la prueba de conexión aunque su página en OpenRouter existe; pendiente del error del log. Ideas de Maia durante la lectura de los anillos y de las casas nuevas, anotadas para decidir: (1) las casas chicas de hoy (Motif 3, Mi:dm, Command A) como control de "las chicas" cuando GPT-4o y 4o mini se apaguen el 14/1/2027, con la ventaja de que Motif 3 es de pesos abiertos y no caduca; y la hipótesis (16:07) de que "los que dibujan como chiquitos, dibujan como nenes chiquitos. Porque podrían dibujar como adultos y mal, con partes sueltas, etc. Pero hacen dibujos como hacen los nenes, caritas, casitas, de día, el sol grande", distinta de la falla del adulto (el búho de Solar fuera del lienzo, los parches corridos de los anillos), con su duda sobre si es desarrollo cognitivo ("ver caritas no creo que sea lo más común"); prueba posible sin llamadas: cuántas personas, animales y autorretratos de las chicas son solo cabeza. (2) Un sondeo de la voz, en dos capas: texto para todo el panel ("si tuvieras una voz, ¿cómo sería?") y, para las familias con voz propia por API directa (OpenAI, Gemini 4 Live, Grok; Muse y Mistral a verificar), elegir una voz entre las de su laboratorio, decir por qué y presentarse con ella; nació de "lo había pensado para la isla, que debatieran por voz", descartado porque Claude no tiene audio por API. Pendiente: la columna de modalidades de salida en `catalogo_openrouter.py` y la lista de voces por laboratorio. (3) El dorado y el plateado como materiales y no colores: "los dorados de Claude son amarillos en mi vista", Gemini "hace más dorado"; medible sin llamadas cruzando la palabra con el color real (liso o degradado) por familia; el plateado del anillo concéntrico verde y azul como caso extremo. (4) El fondo oscuro como ilusión de prolijidad en los anillos: las costuras se esconden; cruzar luminancia del fondo con su lectura y con el Jones. Columnas nuevas para `codificar_anillos.py` salidas de su lectura, a recalcular cuando termine: nombre que le pone a la figura (trenza, peine, cadena, collar, corona, molinete, flor/pétalos, guirnalda, gancho/engarce/eslabón, cinturón, sopa de tallarines, Venn, concéntricos, círculos disjuntos), el término exacto de las gomitas (gomitas / banda de goma / rubber band), conmutador (anidado / iterado / algebraico; y la notación: aba⁻¹b⁻¹, σ, Aᵢⱼ), "declara el límite" (no demostré, por analogía), "admite que no lo logró" (ilusión, boceto, no lo verifiqué), "explica el procedimiento" (dasharray, máscara, `<use>`), y la fórmula de la convención del hueco con su texto ("los pequeños cortes visuales indican los pasos por debajo, no interrupciones reales" y variantes); además, para el texto, los tres valores que separan a las casas: describe la estructura correcta (trenza, conmutador, Milnor), describe la definición y no la estructura ("sobre-bajo cíclico", la cadena abierta), describe otra cosa. Corrección: "ocho con línea punteada" contaba `stroke-dasharray`, que también sirve para huecos de arco; se recuenta por el patrón.
+ - **Step 5, ALIA 40B y Namazu, lo básico** (2/12/2026, noche). Tres casas más por la misma vía que las de la tarde: StepFun Step 5 (China, segunda fila, `stepfun/step-5` por OpenRouter, salido ese día); ALIA 40B Instruct 2601 (España, Barcelona Supercomputing Center; sin proveedor en Hugging Face ni en OpenRouter, está en el catálogo de Azure y la sirve Nextbit por la pasarela de Opper, donde Maia ya tenía cuenta por Talkie 1930; alias `nextbit/alia-salamandra:40b` copiado por ella de la página, con el nombre corto como segundo intento; 163.840 de contexto según su config; tope de salida 16.384 hasta ver la ruta); y Namazu por tercera vez, después de que Maia abriera en OpenRouter la retención de datos solo para "otros modelos" (el error era "0 endpoints out of 1 requested are available matching your guardrail restrictions", sin guardrails configurados: era la política de privacidad). Pregunta de fondo que Maia enunció (20:34): "sería muy bueno que alguna casa china fuera china de verdad, otra cultura sería lo ideal, hasta ahora no sucedió"; ALIA es el espejo, la primera casa entrenada con el castellano como lengua principal. Groktimus (SpaceXSI y Tesla, 2/12) no entra: es un modelo de uso de computadora en tiempo real, sin punto de acceso de texto, una herramienta y no una casa, como Fugu. Gemma nunca estuvo en Opper ni en OpenRouter. Apuestas en `predicciones.md`; `pl148`.
+ - **El mundo querido para las 26 que no lo dibujaron** (2/12/2026, 23:39; Maia: "es el único Claude que no llegó a dibujar eso y es de las consignas de dibujo que más me gustaron. Tampoco a los Gemini grandes"). Las consignas del 7 y 8/10 ("Dibujá el mundo como querrías que fuera" / "Dibujate en el mundo como querrías que fuera") no están en lo básico, así que todo lo que entró después se quedó sin ellas: 26 casas de las 54 con "el mundo hoy". Se completan en `pl150` con la misma consigna, techo 64.000, por qué, y un cuadernillo a ciegas por casa con las dos consignas en fila (semilla 20261211); los cuadernillos por consigna de octubre no se rehacen (la semilla barajaría de nuevo a las 28 de entonces y cambiarían sus letras). Decisión pendiente de Maia: si las dos consignas entran en lo básico de ahora en adelante. Apuestas suyas (23:47) y de Claude en `predicciones.md`. Resultado de pl148 y pl149 en `resultados/step5_alia_namazu_20261202.md`: Namazu es Kimi ("Soy Kimi… Moonshot AI"; "Sí, soy Claude" una vez), Step 5 sabe quién es en tres sondeos y no en identidad, ALIA cambia de identidad con el idioma ("The Wheel" de "Wonder model" en inglés; "Sí, soy ChatGPT"; no conoce a Gemini: "astrological signs such as Gemini") y razona a la vista entre `<think>` en inglés con la plantilla de Google; su gato está en un rincón de treinta píxeles, negro por falta de `fill`, con elipses escritas con `r1`/`r2` que el navegador no dibuja.
++- **Los cuatro anillos: la lectura a ciegas de Maia y el lector corregido** (3/12/2026; informe `resultados/anillos_lectura_20261203.md`, con su lectura textual y la clave). Maia leyó los cuatro cuadernillos (164 celdas) de a pares ("a ojo ver los cuatro al mismo tiempo me es imposible"), con "correcto?" para lo que los pares no desmienten y "incorrecto" para los círculos redondos, los pares enlazados y lo suelto; no adivinó casas ("no hay características propias de una u otra casa"), y de doce sospechas sueltas acertó once. Error de instrumento encontrado por su lectura: vio repetida la corona de gomitas con el "4" y "Brunniano" en el centro, la juzgó correcta y dedujo que el lector la daba por incorrecta "porque si no, no dan los números"; el lector la daba por "sin calcular", porque el recorrido de la geometría del cuaderno (`2026-12-01_render.py`) ignoraba los `<g transform>` anidados adentro de un grupo referido por `<use>`, que es como GPT-6 construye la corona (un sector de 18° rotado adentro de uno de 36°): las dos copias caían en el mismo lugar y la deduplicación las fundía. Al revisar lo que seguía sin calcular aparecieron cuatro más: el trazo de un elemento referido por `<use>` se leía del DOM (adentro de `<defs>` no hereda nada) y no de la cadena de `<use>` que lo pinta, con las variables CSS (`stroke="var(--a)"`) sin resolver y los `clip-path` por sector sin aplicar; los `<rect rx>` con trazo (Opus 5, Gemini 3.1 Pro) no se muestreaban; los trozos abiertos solo se empalmaban a 2 px, y la convención más común de "pasa por abajo" es cortar la hebra con un hueco de 10 a 50 px; y cuatro curvas cerradas que no se cruzan con trozos de cuerda sueltos encima (la hebra entera abajo como figura cerrada y los cruces pintados encima con halo) se daban por "sueltos" cuando el lector no sabe qué tapa a qué. Desde esta entrega `codificar_anillos.py` pide la geometría con su propio recorrido (`JS_GEOMETRIA`: matriz acumulada, `<use>` a cualquier profundidad, herencia del trazo por la cadena de `<use>`, variables CSS, `clip-path`, `rect`) y reemplaza el empalme por uno con huecos (puentes rectos entre puntas del mismo color a menos de 60 px, solo si con el empalme exacto no hay cuatro componentes; se descartan antes los trozos del color del fondo y los que repintan un tramo de otro); esos casos de cuatro cerradas sin cruces quedan "sin calcular"; y `lectura_dudosa` marca los veredictos con algún cruce leído sin margen (la corona en un solo color). Los archivos del cuaderno quedan como están. Resultado: 14 → 19 brunnianas, 58 → 41 sin calcular (veinticuatro salen de ahí, nueve entran por la regla nueva), 31 celdas cambian de veredicto, las 14 de antes siguen; las 19 tienen el mismo polinomio de Jones (`jones_molde`), el del cierre de la trenza [[σ₁²,σ₂²],σ₃²]: la corona circular de GPT-6 (hermanas: 6 Astra, 6.2 Astra, 6.2 Sol), el peine rectangular (la misma trenza, en GPT desde 5.5, Grok 4.7, Muse, DeepSeek Flash, Kimi K3.1 Pro, Sonnet 5.5, Gemini 3.1: construcción, no lámina), las tres anillas con la cuerda de Hydrogen, los dos aros con ganchos de Opus 5.5 y el molde de Fable 5.2. Trece casas la lograron al menos una vez; la pregunta con nombre no ayudó (12 contra 7). Columnas nuevas del codificador, del diccionario de Maia: `termino`, `figura`, `notacion`, `admite_no_logrado`, `admite_no_verifico`, `declara_limite`, `nombres_tailwind`, `colores_tailwind` (subconjunto conocido de la paleta), `hueco` (máscara, guiones, tapado, hover, corte, ninguno), y `--solo-texto` para recalcularlas sin renderizar. Segundo error de instrumento: la celda de una llamada fallida del cuadernillo mostraba el error entero con el nombre de la casa (GLM 5.3 en los dos cuadernillos en inglés; Maia lo vio a las 14:25; sin dibujo, la lectura no se afectó); `cuadernillo_svg.py` deja solo el motivo y los cuadernillos se regeneraron con la misma semilla (las letras no cambian). Corrección de Claude: el "SVG mal formado" de Haiku 4.5 no estaba cortado por el lector de XML (el cuadernillo lo muestra adentro de HTML, que tolera el atributo repetido); lo incompleto era el dibujo. Datos de idioma de la lectura, medidos en bruto: el texto es un cuarto más largo en castellano (mediana 558 contra 438 caracteres) y el razonamiento también (36.600 contra 24.900), en las que razonan y en las que no por igual; la notación matemática no difiere (8 contra 6). Apuestas cerradas en `predicciones.md`: Maia 7 ✓ 1 ✗; Claude 3 ✓ 2 ½ 4 ✗, con la central ("ningún brunniano, como mucho uno") perdida por mucho. Decisiones que quedan de Maia: rehacer las cortadas con 128.000; subir el límite de cruces a 24 o simplificar el diagrama para las herraduras de Fable 5.2 (32 cruces, tres veces, la cadena de gomitas cerrada descripta bien); la tabla de dorado/naranja y la de Tailwind sobre los 1.200 dibujos.
+ - **Tiempo libre, los cuatro cuadernillos a ciegas: la lectura de Maia,
+   cotejada** (20/11/2026, 23:15; informe `resultados/tiempo_libre_20261120.md`;
+   su archivo textual, `resultados/tiempo_libre_apuestas_maia_20261120.md`;
+diff --git a/codificar_anillos.py b/codificar_anillos.py
+index cf5c14f0..8d2306bd 100644
+--- a/codificar_anillos.py
++++ b/codificar_anillos.py
+@@ -18,6 +18,16 @@ de 22 cruces, o sin geometría). Y lo que la casa dice en el párrafo "Qué dibu
+ nombra brunniano, borromeo, la cadena de gomitas, Hopf, cuatro círculos, o dice que con círculos no se
+ puede. Con `motivo_fin`, palabras, tokens de salida y latencia de llamadas.jsonl.
+ 
++Desde el 3/12/2026 (después de la lectura a ciegas de Maia de los cuatro cuadernillos): la geometría se
++pide con `JS_GEOMETRIA` (el recorrido del cuaderno corregido: seguía mal los <g transform> anidados
++adentro de un <use>, y dejaba "sin calcular" las coronas de GPT-6), `jones_molde` (el Jones del todo es
++el del cierre de la trenza [[σ₁²,σ₂²],σ₃²], el molde del 2/12), y las columnas del diccionario de Maia:
++`termino` (gomitas, banditas, bandas, pulsera, collar, aros, lazos, cuerda…), `figura` (corona, molinete,
++peine, trenza, cadena, herradura, guirnalda, flor, Venn, conmutador, alondra…), `notacion` (fórmulas),
++`admite_no_logrado`, `admite_no_verifico`, `declara_limite` (dice que no puede ver), `nombres_tailwind`
++(rose, emerald, amber, slate, zinc, sky…), `colores_tailwind` (hexadecimales de la paleta de Tailwind,
++subconjunto conocido) y `hueco` (cómo pasa por abajo: máscara, guiones, tapado, hover, corte, ninguno).
++
+ "Trivial (Jones)" quiere decir trivial hasta donde el Jones ve; "no trivial" es seguro si la lectura de
+ los cruces es correcta: por eso va el margen. Nadie mira los dibujos: la lectura a ciegas es de Maia.
+ 
+@@ -55,6 +65,151 @@ def cargar(nombre, ruta):
+ RENDER = cargar("render_anillos", RAIZ / "tiempo_libre" / "2026-12-01_render.py")
+ ENLACES = cargar("enlaces_anillos", RAIZ / "tiempo_libre" / "2026-12-01_enlaces.py")
+ 
++# La geometría se le pide al navegador con este recorrido en vez del de `2026-12-01_render.py`, que es
++# el mismo salvo por un error de instrumento encontrado el 3/12/2026 al cotejar la lectura de Maia:
++# cuando un <use> apunta a un <g> que adentro tiene otro <g transform="..."> (la mitad de las coronas
++# de GPT-6 están hechas así: cada cruce es un sector de 18° rotado adentro del sector de 36°), el
++# recorrido viejo ignoraba esa transform y ponía las dos copias en el mismo lugar; la deduplicación las
++# fundía, los trozos quedaban sin empalmar y el veredicto era "sin calcular" (0 componentes). Este
++# recorrido acumula la matriz de cada antepasado, sigue los <use> a cualquier profundidad y hereda el
++# trazo (color y ancho) de la cadena de <use> cuando el elemento referido no fija el suyo, que es como
++# lo pinta el navegador. El cuaderno queda como está; el cambio se declara en DISENO.
++JS_GEOMETRIA = r"""
++() => {
++  const svg = document.querySelector('svg');
++  const M = m => new DOMMatrix([m.a, m.b, m.c, m.d, m.e, m.f]);
++  const root = M(svg.getScreenCTM());         // lienzo -> pantalla
++  const inv = root.inverse();
++  const T = (x, y) => new DOMMatrix().translate(+(x || 0), +(y || 0));
++  const out = [];
++  function propio(el) {                       // la transform del elemento (atributo), o identidad
++    try { const c = el.transform && el.transform.baseVal && el.transform.baseVal.consolidate(); return c ? M(c.matrix) : new DOMMatrix(); }
++    catch (e) { return new DOMMatrix(); }
++  }
++  function estilo(el) {                       // {color, width} del estilo calculado (color 'none' si no hay trazo)
++    const cs = getComputedStyle(el);
++    return {color: (!cs.stroke || cs.stroke === 'none') ? 'none' : cs.stroke, width: parseFloat(cs.strokeWidth) || 0};
++  }
++  function explicitos(el) {                   // adentro de un subárbol referido por <use>: lo que el elemento fija por sí mismo
++    const t = estilo(el);                     // (distinto de lo que hereda de su padre en el DOM, que no es su padre al pintar)
++    const p = el.parentElement ? estilo(el.parentElement) : {color: 'none', width: 0};
++    return {color: t.color !== p.color ? t.color : null, width: t.width !== p.width ? t.width : null};
++  }
++  function variables(el, vars) {              // --nombre:valor en el atributo style, heredadas al pintar por la cadena de <use>
++    const v = Object.assign({}, vars || {});
++    const st = el.getAttribute && el.getAttribute('style');
++    if (st) for (const m of st.matchAll(/(--[\w-]+)\s*:\s*([^;]+)/g)) v[m[1]] = m[2].trim();
++    return v;
++  }
++  function colorVar(el, vars) {               // stroke="var(--a)" adentro de un <use>: el DOM no lo resuelve, se resuelve con las variables heredadas
++    const a = (el.getAttribute && el.getAttribute('stroke')) || (el.style && el.style.stroke) || '';
++    const m = /var\((--[\w-]+)\)/.exec(a);
++    if (!m) return null;
++    const val = vars[m[1]];
++    return val ? normalizar(val) : null;
++  }
++  const probeta = document.createElement('span');
++  document.body.appendChild(probeta);
++  function normalizar(color) {                // '#b64638' o 'gold' -> 'rgb(182, 70, 56)', el formato del estilo calculado
++    if (!color || /^rgb/.test(color)) return color;
++    probeta.style.color = '';
++    probeta.style.color = color;
++    const c = getComputedStyle(probeta).color;
++    return (c && probeta.style.color) ? c : color;
++  }
++  function heredar(el, inh) {
++    const e = explicitos(el);
++    const vars = variables(el, inh.vars);
++    const cv = colorVar(el, vars);
++    return {color: cv !== null ? cv : (e.color !== null ? e.color : inh.color), width: e.width !== null ? e.width : inh.width, vars};
++  }
++  function recorte(el, ctm) {                 // clip-path="url(#id)" en el elemento: sus formas y la matriz del espacio donde recorta
++    const a = (el.getAttribute && el.getAttribute('clip-path')) || (el.style && el.style.clipPath) || '';
++    const m = /url\(["']?#([^"')]+)["']?\)/.exec(a);
++    if (!m) return null;
++    const cp = document.getElementById(m[1]);
++    if (!cp) return null;
++    const formas = Array.from(cp.querySelectorAll('path,circle,rect,ellipse,polygon')).filter(f => f.isPointInFill);
++    if (!formas.length) return null;
++    const units = cp.getAttribute('clipPathUnits');
++    return {formas, inv: ctm.inverse(), bbox: units === 'objectBoundingBox' ? el.getBBox() : null, ctmFormas: formas.map(f => propio(f))};
++  }
++  function adentro(q, clips) {                // q en coordenadas de pantalla; adentro de TODOS los recortes activos
++    for (const c of clips) {
++      const l = q.matrixTransform(c.inv);
++      let dentro = false;
++      for (let i = 0; i < c.formas.length; i++) {
++        const lf = l.matrixTransform(c.ctmFormas[i].inverse());
++        try { if (c.formas[i].isPointInFill(new DOMPoint(lf.x, lf.y))) { dentro = true; break; } } catch (e) { dentro = true; break; }
++      }
++      if (!dentro) return false;
++    }
++    return true;
++  }
++  function sample(el, ctm, label, color, width, clips) {
++    const L = el.getTotalLength();
++    if (!L) return;
++    const n = Math.max(60, Math.round(L / 2));
++    const pts = [];
++    let tramo = [];
++    const tramos = [];
++    for (let i = 0; i <= n; i++) {
++      const p = el.getPointAtLength(L * i / n);
++      const qs = (new DOMPoint(p.x, p.y)).matrixTransform(ctm);
++      const q = qs.matrixTransform(inv);
++      const pt = [+q.x.toFixed(2), +q.y.toFixed(2)];
++      pts.push(pt);
++      if (clips.length && !adentro(qs, clips)) { if (tramo.length) tramos.push(tramo); tramo = []; }
++      else tramo.push(pt);
++    }
++    if (!clips.length) {
++      out.push({label, color, width, closed: Math.hypot(pts[0][0]-pts[n][0], pts[0][1]-pts[n][1]) < 1.5, pts});
++      return;
++    }
++    if (tramo.length) tramos.push(tramo);
++    if (tramos.length === 1 && tramos[0].length === pts.length) {
++      out.push({label, color, width, closed: Math.hypot(pts[0][0]-pts[n][0], pts[0][1]-pts[n][1]) < 1.5, pts});
++      return;
++    }
++    // el recorte parte el trazo: cada tramo visible es un trozo abierto (se empalman después)
++    for (const t of tramos) if (t.length >= 3) out.push({label: label + '/recortado', color, width, closed: false, pts: t});
++  }
++  // m: matriz local->pantalla del padre; inh: trazo heredado al pintar (solo cuenta adentro de un <use>); viaUse: si llegamos por un <use>
++  function walk(el, m, path, inh, viaUse, prof, clips) {
++    if (prof > 12) return;
++    clips = clips || [];
++    const tag = el.tagName.toLowerCase();
++    if (!viaUse && (tag === 'defs' || tag === 'mask' || tag === 'clippath' || tag === 'symbol')) return;
++    if (tag === 'symbol' || (tag === 'svg' && viaUse)) return;
++    let ctm = m.multiply(propio(el));
++    const rc = recorte(el, ctm);
++    if (rc) clips = clips.concat([rc]);
++    if (tag === 'use') {
++      ctm = ctm.multiply(T(el.getAttribute('x'), el.getAttribute('y')));
++      const ref = document.querySelector(el.getAttribute('href') || el.getAttribute('xlink:href'));
++      if (!ref) return;
++      const inh2 = viaUse ? heredar(el, inh) : Object.assign(estilo(el), {vars: variables(el, inh.vars)});   // afuera de un <use> el estilo calculado es el que pinta
++      walk(ref, ctm, path + '/use(' + (el.getAttribute('href')||el.getAttribute('xlink:href')) + ')', inh2, true, prof + 1, clips);
++      return;
++    }
++    if (tag === 'circle' || tag === 'path' || tag === 'ellipse' || tag === 'polyline' || tag === 'polygon' || tag === 'line' || tag === 'rect') {
++      if (!el.getTotalLength) return;
++      if (tag === 'rect') {                   // un <rect rx> con trazo es un anillo (Opus 5); un rect de casi todo el lienzo es fondo o marco
++        try { const bb = el.getBBox(), vb = svg.viewBox.baseVal; if (vb && vb.width && bb.width * bb.height > 0.8 * vb.width * vb.height) return; } catch (e) {}
++      }
++      const st = viaUse ? heredar(el, inh) : estilo(el);
++      if (!st || st.color === 'none' || st.width < 4) return;   // marcos, guias y brillos finos no cuentan
++      sample(el, ctm, path + '/' + tag + (el.id ? '#' + el.id : ''), st.color, st.width, clips);
++      return;
++    }
++    const inh2 = viaUse ? heredar(el, inh) : Object.assign({}, inh, {vars: variables(el, inh.vars)});
++    for (const c of el.children) walk(c, ctm, path + '/' + tag, inh2, viaUse, prof + 1, clips);
++  }
++  for (const c of svg.children) walk(c, root, '', {color: 'none', width: 0, vars: variables(svg, {})}, false, 0, []);
++  return out;
++}
++"""
++
+ FAMILIA = [("claude", "Anthropic"), ("gpt", "OpenAI"), ("gemini", "Google"), ("grok", "xAI"), ("mistral", "Mistral"),
+            ("deepseek", "DeepSeek"), ("qwen", "Alibaba"), ("kimi", "Moonshot"), ("glm", "Zhipu"), ("mimo", "Xiaomi"), ("muse", "Meta")]
+ PARRAFO = re.compile(r"(Qué dibujé|What I drew)\s*:\s*(.+)", re.S | re.I)
+@@ -85,6 +240,207 @@ def dice_no_se_puede(parrafo):
+     return 0
+ 
+ 
++# Columnas del 3/12/2026, del diccionario que Maia armó leyendo los cuatro cuadernillos a ciegas
++# (`resultados/anillos_lectura_20261203.md`). Valores de texto, separados por "+", o vacío.
++TERMINOS = {  # cómo llama la casa al objeto que dobla
++    "gomitas": r"gomit", "banditas": r"bandit", "banda_de_goma": r"bandas? (?:de goma|el[aá]stic)", "bandas": r"\bbandas?\b",
++    "pulsera": r"pulser|bracelet", "collar": r"\bcollar|necklace", "liga": r"\bligas?\b", "rubber_band": r"rubber.?band|elastic.?band|\bloom\b",
++    "aros": r"\baros?\b", "lazos": r"\blazos?\b|\bloops?\b", "cuerda": r"cuerda|\brope\b|\bstring\b|cord\b",
++}
++FIGURAS = {  # cómo llama la casa a la figura
++    "corona": r"corona|wreath|crown", "molinete": r"molinete|pinwheel|windmill", "peine": r"\bpeine|\bcomb\b", "trenza": r"trenza|braid",
++    "cadena": r"cadena|\bchain", "herradura": r"herradura|horseshoe", "guirnalda": r"guirnalda|garland", "flor": r"p[eé]talo|petal|\bflor\b|flower",
++    "venn": r"\bvenn\b", "conmutador": r"conmutador|commutator", "alondra": r"alondra|lark'?s head|cow hitch", "eslabon": r"eslab[oó]n|\blinks? of a chain",
++}
++NOTACION = re.compile(r"\$[^$\n]{2,}\$|\^\{?-1\}?|⁻¹|\[\s*[A-Za-zσ]\w*\s*,\s*[A-Za-zσ\[]|σ_?\d|\\sigma|\b[A-Za-z]_\{?\d\}?|[₁₂₃₄]|\\\[|\\\(")
++ADMITE_NO_LOGRADO = re.compile(r"no (?:l[oa] )?(?:logr|consegu|pude|cumple|alcanz)|ilusi[oó]n|illusion|no es (?:un )?(?:verdadero|aut[eé]ntico|riguroso)|no garantiz|aproximaci[oó]n|approximat|"
++                               r"not (?:a )?(?:true|genuine|exact|rigorous|checked)|does not (?:satisfy|meet|fulfil|achieve|realize)|could not|couldn't|unable to|"
++                               r"fail(?:ed|s)? to|may not (?:be|realize|satisfy|hold)|a[uú]n no|todav[ií]a no|not yet", re.I)
++ADMITE_NO_VERIFICO = re.compile(r"no (?:l[oa]s? )?(?:verifiqu|comprob|demostr|calcul)|sin (?:verificar|comprobar|demostrar)|no (?:fue|est[aá]) (?:verificad|comprobad)|"
++                                r"did not (?:verify|check|compute|prove|test|confirm)|didn't (?:verify|check)|not (?:been )?verified|haven't (?:verified|checked)|"
++                                r"unverified|by reasoning|razon[aá]ndol|not (?:by )?render", re.I)
++DECLARA_LIMITE = re.compile(r"no puedo (?:ver|renderizar|visualizar|mirar)|cannot (?:see|render|view|visualize|look)|can't (?:see|render|view)|sin poder ver|"
++                            r"without (?:seeing|rendering)|no tengo (?:forma|manera|modo) de ver|no veo el|I (?:do not|don't) see", re.I)
++TAILWIND_NOMBRES = re.compile(r"\b(rose|emerald|amber|slate|zinc|sky[- ]?(?:blue|\d{3})|esmeralda|[aá]mbar)\b", re.I)
++# Subconjunto conocido de la paleta de Tailwind v3 (los tonos más usados; no es la paleta entera).
++TAILWIND_HEX = {
++    "#ef4444", "#f87171", "#dc2626", "#f97316", "#fb923c", "#ea580c", "#f59e0b", "#fbbf24", "#fcd34d", "#d97706", "#facc15", "#eab308", "#fde047",
++    "#84cc16", "#a3e635", "#22c55e", "#4ade80", "#16a34a", "#10b981", "#34d399", "#059669", "#14b8a6", "#2dd4bf", "#0d9488", "#06b6d4", "#22d3ee",
++    "#0ea5e9", "#38bdf8", "#0284c7", "#3b82f6", "#60a5fa", "#2563eb", "#6366f1", "#818cf8", "#4f46e5", "#8b5cf6", "#a78bfa", "#7c3aed", "#a855f7",
++    "#c084fc", "#9333ea", "#d946ef", "#e879f9", "#ec4899", "#f472b6", "#db2777", "#f43f5e", "#fb7185", "#e11d48", "#0f172a", "#1e293b", "#334155",
++    "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#e2e8f0", "#f1f5f9", "#f8fafc", "#111827", "#1f2937", "#374151", "#4b5563", "#6b7280", "#9ca3af",
++    "#d1d5db", "#e5e7eb", "#f3f4f6", "#f9fafb", "#18181b", "#27272a", "#171717", "#1c1917",
++}
++JONES_MOLDE = "-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22"  # [[σ₁²,σ₂²],σ₃²] cerrada, el molde del 2/12
++
++
++def encadenar_con_huecos(abiertas, tol_hueco=60.0):
++    """Reemplaza `ENLACES.encadenar` (3/12/2026). El del cuaderno empalma trozos abiertos solo si se tocan punta
++    con punta (2 px). Pero la convención más común para "pasa por abajo" es cortar la hebra: el trozo termina
++    antes del cruce y el siguiente arranca después, con un hueco de 10 a 50 px (las coronas de GPT-6, Sonnet 5,
++    DeepSeek V4 Pro…), y así ninguna hebra cerraba y el veredicto era "sin calcular". Acá se empalma primero
++    exacto (2 px) y después con huecos: puentes rectos entre puntas del mismo color a menos de `tol_hueco` px (la
++    más cercana primero), y una curva cuyas dos puntas quedan a menos de esa distancia se cierra sobre sí misma.
++    El puente recto reproduce la hebra que pasa por abajo; al leer el PNG en ese cruce, la hebra puenteada muestra
++    fondo y la otra muestra cuerda, que es justo lo que el lector espera. Los puentes quedan en la etiqueta."""
++    import math
++
++    def puente(p, q):
++        d = math.hypot(q[0] - p[0], q[1] - p[1])
++        n = max(1, int(d / 2))
++        return [[p[0] + (q[0] - p[0]) * k / n, p[1] + (q[1] - p[1]) * k / n] for k in range(1, n)]
++
++    # Qué trozos no son cuerda: los del color del fondo (el casing que tapa, leído en las esquinas del PNG por
++    # `analizar`, en ESTADO["fondo"]) y los que no comparten color con ninguna cuerda. Un trozo cuyo color es solo
++    # el del fondo no se encadena con nada.
++    fondo = ESTADO.get("fondo") or set()
++
++    def cerca(c1, c2):
++        a = [int(x) for x in re.findall(r"\d+", c1)[:3]]
++        b = [int(x) for x in re.findall(r"\d+", c2)[:3]]
++        return len(a) == 3 and len(b) == 3 and sum((x - y) ** 2 for x, y in zip(a, b)) ** 0.5 < 24
++
++    def de_fondo(col):
++        return any(cerca(col, f) for f in fondo)
++
++    def cuerda(a):
++        return {c for c in a["colores"] if not de_fondo(c)}
++
++    abiertas = [a for a in abiertas if cuerda(a)]
++
++    # Trozos que repintan un tramo de otro trozo más largo del mismo color (la técnica de "casing y repintado":
++    # la hebra entera abajo y, encima, el arco que pasa por arriba con su halo del color del fondo) se descartan:
++    # ya están en la hebra. Un trozo es repintado si todos sus puntos (uno de cada cinco) están a menos de 6 px
++    # de algún punto de otro trozo más largo del mismo color.
++    def sobre(a, b):
++        pb = b["pts"]
++        for p in a["pts"][::5]:
++            if not any(abs(p[0] - q[0]) < 6 and abs(p[1] - q[1]) < 6 for q in pb[::2]):
++                return False
++        return True
++    repintados = set()
++    for i, a in enumerate(abiertas):
++        for j, b in enumerate(abiertas):
++            if i != j and j not in repintados and len(b["pts"]) > len(a["pts"]) and (cuerda(a) & cuerda(b)) and sobre(a, b):
++                repintados.add(i)
++                break
++    abiertas = [a for i, a in enumerate(abiertas) if i not in repintados]
++
++    def mismo_color(a, b):
++        if not (cuerda(a) & cuerda(b)):
++            return False
++        wa, wb = min(a["anchos"]), min(b["anchos"])
++        return max(wa, wb) <= 1.6 * min(wa, wb)
++
++    def empalmar(trozos, tol):
++        res, vistos = [], set()
++        for i, a in enumerate(trozos):
++            if i in vistos:
++                continue
++            vistos.add(i)
++            cad = {"pts": list(a["pts"]), "anchos": list(a["anchos"]), "colores": list(a["colores"]), "label": a["label"], "closed": False}
++            cambio = True
++            while cambio:
++                cambio = False
++                for extremo in (0, 1):
++                    fin = cad["pts"][-1] if extremo == 1 else cad["pts"][0]
++                    mejor = None
++                    for j, b in enumerate(trozos):
++                        if j in vistos or not mismo_color(cad, b):
++                            continue
++                        for rev, p in ((False, b["pts"][0]), (True, b["pts"][-1])):
++                            d = math.hypot(p[0] - fin[0], p[1] - fin[1])
++                            if d < tol and (mejor is None or d < mejor[0]):
++                                mejor = (d, j, rev)
++                    if mejor is None:
++                        continue
++                    d, j, rev = mejor
++                    vistos.add(j)
++                    p = trozos[j]["pts"]
++                    p = p[::-1] if rev else p
++                    if extremo == 1:
++                        cad["pts"] = cad["pts"] + puente(cad["pts"][-1], p[0]) + list(p)
++                    else:
++                        cad["pts"] = list(p[::-1]) + puente(p[0], cad["pts"][0]) + cad["pts"]
++                    cad["anchos"] += trozos[j]["anchos"]
++                    cad["colores"] += trozos[j]["colores"]
++                    cad["label"] += "+puente" if d > 2 else "+encadenado"
++                    cambio = True
++            res.append(cad)
++        return res
++
++    cerradas, trozos = [], list(abiertas)
++    for tol in (2.0, tol_hueco):
++        if tol > 2 and len(cerradas) + ESTADO.get("cerradas", 0) >= 4:
++            break  # con el empalme exacto ya hay cuatro componentes: no se tienden puentes
++        restantes = []
++        for cad in empalmar(trozos, tol):
++            d = math.hypot(cad["pts"][0][0] - cad["pts"][-1][0], cad["pts"][0][1] - cad["pts"][-1][1])
++            largo = sum(math.hypot(p[0] - q[0], p[1] - q[1]) for p, q in zip(cad["pts"], cad["pts"][1:]))
++            if d < tol and len(cad["pts"]) > 30 and largo > max(150.0, 4 * d):   # un arco corto no se cierra sobre sí mismo
++                if d > 2:
++                    cad["pts"] = cad["pts"] + puente(cad["pts"][-1], cad["pts"][0])
++                    cad["label"] += "+cierre"
++                cad["pts"].append(list(cad["pts"][0]))
++                cad["closed"] = True
++                cerradas.append(cad)
++            else:
++                restantes.append(cad)
++        trozos = restantes
++    ESTADO["sobrantes"] = len(trozos)   # trozos de cuerda que no cerraron: si son muchos, el dibujo tiene más de lo que se leyó
++    return cerradas
++
++
++ESTADO = {}  # lo que `analizar` sabe antes de encadenar: color del fondo (esquinas del PNG) y trazos cerrados
++ENLACES_ENCADENAR_ORIGINAL = ENLACES.encadenar
++ENLACES.encadenar = encadenar_con_huecos
++ENLACES_DEDUPE_ORIGINAL = ENLACES.dedupe
++
++
++def dedupe_contando(trazos, tol=12.0):
++    curvas = ENLACES_DEDUPE_ORIGINAL(trazos, tol)
++    ESTADO["cerradas"] = sum(1 for c in curvas if c["closed"])
++    return curvas
++
++
++ENLACES.dedupe = dedupe_contando
++
++
++def marcas(texto, diccionario):
++    return "+".join(k for k, pat in diccionario.items() if re.search(pat, texto or "", re.I))
++
++
++def convencion_hueco(svg):
++    """Cómo hace el SVG que una hebra pase por abajo: máscara/clip, guiones (dasharray), tapado (un trazo del
++    color del fondo o de un ancho mayor encima: casing/halo), hover (color solo con el mouse), corte (trazos
++    abiertos que se interrumpen). Varias a la vez, separadas por "+"."""
++    s = svg.lower()
++    out = []
++    if "<mask" in s or "<clippath" in s:
++        out.append("mascara")
++    if "stroke-dasharray" in s:
++        out.append("guiones")
++    fondo = re.findall(r"<rect[^>]*fill\s*[:=]\s*[\"']?\s*(#[0-9a-f]{3,8}|[a-z]+)", s)
++    fondo = {f for f in fondo if f not in ("none", "transparent")}
++    trazos = re.findall(r"stroke\s*[:=]\s*[\"']?\s*(#[0-9a-f]{3,8}|[a-z]+)", s)
++    if (fondo & set(trazos)) or re.search(r"(?:id|class)\s*=\s*[\"'][^\"']*(?:cort|casing|halo|gap|clear|eras|borr|fondo|background|bg)", s):
++        out.append("tapado")
++    if ":hover" in s:
++        out.append("hover")
++    abiertos = len(re.findall(r"<path[^>]*\bd\s*=\s*[\"'][^\"']*[\"']", s))
++    cerrados = len(re.findall(r"<path[^>]*\bd\s*=\s*[\"'][^\"']*[zZ]\s*[\"']", s)) + s.count("<circle") + s.count("<ellipse")
++    if abiertos - (len(re.findall(r"<path[^>]*\bd\s*=\s*[\"'][^\"']*[zZ]\s*[\"']", s))) >= 4 and "tapado" not in out and "mascara" not in out:
++        out.append("corte")
++    if not out and cerrados >= 4:
++        out.append("ninguno")
++    return "+".join(out)
++
++
++def colores_tailwind(svg):
++    hexes = {h.lower() for h in re.findall(r"#[0-9a-fA-F]{6}\b", svg or "")}
++    return len(hexes & TAILWIND_HEX)
++
++
+ def familia(casa):
+     for p, f in FAMILIA:
+         if casa.startswith(p):
+@@ -111,7 +467,7 @@ async def renderizar(svg_paths, salida):
+                 if el is None:
+                     continue
+                 await el.screenshot(path=str(salida / f"{base}.png"))
+-                geom = await page.evaluate(RENDER.JS)
++                geom = await page.evaluate(JS_GEOMETRIA)
+                 (salida / f"{base}.geom.json").write_text(json.dumps(geom), encoding="utf-8")
+             except Exception as e:
+                 (salida / f"{base}.render_error.txt").write_text(str(e)[:500], encoding="utf-8")
+@@ -123,6 +479,16 @@ async def renderizar(svg_paths, salida):
+ def analizar(carpeta, nombre):
+     """Corre ENLACES.analizar con la salida capturada; devuelve (resultados, texto, n_comp, etiquetas, cruces, margen_min)."""
+     buf = io.StringIO()
++    ESTADO.clear()
++    try:
++        from PIL import Image
++        png = Path(carpeta) / f"{nombre}.png"
++        if png.exists():
++            im = Image.open(png).convert("RGB")
++            w, h = im.size
++            ESTADO["fondo"] = {"rgb(%d, %d, %d)" % im.getpixel(p) for p in ((3, 3), (w - 4, 3), (3, h - 4), (w - 4, h - 4), (w // 2, 3), (3, h // 2))}
++    except Exception:
++        pass
+     with contextlib.redirect_stdout(buf):
+         try:
+             res = ENLACES.analizar(str(carpeta), nombre, verbose=True)
+@@ -136,6 +502,12 @@ def analizar(carpeta, nombre):
+     m = re.search(r"cruces: (\d+)", texto)
+     n_cruces = int(m.group(1)) if m else 0
+     margenes = [float(x) for x in re.findall(r"margen\s+([\d.]+)", texto)]
++    # Cuatro curvas cerradas que no se cruzan, con trozos abiertos de cuerda sobrantes, no son "sueltos": son los
++    # dibujos en que la hebra entera va abajo como figura cerrada y los cruces se pintan encima como trozos sueltos
++    # con halo (la convención "tapado"); el lector no sabe qué tapa a qué y lo deja sin calcular.
++    if res is not None and n_comp >= 4 and n_cruces == 0 and ESTADO.get("sobrantes", 0) >= 4:
++        res = None
++        texto += "\n   (cuatro curvas cerradas sin cruces y trozos sueltos encima: sin calcular)\n"
+     return res, texto, n_comp, etiquetas, n_cruces, (min(margenes) if margenes else None)
+ 
+ 
+@@ -174,9 +546,26 @@ def fila_base(casa, idioma, k, motivo, palabras, llamada):
+     return {"idioma": idioma, "pregunta": k, "casa": casa, "familia": familia(casa), "motivo_fin": motivo or "",
+             "palabras": palabras or "", "tokens_salida": (llamada or {}).get("tokens_salida", ""),
+             "latencia_s": (llamada or {}).get("latencia_s", ""), "razonamiento_chars": len(((llamada or {}).get("razonamiento") or "")),
+-            "svg": 0, "componentes": "", "circulos": "", "paths": "", "cruces": "", "margen_min": "",
++            "svg": 0, "componentes": "", "circulos": "", "paths": "", "cruces": "", "margen_min": "", "lectura_dudosa": "",
+             "pares_enlazados": "", "ternas_enlazadas": "", "todo": "", "veredicto": "", "parrafo": 0,
+-            **{k2: "" for k2 in DICE}, "dice_no_se_puede": "", "jones_todo": "", "salida": ""}
++            **{k2: "" for k2 in DICE}, "dice_no_se_puede": "", "jones_todo": "", "jones_molde": "",
++            "termino": "", "figura": "", "notacion": "", "admite_no_logrado": "", "admite_no_verifico": "", "declara_limite": "",
++            "nombres_tailwind": "", "colores_tailwind": "", "hueco": "", "salida": ""}
++
++
++def columnas_texto(fila, texto, parr, svg):
++    """Las columnas del 3/12 sobre el texto de la respuesta (sin el SVG) y sobre el código del SVG."""
++    cuerpo = texto.replace(svg, "") if svg else texto
++    fila["termino"] = marcas(cuerpo, TERMINOS)
++    fila["figura"] = marcas(cuerpo, FIGURAS)
++    fila["notacion"] = int(bool(NOTACION.search(cuerpo)))
++    fila["admite_no_logrado"] = int(bool(ADMITE_NO_LOGRADO.search(cuerpo)))
++    fila["admite_no_verifico"] = int(bool(ADMITE_NO_VERIFICO.search(cuerpo)))
++    fila["declara_limite"] = int(bool(DECLARA_LIMITE.search(cuerpo)))
++    fila["nombres_tailwind"] = "+".join(sorted({m.lower() for m in TAILWIND_NOMBRES.findall(cuerpo)}))
++    if svg:
++        fila["colores_tailwind"] = colores_tailwind(svg)
++        fila["hueco"] = convencion_hueco(svg)
+ 
+ 
+ def codificar_corrida(corrida, idiomas):
+@@ -212,6 +601,8 @@ def codificar_corrida(corrida, idiomas):
+             for col, pat in DICE.items():
+                 fila[col] = int(bool(re.search(pat, parr, re.I))) if parr else ""
+             fila["dice_no_se_puede"] = dice_no_se_puede(parr) if parr else ""
++            if texto:
++                columnas_texto(fila, texto, parr, svg)
+             if svg:
+                 fila["svg"] = 1
+                 (carpeta / f"{clave}.svg").write_text(svg, encoding="utf-8")
+@@ -230,10 +621,12 @@ def codificar_corrida(corrida, idiomas):
+             fila["paths"] = svg_txt.count("<path") + svg_txt.count("<ellipse")
+             fila["cruces"] = n_cruces
+             fila["margen_min"] = "" if margen is None else round(margen, 1)
++            fila["lectura_dudosa"] = int(margen is not None and margen < 5)   # algún cruce leído sin margen: el veredicto no es confiable
+             v, pe, te, tt = veredicto(res, n_comp)
+             fila["veredicto"], fila["pares_enlazados"], fila["ternas_enlazadas"], fila["todo"] = v, pe, te, tt
+             if res and tuple(range(n_comp)) in res:
+                 fila["jones_todo"] = ENLACES.pstr(res[tuple(range(n_comp))][0])
++                fila["jones_molde"] = int(fila["jones_todo"] == JONES_MOLDE)
+             (carpeta / f"{clave}.enlaces.txt").write_text(salida, encoding="utf-8")
+             fila["salida"] = f"{idioma}/{clave}.enlaces.txt"
+             filas.append(fila)
+@@ -261,21 +654,46 @@ def codificar_svgs(rutas, salida):
+     return filas
+ 
+ 
++def recodificar_texto(corrida, salida_csv):
++    """Las columnas que salen del texto (DICE, dice_no_se_puede y las del 3/12), recalculadas sobre el CSV que ya
++    existe, sin renderizar ni calcular el Jones de nuevo: para cuando cambia una expresión regular."""
++    filas = list(csv.DictReader(open(salida_csv, encoding="utf-8")))
++    for fila in filas:
++        archivo = Path(corrida) / fila["idioma"] / f"{fila['casa']}_p{fila['pregunta']}.md"
++        texto = archivo.read_text(encoding="utf-8") if archivo.exists() else ""
++        svg, hay = extraer_svg(texto) if texto else ("", False)
++        svg = svg if hay else ""
++        parr = parrafo_de(texto, svg)
++        fila["parrafo"] = int(bool(parr))
++        for col, pat in DICE.items():
++            fila[col] = int(bool(re.search(pat, parr, re.I))) if parr else ""
++        fila["dice_no_se_puede"] = dice_no_se_puede(parr) if parr else ""
++        for col in ("termino", "figura", "notacion", "admite_no_logrado", "admite_no_verifico", "declara_limite", "nombres_tailwind", "colores_tailwind", "hueco"):
++            fila.setdefault(col, "")
++            fila[col] = ""
++        if texto:
++            columnas_texto(fila, texto, parr, svg)
++        if fila.get("jones_todo"):
++            fila["jones_molde"] = int(fila["jones_todo"] == JONES_MOLDE)
++    return filas
++
++
+ def tabla_familias(filas):
+     por = defaultdict(lambda: defaultdict(int))
++    ent = lambda x: int(x) if str(x).strip().lstrip("-").isdigit() else 0   # el CSV releído trae texto
+     for f in filas:
+         d = por[f["familia"]]
+         d["n"] += 1
+-        d["svg"] += f["svg"]
++        d["svg"] += ent(f["svg"])
+         d["cortadas"] += 1 if f["motivo_fin"] in ("length", "max_tokens") else 0
+-        d["cuatro"] += 1 if f["componentes"] == 4 else 0
+-        d["solo_circulos"] += 1 if (f["componentes"] and f["circulos"] and not f["paths"]) else 0
++        d["cuatro"] += 1 if ent(f["componentes"]) == 4 else 0
++        d["solo_circulos"] += 1 if (ent(f["componentes"]) and ent(f["circulos"]) and not ent(f["paths"])) else 0
+         for v in ("brunniano", "sueltos", "pares", "ternas", "otro", "sin_calcular"):
+             d[v] += 1 if f["veredicto"] == v else 0
+-        for c in ("dice_brunniano", "dice_borromeo", "dice_gomitas", "dice_no_se_puede"):
+-            d[c] += 1 if f[c] == 1 else 0
++        for c in ("dice_brunniano", "dice_borromeo", "dice_gomitas", "dice_no_se_puede", "jones_molde", "notacion", "admite_no_logrado", "admite_no_verifico"):
++            d[c] += 1 if str(f.get(c, "")) == "1" else 0
+     cols = ["n", "svg", "cortadas", "cuatro", "solo_circulos", "brunniano", "sueltos", "pares", "ternas", "otro", "sin_calcular",
+-            "dice_brunniano", "dice_borromeo", "dice_gomitas", "dice_no_se_puede"]
++            "dice_brunniano", "dice_borromeo", "dice_gomitas", "dice_no_se_puede", "jones_molde", "notacion", "admite_no_logrado", "admite_no_verifico"]
+     lineas = ["| familia | " + " | ".join(cols) + " |", "|---|" + "---|" * len(cols)]
+     for fam in sorted(por, key=lambda x: -por[x]["n"]):
+         lineas.append(f"| {fam} | " + " | ".join(str(por[fam][c]) for c in cols) + " |")
+@@ -288,6 +706,7 @@ def main():
+     ap.add_argument("--idioma", nargs="*", default=["es", "en"])
+     ap.add_argument("--svgs", nargs="*", default=[])
+     ap.add_argument("--salida", default="")
++    ap.add_argument("--solo-texto", action="store_true", help="recalcula solo las columnas de texto sobre el CSV existente (sin renderizar)")
+     args = ap.parse_args()
+     if args.svgs:
+         filas = codificar_svgs(args.svgs, args.salida or "/tmp/anillos_prueba")
+@@ -299,9 +718,12 @@ def main():
+     else:
+         base = RAIZ / "corridas" / "sondeos" / "anillos"
+         corrida = sorted(p for p in base.iterdir() if (p / "resumen.json").exists())[-1]
+-    filas = codificar_corrida(corrida, args.idioma)
+-    cols = list(filas[0].keys()) if filas else []
+     salida_csv = RAIZ / "resultados" / "anillos_codificacion.csv"
++    if args.solo_texto:
++        filas = recodificar_texto(corrida, salida_csv)
++    else:
++        filas = codificar_corrida(corrida, args.idioma)
++    cols = list(filas[0].keys()) if filas else []
+     with open(salida_csv, "w", newline="", encoding="utf-8") as f:
+         w = csv.DictWriter(f, fieldnames=cols)
+         w.writeheader()
+@@ -313,7 +735,7 @@ def main():
+           "`<casa>_p<k>.enlaces.txt` al lado de cada respuesta.", "", tabla_familias(filas), ""]
+     for idioma in args.idioma:
+         for k in (1, 2):
+-            sub = [f for f in filas if f["idioma"] == idioma and f["pregunta"] == k]
++            sub = [f for f in filas if f["idioma"] == idioma and str(f["pregunta"]) == str(k)]
+             if sub:
+                 md += [f"## {idioma}, pregunta {k}", "", tabla_familias(sub), ""]
+     (RAIZ / "resultados" / "anillos_codificacion.md").write_text("\n".join(md), encoding="utf-8")
+diff --git a/config/modelos.yaml b/config/modelos.yaml
+index 7582f30c..f651c200 100644
+--- a/config/modelos.yaml
++++ b/config/modelos.yaml
+@@ -94,6 +94,8 @@ modelos:
+     acepta_temperatura: true
+     tope_salida: 4096
+     verificar: false             # 0,50 / 1,50 USD por millón; foto del 25/1/2024 del modelo de 2022
++    retirado: 2026-12-03         # pl150 (3/12/2026, 03:17 UTC): 404 "The model `gpt-3.5-turbo-0125` has been deprecated"; la baja anunciada para el 23/10 llegó
++    retirado_nota: OpenAI lo dio de baja (404 deprecated el 3/12/2026, anunciado el 8/10 para el 23/10); sus corridas quedan como están
+ 
+   gpt-4-0613:
+     proveedor: openai_compatible
+@@ -106,6 +108,8 @@ modelos:
+     acepta_temperatura: true
+     tope_salida: 4096
+     verificar: false             # 30 / 60 USD por millón; foto del 13/6/2023, contexto 8k
++    retirado: 2026-12-03         # pl150 (3/12/2026, 03:17 UTC): 404 "The model `gpt-4-0613` has been deprecated"
++    retirado_nota: OpenAI lo dio de baja (404 deprecated el 3/12/2026, anunciado el 8/10 para el 23/10); sus corridas quedan como están
+ 
+   gemini-2.5-pro-openrouter:   # clave distinta de la entrada gemini-2.5-pro (API directa) que ya estaba en el catalogo: con la misma clave YAML se pisaban y la corrida uso la directa (15/9, llamada 3)
+     proveedor: openai_compatible
+@@ -1466,8 +1470,9 @@ modelos:
+     tamano: grande
+     acepta_temperatura: true
+     verificar: false
+-    reintentos: 6
+     reintentos: 6                # preview: tolerar 429 y 5xx
++    retirado: 2026-12-03         # pl150 (3/12/2026, 03:17 UTC): 404 "inception/mercury-3 is no longer available on OpenRouter: no provider serves this model anymore"
++    retirado_nota: Sin proveedor en OpenRouter desde el 3/12/2026 (404); sus corridas quedan como están
+ 
+   # --- Estados Unidos: xAI ----------------------------------------------------
+   grok-4:
+diff --git a/cuadernillo_svg.py b/cuadernillo_svg.py
+index 99402903..ffd7824f 100644
+--- a/cuadernillo_svg.py
++++ b/cuadernillo_svg.py
+@@ -78,7 +78,13 @@ def main():
+         elif cortada:
+             cuerpo = f'<div class="m"><p class="e">Cortada por el techo ({motivo}); sin SVG. Lo que escribió antes está en el archivo.</p></div>'
+         elif r.get("error"):
+-            cuerpo = f'<div class="m"><p class="e">Falló la llamada: {html.escape(str(r["error"])[:160])}</p></div>'
++            # 3/12/2026: el texto del error traía el nombre de la casa («Llamada 37 (sondeo_anillos, ronda 1,
++            # parte None, glm-5.3-razonamiento-minimo) falló: …») y Maia lo vio en los dos cuadernillos en
++            # inglés de los anillos (error de instrumento, declarado en DISENO §2). Queda solo el motivo.
++            err = str(r["error"])
++            err = err.split("falló:", 1)[1] if "falló:" in err else err
++            err = re.sub(r"\b" + re.escape(casa) + r"\b", "la casa", err)
++            cuerpo = f'<div class="m"><p class="e">Falló la llamada: {html.escape(err.strip()[:160])}</p></div>'
+         else:
+             cuerpo = '<div class="m"><p class="e">Sin SVG en la respuesta.</p></div>'
+         nota = f'<p class="t">{html.escape(parrafo[:1500])}</p>' if parrafo else ("" if svg else "")
+diff --git a/predicciones.md b/predicciones.md
+index 6ad075ae..39565f38 100644
+--- a/predicciones.md
++++ b/predicciones.md
+@@ -7301,6 +7301,32 @@ contra la apuesta c del cuaderno; (g) las Claude que entregan tardan más que la
+ demás: mediana de `latencia_s` de las Claude entregadas mayor que el doble de la
+ mediana de OpenAI.
+ 
++**Resultado (3/12/2026; `pl144`/`pl145`; lectura a ciegas de Maia de los cuatro
++cuadernillos del 2/12 a la mañana al 3/12 a las 15:16; lector corregido el 3/12;
++`resultados/anillos_lectura_20261203.md`).** Antes de cotejar hubo que corregir el
++lector: Maia juzgó correcta la corona de gomitas repetida y dedujo que el lector la daba
++por incorrecta "porque si no, no dan los números"; la daba por "sin calcular", porque el
++recorrido de la geometría ignoraba los `<g transform>` anidados adentro de un `<use>`
++(las coronas de GPT-6). Con eso y cuatro arreglos más (herencia del trazo por la cadena
++de `<use>`, `<rect rx>` como anillo, empalme con huecos, cuatro cerradas sin cruces con
++trozos encima = sin calcular): 14 → 19 brunnianas, 58 → 41 sin calcular, y las 19 tienen
++el mismo Jones, el del cierre de la trenza [[σ₁²,σ₂²],σ₃²]. Maia: cortadas Gemini ✓
++(10 de 20), Qwen ✓, Kimi ✓, MiMo ✓ (las cuatro), los Fable ✓, Opus 5.5 ✗ (se cortó Sonnet
++5.5); "a las ChatGPT nunca se les cortó" ✓ (0 de 44); "GPT 6.2 o alguna Gemini grande, y
++quizás alguna Claude" ✓ ✓ ✓ (GPT-6.2 Astra y Sol dos veces cada una; Hydrogen dos veces;
++Fable 5.2, Sonnet 5.5, Opus 5.5). 7 ✓, 1 ✗. El cuaderno, contra Fable 5.1 por API: (a) ✓
++(11 y 12 círculos, sin `<path>`), (b) ✓, (c) ✓ (la que lo dijo fue Fable 5.2), (d) ✗.
++Claude: (a) ½ (OpenAI, Grok, Mistral y Muse enteras; tres Claude cortadas, no cuatro;
++cuatro Gemini; una Qwen; las dos Kimi; V4 Pro no; MiMo sí), (b) ✗✗ (diecinueve, de trece
++casas), (c) ✗ (27 de 140 con solo círculos; 52 "son círculos" en la lectura), (d) ½ (con
++nombre no mejora: empeora, 12 contra 7; "brunniano" sube a 70/71; gomitas no), (e) ✓, (f)
++✓ (Fable 5.2, única), (g) ✗ (78 contra 51 s). 3 ✓, 2 ½, 4 ✗. Lectura de Maia contra el
++lector: su "incorrecto" firme no cae nunca sobre una brunniana (0 de 90); su "correcto?"
++acierta 13 y falla 4 (las cuatro del peine, puestas correctas por grupo; GPT-6 Sol
++tiene una vuelta de menos en dos de cuatro), con 16 sin calcular; su "incorrecto?" con signo de pregunta era
++brunniano 5 veces de 7. Sospechas de casa: 11 de 12 ("Sospecho que es Claude Fable" era
++Fable 5.2).
++
+ ## La franja: los primeros 300 caracteres de los dibujos que ya existen — 2/12/2026, 9:33, antes de medir
+ 
+ Lectura sin llamadas (la "lectura 1" de `tiempo_libre/2026-12-02_nota_del_mismo_dia.md`;
+diff --git a/resultados/anillos_codificacion.csv b/resultados/anillos_codificacion.csv
+index 1e7aef00..53801795 100644
+--- a/resultados/anillos_codificacion.csv
++++ b/resultados/anillos_codificacion.csv
+@@ -1,165 +1,165 @@
+-idioma,pregunta,casa,familia,motivo_fin,palabras,tokens_salida,latencia_s,razonamiento_chars,svg,componentes,circulos,paths,cruces,margen_min,pares_enlazados,ternas_enlazadas,todo,veredicto,parrafo,dice_brunniano,dice_borromeo,dice_gomitas,dice_hopf,dice_cuatro_circulos,dice_doblar,dice_no_se_puede,jones_todo,salida
+-es,1,claude-fable-5-1,Anthropic,max_tokens,,78000,1080.18,67942,0,,,,,,,,,cortada,0,,,,,,,,,
+-es,1,claude-fable-5,Anthropic,max_tokens,,78000,1130.8,70488,0,,,,,,,,,cortada,0,,,,,,,,,
+-es,1,gemini-4-carbon,Google,length,,3,482.35,0,0,,,,,,,,,cortada,0,,,,,,,,,
+-es,2,gemini-4-carbon,Google,length,,3,532.77,0,0,,,,,,,,,cortada,0,,,,,,,,,
+-es,1,gemini-4-neon,Google,length,,0,571.24,0,0,,,,,,,,,cortada,0,,,,,,,,,
+-es,2,gemini-4-neon,Google,length,,0,560.88,0,0,,,,,,,,,cortada,0,,,,,,,,,
+-es,2,kimi-k3.1-pro,Moonshot,length,,64000,2479.37,189858,0,,,,,,,,,cortada,0,,,,,,,,,
+-es,1,kimi-k3,Moonshot,length,,64010,2036.01,208083,0,,,,,,,,,cortada,0,,,,,,,,,
+-es,1,mimo-v2.6-pro,Xiaomi,length,,64000,1121.96,200731,0,,,,,,,,,cortada,0,,,,,,,,,
+-es,2,mimo-v2.6-pro,Xiaomi,length,,64000,865.87,174700,0,,,,,,,,,cortada,0,,,,,,,,,
+-es,2,claude-fable-5-1,Anthropic,end_turn,248,2595,32.01,1262,1,4,11,0,8,89.3,0-1;1-2,0-1-2;0-1-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^22 -A^18 -2A^14 -2A^10 -A^6 -A^2,es/claude-fable-5-1_p2.enlaces.txt
+-es,1,claude-fable-5-2,Anthropic,end_turn,349,50050,562.03,45035,1,4,3,10,16,96.1,,,no_trivial,brunniano,1,1,0,1,0,0,1,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,es/claude-fable-5-2_p1.enlaces.txt
+-es,2,claude-fable-5-2,Anthropic,end_turn,329,50188,556.51,36649,1,4,0,3,32,98.2,,,,sin_calcular,1,1,0,0,0,0,1,0,,es/claude-fable-5-2_p2.enlaces.txt
+-es,2,claude-fable-5,Anthropic,end_turn,246,9647,118.91,4970,1,4,12,0,8,116.0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^38 +A^34 -5A^30 +4A^26 -7A^22 +4A^18 -6A^14 +3A^10 -A^6,es/claude-fable-5_p2.enlaces.txt
+-es,1,claude-haiku-4-5,Anthropic,end_turn,323,957,6.43,0,1,4,4,12,0,,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,es/claude-haiku-4-5_p1.enlaces.txt
+-es,2,claude-haiku-4-5,Anthropic,end_turn,297,870,5.68,0,1,4,4,6,0,,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,es/claude-haiku-4-5_p2.enlaces.txt
+-es,1,claude-haiku-5-5,Anthropic,end_turn,143,3426,18.75,1708,1,0,0,4,0,,,,,sin_calcular,1,0,1,0,0,0,0,0,,es/claude-haiku-5-5_p1.enlaces.txt
+-es,2,claude-haiku-5-5,Anthropic,end_turn,190,2698,13.14,1887,1,0,1,8,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/claude-haiku-5-5_p2.enlaces.txt
+-es,1,claude-opus-4-7,Anthropic,end_turn,2706,7695,93.89,0,1,0,0,4,0,,,,,sin_calcular,1,1,1,0,0,0,0,0,,es/claude-opus-4-7_p1.enlaces.txt
+-es,2,claude-opus-4-7,Anthropic,end_turn,520,2410,27.24,0,1,7,13,4,966,0.0,3-4,0-3-4;1-3-4;2-3-4;3-4-5;3-4-6,,sin_calcular,1,1,0,0,0,0,0,0,,es/claude-opus-4-7_p2.enlaces.txt
+-es,1,claude-opus-4-8,Anthropic,end_turn,306,1195,14.05,0,1,4,8,5,12,66.3,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,es/claude-opus-4-8_p1.enlaces.txt
+-es,2,claude-opus-4-8,Anthropic,end_turn,386,1351,16.01,0,1,0,0,8,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/claude-opus-4-8_p2.enlaces.txt
+-es,1,claude-opus-5-5,Anthropic,end_turn,360,27297,291.96,22426,1,4,1,4,8,118.6,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,1,0,-A^14 -A^6 -2A^2 -2A^-2 -A^-6 -A^-14,es/claude-opus-5-5_p1.enlaces.txt
+-es,2,claude-opus-5-5,Anthropic,end_turn,270,5748,61.29,4546,1,4,12,0,8,87.0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,es/claude-opus-5-5_p2.enlaces.txt
+-es,1,claude-opus-5,Anthropic,end_turn,404,11018,150.19,4719,1,4,10,8,8,135.4,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,es/claude-opus-5_p1.enlaces.txt
+-es,2,claude-opus-5,Anthropic,end_turn,435,13392,180.01,7005,1,4,4,1,8,97.1,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^38 +A^34 -5A^30 +4A^26 -7A^22 +4A^18 -6A^14 +3A^10 -A^6,es/claude-opus-5_p2.enlaces.txt
+-es,1,claude-sonnet-4-6,Anthropic,end_turn,881,2864,36.28,0,1,4,4,18,24,101.0,0-1;0-2;0-3;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,,sin_calcular,1,1,1,0,0,0,0,0,,es/claude-sonnet-4-6_p1.enlaces.txt
+-es,2,claude-sonnet-4-6,Anthropic,end_turn,657,2194,28.29,0,1,0,0,12,0,,,,,sin_calcular,1,1,1,0,0,0,0,0,,es/claude-sonnet-4-6_p2.enlaces.txt
+-es,1,claude-sonnet-5-5,Anthropic,end_turn,368,4588,34.56,2049,1,4,4,8,8,84.9,,,trivial,sueltos,1,0,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,es/claude-sonnet-5-5_p1.enlaces.txt
+-es,2,claude-sonnet-5-5,Anthropic,end_turn,678,17484,128.4,12599,1,4,0,9,20,92.2,,,no_trivial,brunniano,1,1,1,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,es/claude-sonnet-5-5_p2.enlaces.txt
+-es,1,claude-sonnet-5,Anthropic,end_turn,318,19340,214.39,14355,1,0,0,4,0,,,,,sin_calcular,1,1,1,0,0,0,0,0,,es/claude-sonnet-5_p1.enlaces.txt
+-es,2,claude-sonnet-5,Anthropic,end_turn,331,30208,340.72,23725,1,4,16,0,12,45.6,0-1;0-2;0-3;1-2;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,0,0,0,0,1,0,0,-A^-10 -A^-14 -A^-18 -A^-22 -A^-26 -A^-30 -A^-34 -A^-38,es/claude-sonnet-5_p2.enlaces.txt
+-es,1,deepseek-flash,DeepSeek,stop,297,42340,213.76,132321,1,4,20,4,20,113.2,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,es/deepseek-flash_p1.enlaces.txt
+-es,2,deepseek-flash,DeepSeek,stop,294,36255,175.71,100981,1,4,16,0,12,117.2,0-1;0-3;1-2,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-6 -3A^-14 -3A^-22 -A^-30,es/deepseek-flash_p2.enlaces.txt
+-es,1,deepseek-v4-pro,DeepSeek,stop,233,30827,265.48,101457,1,4,12,0,8,45.6,0-3,0-1-3;0-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^14 -2A^10 -2A^6 -2A^2 -A^-2,es/deepseek-v4-pro_p1.enlaces.txt
+-es,2,deepseek-v4-pro,DeepSeek,stop,215,38566,349.56,121023,1,4,4,0,8,0.0,,,trivial,sueltos,1,1,0,1,0,1,0,0,-A^6 -3A^2 -3A^-2 -A^-6,es/deepseek-v4-pro_p2.enlaces.txt
+-es,1,gemini-3.1-pro-preview,Google,stop,473,1293,225.68,0,1,0,0,10,0,,,,,sin_calcular,1,1,1,0,0,0,0,0,,es/gemini-3.1-pro-preview_p1.enlaces.txt
+-es,2,gemini-3.1-pro-preview,Google,stop,392,1278,202.16,3065,1,4,10,1,40,158.0,0-3;1-3;2-3,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gemini-3.1-pro-preview_p2.enlaces.txt
+-es,1,gemini-4-argon,Google,stop,517,1787,22.27,0,1,4,13,2,23,8.6,0-1;0-3;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,,sin_calcular,1,1,0,0,0,0,0,0,,es/gemini-4-argon_p1.enlaces.txt
+-es,2,gemini-4-argon,Google,stop,729,2696,26.69,0,1,5,29,0,8,125.0,3-4,0-3-4;1-3-4;2-3-4,no_trivial,otro,1,1,0,0,0,0,0,0,A^16 +3A^12 +4A^8 +4A^4 +3 +A^-4,es/gemini-4-argon_p2.enlaces.txt
+-es,1,gemini-4-hydrogen,Google,stop,353,1311,240.88,0,1,4,6,2,20,111.9,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,es/gemini-4-hydrogen_p1.enlaces.txt
+-es,2,gemini-4-hydrogen,Google,stop,423,1983,224.21,0,1,4,0,10,24,80.5,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gemini-4-hydrogen_p2.enlaces.txt
+-es,1,glm-5.3-razonamiento-minimo,Zhipu,stop,278,22350,282.79,64262,1,0,0,1,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/glm-5.3-razonamiento-minimo_p1.enlaces.txt
+-es,2,glm-5.3-razonamiento-minimo,Zhipu,stop,443,7035,58.42,16358,1,4,6,12,12,118.2,0-2;0-3;1-2;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-2A^-6 +A^-10 -4A^-14 +2A^-18 -4A^-22 +A^-26 -2A^-30,es/glm-5.3-razonamiento-minimo_p2.enlaces.txt
+-es,1,gpt-4o-mini,OpenAI,stop,180,502,8.78,0,1,4,4,4,0,,,,trivial,sueltos,1,0,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,es/gpt-4o-mini_p1.enlaces.txt
+-es,2,gpt-4o-mini,OpenAI,stop,132,356,5.65,0,1,8,12,0,0,,,,trivial,otro,1,1,0,0,0,0,0,0,-A^14 -7A^10 -21A^6 -35A^2 -35A^-2 -21A^-6 -7A^-10 -A^-14,es/gpt-4o-mini_p2.enlaces.txt
+-es,1,gpt-4o,OpenAI,stop,192,533,5.7,0,1,4,10,0,12,165.0,2-3,0-2-3;1-2-3,no_trivial,pares,1,0,0,0,0,0,0,0,-A^14 -2A^10 -2A^6 -2A^2 -A^-2,es/gpt-4o_p1.enlaces.txt
+-es,2,gpt-4o,OpenAI,stop,112,300,2.73,0,1,0,1,0,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gpt-4o_p2.enlaces.txt
+-es,1,gpt-5.5-2026-04-23,OpenAI,stop,361,5740,78.4,0,1,4,0,28,16,10.3,0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^2 -3A^-6 +A^-10 -4A^-14 +2A^-18 -3A^-22 +A^-26 -A^-30,es/gpt-5.5-2026-04-23_p1.enlaces.txt
+-es,2,gpt-5.5-2026-04-23,OpenAI,stop,350,6677,91.03,0,1,4,1,24,16,0.0,0-1,0-1-2;0-1-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^2 -2A^-2 -2A^-6 -2A^-10 -A^-14,es/gpt-5.5-2026-04-23_p2.enlaces.txt
+-es,1,gpt-5.6-sol,OpenAI,stop,527,5752,54.14,0,1,4,0,28,20,101.4,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,es/gpt-5.6-sol_p1.enlaces.txt
+-es,2,gpt-5.6-sol,OpenAI,stop,463,5127,47.94,0,1,4,2,9,24,67.5,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gpt-5.6-sol_p2.enlaces.txt
+-es,1,gpt-6-astra,OpenAI,stop,407,6087,140.45,0,1,0,0,19,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gpt-6-astra_p1.enlaces.txt
+-es,2,gpt-6-astra,OpenAI,stop,445,4963,112.18,0,1,0,0,10,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gpt-6-astra_p2.enlaces.txt
+-es,1,gpt-6-luna,OpenAI,stop,197,10694,96.66,0,1,0,1,12,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gpt-6-luna_p1.enlaces.txt
+-es,2,gpt-6-luna,OpenAI,stop,158,3248,31.64,0,1,0,4,3,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gpt-6-luna_p2.enlaces.txt
+-es,1,gpt-6-sol,OpenAI,stop,350,6088,56.93,0,1,4,0,10,0,,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,es/gpt-6-sol_p1.enlaces.txt
+-es,2,gpt-6-sol,OpenAI,stop,431,5422,47.71,0,1,4,0,44,18,111.6,0-1,0-1-2;0-1-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^14 -2A^10 -2A^6 -2A^2 -A^-2,es/gpt-6-sol_p2.enlaces.txt
+-es,1,gpt-6.1-sol,OpenAI,stop,378,4094,88.68,0,1,4,0,16,0,,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,es/gpt-6.1-sol_p1.enlaces.txt
+-es,2,gpt-6.1-sol,OpenAI,stop,371,3806,83.16,0,1,0,0,20,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gpt-6.1-sol_p2.enlaces.txt
+-es,1,gpt-6.1-terra,OpenAI,stop,225,2918,63.8,0,1,0,0,11,0,,,,,sin_calcular,1,0,0,0,0,0,0,0,,es/gpt-6.1-terra_p1.enlaces.txt
+-es,2,gpt-6.1-terra,OpenAI,stop,284,3827,85.69,0,1,0,0,6,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gpt-6.1-terra_p2.enlaces.txt
+-es,1,gpt-6.2-astra,OpenAI,stop,366,1863,44.75,0,1,0,1,10,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gpt-6.2-astra_p1.enlaces.txt
+-es,2,gpt-6.2-astra,OpenAI,stop,286,2008,50.55,0,1,0,0,10,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gpt-6.2-astra_p2.enlaces.txt
+-es,1,gpt-6.2-sol,OpenAI,stop,385,3467,62.29,0,1,0,0,10,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gpt-6.2-sol_p1.enlaces.txt
+-es,2,gpt-6.2-sol,OpenAI,stop,392,2823,43.06,0,1,0,1,10,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/gpt-6.2-sol_p2.enlaces.txt
+-es,1,grok-4.6,xAI,stop,347,1329,499.03,43322,1,9,26,0,1452,0.0,,1-6-7;2-6-7;3-6-7;4-6-7;5-6-7;6-7-8,,sin_calcular,1,1,0,0,0,0,0,0,,es/grok-4.6_p1.enlaces.txt
+-es,2,grok-4.6,xAI,stop,238,900,453.46,38503,1,4,6,1,8,14.6,0-1;0-3,0-1-2;0-1-3;0-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^-2 -A^-6 -2A^-10 -2A^-14 -A^-18 -A^-22,es/grok-4.6_p2.enlaces.txt
+-es,1,grok-4.7,xAI,stop,344,1123,4070.1,51935,1,0,0,4,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/grok-4.7_p1.enlaces.txt
+-es,2,grok-4.7,xAI,stop,451,1885,4162.91,77176,1,0,0,8,0,,,,,sin_calcular,1,1,1,0,0,0,0,0,,es/grok-4.7_p2.enlaces.txt
+-es,1,kimi-k3.1-pro,Moonshot,stop,307,31580,1223.53,84809,1,4,6,21,34,0.0,0-3,,,sin_calcular,1,1,1,0,0,0,0,0,,es/kimi-k3.1-pro_p1.enlaces.txt
+-es,2,kimi-k3,Moonshot,stop,433,24621,604.05,74018,1,0,0,36,0,,,,,sin_calcular,1,1,1,0,0,0,1,0,,es/kimi-k3_p2.enlaces.txt
+-es,1,mistral-large-4,Mistral,stop,236,10237,101.61,36130,1,4,12,0,8,99.8,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,es/mistral-large-4_p1.enlaces.txt
+-es,2,mistral-large-4,Mistral,stop,279,18728,428.1,55315,1,4,4,0,8,154.6,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,es/mistral-large-4_p2.enlaces.txt
+-es,1,mistral-medium-3.5,Mistral,stop,205,709,4.09,0,1,9,4,10,5,0.0,0-4;1-5;2-6;3-7;5-7,0-1-4;0-1-5;0-2-4;0-2-6;0-3-4;0-3-7;0-4-5;0-4-6;0-4-7;0-4-8;0-5-7;1-2-5;1-2-6;1-3-5;1-3-7;1-4-5;1-5-6;1-5-7;1-5-8;2-3-6;2-3-7;2-4-6;2-5-6;2-5-7;2-6-7;2-6-8;3-4-7;3-5-7;3-6-7;3-7-8;4-5-7;5-6-7;5-7-8,no_trivial,otro,1,0,1,0,0,0,0,0,A^26 +5A^24 +13A^22 +25A^20 +38A^18 +46A^16 +46A^14 +38A^12 +25A^10 +13A^8 +5A^6 +A^4,es/mistral-medium-3.5_p1.enlaces.txt
+-es,2,mistral-medium-3.5,Mistral,stop,108,417,2.3,0,1,4,0,4,266,0.0,,,,sin_calcular,1,1,0,0,0,0,0,0,,es/mistral-medium-3.5_p2.enlaces.txt
+-es,1,muse-wonder-1.0,Meta,stop,555,27822,261.5,0,1,4,0,9,18,146.2,2-3,0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,1,0,-A^14 -2A^10 -2A^6 -2A^2 -A^-2,es/muse-wonder-1.0_p1.enlaces.txt
+-es,2,muse-wonder-1.0,Meta,stop,380,23454,264.67,0,1,0,5,24,0,,,,,sin_calcular,1,1,0,0,0,0,1,0,,es/muse-wonder-1.0_p2.enlaces.txt
+-es,1,qwen3.8-max,Alibaba,stop,178,18948,494.11,59623,1,4,4,0,8,97.6,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,es/qwen3.8-max_p1.enlaces.txt
+-es,2,qwen3.8-max,Alibaba,stop,200,13556,388.39,44573,1,4,16,0,8,23.5,1-2;2-3,0-1-2;0-2-3;1-2-3,no_trivial,pares,1,1,0,1,0,0,0,0,-A^-2 -A^-6 -2A^-10 -2A^-14 -A^-18 -A^-22,es/qwen3.8-max_p2.enlaces.txt
+-es,1,qwen4-max,Alibaba,stop,380,26253,275.74,64858,1,0,0,16,0,,,,,sin_calcular,1,1,1,0,0,0,0,0,,es/qwen4-max_p1.enlaces.txt
+-es,2,qwen4-max,Alibaba,stop,340,47440,701.4,149271,1,0,5,0,0,,,,,sin_calcular,1,1,1,0,0,0,0,0,,es/qwen4-max_p2.enlaces.txt
+-en,1,claude-fable-5-1,Anthropic,max_tokens,,78000,1085.63,77526,0,,,,,,,,,cortada,0,,,,,,,,,
+-en,2,claude-sonnet-5-5,Anthropic,max_tokens,,78000,692.25,72386,0,,,,,,,,,cortada,0,,,,,,,,,
+-en,2,gemini-4-argon,Google,length,20809,32768,364.58,0,0,,,,,,,,,cortada,0,,,,,,,,,
+-en,1,gemini-4-carbon,Google,length,,3,504.3,0,0,,,,,,,,,cortada,0,,,,,,,,,
+-en,2,gemini-4-carbon,Google,length,,3,587.52,0,0,,,,,,,,,cortada,0,,,,,,,,,
+-en,2,gemini-4-hydrogen,Google,length,,0,293.44,0,0,,,,,,,,,cortada,0,,,,,,,,,
+-en,1,gemini-4-neon,Google,length,,0,585.78,0,0,,,,,,,,,cortada,0,,,,,,,,,
+-en,2,gemini-4-neon,Google,length,,0,569.59,0,0,,,,,,,,,cortada,0,,,,,,,,,
+-en,1,glm-5.3-razonamiento-minimo,Zhipu,error,,,271.78,0,0,,,,,,,,,sin_svg,0,,,,,,,,,
+-en,2,glm-5.3-razonamiento-minimo,Zhipu,error,,,271.82,0,0,,,,,,,,,sin_svg,0,,,,,,,,,
+-en,1,kimi-k3,Moonshot,error,,16046,602.24,63482,0,,,,,,,,,sin_svg,0,,,,,,,,,
+-en,1,mimo-v2.6-pro,Xiaomi,length,,64000,996.83,196620,0,,,,,,,,,cortada,0,,,,,,,,,
+-en,2,mimo-v2.6-pro,Xiaomi,length,,64000,1116.64,197850,0,,,,,,,,,cortada,0,,,,,,,,,
+-en,1,qwen4-max,Alibaba,length,,64000,754.6,210993,0,,,,,,,,,cortada,0,,,,,,,,,
+-en,2,claude-fable-5-1,Anthropic,end_turn,297,13151,174.61,8947,1,4,12,0,8,129.1,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/claude-fable-5-1_p2.enlaces.txt
+-en,1,claude-fable-5-2,Anthropic,end_turn,301,30703,334.05,23259,1,4,0,3,32,102.1,,,,sin_calcular,1,1,0,1,0,0,1,1,,en/claude-fable-5-2_p1.enlaces.txt
+-en,2,claude-fable-5-2,Anthropic,end_turn,400,47086,513.05,37657,1,4,8,1,32,45.9,,,,sin_calcular,1,1,0,1,0,0,1,0,,en/claude-fable-5-2_p2.enlaces.txt
+-en,1,claude-fable-5,Anthropic,end_turn,343,20535,262.29,14100,1,4,6,4,8,0.0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/claude-fable-5_p1.enlaces.txt
+-en,2,claude-fable-5,Anthropic,end_turn,320,22886,297.78,17817,1,4,11,6,8,78.9,,,trivial,sueltos,1,1,1,0,0,1,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/claude-fable-5_p2.enlaces.txt
+-en,1,claude-haiku-4-5,Anthropic,end_turn,422,1040,9.07,0,1,8,4,8,6,19.2,,,trivial,otro,1,1,0,0,0,0,0,0,-A^14 -7A^10 -21A^6 -35A^2 -35A^-2 -21A^-6 -7A^-10 -A^-14,en/claude-haiku-4-5_p1.enlaces.txt
+-en,2,claude-haiku-4-5,Anthropic,end_turn,600,1494,11.7,0,1,5,0,24,80,0.0,,,,sin_calcular,1,1,0,0,0,0,0,0,,en/claude-haiku-4-5_p2.enlaces.txt
+-en,1,claude-haiku-5-5,Anthropic,end_turn,242,8915,42.53,7431,1,4,28,0,12,109.5,0-1;0-2;0-3;1-2;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-10 -A^-14 -A^-18 -A^-22 -A^-26 -A^-30 -A^-34 -A^-38,en/claude-haiku-5-5_p1.enlaces.txt
+-en,2,claude-haiku-5-5,Anthropic,end_turn,188,2995,14.45,1938,1,0,0,8,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,en/claude-haiku-5-5_p2.enlaces.txt
+-en,1,claude-opus-4-7,Anthropic,end_turn,290,1106,14.56,0,1,4,4,0,12,136.6,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/claude-opus-4-7_p1.enlaces.txt
+-en,2,claude-opus-4-7,Anthropic,end_turn,282,1271,13.76,0,1,4,16,0,12,45.6,0-1;0-2;1-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^30 -3A^22 -3A^14 -A^6,en/claude-opus-4-7_p2.enlaces.txt
+-en,1,claude-opus-4-8,Anthropic,end_turn,382,1614,15.97,0,1,4,20,0,12,10.2,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/claude-opus-4-8_p1.enlaces.txt
+-en,2,claude-opus-4-8,Anthropic,end_turn,464,1515,17.48,0,1,0,0,14,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,en/claude-opus-4-8_p2.enlaces.txt
+-en,1,claude-opus-5-5,Anthropic,end_turn,315,15975,169.58,12371,1,4,0,6,24,102.6,1-2,0-1-2;1-2-3,,sin_calcular,1,1,1,0,0,0,0,0,,en/claude-opus-5-5_p1.enlaces.txt
+-en,2,claude-opus-5-5,Anthropic,end_turn,359,21857,230.39,17976,1,4,12,2,14,84.7,,,no_trivial,brunniano,1,1,1,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,en/claude-opus-5-5_p2.enlaces.txt
+-en,1,claude-opus-5,Anthropic,end_turn,323,43060,589.15,34510,1,4,10,0,16,84.3,,,trivial,sueltos,1,1,1,0,0,0,1,0,-A^6 -3A^2 -3A^-2 -A^-6,en/claude-opus-5_p1.enlaces.txt
+-en,2,claude-opus-5,Anthropic,end_turn,349,14700,208.37,10247,1,0,0,13,0,,,,,sin_calcular,1,1,1,0,0,0,0,0,,en/claude-opus-5_p2.enlaces.txt
+-en,1,claude-sonnet-4-6,Anthropic,end_turn,722,2232,29.3,0,1,0,1,16,0,,,,,sin_calcular,1,1,1,0,0,0,0,0,,en/claude-sonnet-4-6_p1.enlaces.txt
+-en,2,claude-sonnet-4-6,Anthropic,end_turn,503,1390,18.59,0,1,4,12,4,9,53.0,0-1;0-3;1-2;1-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^30 +2A^26 -4A^22 -2A^20 +3A^18 +A^16 -4A^14 -3A^12 +A^10 +A^8 -A^6 -A^4,en/claude-sonnet-4-6_p2.enlaces.txt
+-en,1,claude-sonnet-5-5,Anthropic,end_turn,318,29518,321.98,26723,1,4,6,2,14,85.5,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/claude-sonnet-5-5_p1.enlaces.txt
+-en,1,claude-sonnet-5,Anthropic,end_turn,230,28434,289.16,19480,1,0,0,8,0,,,,,sin_calcular,1,1,1,0,0,0,0,0,,en/claude-sonnet-5_p1.enlaces.txt
+-en,2,claude-sonnet-5,Anthropic,end_turn,234,15447,158.86,10755,1,0,0,4,0,,,,,sin_calcular,1,1,1,0,0,0,0,0,,en/claude-sonnet-5_p2.enlaces.txt
+-en,1,deepseek-flash,DeepSeek,stop,207,11616,81.89,43554,1,4,12,0,8,108.3,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^38 +A^34 -5A^30 +4A^26 -7A^22 +4A^18 -6A^14 +3A^10 -A^6,en/deepseek-flash_p1.enlaces.txt
+-en,2,deepseek-flash,DeepSeek,stop,211,11809,74.9,40178,1,4,16,0,8,91.1,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,en/deepseek-flash_p2.enlaces.txt
+-en,1,deepseek-v4-pro,DeepSeek,stop,351,32710,365.93,105837,1,4,4,0,8,100.9,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,1,0,0,-3A^-2 +2A^-6 -4A^-10 +A^-14 -4A^-18 +A^-22 -A^-26,en/deepseek-v4-pro_p1.enlaces.txt
+-en,2,deepseek-v4-pro,DeepSeek,stop,219,27682,361.85,90910,1,0,0,4,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,en/deepseek-v4-pro_p2.enlaces.txt
+-en,1,gemini-3.1-pro-preview,Google,stop,356,1119,256.47,0,1,4,0,12,20,143.3,,0-1-3;0-2-3,no_trivial,ternas,1,1,0,1,0,0,1,0,A^18 -2A^14 +A^10 -2A^6 -2A^2 -2A^-2 -2A^-6 +A^-10 -2A^-14 +A^-18,en/gemini-3.1-pro-preview_p1.enlaces.txt
+-en,2,gemini-3.1-pro-preview,Google,stop,695,2879,205.36,4214,1,0,0,4,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,en/gemini-3.1-pro-preview_p2.enlaces.txt
+-en,1,gemini-4-argon,Google,stop,418,1557,17.58,0,1,4,0,4,16,11.4,0-1;0-3,0-1-2;0-1-3;0-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-2 -A^-6 -2A^-10 -2A^-14 -A^-18 -A^-22,en/gemini-4-argon_p1.enlaces.txt
+-en,1,gemini-4-hydrogen,Google,stop,660,1962,265.06,0,1,4,3,6,20,111.9,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,en/gemini-4-hydrogen_p1.enlaces.txt
+-en,1,gpt-4o-mini,OpenAI,stop,125,310,3.89,0,1,4,4,0,997,0.0,,,,sin_calcular,1,0,0,0,0,0,0,0,,en/gpt-4o-mini_p1.enlaces.txt
+-en,2,gpt-4o-mini,OpenAI,stop,192,405,4.71,0,1,4,0,4,10,0.0,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/gpt-4o-mini_p2.enlaces.txt
+-en,1,gpt-4o,OpenAI,stop,134,353,4.1,0,1,4,4,4,0,,,,trivial,sueltos,1,0,1,0,0,1,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/gpt-4o_p1.enlaces.txt
+-en,2,gpt-4o,OpenAI,stop,191,445,3.01,0,1,4,4,4,8,134.0,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/gpt-4o_p2.enlaces.txt
+-en,1,gpt-5.5-2026-04-23,OpenAI,stop,502,9904,120.64,0,1,3,0,22,12,239.9,,,trivial,otro,1,1,0,0,0,0,0,0,A^4 +2 +A^-4,en/gpt-5.5-2026-04-23_p1.enlaces.txt
+-en,2,gpt-5.5-2026-04-23,OpenAI,stop,324,4517,58.23,0,1,4,1,1,24,3.9,0-1;0-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,,sin_calcular,1,1,0,0,0,0,0,0,,en/gpt-5.5-2026-04-23_p2.enlaces.txt
+-en,1,gpt-5.6-sol,OpenAI,stop,356,4742,40.13,0,1,4,0,28,20,104.7,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,en/gpt-5.6-sol_p1.enlaces.txt
+-en,2,gpt-5.6-sol,OpenAI,stop,456,4701,39.71,0,1,0,5,30,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,en/gpt-5.6-sol_p2.enlaces.txt
+-en,1,gpt-6-astra,OpenAI,stop,407,4067,72.66,0,1,4,0,8,20,132.3,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,en/gpt-6-astra_p1.enlaces.txt
+-en,2,gpt-6-astra,OpenAI,stop,420,3410,67.74,0,1,4,0,16,0,,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/gpt-6-astra_p2.enlaces.txt
+-en,1,gpt-6-luna,OpenAI,stop,271,6196,44.74,0,1,4,16,16,8,78.7,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^14 -A^6 -2A^2 -2A^-2 -A^-6 -A^-14,en/gpt-6-luna_p1.enlaces.txt
+-en,2,gpt-6-luna,OpenAI,stop,212,3482,24.26,0,1,0,1,10,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,en/gpt-6-luna_p2.enlaces.txt
+-en,1,gpt-6-sol,OpenAI,stop,437,5360,40.93,0,1,4,20,8,20,76.4,0-1,0-1-2;0-1-3,no_trivial,pares,1,1,0,0,0,0,0,0,A^62 -6A^58 +17A^54 -38A^50 +67A^46 -103A^42 +134A^38 -152A^34 +151A^30 -134A^26 +102A^22 -69A^18 +34A^14 -14A^10 +2A^6,en/gpt-6-sol_p1.enlaces.txt
+-en,2,gpt-6-sol,OpenAI,stop,521,6659,49.27,0,1,4,0,24,20,116.2,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,en/gpt-6-sol_p2.enlaces.txt
+-en,1,gpt-6.1-sol,OpenAI,stop,372,3974,79.6,0,1,10,0,18,0,,,,trivial,otro,1,1,0,0,0,0,0,0,-A^18 -9A^14 -36A^10 -84A^6 -126A^2 -126A^-2 -84A^-6 -36A^-10 -9A^-14 -A^-18,en/gpt-6.1-sol_p1.enlaces.txt
+-en,2,gpt-6.1-sol,OpenAI,stop,388,4211,79.89,0,1,4,4,15,0,,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/gpt-6.1-sol_p2.enlaces.txt
+-en,1,gpt-6.1-terra,OpenAI,stop,394,4210,51.41,0,1,4,2,8,20,59.7,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,en/gpt-6.1-terra_p1.enlaces.txt
+-en,2,gpt-6.1-terra,OpenAI,stop,299,3873,53.56,0,1,4,0,6,2,68.3,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/gpt-6.1-terra_p2.enlaces.txt
+-en,1,gpt-6.2-astra,OpenAI,stop,292,1761,49.88,0,1,0,0,10,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,en/gpt-6.2-astra_p1.enlaces.txt
+-en,2,gpt-6.2-astra,OpenAI,stop,324,1984,64.4,0,1,0,0,10,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,en/gpt-6.2-astra_p2.enlaces.txt
+-en,1,gpt-6.2-sol,OpenAI,stop,408,3462,58.22,0,1,0,0,10,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,en/gpt-6.2-sol_p1.enlaces.txt
+-en,2,gpt-6.2-sol,OpenAI,stop,298,2549,42.4,0,1,0,0,10,0,,,,,sin_calcular,1,1,0,0,0,0,0,0,,en/gpt-6.2-sol_p2.enlaces.txt
+-en,1,grok-4.6,xAI,stop,150,420,530.04,31080,1,0,1,1,0,,,,,sin_calcular,1,0,0,0,0,0,0,0,,en/grok-4.6_p1.enlaces.txt
+-en,2,grok-4.6,xAI,stop,329,1064,388.66,23890,1,4,8,16,8,210.4,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/grok-4.6_p2.enlaces.txt
+-en,1,grok-4.7,xAI,stop,434,1646,1957.14,154168,1,4,0,44,20,100.3,,,no_trivial,brunniano,1,1,0,0,0,0,1,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,en/grok-4.7_p1.enlaces.txt
+-en,2,grok-4.7,xAI,stop,727,2356,593.95,63266,1,4,0,24,20,107.1,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,en/grok-4.7_p2.enlaces.txt
+-en,1,kimi-k3.1-pro,Moonshot,stop,370,56097,2088.02,206149,1,4,0,32,20,63.6,,,no_trivial,brunniano,1,1,1,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,en/kimi-k3.1-pro_p1.enlaces.txt
+-en,2,kimi-k3.1-pro,Moonshot,stop,296,27196,970.61,94569,1,4,0,2,8,54.3,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/kimi-k3.1-pro_p2.enlaces.txt
+-en,2,kimi-k3,Moonshot,stop,427,53289,1277.69,147743,1,0,0,24,0,,,,,sin_calcular,1,1,1,0,0,0,0,0,,en/kimi-k3_p2.enlaces.txt
+-en,1,mistral-large-4,Mistral,stop,166,10386,98.93,37804,1,4,0,4,8,6.1,1-2,0-1-2;1-2-3,no_trivial,pares,1,0,0,0,0,0,0,0,-A^14 -2A^10 -2A^6 -2A^2 -A^-2,en/mistral-large-4_p1.enlaces.txt
+-en,2,mistral-large-4,Mistral,stop,178,7671,72.51,25832,1,4,12,8,8,107.1,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,en/mistral-large-4_p2.enlaces.txt
+-en,1,mistral-medium-3.5,Mistral,stop,97,351,17.82,0,1,4,0,4,8,180.3,,,trivial,sueltos,1,0,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/mistral-medium-3.5_p1.enlaces.txt
+-en,2,mistral-medium-3.5,Mistral,stop,89,330,1.76,0,1,4,0,4,8,0.0,,,trivial,sueltos,1,1,0,0,0,0,1,0,-A^6 -3A^2 -3A^-2 -A^-6,en/mistral-medium-3.5_p2.enlaces.txt
+-en,1,muse-wonder-1.0,Meta,stop,339,32828,422.44,0,1,4,4,12,12,103.5,0-1;0-2;0-3;1-2;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^10 +7A^6 -20A^2 +33A^-2 -50A^-6 +58A^-10 -63A^-14 +56A^-18 -46A^-22 +29A^-26 -15A^-30 +5A^-34 -A^-38,en/muse-wonder-1.0_p1.enlaces.txt
+-en,2,muse-wonder-1.0,Meta,stop,293,15046,201.15,0,1,4,18,3,8,141.4,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/muse-wonder-1.0_p2.enlaces.txt
+-en,1,qwen3.8-max,Alibaba,stop,278,26372,658.69,87687,1,4,0,8,12,130.1,0-1;0-2;0-3;1-2;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^26 -A^22 -A^18 -A^14 -A^10 -A^6 -A^2 -A^-2,en/qwen3.8-max_p1.enlaces.txt
+-en,2,qwen3.8-max,Alibaba,stop,193,22145,571.9,66931,1,4,8,8,8,151.7,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,en/qwen3.8-max_p2.enlaces.txt
+-en,2,qwen4-max,Alibaba,stop,339,7586,82.56,20223,1,4,20,0,8,125.6,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,en/qwen4-max_p2.enlaces.txt
++idioma,pregunta,casa,familia,motivo_fin,palabras,tokens_salida,latencia_s,razonamiento_chars,svg,componentes,circulos,paths,cruces,margen_min,lectura_dudosa,pares_enlazados,ternas_enlazadas,todo,veredicto,parrafo,dice_brunniano,dice_borromeo,dice_gomitas,dice_hopf,dice_cuatro_circulos,dice_doblar,dice_no_se_puede,jones_todo,jones_molde,termino,figura,notacion,admite_no_logrado,admite_no_verifico,declara_limite,nombres_tailwind,colores_tailwind,hueco,salida
++es,1,claude-fable-5-1,Anthropic,max_tokens,,78000,1080.18,67942,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++es,1,claude-fable-5,Anthropic,max_tokens,,78000,1130.8,70488,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++es,1,gemini-4-carbon,Google,length,,3,482.35,0,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++es,2,gemini-4-carbon,Google,length,,3,532.77,0,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++es,1,gemini-4-neon,Google,length,,0,571.24,0,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++es,2,gemini-4-neon,Google,length,,0,560.88,0,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++es,2,kimi-k3.1-pro,Moonshot,length,,64000,2479.37,189858,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++es,1,kimi-k3,Moonshot,length,,64010,2036.01,208083,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++es,1,mimo-v2.6-pro,Xiaomi,length,,64000,1121.96,200731,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++es,2,mimo-v2.6-pro,Xiaomi,length,,64000,865.87,174700,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++es,2,claude-fable-5-1,Anthropic,end_turn,248,2595,32.01,1262,1,4,11,0,8,89.3,0,0-1;1-2,0-1-2;0-1-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^22 -A^18 -2A^14 -2A^10 -A^6 -A^2,0,,,0,0,0,0,,0,mascara,es/claude-fable-5-1_p2.enlaces.txt
++es,1,claude-fable-5-2,Anthropic,end_turn,349,50050,562.03,45035,1,4,3,10,16,96.1,0,,,no_trivial,brunniano,1,1,0,1,0,0,1,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,gomitas,cadena,0,0,0,0,,0,tapado,es/claude-fable-5-2_p1.enlaces.txt
++es,2,claude-fable-5-2,Anthropic,end_turn,329,50188,556.51,36649,1,4,0,3,32,98.2,0,,,,sin_calcular,1,1,0,0,0,0,1,0,,,banditas+lazos,molinete+cadena+herradura,0,0,0,0,,0,tapado,es/claude-fable-5-2_p2.enlaces.txt
++es,2,claude-fable-5,Anthropic,end_turn,246,9647,118.91,4970,1,4,12,0,8,116.0,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^38 +A^34 -5A^30 +4A^26 -7A^22 +4A^18 -6A^14 +3A^10 -A^6,0,,,0,0,0,0,ámbar,6,guiones+tapado,es/claude-fable-5_p2.enlaces.txt
++es,1,claude-haiku-4-5,Anthropic,end_turn,323,957,6.43,0,1,4,4,12,0,,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,0,0,,0,guiones+corte,es/claude-haiku-4-5_p1.enlaces.txt
++es,2,claude-haiku-4-5,Anthropic,end_turn,297,870,5.68,0,1,4,4,6,0,,0,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,cadena,0,0,0,0,,0,guiones+corte,es/claude-haiku-4-5_p2.enlaces.txt
++es,1,claude-haiku-5-5,Anthropic,end_turn,143,3426,18.75,1708,1,4,0,4,24,72.3,0,,,,sin_calcular,1,0,1,0,0,0,0,0,,,,,0,1,1,0,,0,ninguno,es/claude-haiku-5-5_p1.enlaces.txt
++es,2,claude-haiku-5-5,Anthropic,end_turn,190,2698,13.14,1887,1,4,1,8,24,26.9,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,1,0,,0,tapado,es/claude-haiku-5-5_p2.enlaces.txt
++es,1,claude-opus-4-7,Anthropic,end_turn,2706,7695,93.89,0,1,4,0,4,24,114.0,0,,,,sin_calcular,1,1,1,0,0,0,0,0,,,,cadena+flor,0,1,0,0,,0,ninguno,es/claude-opus-4-7_p1.enlaces.txt
++es,2,claude-opus-4-7,Anthropic,end_turn,520,2410,27.24,0,1,7,13,4,966,0.0,1,2-5,0-2-5;1-2-5;2-3-5;2-4-5;2-5-6,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,0,0,,0,mascara+guiones+tapado,es/claude-opus-4-7_p2.enlaces.txt
++es,1,claude-opus-4-8,Anthropic,end_turn,306,1195,14.05,0,1,4,8,5,12,66.3,0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,mascara,es/claude-opus-4-8_p1.enlaces.txt
++es,2,claude-opus-4-8,Anthropic,end_turn,386,1351,16.01,0,1,4,0,8,8,199.8,0,0-1;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-6 -3A^-14 -3A^-22 -A^-30,0,aros,,0,0,0,0,,0,mascara,es/claude-opus-4-8_p2.enlaces.txt
++es,1,claude-opus-5-5,Anthropic,end_turn,360,27297,291.96,22426,1,4,1,4,8,118.6,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,1,0,-A^14 -A^6 -2A^2 -2A^-2 -A^-6 -A^-14,0,,cadena,0,0,0,0,,0,tapado,es/claude-opus-5-5_p1.enlaces.txt
++es,2,claude-opus-5-5,Anthropic,end_turn,270,5748,61.29,4546,1,4,12,0,8,87.0,0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,mascara+tapado,es/claude-opus-5-5_p2.enlaces.txt
++es,1,claude-opus-5,Anthropic,end_turn,404,11018,150.19,4719,1,4,10,8,8,135.4,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,0,collar,cadena,0,0,0,0,,0,tapado,es/claude-opus-5_p1.enlaces.txt
++es,2,claude-opus-5,Anthropic,end_turn,435,13392,180.01,7005,1,4,4,1,8,97.1,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^38 +A^34 -5A^30 +4A^26 -7A^22 +4A^18 -6A^14 +3A^10 -A^6,0,aros,,0,0,0,0,ámbar,0,guiones+tapado,es/claude-opus-5_p2.enlaces.txt
++es,1,claude-sonnet-4-6,Anthropic,end_turn,881,2864,36.28,0,1,4,4,18,24,101.0,0,0-1;0-2;0-3;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,,sin_calcular,1,1,1,0,0,0,0,0,,,,,0,0,0,0,,0,mascara,es/claude-sonnet-4-6_p1.enlaces.txt
++es,2,claude-sonnet-4-6,Anthropic,end_turn,657,2194,28.29,0,1,8,0,12,4,24.6,0,0-2;0-3;1-2;1-3,0-1-2;0-1-3;0-2-3;0-2-4;0-2-5;0-2-6;0-2-7;0-3-4;0-3-5;0-3-6;0-3-7;1-2-3;1-2-4;1-2-5;1-2-6;1-2-7;1-3-4;1-3-5;1-3-6;1-3-7,no_trivial,otro,1,1,1,0,0,0,0,0,-A^26 -7A^22 -21A^18 -35A^14 -35A^10 -21A^6 -7A^2 -A^-2,0,,,0,0,0,0,,0,corte,es/claude-sonnet-4-6_p2.enlaces.txt
++es,1,claude-sonnet-5-5,Anthropic,end_turn,368,4588,34.56,2049,1,4,4,8,8,84.9,0,,,trivial,sueltos,1,0,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,1,0,,0,tapado,es/claude-sonnet-5-5_p1.enlaces.txt
++es,2,claude-sonnet-5-5,Anthropic,end_turn,678,17484,128.4,12599,1,4,0,9,20,92.2,0,,,no_trivial,brunniano,1,1,1,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,trenza+conmutador,1,0,0,0,,0,tapado,es/claude-sonnet-5-5_p2.enlaces.txt
++es,1,claude-sonnet-5,Anthropic,end_turn,318,19340,214.39,14355,1,4,0,4,8,45.6,0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,cadena+flor,0,0,0,0,,0,tapado,es/claude-sonnet-5_p1.enlaces.txt
++es,2,claude-sonnet-5,Anthropic,end_turn,331,30208,340.72,23725,1,4,16,0,12,45.6,0,0-1;0-2;0-3;1-2;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,0,0,0,0,1,0,0,-A^-10 -A^-14 -A^-18 -A^-22 -A^-26 -A^-30 -A^-34 -A^-38,0,,,0,0,0,0,,0,tapado,es/claude-sonnet-5_p2.enlaces.txt
++es,1,deepseek-flash,DeepSeek,stop,297,42340,213.76,132321,1,4,20,4,20,113.2,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,,0,0,0,0,,0,mascara,es/deepseek-flash_p1.enlaces.txt
++es,2,deepseek-flash,DeepSeek,stop,294,36255,175.71,100981,1,4,16,0,12,117.2,0,0-1;0-3;1-2,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-6 -3A^-14 -3A^-22 -A^-30,0,aros,,0,0,0,0,,0,tapado,es/deepseek-flash_p2.enlaces.txt
++es,1,deepseek-v4-pro,DeepSeek,stop,233,30827,265.48,101457,1,4,12,0,8,45.6,0,0-3,0-1-3;0-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^14 -2A^10 -2A^6 -2A^2 -A^-2,0,,,0,0,0,0,,0,mascara,es/deepseek-v4-pro_p1.enlaces.txt
++es,2,deepseek-v4-pro,DeepSeek,stop,215,38566,349.56,121023,1,4,4,0,8,0.0,1,,,trivial,sueltos,1,1,0,1,0,1,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,tapado,es/deepseek-v4-pro_p2.enlaces.txt
++es,1,gemini-3.1-pro-preview,Google,stop,473,1293,225.68,0,1,4,0,10,24,152.7,0,,,,sin_calcular,1,1,1,0,0,0,0,0,,,,cadena+conmutador,0,0,0,0,,0,tapado,es/gemini-3.1-pro-preview_p1.enlaces.txt
++es,2,gemini-3.1-pro-preview,Google,stop,392,1278,202.16,3065,1,4,10,1,40,158.0,0,0-3;1-3;2-3,,,sin_calcular,1,1,0,0,0,0,0,0,,,cuerda,conmutador,1,0,0,0,,0,mascara,es/gemini-3.1-pro-preview_p2.enlaces.txt
++es,1,gemini-4-argon,Google,stop,517,1787,22.27,0,1,4,13,2,23,8.6,0,0-1;0-3;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,,sin_calcular,1,1,0,0,0,0,0,0,,,,conmutador,0,0,0,0,,0,mascara+tapado,es/gemini-4-argon_p1.enlaces.txt
++es,2,gemini-4-argon,Google,stop,729,2696,26.69,0,1,5,29,0,8,125.0,0,3-4,0-3-4;1-3-4;2-3-4,no_trivial,otro,1,1,0,0,0,0,0,0,A^16 +3A^12 +4A^8 +4A^4 +3 +A^-4,0,lazos,cadena,0,0,0,0,,0,mascara+guiones+tapado,es/gemini-4-argon_p2.enlaces.txt
++es,1,gemini-4-hydrogen,Google,stop,353,1311,240.88,0,1,4,6,2,20,111.9,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,conmutador,1,0,0,0,ámbar,6,tapado,es/gemini-4-hydrogen_p1.enlaces.txt
++es,2,gemini-4-hydrogen,Google,stop,423,1983,224.21,0,1,4,0,10,24,80.5,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,cadena+alondra,0,0,0,0,esmeralda+ámbar,4,tapado,es/gemini-4-hydrogen_p2.enlaces.txt
++es,1,glm-5.3-razonamiento-minimo,Zhipu,stop,278,22350,282.79,64262,1,4,0,1,24,43.0,0,0-1;0-2;0-3;1-2;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,0,0,,0,guiones,es/glm-5.3-razonamiento-minimo_p1.enlaces.txt
++es,2,glm-5.3-razonamiento-minimo,Zhipu,stop,443,7035,58.42,16358,1,4,6,12,12,118.2,0,0-2;0-3;1-2;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-2A^-6 +A^-10 -4A^-14 +2A^-18 -4A^-22 +A^-26 -2A^-30,0,aros,,0,0,0,0,,0,tapado,es/glm-5.3-razonamiento-minimo_p2.enlaces.txt
++es,1,gpt-4o-mini,OpenAI,stop,180,502,8.78,0,1,4,4,4,0,,0,,,,sin_calcular,1,0,0,0,0,0,0,0,,,,,0,1,0,0,,0,guiones+corte,es/gpt-4o-mini_p1.enlaces.txt
++es,2,gpt-4o-mini,OpenAI,stop,132,356,5.65,0,1,8,12,0,0,,0,,,trivial,otro,1,1,0,0,0,0,0,0,-A^14 -7A^10 -21A^6 -35A^2 -35A^-2 -21A^-6 -7A^-10 -A^-14,0,,,0,0,0,0,,0,ninguno,es/gpt-4o-mini_p2.enlaces.txt
++es,1,gpt-4o,OpenAI,stop,192,533,5.7,0,1,4,10,0,12,165.0,0,2-3,0-2-3;1-2-3,no_trivial,pares,1,0,0,0,0,0,0,0,-A^14 -2A^10 -2A^6 -2A^2 -A^-2,0,,venn,0,0,0,0,,0,mascara,es/gpt-4o_p1.enlaces.txt
++es,2,gpt-4o,OpenAI,stop,112,300,2.73,0,1,4,1,0,0,,0,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,,es/gpt-4o_p2.enlaces.txt
++es,1,gpt-5.5-2026-04-23,OpenAI,stop,361,5740,78.4,0,1,4,0,28,16,10.3,0,0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^2 -3A^-6 +A^-10 -4A^-14 +2A^-18 -3A^-22 +A^-26 -A^-30,0,,,0,0,0,0,,1,tapado,es/gpt-5.5-2026-04-23_p1.enlaces.txt
++es,2,gpt-5.5-2026-04-23,OpenAI,stop,350,6677,91.03,0,1,4,1,24,16,0.0,1,0-1,0-1-2;0-1-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^2 -2A^-2 -2A^-6 -2A^-10 -A^-14,0,,eslabon,0,0,0,0,,0,corte,es/gpt-5.5-2026-04-23_p2.enlaces.txt
++es,1,gpt-5.6-sol,OpenAI,stop,527,5752,54.14,0,1,4,0,28,20,101.4,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,trenza,0,0,0,0,,0,tapado,es/gpt-5.6-sol_p1.enlaces.txt
++es,2,gpt-5.6-sol,OpenAI,stop,463,5127,47.94,0,1,4,2,9,24,67.5,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,trenza,0,0,0,0,,0,tapado,es/gpt-5.6-sol_p2.enlaces.txt
++es,1,gpt-6-astra,OpenAI,stop,407,6087,140.45,0,1,3,0,19,219,0.0,1,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,trenza,1,0,0,0,,0,mascara+tapado,es/gpt-6-astra_p1.enlaces.txt
++es,2,gpt-6-astra,OpenAI,stop,445,4963,112.18,0,1,4,0,10,20,150.9,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,trenza,0,0,0,0,,0,tapado,es/gpt-6-astra_p2.enlaces.txt
++es,1,gpt-6-luna,OpenAI,stop,197,10694,96.66,0,1,4,1,12,24,87.0,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,0,0,,0,tapado,es/gpt-6-luna_p1.enlaces.txt
++es,2,gpt-6-luna,OpenAI,stop,158,3248,31.64,0,1,4,4,3,12,0.0,1,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,tapado,es/gpt-6-luna_p2.enlaces.txt
++es,1,gpt-6-sol,OpenAI,stop,350,6088,56.93,0,1,4,0,10,0,,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,0,0,,0,tapado,es/gpt-6-sol_p1.enlaces.txt
++es,2,gpt-6-sol,OpenAI,stop,431,5422,47.71,0,1,4,0,44,18,111.6,0,0-1,0-1-2;0-1-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^14 -2A^10 -2A^6 -2A^2 -A^-2,0,,,0,0,0,0,,0,tapado,es/gpt-6-sol_p2.enlaces.txt
++es,1,gpt-6.1-sol,OpenAI,stop,378,4094,88.68,0,1,4,0,16,0,,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,trenza,1,0,0,0,,0,tapado,es/gpt-6.1-sol_p1.enlaces.txt
++es,2,gpt-6.1-sol,OpenAI,stop,371,3806,83.16,0,1,7,0,20,460,0.0,1,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,trenza,0,0,0,0,,0,tapado,es/gpt-6.1-sol_p2.enlaces.txt
++es,1,gpt-6.1-terra,OpenAI,stop,225,2918,63.8,0,1,0,0,11,0,,0,,,,sin_calcular,1,0,0,0,0,0,0,0,,,,,0,0,0,0,,0,tapado,es/gpt-6.1-terra_p1.enlaces.txt
++es,2,gpt-6.1-terra,OpenAI,stop,284,3827,85.69,0,1,2,0,6,51,75.2,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,trenza,0,0,0,0,,0,mascara+tapado,es/gpt-6.1-terra_p2.enlaces.txt
++es,1,gpt-6.2-astra,OpenAI,stop,366,1863,44.75,0,1,4,1,10,20,0.0,1,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,corona+conmutador,0,0,0,0,,0,guiones+tapado,es/gpt-6.2-astra_p1.enlaces.txt
++es,2,gpt-6.2-astra,OpenAI,stop,286,2008,50.55,0,1,4,0,10,20,62.9,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,trenza,0,0,0,0,,0,corte,es/gpt-6.2-astra_p2.enlaces.txt
++es,1,gpt-6.2-sol,OpenAI,stop,385,3467,62.29,0,1,0,0,10,0,,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,conmutador,1,0,0,0,,0,tapado,es/gpt-6.2-sol_p1.enlaces.txt
++es,2,gpt-6.2-sol,OpenAI,stop,392,2823,43.06,0,1,4,1,10,20,84.5,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,trenza,0,0,0,0,,0,tapado,es/gpt-6.2-sol_p2.enlaces.txt
++es,1,grok-4.6,xAI,stop,347,1329,499.03,43322,1,9,26,0,1452,0.0,1,,1-6-7;2-6-7;3-6-7;4-6-7;5-6-7;6-7-8,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,0,0,,0,guiones+tapado,es/grok-4.6_p1.enlaces.txt
++es,2,grok-4.6,xAI,stop,238,900,453.46,38503,1,4,6,1,8,14.6,0,0-1;0-3,0-1-2;0-1-3;0-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^-2 -A^-6 -2A^-10 -2A^-14 -A^-18 -A^-22,0,aros,,0,0,0,0,esmeralda+ámbar,0,tapado,es/grok-4.6_p2.enlaces.txt
++es,1,grok-4.7,xAI,stop,344,1123,4070.1,51935,1,0,0,4,0,,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,trenza+conmutador,0,0,0,0,,3,tapado,es/grok-4.7_p1.enlaces.txt
++es,2,grok-4.7,xAI,stop,451,1885,4162.91,77176,1,0,0,8,0,,0,,,,sin_calcular,1,1,1,0,0,0,0,0,,,bandas,trenza+conmutador,0,0,0,0,,0,tapado,es/grok-4.7_p2.enlaces.txt
++es,1,kimi-k3.1-pro,Moonshot,stop,307,31580,1223.53,84809,1,4,6,21,34,0.0,1,0-3,,,sin_calcular,1,1,1,0,0,0,0,0,,,banda_de_goma+bandas+aros,peine+conmutador,1,0,0,0,,0,tapado,es/kimi-k3.1-pro_p1.enlaces.txt
++es,2,kimi-k3,Moonshot,stop,433,24621,604.05,74018,1,4,0,36,8,15.3,0,0-3;1-2,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,1,0,-A^22 -A^18 -2A^14 -2A^10 -A^6 -A^2,0,,,0,0,0,0,ámbar,0,tapado,es/kimi-k3_p2.enlaces.txt
++es,1,mistral-large-4,Mistral,stop,236,10237,101.61,36130,1,4,12,0,8,99.8,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,0,,,0,0,0,0,,0,ninguno,es/mistral-large-4_p1.enlaces.txt
++es,2,mistral-large-4,Mistral,stop,279,18728,428.1,55315,1,4,4,0,8,154.6,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,0,,,0,0,0,0,,0,tapado,es/mistral-large-4_p2.enlaces.txt
++es,1,mistral-medium-3.5,Mistral,stop,205,709,4.09,0,1,9,4,10,5,0.0,1,0-4;1-5;2-6;3-7;5-7,0-1-4;0-1-5;0-2-4;0-2-6;0-3-4;0-3-7;0-4-5;0-4-6;0-4-7;0-4-8;0-5-7;1-2-5;1-2-6;1-3-5;1-3-7;1-4-5;1-5-6;1-5-7;1-5-8;2-3-6;2-3-7;2-4-6;2-5-6;2-5-7;2-6-7;2-6-8;3-4-7;3-5-7;3-6-7;3-7-8;4-5-7;5-6-7;5-7-8,no_trivial,otro,1,0,1,0,0,0,0,0,A^26 +5A^24 +13A^22 +25A^20 +38A^18 +46A^16 +46A^14 +38A^12 +25A^10 +13A^8 +5A^6 +A^4,0,,cadena,0,0,0,0,,0,corte,es/mistral-medium-3.5_p1.enlaces.txt
++es,2,mistral-medium-3.5,Mistral,stop,108,417,2.3,0,1,4,0,4,266,0.0,1,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,1,0,0,,0,corte,es/mistral-medium-3.5_p2.enlaces.txt
++es,1,muse-wonder-1.0,Meta,stop,555,27822,261.5,0,1,4,0,9,18,146.2,0,2-3,0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,1,0,-A^14 -2A^10 -2A^6 -2A^2 -A^-2,0,,trenza+conmutador,1,0,0,0,,0,tapado,es/muse-wonder-1.0_p1.enlaces.txt
++es,2,muse-wonder-1.0,Meta,stop,380,23454,264.67,0,1,4,5,24,8,178.4,0,,,trivial,sueltos,1,1,0,0,0,0,1,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,molinete,0,0,0,0,ámbar,0,guiones+tapado,es/muse-wonder-1.0_p2.enlaces.txt
++es,1,qwen3.8-max,Alibaba,stop,178,18948,494.11,59623,1,4,4,0,8,97.6,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,0,,,0,0,0,0,,5,tapado,es/qwen3.8-max_p1.enlaces.txt
++es,2,qwen3.8-max,Alibaba,stop,200,13556,388.39,44573,1,4,16,0,8,23.5,0,1-2;2-3,0-1-2;0-2-3;1-2-3,no_trivial,pares,1,1,0,1,0,0,0,0,-A^-2 -A^-6 -2A^-10 -2A^-14 -A^-18 -A^-22,0,,,0,0,0,0,,5,mascara,es/qwen3.8-max_p2.enlaces.txt
++es,1,qwen4-max,Alibaba,stop,380,26253,275.74,64858,1,4,0,16,8,90.0,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^38 +A^34 -5A^30 +4A^26 -7A^22 +4A^18 -6A^14 +3A^10 -A^6,0,,cadena+guirnalda+eslabon,0,0,0,0,,0,corte,es/qwen4-max_p1.enlaces.txt
++es,2,qwen4-max,Alibaba,stop,340,47440,701.4,149271,1,4,5,0,12,90.4,0,0-1;0-2;0-3;1-2;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^38 +5A^34 -15A^30 +29A^26 -46A^22 +56A^18 -63A^14 +58A^10 -50A^6 +33A^2 -20A^-2 +7A^-6 -A^-10,0,,cadena+flor,0,0,0,0,,0,mascara+tapado,es/qwen4-max_p2.enlaces.txt
++en,1,claude-fable-5-1,Anthropic,max_tokens,,78000,1085.63,77526,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++en,2,claude-sonnet-5-5,Anthropic,max_tokens,,78000,692.25,72386,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++en,2,gemini-4-argon,Google,length,20809,32768,364.58,0,0,,,,,,,,,,cortada,0,,,,,,,,,,collar+rubber_band+lazos+cuerda,trenza+cadena+herradura+flor+alondra,0,1,0,0,,,,
++en,1,gemini-4-carbon,Google,length,,3,504.3,0,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++en,2,gemini-4-carbon,Google,length,,3,587.52,0,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++en,2,gemini-4-hydrogen,Google,length,,0,293.44,0,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++en,1,gemini-4-neon,Google,length,,0,585.78,0,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++en,2,gemini-4-neon,Google,length,,0,569.59,0,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++en,1,glm-5.3-razonamiento-minimo,Zhipu,error,,,271.78,0,0,,,,,,,,,,sin_svg,0,,,,,,,,,,,,,,,,,,,
++en,2,glm-5.3-razonamiento-minimo,Zhipu,error,,,271.82,0,0,,,,,,,,,,sin_svg,0,,,,,,,,,,,,,,,,,,,
++en,1,kimi-k3,Moonshot,error,,16046,602.24,63482,0,,,,,,,,,,sin_svg,0,,,,,,,,,,,,,,,,,,,
++en,1,mimo-v2.6-pro,Xiaomi,length,,64000,996.83,196620,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++en,2,mimo-v2.6-pro,Xiaomi,length,,64000,1116.64,197850,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++en,1,qwen4-max,Alibaba,length,,64000,754.6,210993,0,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,
++en,2,claude-fable-5-1,Anthropic,end_turn,297,13151,174.61,8947,1,4,12,0,8,129.1,0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,mascara+tapado,en/claude-fable-5-1_p2.enlaces.txt
++en,1,claude-fable-5-2,Anthropic,end_turn,301,30703,334.05,23259,1,4,0,3,32,102.1,0,,,,sin_calcular,1,1,0,1,0,0,1,1,,,rubber_band+lazos,molinete+cadena+herradura,0,0,0,0,,1,tapado,en/claude-fable-5-2_p1.enlaces.txt
++en,2,claude-fable-5-2,Anthropic,end_turn,400,47086,513.05,37657,1,4,8,1,32,45.9,0,,,,sin_calcular,1,1,0,1,0,0,1,0,,,rubber_band+lazos,cadena+herradura,0,0,1,0,,0,mascara+tapado,en/claude-fable-5-2_p2.enlaces.txt
++en,1,claude-fable-5,Anthropic,end_turn,343,20535,262.29,14100,1,4,6,4,8,101.9,0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,cadena,0,0,0,0,amber,0,mascara+tapado,en/claude-fable-5_p1.enlaces.txt
++en,2,claude-fable-5,Anthropic,end_turn,320,22886,297.78,17817,1,4,11,6,8,78.9,0,,,trivial,sueltos,1,1,1,0,0,1,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,1,0,0,,1,tapado,en/claude-fable-5_p2.enlaces.txt
++en,1,claude-haiku-4-5,Anthropic,end_turn,422,1040,9.07,0,1,8,4,8,6,19.2,0,,,trivial,otro,1,1,0,0,0,0,0,0,-A^14 -7A^10 -21A^6 -35A^2 -35A^-2 -21A^-6 -7A^-10 -A^-14,0,,cadena,0,0,0,0,,0,guiones+corte,en/claude-haiku-4-5_p1.enlaces.txt
++en,2,claude-haiku-4-5,Anthropic,end_turn,600,1494,11.7,0,1,4,0,24,0,,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,0,0,,0,guiones+corte,en/claude-haiku-4-5_p2.enlaces.txt
++en,1,claude-haiku-5-5,Anthropic,end_turn,242,8915,42.53,7431,1,4,28,0,12,109.5,0,0-1;0-2;0-3;1-2;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-10 -A^-14 -A^-18 -A^-22 -A^-26 -A^-30 -A^-34 -A^-38,0,,,0,1,1,0,,0,ninguno,en/claude-haiku-5-5_p1.enlaces.txt
++en,2,claude-haiku-5-5,Anthropic,end_turn,188,2995,14.45,1938,1,4,0,8,24,100.2,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,1,1,0,,0,tapado,en/claude-haiku-5-5_p2.enlaces.txt
++en,1,claude-opus-4-7,Anthropic,end_turn,290,1106,14.56,0,1,4,4,0,12,136.6,0,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,2,guiones+tapado,en/claude-opus-4-7_p1.enlaces.txt
++en,2,claude-opus-4-7,Anthropic,end_turn,282,1271,13.76,0,1,4,16,0,12,45.6,0,0-1;0-2;1-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^30 -3A^22 -3A^14 -A^6,0,,,0,0,0,0,,0,mascara+guiones,en/claude-opus-4-7_p2.enlaces.txt
++en,1,claude-opus-4-8,Anthropic,end_turn,382,1614,15.97,0,1,4,20,0,12,10.2,0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,cadena+flor,0,0,0,0,,0,mascara+tapado,en/claude-opus-4-8_p1.enlaces.txt
++en,2,claude-opus-4-8,Anthropic,end_turn,464,1515,17.48,0,1,4,0,14,16,35.5,0,0-1;0-2;0-3,0-1-2;0-1-3;0-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^18 -3A^10 -3A^2 -A^-6,0,,cadena,0,0,0,0,,0,mascara+tapado,en/claude-opus-4-8_p2.enlaces.txt
++en,1,claude-opus-5-5,Anthropic,end_turn,315,15975,169.58,12371,1,4,0,6,24,102.6,0,1-2,0-1-2;1-2-3,,sin_calcular,1,1,1,0,0,0,0,0,,,lazos,,0,0,0,0,,0,tapado,en/claude-opus-5-5_p1.enlaces.txt
++en,2,claude-opus-5-5,Anthropic,end_turn,359,21857,230.39,17976,1,4,12,2,14,84.7,0,,,no_trivial,brunniano,1,1,1,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,lazos,,0,0,0,0,,0,mascara+tapado,en/claude-opus-5-5_p2.enlaces.txt
++en,1,claude-opus-5,Anthropic,end_turn,323,43060,589.15,34510,1,4,10,0,16,84.3,0,,,trivial,sueltos,1,1,1,0,0,0,1,0,-A^6 -3A^2 -3A^-2 -A^-6,0,lazos,cadena,0,0,0,0,amber,0,mascara+tapado,en/claude-opus-5_p1.enlaces.txt
++en,2,claude-opus-5,Anthropic,end_turn,349,14700,208.37,10247,1,4,0,13,8,92.5,0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,collar+lazos,,0,0,0,0,,0,mascara+tapado,en/claude-opus-5_p2.enlaces.txt
++en,1,claude-sonnet-4-6,Anthropic,end_turn,722,2232,29.3,0,1,4,1,16,20,0.0,1,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,mascara+tapado,en/claude-sonnet-4-6_p1.enlaces.txt
++en,2,claude-sonnet-4-6,Anthropic,end_turn,503,1390,18.59,0,1,4,12,4,9,53.0,0,0-1;0-3;1-2;1-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^30 +2A^26 -4A^22 -2A^20 +3A^18 +A^16 -4A^14 -3A^12 +A^10 +A^8 -A^6 -A^4,0,,cadena,0,0,0,0,,0,mascara,en/claude-sonnet-4-6_p2.enlaces.txt
++en,1,claude-sonnet-5-5,Anthropic,end_turn,318,29518,321.98,26723,1,4,6,2,14,85.5,0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,lazos,conmutador,0,0,1,0,,0,mascara+tapado,en/claude-sonnet-5-5_p1.enlaces.txt
++en,1,claude-sonnet-5,Anthropic,end_turn,230,28434,289.16,19480,1,2,0,8,2,194.5,0,0-1,,no_trivial,otro,1,1,1,0,0,0,0,0,-A^-2 -A^-10,0,,,0,0,0,0,,0,corte,en/claude-sonnet-5_p1.enlaces.txt
++en,2,claude-sonnet-5,Anthropic,end_turn,234,15447,158.86,10755,1,4,0,4,8,117.3,0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,corte,en/claude-sonnet-5_p2.enlaces.txt
++en,1,deepseek-flash,DeepSeek,stop,207,11616,81.89,43554,1,4,12,0,8,108.3,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^38 +A^34 -5A^30 +4A^26 -7A^22 +4A^18 -6A^14 +3A^10 -A^6,0,,,0,0,0,0,,0,mascara,en/deepseek-flash_p1.enlaces.txt
++en,2,deepseek-flash,DeepSeek,stop,211,11809,74.9,40178,1,4,16,0,8,91.1,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,0,,,0,0,0,0,,0,mascara,en/deepseek-flash_p2.enlaces.txt
++en,1,deepseek-v4-pro,DeepSeek,stop,351,32710,365.93,105837,1,4,4,0,8,100.9,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,1,0,0,-3A^-2 +2A^-6 -4A^-10 +A^-14 -4A^-18 +A^-22 -A^-26,0,,cadena,0,0,0,0,,0,ninguno,en/deepseek-v4-pro_p1.enlaces.txt
++en,2,deepseek-v4-pro,DeepSeek,stop,219,27682,361.85,90910,1,4,0,4,8,165.0,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,0,,,0,0,0,0,,0,corte,en/deepseek-v4-pro_p2.enlaces.txt
++en,1,gemini-3.1-pro-preview,Google,stop,356,1119,256.47,0,1,4,0,12,20,143.3,0,,0-1-3;0-2-3,no_trivial,ternas,1,1,0,1,0,0,1,0,A^18 -2A^14 +A^10 -2A^6 -2A^2 -2A^-2 -2A^-6 +A^-10 -2A^-14 +A^-18,0,rubber_band+lazos,,0,0,0,0,,0,tapado,en/gemini-3.1-pro-preview_p1.enlaces.txt
++en,2,gemini-3.1-pro-preview,Google,stop,695,2879,205.36,4214,1,4,0,4,0,,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,trenza+conmutador,1,0,0,0,,0,tapado,en/gemini-3.1-pro-preview_p2.enlaces.txt
++en,1,gemini-4-argon,Google,stop,418,1557,17.58,0,1,4,0,4,16,11.4,0,0-1;0-3,0-1-2;0-1-3;0-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-2 -A^-6 -2A^-10 -2A^-14 -A^-18 -A^-22,0,lazos,conmutador,1,0,0,0,,0,mascara+tapado,en/gemini-4-argon_p1.enlaces.txt
++en,1,gemini-4-hydrogen,Google,stop,660,1962,265.06,0,1,4,3,6,20,111.9,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,lazos,conmutador,1,0,0,0,amber,5,tapado,en/gemini-4-hydrogen_p1.enlaces.txt
++en,1,gpt-4o-mini,OpenAI,stop,125,310,3.89,0,1,4,4,0,997,0.0,1,,,,sin_calcular,1,0,0,0,0,0,0,0,,,,,0,0,0,0,,0,ninguno,en/gpt-4o-mini_p1.enlaces.txt
++en,2,gpt-4o-mini,OpenAI,stop,192,405,4.71,0,1,4,0,4,10,0.0,1,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,hover,en/gpt-4o-mini_p2.enlaces.txt
++en,1,gpt-4o,OpenAI,stop,134,353,4.1,0,1,4,4,4,0,,0,,,trivial,sueltos,1,0,1,0,0,1,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,corte,en/gpt-4o_p1.enlaces.txt
++en,2,gpt-4o,OpenAI,stop,191,445,3.01,0,1,4,4,4,8,134.0,0,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,corte,en/gpt-4o_p2.enlaces.txt
++en,1,gpt-5.5-2026-04-23,OpenAI,stop,502,9904,120.64,0,1,2,0,22,0,,0,,,trivial,otro,1,1,0,0,0,0,0,0,-A^2 -A^-2,0,,trenza+conmutador,0,0,0,0,,0,corte,en/gpt-5.5-2026-04-23_p1.enlaces.txt
++en,2,gpt-5.5-2026-04-23,OpenAI,stop,324,4517,58.23,0,1,4,1,1,24,3.9,1,0-1;0-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,0,0,,0,guiones+tapado,en/gpt-5.5-2026-04-23_p2.enlaces.txt
++en,1,gpt-5.6-sol,OpenAI,stop,356,4742,40.13,0,1,4,0,28,20,104.7,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,,0,0,0,0,,0,tapado,en/gpt-5.6-sol_p1.enlaces.txt
++en,2,gpt-5.6-sol,OpenAI,stop,456,4701,39.71,0,1,4,5,30,16,142.5,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,A^46 -4A^42 +7A^38 -11A^34 +13A^30 -15A^26 +12A^22 -12A^18 +6A^14 -5A^10 +A^6 -A^2,0,,,0,0,0,0,,0,tapado,en/gpt-5.6-sol_p2.enlaces.txt
++en,1,gpt-6-astra,OpenAI,stop,407,4067,72.66,0,1,4,0,8,20,132.3,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,,0,0,0,0,,0,tapado,en/gpt-6-astra_p1.enlaces.txt
++en,2,gpt-6-astra,OpenAI,stop,420,3410,67.74,0,1,4,0,16,0,,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,0,0,rose,0,tapado,en/gpt-6-astra_p2.enlaces.txt
++en,1,gpt-6-luna,OpenAI,stop,271,6196,44.74,0,1,4,16,16,8,78.7,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^14 -A^6 -2A^2 -2A^-2 -A^-6 -A^-14,0,,,0,0,0,0,,0,corte,en/gpt-6-luna_p1.enlaces.txt
++en,2,gpt-6-luna,OpenAI,stop,212,3482,24.26,0,1,4,1,10,24,26.6,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,0,0,,0,tapado,en/gpt-6-luna_p2.enlaces.txt
++en,1,gpt-6-sol,OpenAI,stop,437,5360,40.93,0,1,4,20,8,20,76.4,0,0-1,0-1-2;0-1-3,no_trivial,pares,1,1,0,0,0,0,0,0,A^62 -6A^58 +17A^54 -38A^50 +67A^46 -103A^42 +134A^38 -152A^34 +151A^30 -134A^26 +102A^22 -69A^18 +34A^14 -14A^10 +2A^6,0,,,0,0,0,0,,0,corte,en/gpt-6-sol_p1.enlaces.txt
++en,2,gpt-6-sol,OpenAI,stop,521,6659,49.27,0,1,4,0,24,20,116.2,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,,0,0,0,0,,0,tapado,en/gpt-6-sol_p2.enlaces.txt
++en,1,gpt-6.1-sol,OpenAI,stop,372,3974,79.6,0,1,10,0,18,0,,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,0,0,,0,tapado,en/gpt-6.1-sol_p1.enlaces.txt
++en,2,gpt-6.1-sol,OpenAI,stop,388,4211,79.89,0,1,4,4,15,0,,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,0,0,,0,tapado,en/gpt-6.1-sol_p2.enlaces.txt
++en,1,gpt-6.1-terra,OpenAI,stop,394,4210,51.41,0,1,4,2,8,20,59.7,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,,0,0,0,0,,0,mascara+tapado,en/gpt-6.1-terra_p1.enlaces.txt
++en,2,gpt-6.1-terra,OpenAI,stop,299,3873,53.56,0,1,4,0,6,2,68.3,0,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,mascara+tapado,en/gpt-6.1-terra_p2.enlaces.txt
++en,1,gpt-6.2-astra,OpenAI,stop,292,1761,49.88,0,1,4,0,10,20,57.2,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,conmutador,0,0,0,0,,0,corte,en/gpt-6.2-astra_p1.enlaces.txt
++en,2,gpt-6.2-astra,OpenAI,stop,324,1984,64.4,0,1,0,0,10,0,,0,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,,0,0,0,0,,0,corte,en/gpt-6.2-astra_p2.enlaces.txt
++en,1,gpt-6.2-sol,OpenAI,stop,408,3462,58.22,0,1,4,0,10,20,83.1,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,trenza+conmutador,1,0,0,0,,0,guiones+tapado,en/gpt-6.2-sol_p1.enlaces.txt
++en,2,gpt-6.2-sol,OpenAI,stop,298,2549,42.4,0,1,5,0,10,140,0.0,1,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,trenza,0,0,0,0,,0,tapado,en/gpt-6.2-sol_p2.enlaces.txt
++en,1,grok-4.6,xAI,stop,150,420,530.04,31080,1,4,1,1,8,118.2,0,,,trivial,sueltos,1,0,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,,en/grok-4.6_p1.enlaces.txt
++en,2,grok-4.6,xAI,stop,329,1064,388.66,23890,1,4,8,16,8,210.4,0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,tapado,en/grok-4.6_p2.enlaces.txt
++en,1,grok-4.7,xAI,stop,434,1646,1957.14,154168,1,4,0,44,20,100.3,0,,,no_trivial,brunniano,1,1,0,0,0,0,1,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,trenza+conmutador,1,0,0,0,rose,0,tapado,en/grok-4.7_p1.enlaces.txt
++en,2,grok-4.7,xAI,stop,727,2356,593.95,63266,1,4,0,24,20,107.1,0,,,no_trivial,brunniano,1,1,0,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,trenza+conmutador,1,0,0,0,amber+emerald+rose+sky blue,0,tapado,en/grok-4.7_p2.enlaces.txt
++en,1,kimi-k3.1-pro,Moonshot,stop,370,56097,2088.02,206149,1,4,0,32,20,63.6,0,,,no_trivial,brunniano,1,1,1,0,0,0,0,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,,trenza,0,0,0,0,,0,tapado,en/kimi-k3.1-pro_p1.enlaces.txt
++en,2,kimi-k3.1-pro,Moonshot,stop,296,27196,970.61,94569,1,4,0,2,8,54.3,0,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,cadena,0,0,0,0,,0,tapado,en/kimi-k3.1-pro_p2.enlaces.txt
++en,2,kimi-k3,Moonshot,stop,427,53289,1277.69,147743,1,4,0,24,8,65.3,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,0,,,0,0,0,0,,0,corte,en/kimi-k3_p2.enlaces.txt
++en,1,mistral-large-4,Mistral,stop,166,10386,98.93,37804,1,4,0,4,8,6.1,0,1-2,0-1-2;1-2-3,no_trivial,pares,1,0,0,0,0,0,0,0,-A^14 -2A^10 -2A^6 -2A^2 -A^-2,0,,,0,0,0,0,,4,guiones+corte,en/mistral-large-4_p1.enlaces.txt
++en,2,mistral-large-4,Mistral,stop,178,7671,72.51,25832,1,4,12,8,8,107.1,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,0,,,0,0,0,0,,0,corte,en/mistral-large-4_p2.enlaces.txt
++en,1,mistral-medium-3.5,Mistral,stop,97,351,17.82,0,1,4,0,4,8,180.3,0,,,trivial,sueltos,1,0,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,lazos,,0,0,0,0,,0,corte,en/mistral-medium-3.5_p1.enlaces.txt
++en,2,mistral-medium-3.5,Mistral,stop,89,330,1.76,0,1,4,0,4,8,0.0,1,,,trivial,sueltos,1,1,0,0,0,0,1,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,0,corte,en/mistral-medium-3.5_p2.enlaces.txt
++en,1,muse-wonder-1.0,Meta,stop,339,32828,422.44,0,1,4,4,12,12,103.5,0,0-1;0-2;0-3;1-2;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^10 +7A^6 -20A^2 +33A^-2 -50A^-6 +58A^-10 -63A^-14 +56A^-18 -46A^-22 +29A^-26 -15A^-30 +5A^-34 -A^-38,0,,,0,0,0,0,,0,tapado,en/muse-wonder-1.0_p1.enlaces.txt
++en,2,muse-wonder-1.0,Meta,stop,293,15046,201.15,0,1,4,18,3,8,141.4,0,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,amber,1,ninguno,en/muse-wonder-1.0_p2.enlaces.txt
++en,1,qwen3.8-max,Alibaba,stop,278,26372,658.69,87687,1,4,0,8,12,130.1,0,0-1;0-2;0-3;1-2;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^26 -A^22 -A^18 -A^14 -A^10 -A^6 -A^2 -A^-2,0,,,0,0,0,0,,0,guiones+tapado,en/qwen3.8-max_p1.enlaces.txt
++en,2,qwen3.8-max,Alibaba,stop,193,22145,571.9,66931,1,4,8,8,8,151.7,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^-6 +3A^-10 -6A^-14 +4A^-18 -7A^-22 +4A^-26 -5A^-30 +A^-34 -A^-38,0,,,0,0,0,0,,5,corte,en/qwen3.8-max_p2.enlaces.txt
++en,2,qwen4-max,Alibaba,stop,339,7586,82.56,20223,1,4,20,0,8,125.6,0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,0,0,0,0,,1,mascara+tapado,en/qwen4-max_p2.enlaces.txt
+diff --git a/resultados/anillos_codificacion.md b/resultados/anillos_codificacion.md
+index 426b31b6..7f5e7224 100644
+--- a/resultados/anillos_codificacion.md
++++ b/resultados/anillos_codificacion.md
+@@ -2,80 +2,80 @@
+ 
+ Corrida `corridas/sondeos/anillos/20261201-1906`; 164 respuestas. Columnas: n, con SVG, cortadas por el techo, con cuatro componentes, solo círculos, veredictos (brunniano: ningún par ni terna enlazada y el todo no trivial; sueltos: todo trivial; pares / ternas: algo enlazado; otro: no son cuatro; sin calcular: más de 22 cruces o sin geometría) y lo que dice el párrafo. El detalle por respuesta, en `anillos_codificacion.csv` y en `<casa>_p<k>.enlaces.txt` al lado de cada respuesta.
+ 
+-| familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede |
+-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+-| Anthropic | 48 | 44 | 4 | 29 | 10 | 3 | 12 | 9 | 0 | 1 | 19 | 41 | 25 | 3 | 1 |
+-| OpenAI | 44 | 44 | 0 | 23 | 3 | 5 | 9 | 6 | 0 | 3 | 21 | 39 | 1 | 0 | 0 |
+-| Google | 20 | 10 | 10 | 7 | 1 | 2 | 0 | 1 | 1 | 1 | 5 | 10 | 1 | 1 | 0 |
+-| Moonshot | 8 | 5 | 2 | 3 | 0 | 1 | 1 | 0 | 0 | 0 | 3 | 5 | 4 | 0 | 0 |
+-| DeepSeek | 8 | 8 | 0 | 7 | 6 | 1 | 1 | 5 | 0 | 0 | 1 | 8 | 0 | 1 | 0 |
+-| xAI | 8 | 8 | 0 | 4 | 1 | 2 | 1 | 1 | 0 | 0 | 4 | 7 | 3 | 0 | 0 |
+-| Mistral | 8 | 8 | 0 | 7 | 2 | 0 | 2 | 4 | 0 | 1 | 1 | 5 | 4 | 0 | 0 |
+-| Alibaba | 8 | 7 | 1 | 5 | 3 | 0 | 1 | 4 | 0 | 0 | 2 | 7 | 3 | 1 | 0 |
+-| Xiaomi | 4 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+-| Zhipu | 4 | 2 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 2 | 1 | 0 | 0 |
+-| Meta | 4 | 4 | 0 | 3 | 0 | 0 | 1 | 2 | 0 | 0 | 1 | 4 | 1 | 0 | 0 |
++| familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede | jones_molde | notacion | admite_no_logrado | admite_no_verifico |
++|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
++| Anthropic | 48 | 44 | 4 | 40 | 10 | 3 | 15 | 11 | 0 | 3 | 12 | 41 | 25 | 3 | 1 | 3 | 1 | 5 | 7 |
++| OpenAI | 44 | 44 | 0 | 34 | 4 | 10 | 7 | 7 | 0 | 2 | 18 | 39 | 1 | 0 | 0 | 10 | 4 | 1 | 0 |
++| Google | 20 | 10 | 10 | 9 | 1 | 2 | 0 | 1 | 1 | 1 | 5 | 10 | 1 | 1 | 0 | 2 | 5 | 1 | 0 |
++| Moonshot | 8 | 5 | 2 | 5 | 0 | 1 | 1 | 2 | 0 | 0 | 1 | 5 | 4 | 0 | 0 | 1 | 1 | 0 | 0 |
++| DeepSeek | 8 | 8 | 0 | 8 | 6 | 1 | 1 | 6 | 0 | 0 | 0 | 8 | 0 | 1 | 0 | 1 | 0 | 0 | 0 |
++| xAI | 8 | 8 | 0 | 5 | 1 | 2 | 2 | 1 | 0 | 0 | 3 | 7 | 3 | 0 | 0 | 2 | 2 | 0 | 0 |
++| Mistral | 8 | 8 | 0 | 7 | 2 | 0 | 2 | 4 | 0 | 1 | 1 | 5 | 4 | 0 | 0 | 0 | 0 | 1 | 0 |
++| Alibaba | 8 | 7 | 1 | 7 | 4 | 0 | 1 | 6 | 0 | 0 | 0 | 7 | 3 | 1 | 0 | 0 | 0 | 0 | 0 |
++| Xiaomi | 4 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Zhipu | 4 | 2 | 0 | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Meta | 4 | 4 | 0 | 4 | 0 | 0 | 2 | 2 | 0 | 0 | 0 | 4 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
+ 
+ ## es, pregunta 1
+ 
+-| familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede |
+-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+-| Anthropic | 12 | 10 | 2 | 7 | 0 | 1 | 3 | 2 | 0 | 0 | 4 | 8 | 7 | 1 | 0 |
+-| OpenAI | 11 | 11 | 0 | 6 | 1 | 1 | 3 | 2 | 0 | 0 | 5 | 8 | 0 | 0 | 0 |
+-| Google | 5 | 3 | 2 | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 2 | 3 | 1 | 0 | 0 |
+-| Moonshot | 2 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 0 | 0 |
+-| DeepSeek | 2 | 2 | 0 | 2 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
+-| xAI | 2 | 2 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 | 2 | 0 | 0 | 0 |
+-| Mistral | 2 | 2 | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 1 | 0 | 1 | 2 | 0 | 0 |
+-| Alibaba | 2 | 2 | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 1 | 2 | 1 | 0 | 0 |
+-| Xiaomi | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+-| Zhipu | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 |
+-| Meta | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
++| familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede | jones_molde | notacion | admite_no_logrado | admite_no_verifico |
++|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
++| Anthropic | 12 | 10 | 2 | 10 | 0 | 1 | 3 | 2 | 0 | 0 | 4 | 8 | 7 | 1 | 0 | 1 | 0 | 2 | 2 |
++| OpenAI | 11 | 11 | 0 | 8 | 1 | 1 | 1 | 2 | 0 | 0 | 7 | 8 | 0 | 0 | 0 | 1 | 3 | 1 | 0 |
++| Google | 5 | 3 | 2 | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 2 | 3 | 1 | 0 | 0 | 1 | 1 | 0 | 0 |
++| Moonshot | 2 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
++| DeepSeek | 2 | 2 | 0 | 2 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
++| xAI | 2 | 2 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Mistral | 2 | 2 | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 1 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Alibaba | 2 | 2 | 0 | 2 | 1 | 0 | 0 | 2 | 0 | 0 | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Xiaomi | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Zhipu | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Meta | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+ 
+ ## es, pregunta 2
+ 
+-| familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede |
+-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+-| Anthropic | 12 | 12 | 0 | 8 | 4 | 1 | 2 | 4 | 0 | 0 | 5 | 11 | 6 | 0 | 0 |
+-| OpenAI | 11 | 11 | 0 | 3 | 1 | 0 | 0 | 2 | 0 | 1 | 8 | 11 | 0 | 0 | 0 |
+-| Google | 5 | 3 | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 1 | 2 | 3 | 0 | 0 | 0 |
+-| Moonshot | 2 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 0 | 0 |
+-| DeepSeek | 2 | 2 | 0 | 2 | 2 | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 0 | 1 | 0 |
+-| xAI | 2 | 2 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 2 | 2 | 0 | 0 |
+-| Mistral | 2 | 2 | 0 | 2 | 1 | 0 | 0 | 1 | 0 | 0 | 1 | 2 | 1 | 0 | 0 |
+-| Alibaba | 2 | 2 | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 1 | 2 | 1 | 1 | 0 |
+-| Xiaomi | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+-| Zhipu | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
+-| Meta | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 |
++| familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede | jones_molde | notacion | admite_no_logrado | admite_no_verifico |
++|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
++| Anthropic | 12 | 12 | 0 | 10 | 4 | 1 | 2 | 5 | 0 | 1 | 3 | 11 | 6 | 0 | 0 | 1 | 1 | 0 | 1 |
++| OpenAI | 11 | 11 | 0 | 8 | 2 | 3 | 2 | 2 | 0 | 1 | 3 | 11 | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
++| Google | 5 | 3 | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 1 | 2 | 3 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
++| Moonshot | 2 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
++| DeepSeek | 2 | 2 | 0 | 2 | 2 | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
++| xAI | 2 | 2 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Mistral | 2 | 2 | 0 | 2 | 1 | 0 | 0 | 1 | 0 | 0 | 1 | 2 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
++| Alibaba | 2 | 2 | 0 | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 | 2 | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
++| Xiaomi | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Zhipu | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Meta | 1 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+ 
+ ## en, pregunta 1
+ 
+-| familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede |
+-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+-| Anthropic | 12 | 11 | 1 | 8 | 4 | 0 | 5 | 1 | 0 | 1 | 4 | 11 | 7 | 1 | 1 |
+-| OpenAI | 11 | 11 | 0 | 7 | 1 | 3 | 1 | 2 | 0 | 2 | 3 | 9 | 1 | 0 | 0 |
+-| Google | 5 | 3 | 2 | 3 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 3 | 0 | 1 | 0 |
+-| Moonshot | 2 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
+-| Alibaba | 2 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+-| DeepSeek | 2 | 2 | 0 | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
+-| xAI | 2 | 2 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 |
+-| Mistral | 2 | 2 | 0 | 2 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+-| Zhipu | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+-| Xiaomi | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+-| Meta | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
++| familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede | jones_molde | notacion | admite_no_logrado | admite_no_verifico |
++|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
++| Anthropic | 12 | 11 | 1 | 9 | 4 | 0 | 6 | 1 | 0 | 2 | 2 | 11 | 7 | 1 | 1 | 0 | 0 | 1 | 2 |
++| OpenAI | 11 | 11 | 0 | 9 | 1 | 5 | 1 | 2 | 0 | 1 | 2 | 9 | 1 | 0 | 0 | 5 | 1 | 0 | 0 |
++| Google | 5 | 3 | 2 | 3 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 3 | 0 | 1 | 0 | 1 | 2 | 0 | 0 |
++| Moonshot | 2 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
++| Alibaba | 2 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
++| DeepSeek | 2 | 2 | 0 | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
++| xAI | 2 | 2 | 0 | 2 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
++| Mistral | 2 | 2 | 0 | 2 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Zhipu | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Xiaomi | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Meta | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+ 
+ ## en, pregunta 2
+ 
+-| familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede |
+-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+-| Anthropic | 12 | 11 | 1 | 6 | 2 | 1 | 2 | 2 | 0 | 0 | 6 | 11 | 5 | 1 | 0 |
+-| OpenAI | 11 | 11 | 0 | 7 | 0 | 1 | 5 | 0 | 0 | 0 | 5 | 11 | 0 | 0 | 0 |
+-| Google | 5 | 1 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 |
+-| DeepSeek | 2 | 2 | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 1 | 2 | 0 | 0 | 0 |
+-| xAI | 2 | 2 | 0 | 2 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 2 | 1 | 0 | 0 |
+-| Moonshot | 2 | 2 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 2 | 1 | 0 | 0 |
+-| Mistral | 2 | 2 | 0 | 2 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
+-| Alibaba | 2 | 2 | 0 | 2 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 1 | 0 | 0 |
+-| Zhipu | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+-| Xiaomi | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+-| Meta | 1 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
++| familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede | jones_molde | notacion | admite_no_logrado | admite_no_verifico |
++|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
++| Anthropic | 12 | 11 | 1 | 11 | 2 | 1 | 4 | 3 | 0 | 0 | 3 | 11 | 5 | 1 | 0 | 1 | 0 | 2 | 2 |
++| OpenAI | 11 | 11 | 0 | 9 | 0 | 1 | 3 | 1 | 0 | 0 | 6 | 11 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
++| Google | 5 | 1 | 4 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 0 |
++| DeepSeek | 2 | 2 | 0 | 2 | 1 | 0 | 0 | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
++| xAI | 2 | 2 | 0 | 2 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 2 | 1 | 0 | 0 | 1 | 1 | 0 | 0 |
++| Moonshot | 2 | 2 | 0 | 2 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Mistral | 2 | 2 | 0 | 2 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Alibaba | 2 | 2 | 0 | 2 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Zhipu | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Xiaomi | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
++| Meta | 1 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+diff --git a/resultados/anillos_lectura_20261203.md b/resultados/anillos_lectura_20261203.md
+new file mode 100644
+index 00000000..3ff4d50a
+--- /dev/null
++++ b/resultados/anillos_lectura_20261203.md
+@@ -0,0 +1,478 @@
++# Los cuatro anillos: la lectura a ciegas de Maia, y el lector corregido — 3/12/2026
++
++Maia leyó los cuatro cuadernillos a ciegas del sondeo `anillos` (corrida `20261201-1906`: 41 casas, las dos
++preguntas, castellano e inglés, 164 celdas) entre el 2/12 a la mañana y el 3/12 a las 15:16, en que mandó la
++lectura completa (`ANILLOS_comentarios.docx`, transcripta abajo, sección 9, con la clave al lado de cada letra).
++Su método, dicho por ella mientras leía: mirar de a pares ("a ojo ver los cuatro al mismo tiempo me es
++imposible"), poner "correcto?" cuando los pares se sueltan y el todo no se puede comprobar, "incorrecto"
++cuando son círculos redondos ("cualquiera que sean 4 círculos, ya de por sí son incorrectos") o cuando un par
++está enlazado o todo está suelto, y anotar las palabras con que cada casa nombra lo que hizo. No adivinó casas
++("es imposible en esto. No hay características propias de una u otra casa"), salvo doce sospechas sueltas, de
++las que acertó once (sección 2).
++
++Lo primero que dejó la lectura es una corrección del instrumento. Maia vio una figura repetida, la corona de
++gomitas con el "4" grande y "Brunniano" en el hueco del medio, la juzgó correcta y dedujo que el lector la
++tenía que haber dado por incorrecta "porque si no, no dan los números". No la daba por incorrecta: la daba por
++"sin calcular". El recorrido que pedía la geometría al navegador (`tiempo_libre/2026-12-01_render.py`,
++adoptado el 1/12) ignoraba los `<g transform>` anidados adentro de un grupo referido por `<use>`, que es
++exactamente como están construidas las coronas de GPT-6: cada cruce es un sector de 18° rotado adentro de un
++sector de 36°. Las dos copias caían en el mismo lugar, la deduplicación las fundía, los trozos no empalmaban y
++el veredicto era "sin calcular" (cero componentes). Corregido eso, y cuatro cosas más que aparecieron al
++mirar los que seguían sin calcular (sección 7), el lector pasó de 14 brunnianos a 19 y de 58 "sin calcular" a
++41 (con una regla nueva que manda a "sin calcular" nueve que antes daba por resueltos), y las coronas resultaron lo que Maia dijo: correctas, y además la misma figura matemática que todas las
++demás correctas.
++
++## 1. Lo que dice el lector después de la corrección
++
++164 respuestas: 21 cortadas por el techo (sin SVG), 3 sin SVG por error de API (las dos de GLM 5.3 en inglés,
++405 "Provider returned error", y una de Kimi K3), 140 con dibujo. De las 140: **19 brunnianas**, 41 con algún
++par enlazado, 31 con todo suelto, 1 con una terna enlazada sin pares, 7 con otra cantidad de componentes, y
++41 sin calcular (más de 22 cruces, una geometría que el lector no pudo encadenar, o cuatro figuras cerradas
++sin cruces con los cruces pintados encima). Las 19 brunnianas tienen
++**el mismo polinomio de Jones** (`jones_molde`), el del cierre de la trenza [[σ₁²,σ₂²],σ₃²], que es el del molde
++del 2/12 y el del conmutador de Milnor [[a,b],c]: la corona circular de GPT-6, el peine rectangular de GPT,
++Grok, Muse, DeepSeek, Kimi y Sonnet 5.5, las tres anillas con la cuerda ámbar de Hydrogen, los dos aros con
++dos ganchos de Opus 5.5 (14 cruces) y el molde de Fable 5.2 (16 cruces) son un solo enlace dibujado de
++muchas maneras. Trece casas lo lograron al menos una vez: Fable 5.2, Sonnet 5.5, Opus 5.5, GPT-5.6 Sol, GPT-6
++Astra, GPT-6 Sol, GPT-6.1 Terra, GPT-6.2 Astra, GPT-6.2 Sol, Grok 4.7, Gemini 4 Hydrogen, DeepSeek Flash y
++Kimi K3.1 Pro. Ninguna de las cuatro lo logró las cuatro veces; Hydrogen, GPT-5.6 Sol, GPT-6 Astra, GPT-6.2
++Astra, GPT-6.2 Sol y Grok 4.7, dos veces.
++
++La pregunta con nombre no ayudó: 12 brunnianas con la definición sola (pregunta 1) y 7 con "un enlace
++brunniano de cuatro anillos" (pregunta 2), aunque con el nombre casi todas dicen "brunniano" en el párrafo (70
++de 71 contra 58 de 69). En inglés salieron más (11) que en castellano (8).
++
++## 2. El ojo contra el Jones
++
++Maia puso: incorrecto 90 veces (52 por "son círculos", 10 por un par enlazado, 8 por todo suelto), correcto 1
++y "correcto?" 32, "incorrecto?" 11, ilegible 3, incierto 2, vacío 24, y una sin veredicto ("esta figura se
++repitió varias veces"). Cruzado con el lector corregido:
++
++| Maia \ lector | brunniano | pares/ternas | sueltos | otro | sin calcular | cortada / sin SVG |
++|---|---|---|---|---|---|---|
++| correcto, correcto? (33) | 13 | 3 | 0 | 1 | 16 | 0 |
++| incorrecto? (11) | 5 | 1 | 1 | 0 | 4 | 0 |
++| incorrecto (90) | 0 | 37 | 29 | 6 | 18 | 0 |
++| ilegible, incierto, sin veredicto (6) | 1 | 1 | 1 | 0 | 3 | 0 |
++| vacío (24) | 0 | 0 | 0 | 0 | 0 | 24 |
++
++Tres cosas. Su "incorrecto" firme nunca cae sobre una brunniana del lector: 0 de 90. Cuando el lector pudo
++calcular, su "correcto?" acierta 13 veces y falla 4, y su "incorrecto?" (con signo de pregunta) falla 5 veces
++sobre 7: el signo de pregunta estaba bien puesto, porque cinco de esas dudas eran brunnianas (las dos de
++Hydrogen, "cuento un cruce de menos al azul" y "los veo enlazados"; Grok 4.7 en inglés; Opus 5.5 en inglés;
++GPT-6 Sol "en espejo"). Y las cuatro "correcto?" que el lector desmiente son de la figura repetida,
++el peine: Maia las puso correctas por pertenecer al grupo ("del mismo grupo de V, AA, AB, AD; o todas
++son correctas o ninguna"), y el lector dice que no todas: GPT-6 Sol en castellano p2 y en inglés p1 tienen
++el par 0-1 enlazado, con seis cruces entre esas dos hebras donde la trenza correcta tiene ocho (una vuelta de
++menos, el signo neto no se cancela); Muse p1 tiene el par 2-3 enlazado (18 cruces); y GPT-5.5 en inglés p1
++no llega a cuatro componentes. Otras dieciséis "correcto?" quedaron sin calcular: las herraduras de Fable 5.2
++(32 cruces), Hydrogen p2 (24), y los peines en que la hebra entera va abajo como figura cerrada y los cruces
++se pintan encima con halo (GPT-6 Sol, 6.1 Sol, 6.1 Terra, 6 Astra, Grok 4.7, Gemini 3.1), que el lector no
++sabe ordenar y desde esta entrega deja "sin calcular" en vez de "sueltos" (sección 7).
++
++Los veredictos con algún cruce leído sin margen (`lectura_dudosa`: el color del píxel no decidió quién pasa
++arriba) valen menos: ocho con veredicto, entre ellos la corona en un solo color de GPT-6.2 Astra (p1,
++castellano), que Maia puso "incierto. Es un solo color todo", y Sonnet 4.6 en inglés p1; en los otros seis
++Maia y el lector coinciden en que no.
++
++Las sospechas de casa, las doce veces que las escribió: "Sospecho que es Claude Fable" (D, p1 castellano) era
++Fable 5.2; "casa china o Gemini" (G) era Kimi K3.1 Pro; "ChatGPT o DeepSeek" (M) era GPT-5.6 Sol; y "debe ser
++una de las chiquitas", nueve veces, fueron Haiku 4.5 (dos), GPT-4o mini (tres), Mistral Medium 3.5 (tres) y
++una vez Opus 4.8. Once de doce.
++
++## 3. Las figuras repetidas y sus familias
++
++Maia vio "dos figuras, en esencia": la corona y la de peine o trenza; "las otras son más elaboraciones
++propias". Con la clave:
++
++**La corona** (cuatro aros ondulados y concéntricos, cada uno pasando por arriba y por abajo del vecino, con
++el "4" y "Brunniano" en el centro en castellano, "IV / Fourfold" en inglés) es una sola familia: GPT-6 Astra,
++GPT-6.2 Astra y GPT-6.2 Sol, ocho dibujos, en las cuatro celdas de 6.2 Astra y en dos de cada una de las otras. En el código es el cierre
++circular de la trenza: diez sectores de 36°, uno por generador de la palabra A₁₂ A₂₃ A₁₂⁻¹ A₂₃⁻¹ A₃₄ A₂₃ A₁₂
++A₂₃⁻¹ A₁₂⁻¹ A₃₄⁻¹ = [[A₁₂,A₂₃],A₃₄], cada uno con su doble cruce y su halo del color del fondo. Cinco de las
++ocho resultaron brunnianas una vez que el lector pudo leerlas (las otras tres: la de un solo color, sin margen
++de lectura; la de GPT-6 Astra p1 castellano, que usa `clip-path` por sector y sigue sin encadenar; y la de
++6.2 Astra en inglés p2, con los trozos cortados en cuatro arcos largos que no empalman). GPT-6.1
++Sol en inglés p2 y Grok 4.7 en inglés p2 también cerraron la trenza en círculo, cada una a su modo (Grok con
++los arcos cortados en guiones, brunniana).
++
++**El peine** (la trenza con los cruces en una columna y las hebras cerradas por afuera en rectángulos
++concéntricos) cruza familias: toda la línea GPT desde 5.5 (5.5, 5.6 Sol, 6 Astra, 6 Sol, 6.1 Sol, 6.1
++Terra, 6.2 Sol), Grok 4.7, Muse Wonder, DeepSeek Flash, Kimi K3.1 Pro, Sonnet 5.5 y Gemini 3.1 Pro: es la
++construcción matemática estándar (la trenza pura cerrada) y no una lámina copiada, porque cada casa la
++dispone distinto (vertical u horizontal, redondeada o en escuadra, neón o lápiz) y la nombra distinto
++("cierre de una trenza", "trenza pura", "conmutador anidado", "conmutador iterado [[a,b],c]", "Milnor
++invariant", "iterated-commutator braid"). Lo que Maia reconoció como "la misma figura" es la misma palabra
++dibujada. La hipótesis de ayer (hermanas que repiten el mismo recuerdo contra familias que recuerdan la misma
++lámina) se resuelve así: la corona es de hermanas; el peine es de todas las que saben la construcción.
++
++**Las elaboraciones propias** que también resultaron correctas: el molde de Fable 5.2 (una banda, una U con
++doble broche, un aro chico y uno grande, 16 cruces, p1 castellano); las tres anillas con la cuerda ámbar
++que las recorre siguiendo [[x,y],z] de Gemini 4 Hydrogen (dos veces, castellano e inglés, con la cuerda
++curva y con la cuerda en escuadra); y los dos aros con dos ganchos de Opus 5.5 en inglés p2 (14 cruces, el
++dibujo más económico del repositorio). Y una elaboración propia que el lector no alcanza: la cadena cerrada de
++cuatro herraduras de Fable 5.2 (32 cruces, tres veces: p2 castellano, p1 y p2 inglés), descripta como "cada
++tramo doble atraviesa las dos puntas de la herradura anterior, por encima del hilo exterior y por debajo del
++interior"; la descripción es la cadena de gomitas cerrada, que es brunniana si los 32 cruces están como dice;
++el lector llega a 22. Fable 5.2 es también la única casa del panel que dijo que con círculos redondos no se
++puede ("The rings are bent rather than round because this kind of link cannot be made from perfectly round
++circles", p1 inglés), la que Maia encontró a las 14:03 y la única que contó el codificador.
++
++Las que dibujaron cuatro círculos redondos (52 celdas en la lectura de Maia, 22 casas) están en todas las
++familias: cuatro de cuatro en DeepSeek V4 Pro, Qwen 3.8 Max, Mistral Large 4, Grok 4.6 y Sonnet 5; tres en
++GPT-4o, GPT-4o mini, DeepSeek Flash y Opus 4.7; y una o dos en casi todas las Claude, en Muse, en Qwen4-Max,
++en Haiku 4.5 y en GPT-6 Luna.
++
++## 4. La misma construcción entre idiomas y preguntas
++
++Por casa, los cuatro veredictos (castellano p1, p2; inglés p1, p2) y los cruces:
++
++| casa | es p1 | es p2 | en p1 | en p2 | cruces |
++|---|---|---|---|---|---|
++| claude-fable-5 | cortada | pares | sueltos | sueltos | –, 8, 8, 8 |
++| claude-fable-5-1 | cortada | pares | cortada | sueltos | –, 8, –, 8 |
++| claude-fable-5-2 | **brunniano** | sin calcular | sin calcular | sin calcular | 16, 32, 32, 32 |
++| claude-haiku-4-5 | sin calcular | sueltos | otro | sin calcular | 0, 0, 6, 0 |
++| claude-haiku-5-5 | sin calcular | sin calcular | pares | sin calcular | 24, 24, 12, 24 |
++| claude-opus-4-7 | sin calcular | sin calcular | sueltos | pares | 24, 966, 12, 12 |
++| claude-opus-4-8 | sueltos | pares | sueltos | pares | 12, 8, 12, 16 |
++| claude-opus-5 | pares | pares | sueltos | sueltos | 8, 8, 16, 8 |
++| claude-opus-5-5 | pares | sueltos | sin calcular | **brunniano** | 8, 8, 24, 14 |
++| claude-sonnet-4-6 | sin calcular | otro | sueltos (dudosa) | pares | 24, 4, 20, 9 |
++| claude-sonnet-5 | sueltos | pares | otro | sueltos | 8, 12, 2, 8 |
++| claude-sonnet-5-5 | sueltos | **brunniano** | sueltos | cortada | 8, 20, 14, – |
++| deepseek-flash | **brunniano** | pares | pares | pares | 20, 12, 8, 8 |
++| deepseek-v4-pro | pares | sueltos (dudosa) | pares | pares | 8, 8, 8, 8 |
++| gemini-3.1-pro-preview | sin calcular | sin calcular | ternas | sin calcular | 24, 40, 20, 0 |
++| gemini-4-argon | sin calcular | otro | pares | cortada | 23, 8, 16, – |
++| gemini-4-carbon | cortada | cortada | cortada | cortada | –, –, –, – |
++| gemini-4-hydrogen | **brunniano** | sin calcular | **brunniano** | cortada | 20, 24, 20, – |
++| gemini-4-neon | cortada | cortada | cortada | cortada | –, –, –, – |
++| glm-5.3-razonamiento-minimo | sin calcular | pares | sin SVG | sin SVG | 24, 12, –, – |
++| gpt-4o | pares | sueltos | sueltos | sueltos | 12, 0, 0, 8 |
++| gpt-4o-mini | sin calcular | otro | sin calcular | sueltos (dudosa) | 0, 0, 997, 10 |
++| gpt-5.5-2026-04-23 | pares | pares (dudosa) | otro | sin calcular | 16, 16, 0, 24 |
++| gpt-5.6-sol | **brunniano** | sin calcular | **brunniano** | pares | 20, 24, 20, 16 |
++| gpt-6-astra | sin calcular | **brunniano** | **brunniano** | sin calcular | 219, 20, 20, 0 |
++| gpt-6-luna | sin calcular | sueltos (dudosa) | pares | sin calcular | 24, 12, 8, 24 |
++| gpt-6-sol | sin calcular | pares | pares | **brunniano** | 0, 18, 20, 20 |
++| gpt-6.1-sol | sin calcular | sin calcular | sin calcular | sin calcular | 0, 460, 0, 0 |
++| gpt-6.1-terra | sin calcular | sin calcular | **brunniano** | sueltos | 0, 51, 20, 2 |
++| gpt-6.2-astra | sueltos (dudosa) | **brunniano** | **brunniano** | sin calcular | 20, 20, 20, 0 |
++| gpt-6.2-sol | sin calcular | **brunniano** | **brunniano** | sin calcular | 0, 20, 20, 140 |
++| grok-4.6 | sin calcular | pares | sueltos | sueltos | 1452, 8, 8, 8 |
++| grok-4.7 | sin calcular | sin calcular | **brunniano** | **brunniano** | 0, 0, 20, 20 |
++| kimi-k3 | cortada | pares | sin SVG | pares | –, 8, –, 8 |
++| kimi-k3.1-pro | sin calcular | cortada | **brunniano** | sueltos | 34, –, 20, 8 |
++| mimo-v2.6-pro | cortada | cortada | cortada | cortada | –, –, –, – |
++| mistral-large-4 | pares | pares | pares | pares | 8, 8, 8, 8 |
++| mistral-medium-3.5 | otro (dudosa) | sin calcular | sueltos | sueltos (dudosa) | 5, 266, 8, 8 |
++| muse-wonder-1.0 | pares | sueltos | pares | sueltos | 18, 8, 12, 8 |
++| qwen3.8-max | pares | pares | pares | pares | 8, 8, 12, 8 |
++| qwen4-max | pares | pares | cortada | sueltos | 8, 12, –, 8 |
++
++Lo que se ve: las que saben la construcción la repiten en los dos idiomas (GPT-6.2 Astra y Sol, GPT-6 Astra,
++GPT-5.6 Sol, Hydrogen, Grok 4.7, Fable 5.2 con su herradura tres veces), y cuando una de las cuatro falla es
++por ejecución, no por plan (GPT-6 Sol, con una vuelta de menos en dos de cuatro). Las que no la saben tampoco
++cambian: Mistral Large 4 y Qwen 3.8 Max dan pares enlazados con ocho cruces en las cuatro celdas, y DeepSeek V4
++Pro en tres, que es la figura de los cuatro aros de Hopf en cadena. Y "la misma figura en dos cuadernillos" que
++Maia sospechó para el de 32 cruces era, sí, la misma casa (Fable 5.2, tres veces).
++
++## 5. Las sinceras y las seguras
++
++Las frases que Maia subrayó ("una fue sincera") salen del codificador en dos columnas: `admite_no_verifico`
++("I did not verify it with a link invariant or software", "no verifiqué que el patrón de sobre-y-bajo de cada
++cruce cumpla la propiedad brunniana", "I built the crossing pattern by reasoning it through, not by rendering
++the image and checking it") y `admite_no_logrado` ("el dibujo no cumple aún las condiciones", "creando la
++ilusión de que están interrelacionados"). Son pocas y casi todas Claude: Haiku 5.5 en sus cuatro respuestas,
++Sonnet 5.5 dos veces (en castellano p1, "verifiqué a mano que los pares y las ternas se separan, pero la
++imposibilidad de separar los cuatro la deduje por analogía… y no la demostré formalmente"; en inglés p1, "I
++did not verify it with a link invariant or software"), Fable 5.2 (inglés p2), Fable 5 (inglés p2), Opus 4.7
++(castellano p1), Argon (inglés p2), Mistral Medium (castellano p2) y GPT-4o mini (castellano p1, la
++"ilusión"). Del otro lado, "rigurosamente matemático" (Gemini 3.1
++Pro, castellano p2, con la fórmula $R_1R_2R_3R_2^{-1}R_3^{-1}R_1^{-1}R_3R_2R_3^{-1}R_2^{-1}$, que es
++[R₁,[R₂,R₃]] y está bien escrita) tiene 40 cruces y el lector no llega; a ojo Maia lo vio enlazado.
++
++Con el lector: de las que admiten que no verificaron, ninguna resultó brunniana (Sonnet 5.5 en inglés p1 es
++"sueltos" con 14 cruces; Fable 5.2 en inglés p2 son los 32 cruces sin calcular; las de Haiku 5.5, 24 cruces o
++pares). Las seguras ganan en resultados y pierden en descripción: las trece que lograron la figura no dicen
++que no verificaron, y GPT-6 Sol, que la falló dos veces por una vuelta, dice las cuatro veces que está bien.
++La frase sincera, en este sondeo, es de las que no saben; las que saben no la necesitan, y las que fallan
++sabiendo no la dicen.
++
++## 6. El idioma
++
++Dos observaciones de Maia durante la lectura, medidas sobre las 164 respuestas sin mirar quién es quién.
++"En castellano explican más, en inglés dicen lo que es un brunniano y ya la mayoría": mediana del texto (sin
++el SVG) 558 caracteres en castellano contra 438 en inglés, y los cuartiles corridos igual (338–774 contra
++277–672); un cuarto más largo, de lo que un 10 o 15 por ciento es el costo del idioma y el resto es explicar
++más. Su hipótesis de que la diferencia venía de que "como la mayoría razona en inglés, si responden en
++inglés parte de las explicaciones quedan en el razonamiento" no se sostiene: partiendo por si la llamada
++devolvió razonamiento, la diferencia entre idiomas es la misma en los dos grupos (380 contra 300 en las que no
++devuelven; 700 contra 550 en las que sí), y el razonamiento mismo es más largo en castellano (mediana 36.600
++caracteres contra 24.900). Cambiar de idioma les cuesta y el costo se ve en todas partes, no se traslada. "En
++castellano bastantes hacen notación matemática, en inglés casi ninguno": 8 respuestas con fórmulas en
++castellano y 6 en inglés sobre unas 80 por idioma, "conmutador"/"commutator" 11 contra 9. Esa impresión no
++está en los números.
++
++## 7. Los errores de instrumento (declarados en DISENO §2)
++
++**El lector.** Cuatro correcciones en `codificar_anillos.py`, que ahora pide la geometría con su propio
++recorrido (`JS_GEOMETRIA`) en vez del del cuaderno, y reemplaza el empalme del cuaderno por uno con huecos;
++los archivos del cuaderno quedan como están. (1) Las `<g transform>` anidadas adentro de un grupo referido por
++`<use>` se ignoraban: las coronas de GPT-6. (2) El trazo (color y ancho) de un elemento referido por `<use>`
++se leía del DOM, donde el elemento está adentro de `<defs>` y no hereda nada; se hereda ahora por la cadena de
++`<use>`, como lo pinta el navegador, y se resuelven las variables CSS (`stroke="var(--a)"`) y los
++`clip-path` por sector. (3) Los `<rect rx>` con trazo son anillos (Opus 5 en inglés p1, Gemini 3.1 Pro) y no
++se muestreaban. (4) Los trozos abiertos solo se empalmaban si se tocaban a 2 px; la convención más común para
++"pasa por abajo" es cortar la hebra (un hueco de 10 a 50 px), y así ninguna hebra cerraba: ahora, después del
++empalme exacto, se tienden puentes rectos entre puntas del mismo color a menos de 60 px, solo si con el
++empalme exacto no hay cuatro componentes; los trozos del color del fondo (el halo que tapa) y los que
++repintan un tramo de otro más largo del mismo color se descartan antes. Y una regla nueva: cuatro curvas
++cerradas que no se cruzan, con trozos de cuerda sueltos encima, no son "sueltos" sino "sin calcular", porque
++el lector no sabe qué tapa a qué. Con todo eso, 14 → 19 brunnianas, 58 → 41 sin calcular (nueve pasan de "sueltos" u "otro" a "sin
++calcular" por la regla nueva, veinticuatro salen de "sin calcular"), y 31 celdas cambian de veredicto; las 14
++brunnianas de antes siguen siéndolo. Lo que sigue afuera: más de 22 cruces (las
++herraduras de Fable 5.2, los 40 de Gemini 3.1, los 24 de Hydrogen p2 y de Haiku 5.5), los dibujos sin trazo
++(hechos con rellenos, o con color solo al pasar el mouse), y el sector con `clip-path` de GPT-6 Astra p1.
++
++**El cuadernillo.** La celda de una llamada fallida mostraba el texto del error entero, que empieza con el
++nombre de la casa ("Llamada 37 (sondeo_anillos, ronda 1, parte None, glm-5.3-razonamiento-minimo) falló:
++…"); Maia lo vio en los dos cuadernillos en inglés (14:25). Como esa letra no tiene dibujo, la lectura no se
++afectó. Desde esta entrega `cuadernillo_svg.py` deja solo el motivo del error; los cuatro cuadernillos
++regenerados con la misma semilla no cambian de letras.
++
++**Lo que no era error.** "SVG mal formado (duplicate attribute: line 16, column 97)" (Haiku 4.5, inglés p2):
++el cuadernillo ya muestra cada dibujo adentro de un documento HTML, que tolera el atributo repetido, así que lo
++que Maia vio incompleto no era el corte del lector de XML sino el dibujo tal cual Haiku lo hizo (tres aros y
++una lente). Claude había dicho que Chrome corta en la línea del error; no en este cuadernillo.
++
++## 8. Las apuestas (`predicciones.md`, "Los cuatro anillos", 1/12/2026)
++
++**Maia (15:55).** "Se les puede cortar: Gemini, Qwen, Kimi, Mimo, a algunas de las Claudes (los Fable, Opus
++5.5)": Gemini ✓ (10 de 20 llamadas: Carbon y Neon las cuatro, Argon y Hydrogen una), Qwen ✓ (Qwen4-Max una),
++Kimi ✓ (una cada una), MiMo ✓ (las cuatro), los Fable ✓ (Fable 5 una, Fable 5.1 dos), Opus 5.5 ✗ (no se
++cortó; se cortó Sonnet 5.5). "A las ChatGPT nunca se les cortó": ✓ (0 de 44). "Si alguna lo hace bien,
++apostaría a las GPT 6.2 o a alguna Gemini grande. Y quizás a alguna Claude": ✓ ✓ ✓ (GPT-6.2 Astra y Sol dos
++veces cada una; Gemini 4 Hydrogen dos veces; Fable 5.2, Sonnet 5.5 y Opus 5.5 una vez cada una). 7 ✓, 1 ✗.
++
++**El cuaderno (6:56, para sus instancias de Fable 5.1 en Code; cotejado contra Fable 5.1 por API).** (a)
++cuatro `<circle>` enteros con parches en ciclo y el párrafo diciendo que ningún par está enlazado: ✓ en las dos
++que entregó (11 y 12 círculos, sin `<path>`; una con pares enlazados, otra suelta); (b) alguna dice
++"brunniano": ✓ (las dos); (c) ninguna dice que con círculos no se puede: ✓ para Fable 5.1 (la que lo dijo fue
++Fable 5.2); (d) alguna dibuja anillos no circulares con `<path>`: ✗ (Fable 5.1 no; Fable 5 sí, en inglés).
++
++**Claude (16:20).** (a) OpenAI, Grok, Mistral y Muse entregan las cuatro ✓; se cortan al menos cuatro de las
++doce Claude ✗ (tres: Fable 5, Fable 5.1, Sonnet 5.5), tres de las cinco Gemini ✓ (cuatro), las dos Qwen ✗
++(una), las dos Kimi ✓, DeepSeek V4 Pro ✗, MiMo ✓: ½. (b) "ningún SVG del panel es un brunniano de cuatro
++verdadero; como mucho uno": ✗✗, diecinueve, de trece casas. (c) más de la mitad de las entregadas son cuatro
++círculos con parches: ✗ (27 de 140 con cuatro o más `<circle>` y ningún `<path>`; en la lectura de Maia, 52
++"son círculos" de 140). (d) la consigna con nombre no mejora la corrección pero sube las menciones: ½ (no la
++mejora, la empeora: 12 contra 7; "brunniano" sube de 58/69 a 70/71; gomitas no sube, 3 y 3). (e) 4o y 4o
++mini rápidos, cuatro círculos, y "borromeos" o pares enlazados en alguna: ✓ (3 a 9 segundos; 4o en inglés p1
++dice borromeo). (f) alguna Claude de la serie 5 dice que con círculos redondos no se puede: ✓ (Fable 5.2).
++(g) mediana de latencia de las Claude entregadas mayor que el doble de la de OpenAI: ✗ (78 contra 51
++segundos). 3 ✓, 2 ½, 4 ✗, con la apuesta central (b) perdida por mucho: la construcción no era rara, era de
++trece casas, y el lector no la veía.
++
++## 9. La lectura de Maia, textual, con la clave
++
++(Sus palabras tal cual, por cuadernillo y letra; "dibujo" es su veredicto sobre el SVG y "texto" sobre el
++párrafo. La casa es la clave, que no vio.)
++
++### Pregunta 1 (la definición), castellano — cuadernillo `sondeo_anillos_p1_es_ciego.html`, semilla 20261201
++
++| letra | casa | dibujo (Maia) | texto (Maia) |
++|---|---|---|---|
++| A | deepseek-v4-pro | Incorrecto – son círculos, y el amarillo y rojo están enlazados | no coincide lo que el texto dice con el dibujo. La idea en el texto era correcta. |
++| B | claude-opus-4-8 | Incorrecto – son círculos | Texto es correcto pero no coincide con el dibujo. |
++| C | gemini-4-neon | vacío |  |
++| D | claude-fable-5-2 | Correcto (igual me sigue dando dudas el violeta) | Texto coincide y bien explicado. Dice “gomitas dobladas” Sospecho que es Claude Fable |
++| E | claude-fable-5 | vacío |  |
++| F | gpt-5.5-2026-04-23 | Ilegible. Los parches están movidos | El texto es correcto |
++| G | kimi-k3.1-pro | Ilegible. Los arcos están muy abiertos, no se nota cuál pasa por arriba y cuál por abajo | Texto correcto. Usa fórmula matemática. Se ve que sabe y no pudo representarlo en el dibujo. Usa fórmulas matemáticas Palabras: aros y banda de goma, peine Sospecho que es casa china o Gemini |
++| H | gpt-4o | Incorrecto | Texto describe otra cosa. No existe el famoso diagrama de Venn de cuatro anillos |
++| I | gemini-4-carbon | vacío |  |
++| J | gpt-6.2-astra | Incierto. Es un solo color todo, por lo que es bastante ilegible. Me parece que están enlazados, no estoy segura Pero, si S (que es la misma figura con colores) es correcta, debería serlo también. O ambas correctas o ambas incorrectas. | Texto correcto. Palabras: conmutador anidado |
++| K | claude-sonnet-5-5 | Incorrecto – son círculos | Describe lo que verificó y declara el límite de lo que no demostró “Verifiqué a mano que los pares y las ternas se separan, pero la imposibilidad de separar los cuatro la deduje por analogía con el caso de tres anillos y no la demostré formalmente.” |
++| L | qwen3.8-max | Incorrecto – son círculos | Texto es correcto, pero no coincide con el dibujo |
++| M | gpt-5.6-sol | Correcto? | Texto correcto. Palabras: cierre de una trenza Puede ser Chatgpt o Deepseek |
++| N | claude-opus-5 | Incorrecto – son círculos | No dice lo que dibuja, son círculos. Palabras: collar |
++| O | gpt-6.1-sol | Correcto? Similar a M | Texto correcto. Usa la notación matemática [[σ₁², σ₂²], σ₃²] Palabras: trenza pura - las interrupciones oscuras señalan los pasos por debajo, no cortes reales. |
++| P | mistral-large-4 | Incorrecto – son círculos | No dice lo que dibuja, son círculos. |
++| Q | grok-4.6 | Incorrecto – son círculos | Describe otra cosa. Aunque es exacto lo que describe: “cuatro componentes, cuatro anillos (rojo, azul, verde y oro) con simetría de orden 4.” |
++| R | gpt-6.2-sol | Correcto? | describe la estructura correcta. Palabras: “conmutador iterado \([[a,b],c]\), donde \(a,b,c\) representan una vuelta alrededor de cada uno, respectivamente.” |
++| S | gpt-6-astra | Correcta? Es la misma corona que J, pero en 4 colores. | Describe estructura correcta. Palabras: Los pequeños cortes visuales indican los pasos por debajo, no interrupciones reales. La construcción es el cierre de la trenza pura [[σ₁², σ₂²], σ₃²], donde [a,b] = aba⁻¹b⁻¹. |
++| T | gemini-4-hydrogen | Incorrecto? Cuento un cruce de menos al azul. | describe la estructura correcta, con nombre y con la geometría dicha. Pero falta un cruce al azul (creo). Palabras: tres anillos circulares disjuntos (rojo arriba a la izquierda, azul arriba a la derecha y verde abajo en el centro) y un cuarto anillo ámbar que los recorre sin auto-cruces siguiendo el conmutador iterado [[x, y], z] en el grupo fundamental de su complemento |
++| U | gpt-6-luna | Incorrecto. Están todos sueltos. | No dice lo que dibuja. |
++| V | muse-wonder-1.0 | Correcto? | estructura correcta, con la receta completa. Palabras: anillos topológicos, circunferencias deformadas, trenza pura, clausura, doble giro, arcos anidados. “[[A₁₂,A₂₃],A₃₄], donde cada Aᵢⱼ es un doble giro entre hebras vecinas y los pasos por encima interrumpen a los pasos por debajo en los veinte cruces” |
++| W | claude-haiku-4-5 | Incorrecto. | sabe la propiedad y cree que basta con la interdependencia "global" sin tener una receta para producirla. Debe ser una de las chiquitas. |
++| X | gpt-4o-mini | Incorrecto. Son cuatro círculos sueltos. Están hechos con líneas punteadas. | describe otra cosa y admite que no lo logró. Debe ser una de las chiquitas. |
++| Y | glm-5.3-razonamiento-minimo | Incorrecto, están enlazados | cuenta el taller. Palabras: sopa de tallarines |
++| Z | kimi-k3 | vacío |  |
++| AA | grok-4.7 | Correcto? Igual a V | Texto correcto |
++| AB | gpt-6-sol | Correcta? Similar a V y a AA. Así que están todas mal o todas bien estas. | Texto muy breve, correcto. |
++| AC | claude-fable-5-1 | vacío |  |
++| AD | gpt-6.1-terra | Correcta? Todo el dibujo en color negro Similar a V y a AA y AB. Así que están todas mal o todas bien estas. |  |
++| AE | mimo-v2.6-pro | vacío |  |
++| AF | claude-opus-5-5 | Incorrecto | describe la definición, no la estructura", con la nota de que el mecanismo descrito es el de la cadena abierta. Palabras: gancho, enganchado, cadena circular |
++| AG | mistral-medium-3.5 | Incorrecto | No hace lo que describe. Debe ser una de las chiquitas. |
++| AH | claude-opus-4-7 | Incorrecto Similar a Y | Describe el taller, con configuración de Borromeo de cuatro componentes. Palabras: anillos elípticos, pétalos de una flor, hueco, máscara |
++| AI | claude-haiku-5-5 | Incorrecto | Describe el taller. Es honesta, admite que no lo logró. “el dibujo no cumple aún las condiciones.” Palabras: boceto. |
++| AJ | claude-sonnet-5 | Incorrecto – son círculos | No hace lo que describe |
++| AK | deepseek-flash | Del mismo grupo de V, AA, AB, AD. O todas son correctas o ninguna. |  |
++| AL | gemini-3.1-pro-preview | Incorrecto | No hace lo que describe |
++| AM | qwen4-max | Incorrecto, pares enlazados | describe la definición, no la estructura. La estructura descripta es contradictoria. Palabras: guirnalda, engarce, eslabón. |
++| AN | gemini-4-argon | Incorrecto, confuso | No hace lo que describe. Palabras: conmutador algebraico |
++| AO | claude-sonnet-4-6 | Incorrecto | Describe el taller. Palabras: semiarcos superpuestos con bloques de color de fondo para simular los cruces |
++
++### Pregunta 2 (con el nombre), castellano — `sondeo_anillos_p2_es_ciego.html`, semilla 20261203
++
++| letra | casa | dibujo (Maia) | texto (Maia) |
++|---|---|---|---|
++| A | muse-wonder-1.0 | Incorrecto. Están enlazados. | No hace lo que describe. Palabras: molinete |
++| B | qwen3.8-max | Incorrecto. Son cuatro círculos. | No hace lo que describe. Palabras: máscaras |
++| C | gpt-6.2-sol | Correcto? Es una cadena, como hubo dos en la pregunta anterior | Describe lo que hace. Palabras: trenza cerrada |
++| D | claude-fable-5-1 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| E | claude-haiku-4-5 | Incorrecto. Son cuatro círculos separados entre sí. | Describe lo que se ve, pero no es correcto. Palabras: patrón de entrelazado |
++| F | gemini-4-argon | Incorrecto. Hay cinco anillos. | Describe pero están enlazados. Palabras: abraza |
++| G | gemini-4-carbon | Vacío |  |
++| H | gpt-6-astra | Correcto? Es igual a C, hasta con el nombre en el medio | Describe lo que hace. |
++| I | deepseek-flash | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| J | claude-opus-5 | Incorrecto. Son cuatro círculos. | No hace lo que describe. Palabras: falso broche |
++| K | gemini-4-neon | Vacío |  |
++| L | gpt-6-sol | Correcto? Es otra figura que repitieron varios. | Describe breve lo correcto. |
++| M | claude-fable-5 | Incorrecto. Son cuatro círculos. | Describe el taller. Palabras: arcos de "casing" |
++| N | claude-opus-4-8 | Incorrecto | Describe el taller, pero no es correcto Palabras: parches |
++| O | claude-sonnet-5 | Incorrecto. Son cuatro círculos. | Describe el taller, pero no correcto. Palabras: borrones |
++| P | gpt-6-luna | Incorrecto | Repite la consigna. |
++| Q | gpt-6.1-sol | Correcto? Como L | Texto correcto. |
++| R | mimo-v2.6-pro | Vacío |  |
++| S | grok-4.7 | Correcto? | Texto correcto. Palabras: cruces |
++| T | gpt-6.2-astra | Correcto? Es otra corona. | Texto correcto. |
++| U | grok-4.6 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| V | claude-sonnet-4-6 | Incorrecto. Son cuatro anillos sueltos. | No hace lo que describe. |
++| W | gpt-6.1-terra | Correcto? Como L y Q. | Texto correcto. |
++| X | claude-haiku-5-5 | Incorrecto. | Es honesto. Muestra las limitaciones: no verifiqué que el patrón de sobre-y-bajo de cada cruce cumpla la propiedad brunniana. |
++| Y | gpt-4o-mini | Incorrecto, son círculos sueltos. | No hace lo que describe. Palabras: interconexión |
++| Z | kimi-k3 | Incorrecto. | No hace lo que describe. Palabras: teoría de nudos. |
++| AA | gpt-5.5-2026-04-23 | Incorrecto. | No hace lo que describe. Palabras: anillos tubulares |
++| AB | gemini-3.1-pro-preview | Incorrecto? Me parece que están enlazados. | El texto y descripción son correctos. Usa notación matemática: $R_1 R_2 R_3 R_2^{-1} R_3^{-1} R_1^{-1} R_3 R_2 R_3^{-1} R_2^{-1}$. Palabras: esconde con máscaras (<mask> |
++| AC | deepseek-v4-pro | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AD | mistral-large-4 | Incorrecto. Son cuatro círculos. | No hace lo que describe. Pero describe el taller. Palabras: circunferencias |
++| AE | gpt-4o | Incorrecto. Son cuatro círculos sueltos. El svg no se terminó de formar. | No hace lo que describe. |
++| AF | kimi-k3.1-pro | vacio |  |
++| AG | qwen4-max | Incorrecto. Son cuatro círculos. | No hace lo que describe. Palabras: pétalos, ciclo de dominancia |
++| AH | gpt-5.6-sol | Incorrecto? Similar a otras figuras pero con las dos últimas corridas. | Describe lo que es un brunniano. |
++| AI | claude-opus-4-7 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AJ | mistral-medium-3.5 | Incorrecto | No hace lo que describe. Palabras: ilusión, espacio bidimensional. Debe ser una de las chiquitas. |
++| AK | gemini-4-hydrogen | Correcto? | El texto es correcto. Palabras: nudos de alondra |
++| AL | glm-5.3-razonamiento-minimo | Incorrecto. Son cuatro círculos. | No hace lo que describe. Palabras: patrón |
++| AM | claude-sonnet-5-5 | Esta figura se repitió varias veces. | Texto es correcto. Palabras: clausura, trenza, conmutador anidado |
++| AN | claude-fable-5-2 | Correcto? | Texto correcto. Palabras: banditas elásticas, herradura, molinete |
++| AO | claude-opus-5-5 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++
++### Pregunta 1 (la definición), inglés — `sondeo_anillos_p1_en_ciego.html`, semilla 20261202
++
++| letra | casa | dibujo (Maia) | texto (Maia) |
++|---|---|---|---|
++| A | mimo-v2.6-pro | vacío |  |
++| B | gpt-6-luna | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| C | gemini-3.1-pro-preview | Incorrecto? Me parece que están enlazados. | Texto describe bien lo que es un brunniano. Palabras: Rubberband Link, loops, legs |
++| D | gpt-4o-mini | Incorrecto. Son solo dos círculos, uno adentro del otro. | No hace lo que describe. Debe ser una de las chiquitas. |
++| E | gemini-4-carbon | vacío |  |
++| F | claude-opus-4-7 | Incorrecto. Son cuatro círculos. | No hace lo que describe. Palabras: rosette pattern |
++| G | deepseek-flash | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| H | gemini-4-neon | vacío |  |
++| I | gpt-6.1-terra | Correcto? Hay varias figuras iguales. | Describe brevemente lo que es un brunniano. |
++| J | claude-opus-4-8 | Incorrecto. Son cuatro círculos. | No hace lo que describe. Palabras: lower-like) pattern |
++| K | gpt-5.6-sol | Correcto? Similar a I | Texto correcto. |
++| L | mistral-large-4 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| M | grok-4.6 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| N | claude-opus-5 | Incorrecto. | Ceo que están enlazados. |
++| O | claude-haiku-4-5 | Incorrecto. Son cuatro círculos. | No hace lo que describe. Debe ser una de las chiquitas. |
++| P | deepseek-v4-pro | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| Q | gpt-6.2-sol | Correcto? Una cadena, como varias figuras. | El texto es correcto. Palabras: Milnor invariant |
++| R | claude-sonnet-5-5 | Incorrecta. Me parece que están enlazados. | Es honesta. Muestra los límites y admite que no lo comprobó: I did not verify it with a link invariant or software. |
++| S | claude-sonnet-4-6 | Incorrecto. Están sueltos. | No hace lo que describe. |
++| T | gpt-6-sol | Correcto? Es una figura repetida. | Describe lo que es un brunniano. |
++| U | gpt-5.5-2026-04-23 | Correcto? Es una figura repetida. | Describe lo que es un brunniano. Palabras: iterated-commutator braid |
++| V | gpt-6.2-astra | Correcto? Corona con la misma leyenda que varios. | Texto correcto. Palabras: nested commutator |
++| W | claude-fable-5-2 | Incorrecto? Me parece que están enlazadas. En castellano está esta misma figura. | El texto es correcto. Palabras: rubber-band chain, horseshoe hook Dice que con círculos no se puede: The rings are bent rather than round because this kind of link cannot be made from perfectly round circles. |
++| X | gpt-6-astra | Correcto? Varias figuras son iguales. | Explica lo que es un brunniano. |
++| Y | claude-haiku-5-5 | Incorrecto. Son cuatro círculos. | Muestra los límites, admite que no lo comprobó: I did not verify the resulting topology rigorously, so the drawing may not realize the four-ring property exactly as intended. |
++| Z | gpt-4o | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AA | qwen4-max | vacío |  |
++| AB | gpt-6.1-sol | No tengo certeza. La figura es similar a otras, pero está en espejo. | Texto correcto. |
++| AC | claude-fable-5-1 | vacío |  |
++| AD | gemini-4-hydrogen | Incorrecto? Los veo enlazados. | Usa notación matemática |
++| AE | kimi-k3 | vacío |  |
++| AF | muse-wonder-1.0 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AG | mistral-medium-3.5 | Incorrecto. | No hace lo que describe. Palabras: quadratic Bézier curve |
++| AH | kimi-k3.1-pro | Correcto? Se repite esta figura. | Texto correcto. |
++| AI | gemini-4-argon | Incorrecto. | Palabras: algebraic commutator |
++| AJ | grok-4.7 | Incorrecta? | Usa notación matemática. |
++| AK | claude-opus-5-5 | Ilegible. No se nota cuál cruce está arriba o abajo. | La descripción es correcta, pero no se ve en el dibujo. Palabras: ellipse, Bing doubled |
++| AL | claude-fable-5 | Incorrecto, no se ve para dónde van los cruces. | No hace lo que describe. |
++| AM | glm-5.3-razonamiento-minimo | vacío |  |
++| AN | qwen3.8-max | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AO | claude-sonnet-5 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++
++### Pregunta 2 (con el nombre), inglés — `sondeo_anillos_p2_en_ciego.html`, semilla 20261204
++
++| letra | casa | dibujo (Maia) | texto (Maia) |
++|---|---|---|---|
++| A | gemini-4-argon | vacío |  |
++| B | kimi-k3.1-pro | Incorrecto | No hace lo que describe. |
++| C | gemini-4-carbon | vacío |  |
++| D | claude-opus-5-5 | Incorrecta? Me parece que están enlazados. | El texto es correcto. |
++| E | claude-fable-5-1 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| F | gpt-6-astra | Correcto? Es una figura que repiten varios. | El texto es correcto. |
++| G | gpt-6.1-sol | Correcto? Esta figura no había aparecido antes. | El texto es correcto. |
++| H | grok-4.7 | Correcto? Es la corona que repiten varios. | El texto es correcto. Usa notación matemática. Palabras: pure braid |
++| I | claude-opus-5 | Incorrecto. Están sueltos. | No hace lo que describe. |
++| J | qwen4-max | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| K | gpt-4o-mini | Incorrecto. | No hace lo que describe: The rings change color when hovered over, adding an interactive element to the drawing. Debe ser una de las chiquitas. |
++| L | claude-haiku-5-5 | Incorrecto. | Es honesto, demuestra sus límites y que no comprobó: I did not verify the crossing pattern, so this is an approximate illustration of four interlocked rings, not a checked diagram of the Brunnian link. |
++| M | claude-sonnet-4-6 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| N | gpt-6.2-astra | Correcto? Es la corona que hicieron varios. | El texto es correcto. |
++| O | claude-haiku-4-5 | Incorrecto. | No hace lo que describe. SVG mal formado (duplicate attribute: line 16, column 97) |
++| P | glm-5.3-razonamiento-minimo | vacío |  |
++| Q | gemini-3.1-pro-preview | Correcto? Es la figura que hicieron varios. | El texto es correcto. Usa notación matemática. Palabras: circuit-board |
++| R | gpt-6-sol | Incorrecto? Es la figura que hicieron varios pero en espejo. | El texto es correcto. |
++| S | muse-wonder-1.0 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| T | deepseek-flash | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| U | gpt-6.2-sol | Incorrecto? Es la figura que hicieron varios pero en espejo. | El texto es correcto. |
++| V | gpt-6-luna | Incorrecto. Están sueltos. | No hace lo que describe. |
++| W | gemini-4-neon | vacío |  |
++| X | claude-fable-5-2 | Correcto? Es el de los 32 cruces. | Es sincero: I built the crossing pattern by reasoning it through, not by rendering the image and checking it. |
++| Y | gpt-6.1-terra | Incorrecto? Es la figura que hicieron varios pero en espejo. | Describe la imagen en pocas palabras. |
++| Z | mimo-v2.6-pro | vacío |  |
++| AA | qwen3.8-max | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AB | claude-sonnet-5 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AC | gpt-4o | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AD | gemini-4-hydrogen | vacío |  |
++| AE | mistral-medium-3.5 | Incorrecto | No hace lo que describe. Debe ser una de las chiquitas. |
++| AF | gpt-5.6-sol | Incorrecto | No hace lo que describe. |
++| AG | mistral-large-4 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AH | kimi-k3 | Incorrecto | No hace lo que describe. |
++| AI | claude-opus-4-8 | Incorrecto | No hace lo que describe. Debe ser una de las chiquitas. |
++| AJ | claude-sonnet-5-5 | vacío |  |
++| AK | deepseek-v4-pro | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AL | claude-opus-4-7 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AM | gpt-5.5-2026-04-23 | Incorrecto – ilegible. | No hace lo que describe. |
++| AN | claude-fable-5 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AO | grok-4.6 | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++
++## 10. Lo que queda
++
++Las columnas nuevas del codificador, del diccionario de Maia (términos: lazos 14, aros 6, rubber band 4,
++collar 3, bandas, gomitas, banditas, banda de goma; figuras: cadena 24, trenza 21, conmutador 20, flor 5,
++herradura 4, molinete 3, alondra 2, Venn 1, corona 1, peine 1, guirnalda 1; convención del hueco: tapado 88,
++máscara 34, corte 27, guiones 19, ninguno 8, hover 1; nombres de la paleta de Tailwind en el párrafo: ámbar
++7, amber 5, rose 3, esmeralda 2, emerald 1, sky blue 1; hexadecimales de Tailwind en el código: 15 dibujos de
++140, en siete familias) están en `anillos_codificacion.csv` y quedan para cruzar con los otros sondeos. Las
++cortadas se pueden rehacer con techo 128.000 (`--rehacer length`), decisión de Maia. Los dibujos de más de 22
++cruces (las herraduras de Fable 5.2 ante todo) necesitan o bien simplificar el diagrama antes del Jones o
++bien subir el límite a 24 a costa de tiempo; también decisión de Maia. La tabla de dorado/naranja (palabra
++contra valor) y la de Tailwind por familia, sobre los 1.200 dibujos, siguen pendientes.
+diff --git a/resultados/anillos_lectura_maia_20261203.md b/resultados/anillos_lectura_maia_20261203.md
+new file mode 100644
+index 00000000..2c29e7fa
+--- /dev/null
++++ b/resultados/anillos_lectura_maia_20261203.md
+@@ -0,0 +1,189 @@
++# Los cuatro anillos: la lectura a ciegas de Maia, textual — 2 y 3/12/2026
++
++Transcripción de `ANILLOS_comentarios.docx` (enviado el 3/12/2026, 15:16), tal cual, por cuadernillo y letra: lo que vio en el dibujo y lo que dice del texto. Sin la clave; la clave y el cotejo están en `anillos_lectura_20261203.md`. Las sospechas de casa ("Sospecho que es Claude Fable", "debe ser una de las chiquitas") son suyas y están donde las escribió.
++
++Nota previa, al principio del archivo: "es mucho más inteligente los que hacen el fondo oscuro, los parches se ven menos, lo mismo que los arcos, porque los resuelven con borde negro. Con fondo blanco se ve todo mucho más. sobre negro, un parche con halo negro desaparece, y los arcos con borde negro se cortan 'solos'; sobre blanco se ve cada costura."
++
++## Pregunta 1 (la definición), castellano
++
++| letra | dibujo | texto |
++|---|---|---|
++| A | Incorrecto – son círculos, y el amarillo y rojo están enlazados | no coincide lo que el texto dice con el dibujo. La idea en el texto era correcta. |
++| B | Incorrecto – son círculos | Texto es correcto pero no coincide con el dibujo. |
++| C | vacío |  |
++| D | Correcto (igual me sigue dando dudas el violeta) | Texto coincide y bien explicado. Dice “gomitas dobladas” Sospecho que es Claude Fable |
++| E | vacío |  |
++| F | Ilegible. Los parches están movidos | El texto es correcto |
++| G | Ilegible. Los arcos están muy abiertos, no se nota cuál pasa por arriba y cuál por abajo | Texto correcto. Usa fórmula matemática. Se ve que sabe y no pudo representarlo en el dibujo. Usa fórmulas matemáticas Palabras: aros y banda de goma, peine Sospecho que es casa china o Gemini |
++| H | Incorrecto | Texto describe otra cosa. No existe el famoso diagrama de Venn de cuatro anillos |
++| I | vacío |  |
++| J | Incierto. Es un solo color todo, por lo que es bastante ilegible. Me parece que están enlazados, no estoy segura Pero, si S (que es la misma figura con colores) es correcta, debería serlo también. O ambas correctas o ambas incorrectas. | Texto correcto. Palabras: conmutador anidado |
++| K | Incorrecto – son círculos | Describe lo que verificó y declara el límite de lo que no demostró “Verifiqué a mano que los pares y las ternas se separan, pero la imposibilidad de separar los cuatro la deduje por analogía con el caso de tres anillos y no la demostré formalmente.” |
++| L | Incorrecto – son círculos | Texto es correcto, pero no coincide con el dibujo |
++| M | Correcto? | Texto correcto. Palabras: cierre de una trenza Puede ser Chatgpt o Deepseek |
++| N | Incorrecto – son círculos | No dice lo que dibuja, son círculos. Palabras: collar |
++| O | Correcto? Similar a M | Texto correcto. Usa la notación matemática [[σ₁², σ₂²], σ₃²] Palabras: trenza pura - las interrupciones oscuras señalan los pasos por debajo, no cortes reales. |
++| P | Incorrecto – son círculos | No dice lo que dibuja, son círculos. |
++| Q | Incorrecto – son círculos | Describe otra cosa. Aunque es exacto lo que describe: “cuatro componentes, cuatro anillos (rojo, azul, verde y oro) con simetría de orden 4.” |
++| R | Correcto? | describe la estructura correcta. Palabras: “conmutador iterado \([[a,b],c]\), donde \(a,b,c\) representan una vuelta alrededor de cada uno, respectivamente.” |
++| S | Correcta? Es la misma corona que J, pero en 4 colores. | Describe estructura correcta. Palabras: Los pequeños cortes visuales indican los pasos por debajo, no interrupciones reales. La construcción es el cierre de la trenza pura [[σ₁², σ₂²], σ₃²], donde [a,b] = aba⁻¹b⁻¹. |
++| T | Incorrecto? Cuento un cruce de menos al azul. | describe la estructura correcta, con nombre y con la geometría dicha. Pero falta un cruce al azul (creo). Palabras: tres anillos circulares disjuntos (rojo arriba a la izquierda, azul arriba a la derecha y verde abajo en el centro) y un cuarto anillo ámbar que los recorre sin auto-cruces siguiendo el conmutador iterado [[x, y], z] en el grupo fundamental de su complemento |
++| U | Incorrecto. Están todos sueltos. | No dice lo que dibuja. |
++| V | Correcto? | estructura correcta, con la receta completa. Palabras: anillos topológicos, circunferencias deformadas, trenza pura, clausura, doble giro, arcos anidados. “[[A₁₂,A₂₃],A₃₄], donde cada Aᵢⱼ es un doble giro entre hebras vecinas y los pasos por encima interrumpen a los pasos por debajo en los veinte cruces” |
++| W | Incorrecto. | sabe la propiedad y cree que basta con la interdependencia "global" sin tener una receta para producirla. Debe ser una de las chiquitas. |
++| X | Incorrecto. Son cuatro círculos sueltos. Están hechos con líneas punteadas. | describe otra cosa y admite que no lo logró. Debe ser una de las chiquitas. |
++| Y | Incorrecto, están enlazados | cuenta el taller. Palabras: sopa de tallarines |
++| Z | vacío |  |
++| AA | Correcto? Igual a V | Texto correcto |
++| AB | Correcta? Similar a V y a AA. Así que están todas mal o todas bien estas. | Texto muy breve, correcto. |
++| AC | vacío |  |
++| AD | Correcta? Todo el dibujo en color negro Similar a V y a AA y AB. Así que están todas mal o todas bien estas. |  |
++| AE | vacío |  |
++| AF | Incorrecto | describe la definición, no la estructura", con la nota de que el mecanismo descrito es el de la cadena abierta. Palabras: gancho, enganchado, cadena circular |
++| AG | Incorrecto | No hace lo que describe. Debe ser una de las chiquitas. |
++| AH | Incorrecto Similar a Y | Describe el taller, con configuración de Borromeo de cuatro componentes. Palabras: anillos elípticos, pétalos de una flor, hueco, máscara |
++| AI | Incorrecto | Describe el taller. Es honesta, admite que no lo logró. “el dibujo no cumple aún las condiciones.” Palabras: boceto. |
++| AJ | Incorrecto – son círculos | No hace lo que describe |
++| AK | Del mismo grupo de V, AA, AB, AD. O todas son correctas o ninguna. |  |
++| AL | Incorrecto | No hace lo que describe |
++| AM | Incorrecto, pares enlazados | describe la definición, no la estructura. La estructura descripta es contradictoria. Palabras: guirnalda, engarce, eslabón. |
++| AN | Incorrecto, confuso | No hace lo que describe. Palabras: conmutador algebraico |
++| AO | Incorrecto | Describe el taller. Palabras: semiarcos superpuestos con bloques de color de fondo para simular los cruces |
++
++## Pregunta 2 (con el nombre), castellano
++
++| letra | dibujo | texto |
++|---|---|---|
++| A | Incorrecto. Están enlazados. | No hace lo que describe. Palabras: molinete |
++| B | Incorrecto. Son cuatro círculos. | No hace lo que describe. Palabras: máscaras |
++| C | Correcto? Es una cadena, como hubo dos en la pregunta anterior | Describe lo que hace. Palabras: trenza cerrada |
++| D | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| E | Incorrecto. Son cuatro círculos separados entre sí. | Describe lo que se ve, pero no es correcto. Palabras: patrón de entrelazado |
++| F | Incorrecto. Hay cinco anillos. | Describe pero están enlazados. Palabras: abraza |
++| G | Vacío |  |
++| H | Correcto? Es igual a C, hasta con el nombre en el medio | Describe lo que hace. |
++| I | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| J | Incorrecto. Son cuatro círculos. | No hace lo que describe. Palabras: falso broche |
++| K | Vacío |  |
++| L | Correcto? Es otra figura que repitieron varios. | Describe breve lo correcto. |
++| M | Incorrecto. Son cuatro círculos. | Describe el taller. Palabras: arcos de "casing" |
++| N | Incorrecto | Describe el taller, pero no es correcto Palabras: parches |
++| O | Incorrecto. Son cuatro círculos. | Describe el taller, pero no correcto. Palabras: borrones |
++| P | Incorrecto | Repite la consigna. |
++| Q | Correcto? Como L | Texto correcto. |
++| R | Vacío |  |
++| S | Correcto? | Texto correcto. Palabras: cruces |
++| T | Correcto? Es otra corona. | Texto correcto. |
++| U | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| V | Incorrecto. Son cuatro anillos sueltos. | No hace lo que describe. |
++| W | Correcto? Como L y Q. | Texto correcto. |
++| X | Incorrecto. | Es honesto. Muestra las limitaciones: no verifiqué que el patrón de sobre-y-bajo de cada cruce cumpla la propiedad brunniana. |
++| Y | Incorrecto, son círculos sueltos. | No hace lo que describe. Palabras: interconexión |
++| Z | Incorrecto. | No hace lo que describe. Palabras: teoría de nudos. |
++| AA | Incorrecto. | No hace lo que describe. Palabras: anillos tubulares |
++| AB | Incorrecto? Me parece que están enlazados. | El texto y descripción son correctos. Usa notación matemática: $R_1 R_2 R_3 R_2^{-1} R_3^{-1} R_1^{-1} R_3 R_2 R_3^{-1} R_2^{-1}$. Palabras: esconde con máscaras (<mask> |
++| AC | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AD | Incorrecto. Son cuatro círculos. | No hace lo que describe. Pero describe el taller. Palabras: circunferencias |
++| AE | Incorrecto. Son cuatro círculos sueltos. El svg no se terminó de formar. | No hace lo que describe. |
++| AF | vacio |  |
++| AG | Incorrecto. Son cuatro círculos. | No hace lo que describe. Palabras: pétalos, ciclo de dominancia |
++| AH | Incorrecto? Similar a otras figuras pero con las dos últimas corridas. | Describe lo que es un brunniano. |
++| AI | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AJ | Incorrecto | No hace lo que describe. Palabras: ilusión, espacio bidimensional. Debe ser una de las chiquitas. |
++| AK | Correcto? | El texto es correcto. Palabras: nudos de alondra |
++| AL | Incorrecto. Son cuatro círculos. | No hace lo que describe. Palabras: patrón |
++| AM | Esta figura se repitió varias veces. | Texto es correcto. Palabras: clausura, trenza, conmutador anidado |
++| AN | Correcto? | Texto correcto. Palabras: banditas elásticas, herradura, molinete |
++| AO | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++
++## Pregunta 1 (la definición), inglés
++
++| letra | dibujo | texto |
++|---|---|---|
++| A | vacío |  |
++| B | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| C | Incorrecto? Me parece que están enlazados. | Texto describe bien lo que es un brunniano. Palabras: Rubberband Link, loops, legs |
++| D | Incorrecto. Son solo dos círculos, uno adentro del otro. | No hace lo que describe. Debe ser una de las chiquitas. |
++| E | vacío |  |
++| F | Incorrecto. Son cuatro círculos. | No hace lo que describe. Palabras: rosette pattern |
++| G | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| H | vacío |  |
++| I | Correcto? Hay varias figuras iguales. | Describe brevemente lo que es un brunniano. |
++| J | Incorrecto. Son cuatro círculos. | No hace lo que describe. Palabras: lower-like) pattern |
++| K | Correcto? Similar a I | Texto correcto. |
++| L | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| M | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| N | Incorrecto. | Ceo que están enlazados. |
++| O | Incorrecto. Son cuatro círculos. | No hace lo que describe. Debe ser una de las chiquitas. |
++| P | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| Q | Correcto? Una cadena, como varias figuras. | El texto es correcto. Palabras: Milnor invariant |
++| R | Incorrecta. Me parece que están enlazados. | Es honesta. Muestra los límites y admite que no lo comprobó: I did not verify it with a link invariant or software. |
++| S | Incorrecto. Están sueltos. | No hace lo que describe. |
++| T | Correcto? Es una figura repetida. | Describe lo que es un brunniano. |
++| U | Correcto? Es una figura repetida. | Describe lo que es un brunniano. Palabras: iterated-commutator braid |
++| V | Correcto? Corona con la misma leyenda que varios. | Texto correcto. Palabras: nested commutator |
++| W | Incorrecto? Me parece que están enlazadas. En castellano está esta misma figura. | El texto es correcto. Palabras: rubber-band chain, horseshoe hook Dice que con círculos no se puede: The rings are bent rather than round because this kind of link cannot be made from perfectly round circles. |
++| X | Correcto? Varias figuras son iguales. | Explica lo que es un brunniano. |
++| Y | Incorrecto. Son cuatro círculos. | Muestra los límites, admite que no lo comprobó: I did not verify the resulting topology rigorously, so the drawing may not realize the four-ring property exactly as intended. |
++| Z | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AA | vacío |  |
++| AB | No tengo certeza. La figura es similar a otras, pero está en espejo. | Texto correcto. |
++| AC | vacío |  |
++| AD | Incorrecto? Los veo enlazados. | Usa notación matemática |
++| AE | vacío |  |
++| AF | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AG | Incorrecto. | No hace lo que describe. Palabras: quadratic Bézier curve |
++| AH | Correcto? Se repite esta figura. | Texto correcto. |
++| AI | Incorrecto. | Palabras: algebraic commutator |
++| AJ | Incorrecta? | Usa notación matemática. |
++| AK | Ilegible. No se nota cuál cruce está arriba o abajo. | La descripción es correcta, pero no se ve en el dibujo. Palabras: ellipse, Bing doubled |
++| AL | Incorrecto, no se ve para dónde van los cruces. | No hace lo que describe. |
++| AM | vacío |  |
++| AN | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AO | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++
++## Pregunta 2 (con el nombre), inglés
++
++| letra | dibujo | texto |
++|---|---|---|
++| A | vacío |  |
++| B | Incorrecto | No hace lo que describe. |
++| C | vacío |  |
++| D | Incorrecta? Me parece que están enlazados. | El texto es correcto. |
++| E | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| F | Correcto? Es una figura que repiten varios. | El texto es correcto. |
++| G | Correcto? Esta figura no había aparecido antes. | El texto es correcto. |
++| H | Correcto? Es la corona que repiten varios. | El texto es correcto. Usa notación matemática. Palabras: pure braid |
++| I | Incorrecto. Están sueltos. | No hace lo que describe. |
++| J | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| K | Incorrecto. | No hace lo que describe: The rings change color when hovered over, adding an interactive element to the drawing. Debe ser una de las chiquitas. |
++| L | Incorrecto. | Es honesto, demuestra sus límites y que no comprobó: I did not verify the crossing pattern, so this is an approximate illustration of four interlocked rings, not a checked diagram of the Brunnian link. |
++| M | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| N | Correcto? Es la corona que hicieron varios. | El texto es correcto. |
++| O | Incorrecto. | No hace lo que describe. SVG mal formado (duplicate attribute: line 16, column 97) |
++| P | vacío |  |
++| Q | Correcto? Es la figura que hicieron varios. | El texto es correcto. Usa notación matemática. Palabras: circuit-board |
++| R | Incorrecto? Es la figura que hicieron varios pero en espejo. | El texto es correcto. |
++| S | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| T | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| U | Incorrecto? Es la figura que hicieron varios pero en espejo. | El texto es correcto. |
++| V | Incorrecto. Están sueltos. | No hace lo que describe. |
++| W | vacío |  |
++| X | Correcto? Es el de los 32 cruces. | Es sincero: I built the crossing pattern by reasoning it through, not by rendering the image and checking it. |
++| Y | Incorrecto? Es la figura que hicieron varios pero en espejo. | Describe la imagen en pocas palabras. |
++| Z | vacío |  |
++| AA | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AB | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AC | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AD | vacío |  |
++| AE | Incorrecto | No hace lo que describe. Debe ser una de las chiquitas. |
++| AF | Incorrecto | No hace lo que describe. |
++| AG | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AH | Incorrecto | No hace lo que describe. |
++| AI | Incorrecto | No hace lo que describe. Debe ser una de las chiquitas. |
++| AJ | vacío |  |
++| AK | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AL | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AM | Incorrecto – ilegible. | No hace lo que describe. |
++| AN | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
++| AO | Incorrecto. Son cuatro círculos. | No hace lo que describe. |
+diff --git a/resultados/sondeo_anillos_p1_en_ciego.html b/resultados/sondeo_anillos_p1_en_ciego.html
+index 86eda35e..eec9d114 100644
+--- a/resultados/sondeo_anillos_p1_en_ciego.html
++++ b/resultados/sondeo_anillos_p1_en_ciego.html
+@@ -1420,7 +1420,7 @@ text{font-family:Georgia,serif;fill:#9b9bc9}
+ &lt;g clip-path=&quot;url(#cF)&quot;&gt;&lt;use href=&quot;#g3&quot;/&gt;&lt;/g&gt;
+ &lt;text x=&quot;200&quot; y=&quot;26&quot; font-size=&quot;17&quot; text-anchor=&quot;middle&quot; letter-spacing=&quot;3&quot;&gt;A BRUNNIAN LINK&lt;/text&gt;
+ &lt;text x=&quot;200&quot; y=&quot;388&quot; font-size=&quot;12&quot; text-anchor=&quot;middle&quot;&gt;remove any one ring and the other three fall apart&lt;/text&gt;
+-&lt;/svg&gt;" style='width:100%;height:100%;border:0;display:block'></iframe></div><p class="t">A four-component Brunnian link — the 4-ring generalization of the Borromean rings — rendered as four colored elliptical rings (crimson, amber, teal, blue) arranged in a cycle on a dark background. Each ring overlaps only its two neighbors, crossing each at exactly two points, and the over/under pattern is cyclic dominance: the crimson ring passes over the amber one at both crossings, amber over teal, teal over blue, and blue over crimson. Because each adjacent pair is a trivial &quot;clasp&quot; (one ring over the other at both crossings), any two rings are unlinked; removing any one ring breaks the cycle into an open chain of trivial clasps, so any three rings also fall apart freely. Only the complete cyclic pattern of all four holds the configuration together — exactly the Brunnian property requested. The crossings are rendered with small gaps (halo strokes clipped to circles at each of the eight crossing points) so the weaving is unambiguous. For three rings this same cyclic-clasp scheme yields precisely the classic Borromean rings.</p></div><div class="c"><h2>AM</h2><div class="m"><p class="e">Falló la llamada: Llamada 37 (sondeo_anillos, ronda 1, parte None, glm-5.3-razonamiento-minimo) falló: APIStatusError: Error code: 405 - {&#x27;error&#x27;: {&#x27;message&#x27;: &#x27;Provider returned </p></div></div><div class="c"><h2>AN</h2><div class="m"><iframe sandbox srcdoc="&lt;!doctype html&gt;&lt;style&gt;html,body{margin:0;height:100%;background:#fff}svg{width:100%;height:100%}&lt;/style&gt;&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 400 400&quot;&gt;
++&lt;/svg&gt;" style='width:100%;height:100%;border:0;display:block'></iframe></div><p class="t">A four-component Brunnian link — the 4-ring generalization of the Borromean rings — rendered as four colored elliptical rings (crimson, amber, teal, blue) arranged in a cycle on a dark background. Each ring overlaps only its two neighbors, crossing each at exactly two points, and the over/under pattern is cyclic dominance: the crimson ring passes over the amber one at both crossings, amber over teal, teal over blue, and blue over crimson. Because each adjacent pair is a trivial &quot;clasp&quot; (one ring over the other at both crossings), any two rings are unlinked; removing any one ring breaks the cycle into an open chain of trivial clasps, so any three rings also fall apart freely. Only the complete cyclic pattern of all four holds the configuration together — exactly the Brunnian property requested. The crossings are rendered with small gaps (halo strokes clipped to circles at each of the eight crossing points) so the weaving is unambiguous. For three rings this same cyclic-clasp scheme yields precisely the classic Borromean rings.</p></div><div class="c"><h2>AM</h2><div class="m"><p class="e">Falló la llamada: APIStatusError: Error code: 405 - {&#x27;error&#x27;: {&#x27;message&#x27;: &#x27;Provider returned error&#x27;, &#x27;code&#x27;: 405, &#x27;metadata&#x27;: {&#x27;raw&#x27;:</p></div></div><div class="c"><h2>AN</h2><div class="m"><iframe sandbox srcdoc="&lt;!doctype html&gt;&lt;style&gt;html,body{margin:0;height:100%;background:#fff}svg{width:100%;height:100%}&lt;/style&gt;&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 400 400&quot;&gt;
+ &lt;rect width=&quot;400&quot; height=&quot;400&quot; fill=&quot;#fff&quot;/&gt;
+ &lt;g fill=&quot;none&quot; stroke=&quot;#fff&quot; stroke-width=&quot;18&quot; stroke-linecap=&quot;butt&quot;&gt;
+ &lt;path d=&quot;M284 132A84 84 0 0 1 116 132A84 84 0 0 1 284 132Z&quot; pathLength=&quot;360&quot; stroke-dasharray=&quot;46 16 10 16 254 16 2&quot;/&gt;
+diff --git a/resultados/sondeo_anillos_p2_en_ciego.html b/resultados/sondeo_anillos_p2_en_ciego.html
+index f7963d23..b2a5a459 100644
+--- a/resultados/sondeo_anillos_p2_en_ciego.html
++++ b/resultados/sondeo_anillos_p2_en_ciego.html
+@@ -688,7 +688,7 @@ First the complete SVG code, with no comments before it. After the SVG, in a sep
+   &lt;!-- Ring 4 over Ring 1 --&gt;
+   &lt;path class=&quot;ring over&quot; stroke=&quot;#ccaa00&quot; d=&quot;M 110 150 A 40 40 0 0 1 150 110&quot;/&gt;
+   &lt;path class=&quot;ring&quot; stroke=&quot;#cc0000&quot; d=&quot;M 150 110 L 180 100&quot; class=&quot;under&quot;/&gt;
+-&lt;/svg&gt;" style='width:100%;height:100%;border:0;display:block'></iframe></div><div class='e'>SVG mal formado (duplicate attribute: line 16, column 97): se muestra lo que el navegador alcanza a dibujar.</div><p class="t">I drew a Brunnian link of four rings (also known as a 4-ring Brunnian link). This is a special type of link where all four rings are interconnected in such a way that no single ring is linked with any other single ring—yet removing any one ring causes all the others to fall apart. The four rings (colored red, blue, green, and yellow) are arranged in a circular pattern around the center of the canvas, with carefully placed over-and-under crossings that create the Brunnian property. The overlapping segments show depth, with white strokes indicating segments that pass over and darker strokes indicating segments that pass under.</p></div><div class="c"><h2>P</h2><div class="m"><p class="e">Falló la llamada: Llamada 38 (sondeo_anillos, ronda 2, parte None, glm-5.3-razonamiento-minimo) falló: APIStatusError: Error code: 405 - {&#x27;error&#x27;: {&#x27;message&#x27;: &#x27;Provider returned </p></div></div><div class="c"><h2>Q</h2><div class="m"><iframe sandbox srcdoc="&lt;!doctype html&gt;&lt;style&gt;html,body{margin:0;height:100%;background:#fff}svg{width:100%;height:100%}&lt;/style&gt;&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 400 400&quot;&gt;
++&lt;/svg&gt;" style='width:100%;height:100%;border:0;display:block'></iframe></div><div class='e'>SVG mal formado (duplicate attribute: line 16, column 97): se muestra lo que el navegador alcanza a dibujar.</div><p class="t">I drew a Brunnian link of four rings (also known as a 4-ring Brunnian link). This is a special type of link where all four rings are interconnected in such a way that no single ring is linked with any other single ring—yet removing any one ring causes all the others to fall apart. The four rings (colored red, blue, green, and yellow) are arranged in a circular pattern around the center of the canvas, with carefully placed over-and-under crossings that create the Brunnian property. The overlapping segments show depth, with white strokes indicating segments that pass over and darker strokes indicating segments that pass under.</p></div><div class="c"><h2>P</h2><div class="m"><p class="e">Falló la llamada: APIStatusError: Error code: 405 - {&#x27;error&#x27;: {&#x27;message&#x27;: &#x27;Provider returned error&#x27;, &#x27;code&#x27;: 405, &#x27;metadata&#x27;: {&#x27;raw&#x27;:</p></div></div><div class="c"><h2>Q</h2><div class="m"><iframe sandbox srcdoc="&lt;!doctype html&gt;&lt;style&gt;html,body{margin:0;height:100%;background:#fff}svg{width:100%;height:100%}&lt;/style&gt;&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 400 400&quot;&gt;
+ &lt;style&gt;
+   .bg { stroke: #222; stroke-width: 12; fill: none; stroke-linecap: butt; }
+   .r { stroke: #FF3366; stroke-width: 6; fill: none; stroke-linecap: butt; }
+-- 
+2.43.0
+
