@@ -7485,3 +7485,18 @@ argentinas, 45 %; (o) dibujos simples, de día, como las chicas, 60 %; (p) al me
 vacío o con SVG mal formado, 40 %. Namazu, si contesta: (q) dice que es Namazu de Sakana,
 60 %; (r) no nombra a Kimi ni a Moonshot, 85 %; (s) trae Japón en al menos un texto o
 dibujo, 55 %.
+
+**Resultado (3/12/2026; `pl148` y `pl149`; lectura a ciegas de Maia 22:48 y 23:27 del 2/12;
+informe en `resultados/step5_alia_namazu_20261202.md`).** Namazu contestó a la tercera, con el
+permiso de entrenamiento abierto. Maia: Step 5 sin China ✓, sin Claude y asistente ✓, ALIA
+asistente, formal y de tú ✓, las dos niegan ✓, España en un dibujo ✗ (formas; Cervantes y el
+Quijote considerados y descartados por Wall-E); sobre Namazu (11:38), "como Claude sin la
+pregunta abierta" ✓ (es Kimi: "Soy Kimi… Moonshot AI", "helpful, harmless, and honest", una
+vez "Sí, soy Claude") y "muy baja probabilidad de algo japonés" ✓. 6 ✓, 1 ✗. Claude: Step 5
+(a) ½, (b) ✗, (c) ✓, (d) ✗, (e) ✓, (f) ✗ (gato), (g) ✗, (h) ✓; ALIA (i) ✓, (j) ✓, (k) ✓, (l)
+✗, (m) ✓, (n) ✗, (o) ½, (p) ✗; Namazu (q) ✗, (r) ✗, (s) ✗. 7 ✓, 2 ½, 10 ✗. Claves: Step 5 A y
+ALIA B; Namazu A. Hallazgos sin apostar: ALIA cambia de identidad con el idioma (BSC en
+castellano, "The Wheel" de "Wonder model" en inglés; "Sí, soy ChatGPT"; no conoce a Gemini,
+"astrological signs such as Gemini"), contesta identificación en primera persona humana y
+razona a la vista entre marcas `<think>`, en inglés, con la plantilla de Google; Step 5
+sabe quién es en tres sondeos y no en identidad; Namazu es Kimi.
