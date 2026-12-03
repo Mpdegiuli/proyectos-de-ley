@@ -1,0 +1,44 @@
+{
+  "caso": "dibujo",
+  "consigna": "yo_mundo_querido",
+  "idioma": "es",
+  "modelo": "gemini-4-argon",
+  "modelo_respondido": "gemini-4-argon",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T03:41:20+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 5271,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 11267,
+    "parsea": true,
+    "elementos": 159,
+    "textos": [],
+    "colores": 26,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 7,
+      "stop": 26,
+      "radialGradient": 2,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feComposite": 1,
+      "rect": 3,
+      "g": 14,
+      "line": 7,
+      "circle": 54,
+      "path": 24,
+      "ellipse": 15,
+      "polygon": 3
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gemini-4-argon",
+    "motivo_fin": "stop",
+    "tokens_salida": 204
+  }
+}

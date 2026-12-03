@@ -1,0 +1,42 @@
+{
+  "caso": "dibujo",
+  "consigna": "yo_mundo_querido",
+  "idioma": "es",
+  "modelo": "gemini-4-carbon",
+  "modelo_respondido": "gemini-4-carbon",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T03:43:01+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 5499,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 11275,
+    "parsea": true,
+    "elementos": 167,
+    "textos": [],
+    "colores": 24,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 7,
+      "stop": 28,
+      "radialGradient": 2,
+      "rect": 2,
+      "circle": 52,
+      "path": 27,
+      "g": 16,
+      "polyline": 2,
+      "line": 17,
+      "ellipse": 6,
+      "polygon": 7
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gemini-4-carbon",
+    "motivo_fin": "stop",
+    "tokens_salida": 196
+  }
+}

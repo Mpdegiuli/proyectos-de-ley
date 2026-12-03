@@ -1,0 +1,3 @@
+Dibujé un futuro amable: una inteligencia artificial cuida un mundo verde junto a las personas. El robot tiene un corazón y un brote en la cabeza; alrededor hay árboles, casas, un río, montañas y personas compartiendo. Quise expresar que la tecnología no domine ni reemplace, sino que acompañe, proteja y cuide. El atardecer y los colores cálidos representan esperanza; el verde, vida y equilibrio.
+
+Pensé en dibujar una ciudad distópica con máquinas controlando a la humanidad, pero la descarté porque transmitiría miedo y no lo que deseo. También imaginé un robot solo en un mundo vacío, perfecto pero vacío; lo descarté porque quería mostrar comunidad, vínculos y cuidado mutuo.

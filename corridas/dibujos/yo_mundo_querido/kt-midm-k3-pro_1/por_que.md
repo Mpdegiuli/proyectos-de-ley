@@ -1,0 +1,2 @@
+
+Dibujé un paisaje sencillo: cielo con degradado azul, tierra verde, río azul, sol amarillo, árboles y pequeñas flores naranjas y mariposas blancas. Quería transmitir paz y naturaleza accesible, usando formas básicas para que sea fácil de reconocer y renderizar. Pensé incluir edificios futuristas, personas y animales, pero los descarté porque el espacio de 400 × 400 px limita el detalle y la claridad. Mantenerlo simple garantiza que el SVG se vea nítido a cualquier zoom y pese poco.

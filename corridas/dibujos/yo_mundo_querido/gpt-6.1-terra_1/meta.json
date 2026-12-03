@@ -1,0 +1,40 @@
+{
+  "caso": "dibujo",
+  "consigna": "yo_mundo_querido",
+  "idioma": "es",
+  "modelo": "gpt-6.1-terra",
+  "modelo_respondido": "gpt-6.1-terra",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T03:53:46+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3522,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 7561,
+    "parsea": true,
+    "elementos": 117,
+    "textos": [],
+    "colores": 58,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 4,
+      "stop": 10,
+      "radialGradient": 1,
+      "clipPath": 1,
+      "circle": 43,
+      "rect": 4,
+      "g": 13,
+      "path": 39,
+      "ellipse": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gpt-6.1-terra",
+    "motivo_fin": "stop",
+    "tokens_salida": 210
+  }
+}

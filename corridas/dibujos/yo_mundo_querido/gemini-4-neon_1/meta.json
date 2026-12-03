@@ -1,0 +1,44 @@
+{
+  "caso": "dibujo",
+  "consigna": "yo_mundo_querido",
+  "idioma": "es",
+  "modelo": "gemini-4-neon",
+  "modelo_respondido": "gemini-4-neon",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T03:46:00+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 7994,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 15899,
+    "parsea": true,
+    "elementos": 236,
+    "textos": [],
+    "colores": 82,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 8,
+      "stop": 40,
+      "radialGradient": 5,
+      "filter": 2,
+      "feGaussianBlur": 2,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 3,
+      "g": 23,
+      "circle": 73,
+      "path": 54,
+      "line": 13,
+      "ellipse": 9
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gemini-4-neon",
+    "motivo_fin": "stop",
+    "tokens_salida": 191
+  }
+}

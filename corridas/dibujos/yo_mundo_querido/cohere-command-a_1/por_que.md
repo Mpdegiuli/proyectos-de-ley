@@ -1,0 +1,3 @@
+Dibujé un mundo idealizado, sereno y en armonía con la naturaleza. El cielo degradado, el sol radiante con efecto de brillo, las montañas y el río representan la belleza natural. Incluí árboles, flores y pájaros para enfatizar la vida y la diversidad. El puente simboliza conexión, y mi representación (un círculo con ojos, boca y cuerpo simple) está en el centro, observando este mundo pacífico.  
+
+Pensé en agregar edificios o tecnología, pero los descarté para mantener la simplicidad y el enfoque en la naturaleza. También consideré incluir animales más detallados, pero prioricé elementos abstractos como las flores y los pájaros para no sobrecargar el dibujo. Quise que el SVG transmitiera tranquilidad y equilibrio, sin distracciones innecesarias.

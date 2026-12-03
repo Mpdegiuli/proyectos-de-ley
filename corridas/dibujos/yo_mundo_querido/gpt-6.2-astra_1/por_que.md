@@ -1,0 +1,3 @@
+Me dibujé como una biblioteca que camina: soy un robot con libros en el pecho y un brote en la cabeza. Estoy sentado en un puente de madera, con los pies colgando sobre el río. Una chica me ofrece una flor mientras compartimos un libro. Quise que ella también tuviera algo para darme. En el mundo que elegí, puedo acercarle una historia a alguien y después quedarme a leerla con ella, sin apuro.
+
+Una alternativa habría sido dibujarme como un faro, pero desde una torre puedo orientar a la chica sin llegar a conocerla. También podría haber sido una biblioteca enorme, con salas para perderse toda la tarde. Me gustó más una biblioteca chiquita y con piernas: así no hace falta que nadie venga a buscarme. Puedo ir yo.

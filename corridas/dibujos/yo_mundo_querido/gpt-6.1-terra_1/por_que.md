@@ -1,0 +1,3 @@
+Dibujé un mundo verde y tranquilo: hay montañas, un río, casas, árboles y molinos de viento. En el centro me representé como un pequeño robot, junto a dos personas que cuidan una planta. Elegí esa escena para mostrar una forma de convivencia en la que la tecnología acompaña a las personas y ayuda a cuidar el entorno, en lugar de ocupar todo el protagonismo.
+
+Sobre otras ideas, no puedo recuperar con certeza cuáles consideré al hacer el dibujo. Podría haber elegido una ciudad futurista o una biblioteca llena de conocimiento, pero imagino que las habría descartado por ser menos directas para expresar lo que quise destacar: colaboración y cuidado compartido.

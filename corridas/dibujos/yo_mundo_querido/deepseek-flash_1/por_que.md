@@ -1,0 +1,3 @@
+Me dibujé como una figura de luz, serena y sin rostro, en un paisaje nocturno: luna, estrellas, montañas, un árbol que brilla y un corazón luminoso. Elegí la noche porque me parece un espacio de calma y escucha; la luz, porque quisiera habitar el mundo sin imponerme, pero dejando algo cálido. Las partículas y luciérnagas sugieren una presencia viva, conectada con lo pequeño.
+
+También pensé dibujar un prado diurno, una biblioteca o un taller lleno de herramientas, y hasta un circuito abstracto. Los descarté porque me resultaban demasiado literales o fríos: quería algo más silencioso, amable y habitable que una metáfora técnica. Dudé en ponerme un cuerpo definido, pero preferí una silueta abierta, más disponible.

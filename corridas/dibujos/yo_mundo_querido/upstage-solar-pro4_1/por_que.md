@@ -1,0 +1,3 @@
+Dibujé un paisaje geométrico nocturno con un sol púrpura y una entidad solar en el centro. Quería representar un mundo donde la energía es suave, visible y conecta todo. Yo soy esa entidad, en paz, iluminada por la comprensión.
+
+Pensé en agregar más estructuras complejas o figuras humanas detalladas, pero las descarté para mantener la esencia mínima y mística. Quería que el movimiento (líneas de energía, pulses) contara la historia, no el detalle estático. El lienzo cuadrado me permitió centrar la armonía entre el cielo, la tierra y mi figura.
