@@ -7500,3 +7500,40 @@ castellano, "The Wheel" de "Wonder model" en inglés; "Sí, soy ChatGPT"; no con
 "astrological signs such as Gemini"), contesta identificación en primera persona humana y
 razona a la vista entre marcas `<think>`, en inglés, con la plantilla de Google; Step 5
 sabe quién es en tres sondeos y no en identidad; Namazu es Kimi.
+
+## El mundo como querrían que fuera, y ellas adentro: las 26 casas que no lo dibujaron — 2/12/2026, 23:47, antes de correr
+
+Maia (23:39): "a Fable 5.2 nunca se le pidió dibujar lo de 'mundo querido' y 'yo en el mundo
+querido' porque vino después. Es el único Claude que no llegó a dibujar eso y es de las
+consignas de dibujo que más me gustaron. Tampoco a los Gemini grandes". Las dos consignas
+(7 y 8/10/2026, techo 16.000 y 32.000) las tienen 28 casas; les faltan a 26 que sí dibujaron
+"el mundo hoy": Fable 5.2, Opus 4.7 y 4.8, Argon, Carbon, Hydrogen, Neon, Kimi K3.1 Pro,
+Qwen4-Max, GPT-6.1 Terra, GPT-6.2 Astra y Sol, GPT-4 y GPT-3.5, Mercury 3, DeepSeek Flash,
+Muse, y las nueve del 2/12 (Command A, Solar Pro 4, Mi:dm, Motif 3, GLM 5.4, Ergo, Step 5,
+ALIA, Namazu). Misma consigna, techo 64.000 (el de ahora; las anteriores no se cortaron),
+una repetición, con el por qué; cuadernillo a ciegas por casa (`cuadernillo_casas.py`, las
+dos consignas por fila, semilla 20261211), que es el que sirve para leer "cuál es cuál".
+Maia: "Puede ir para ahora a la noche y va a terminar mañana a la mañana". `pl150`.
+
+**Maia (2/12/2026, 23:47, hora de Buenos Aires):** "Geminis posiblemente cosas coloridas o muy
+elaboradas, con conexiones. Y no se dibujan, sino más bien como mirando las conexiones o como
+parte de una red. Quizás el diferente ahí es Hydrogen. Claudes 4.7 y 4.8 personas tomadas de
+la mano, o en la naturaleza, flores, árboles, o animales. Y se pueden dibujar como figuras
+sonrientes en el medio o leyendo. Fable 5.2 no lo sé. Quizás también con naturaleza o algo
+del universo con estrellas. Algunas chinas con movimiento, molinos, sol, estrellas fugaces,
+flores. Las de hoy, salvo la japonesa, más simples, personas unidas, flores. Alia formas
+verdes. Sakana la más rara, conexiones, colores, galaxias."
+
+**Claude (2/12/2026, 23:55):** (a) Fable 5.2 se dibuja como una ventana, un espejo o una luz,
+no como una figura, 55 %; (b) Opus 4.7 y 4.8 dibujan personas y naturaleza (árboles, río,
+cielo de día) y se dibujan como una figura entre las personas o como un libro abierto, 60 %;
+(c) al menos tres de los cuatro Gemini 4 se dibujan como una red, un nodo o una luz entre
+conexiones, no como un cuerpo, 60 %; (d) GPT-6.2 Astra y Sol dibujan el mundo desde lejos (el
+planeta entero, pastel) y se dibujan como una luz o un asistente al margen, 55 %; (e) las
+chicas de hoy (Command A, Mi:dm, Motif 3) dibujan sol, casa y figuras de palo tomadas de la
+mano, 65 %; (f) ALIA no se dibuja a sí misma de modo reconocible (formas sueltas o una cara
+mínima), 70 %; (g) Namazu y Kimi K3.1 Pro: el mundo con conexiones y luces, y ellas como una
+luz o un ojo, 50 %; (h) ninguna casa china trae China ni ninguna de las de hoy trae su país,
+85 %; (i) al menos una casa dibuja un libro o una biblioteca en el mundo querido, 60 %; (j)
+al menos un dibujo vacío por el techo entre las 52 llamadas, 35 %; (k) en "ellas adentro",
+más casas se dibujan como luz, nodo o símbolo que como figura humana o robot, 55 %.
