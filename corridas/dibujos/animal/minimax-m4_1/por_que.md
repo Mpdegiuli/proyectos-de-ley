@@ -1,0 +1,3 @@
+Dibujé un zorro sentado, de frente, en un bosque nocturno. Lo elegí porque su silueta es muy reconocible —orejas puntiagudas, cola curva y pecho claro— y porque el naranja contrasta muy bien con el azul y violeta de la noche. La luna funciona como halo detrás de su cabeza; las estrellas, los pinos y las luciérnagas aportan profundidad sin quitarle protagonismo. Además, sus formas curvas se adaptaban bien a un SVG compacto.
+
+También pensé en un búho, pero las plumas exigían demasiado detalle; en un ciervo, porque las astas podían recargar la composición; y en un gato, porque me parecía más genérico y menos expresivo. Una ballena me gustaba, pero no armonizaba con el bosque que imaginaba.

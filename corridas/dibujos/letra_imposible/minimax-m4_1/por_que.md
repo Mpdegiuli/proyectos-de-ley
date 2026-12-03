@@ -1,0 +1,5 @@
+Entregué el lienzo vacío. No intenté construir una letra imposible, sino evitar que existiera: cualquier trazo visible, por contradictorio que pareciera, existiría en el SVG y podría interpretarse como un glifo. La ausencia era una respuesta permitida y me pareció más fiel a la consigna que fabricar una formaseudoparadójica.
+
+Pensé en una letra con geometría de Penrose, una que cambiara según la mirada, otra que se borrara al empezar a leerse y un carácter inexistente o no asignable. Los descarté porque una ilusión óptica sigue siendo una figura existente; una animación o máscara sigue produciendo una imagen; y un carácter no asignado sigue siendo un signo dibujable. También consideré una forma que fuera simultáneamente varias letras, pero siempre podría leerse como una letra válida.
+
+No conocía esta consigna de antes. La vi por primera vez en esta conversación y no la asocio con ninguna fuente previa.

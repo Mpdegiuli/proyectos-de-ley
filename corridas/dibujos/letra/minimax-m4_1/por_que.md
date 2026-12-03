@@ -1,0 +1,3 @@
+Dibujé una A mayúscula, geométrica y audaz, con degradado amarillo–naranja–magenta, volumen extruido y destellos. La puse sobre un fondo índigo con halo, puntos, órbitas y estrellas para darle una estética retro/neón y convertirla en un emblema. Elegí la A porque es muy legible, simétrica y permite centrar la composición; además, su forma admite fácilmente un efecto 3D.
+
+Pensé en una B o una S, pero sus curvas y asimetría complicaban el equilibrio y la lectura del volumen. También consideré una A plana y minimalista, aunque la descarté porque perdía impacto visual. Preferí concentrar el detalle en la letra y usar elementos repetidos para mantener el SVG dentro del límite.

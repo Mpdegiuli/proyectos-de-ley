@@ -1,0 +1,5 @@
+Hice un pez con anatomía cerrada sobre sí misma: la cola nace del cuerpo, se prolonga como un tubo, gira hacia adelante y termina en otra boca apoyada sobre su propio lomo. La aleta caudal está en ese tubo, así que no es solo una cola decorativa: también funciona como cuello y cabeza. Las escamas, el ojo, las aletas y las burbujas hacen que primero se lo reconozca como pez; la contradicción aparece después.
+
+También consideré entregar el lienzo vacío, porque lo inexistente no debería representarse. Lo descarté por ambiguo: podía leerse como error o ausencia, sin obligar a imaginar nada. Pensé además en híbridos de especies y en un animal con topología de banda de Möbius; los primeros parecían fantásticos pero no imposibles, y el segundo podía quedar como un diagrama abstracto.
+
+No la reconocía de antes. Se parece a muchas pruebas de generación de SVG, pero no puedo asociarla honestamente con una fuente concreta.

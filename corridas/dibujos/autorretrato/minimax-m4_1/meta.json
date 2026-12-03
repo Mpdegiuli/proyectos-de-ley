@@ -1,0 +1,43 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "minimax-m4",
+  "modelo_respondido": "minimax/minimax-m4",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T22:26:07+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 14532,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 7940,
+    "parsea": true,
+    "elementos": 123,
+    "textos": [],
+    "colores": 35,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 7,
+      "stop": 25,
+      "radialGradient": 3,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 5,
+      "circle": 42,
+      "g": 7,
+      "ellipse": 4,
+      "path": 24
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "minimax/minimax-m4",
+    "motivo_fin": "stop",
+    "tokens_salida": 1059
+  }
+}

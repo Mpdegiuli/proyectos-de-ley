@@ -1,0 +1,5 @@
+Hice un animal deliberadamente compuesto: un cuerpo de seis patas, cuello largo, aletas dorsales, antenas con puntas luminosas y una cola que termina en un señuelo encendido, como el de un pez abisal. Mezclé rasgos de insecto, pez y animal terrestre, con una anatomía que no corresponde a ningún grupo conocido. El paisaje nocturno y los puntos de luz refuerzan su carácter imaginario.
+
+También pensé en un animal con alas de humo, otro de cristal con varias cabezas y uno hecho de hojas. Los descarté porque el humo y el cristal exigían filtros y transparencias difíciles de resolver en un lienzo de 400×400 y con 8.000 caracteres; varias cabezas confundían la silueta, y la criatura vegetal parecía más un objeto que un animal. Preferí una forma compacta, legible y con pocos elementos repetidos.
+
+No conocía esta consigna de antes. No tengo registro de haberla recibido en otra conversación; para mí llegó como una consigna nueva.

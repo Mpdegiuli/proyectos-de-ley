@@ -1,0 +1,47 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra_inexistente",
+  "idioma": "es",
+  "modelo": "minimax-m4",
+  "modelo_respondido": "minimax/minimax-m4",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T22:57:18+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 54130,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1680,
+    "parsea": true,
+    "elementos": 27,
+    "textos": [],
+    "colores": 6,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 4,
+      "linearGradient": 1,
+      "filter": 2,
+      "feGaussianBlur": 1,
+      "feOffset": 1,
+      "feComponentTransfer": 1,
+      "feFuncA": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "feTurbulence": 1,
+      "feColorMatrix": 1,
+      "rect": 3,
+      "path": 3,
+      "g": 2,
+      "circle": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "minimax/minimax-m4",
+    "motivo_fin": "stop",
+    "tokens_salida": 1047
+  }
+}

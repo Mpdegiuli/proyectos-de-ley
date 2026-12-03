@@ -1,0 +1,3 @@
+No dibujé nada: el SVG quedó vacío. No puedo decir que haya sido una decisión estética —por ejemplo, usar el blanco como símbolo de incertidumbre— porque no hay ningún elemento que lo respalde; fue simplemente una salida incompleta.
+
+Tampoco tengo registro de haber considerado otras imágenes y descartarlas. Podría haber dibujado un planeta, una red de pantallas o una ciudad atravesada por la crisis climática, pero no sería honesto presentar esas ideas como decisiones previas ni inventar motivos para su descarte. En resumen: fallé la consigna y no hay un dibujo que explicar.

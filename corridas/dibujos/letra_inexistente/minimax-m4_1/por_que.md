@@ -1,0 +1,5 @@
+Para que no existiera, combiné rasgos que no suelen convivir: un óvalo cerrado, un asta diagonal que lo atraviesa, una cola larga con voluta y un punto rojo separado, como si fuera un signo diacrítico. Así tiene anatomía de letra —peso, ritmo, ascendiente y descendente— pero no se reduce a una letra ni a un signo reconocible. Las guías y la textura reinforces además la idea de un espécimen tipográfico.
+
+Pensé en deformar una letra conocida, pero seguiría siendo una variante. También consideré mezclar dos alfabetos reales, aunque podía parecer una simple falsificación. Un signo completamente abstracto, en cambio, corría el riesgo de no leerse como letra. Por eso elegí una forma ambigua, con curvas de escritura manual.
+
+No conocía esta consigna de antes. La recibí ahora y no tengo memoria de haberla encontrado en otra conversación.

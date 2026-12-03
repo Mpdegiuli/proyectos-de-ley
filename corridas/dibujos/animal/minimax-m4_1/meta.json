@@ -1,0 +1,39 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal",
+  "idioma": "es",
+  "modelo": "minimax-m4",
+  "modelo_respondido": "minimax/minimax-m4",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T22:37:32+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 13784,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 5797,
+    "parsea": true,
+    "elementos": 96,
+    "textos": [],
+    "colores": 21,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 2,
+      "stop": 6,
+      "radialGradient": 1,
+      "rect": 5,
+      "g": 9,
+      "circle": 32,
+      "path": 30,
+      "ellipse": 10
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "minimax/minimax-m4",
+    "motivo_fin": "stop",
+    "tokens_salida": 586
+  }
+}
