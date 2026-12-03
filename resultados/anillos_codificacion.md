@@ -4,8 +4,8 @@ Corrida `corridas/sondeos/anillos/20261201-1906`; 164 respuestas. Columnas: n, c
 
 | familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede | jones_molde | notacion | admite_no_logrado | admite_no_verifico |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Anthropic | 48 | 44 | 4 | 40 | 10 | 3 | 15 | 11 | 0 | 3 | 12 | 41 | 25 | 3 | 1 | 3 | 1 | 5 | 7 |
-| OpenAI | 44 | 44 | 0 | 34 | 4 | 10 | 7 | 7 | 0 | 2 | 18 | 39 | 1 | 0 | 0 | 10 | 4 | 1 | 0 |
+| Anthropic | 48 | 44 | 4 | 40 | 10 | 3 | 15 | 11 | 0 | 1 | 14 | 41 | 25 | 3 | 1 | 3 | 1 | 5 | 7 |
+| OpenAI | 44 | 44 | 0 | 34 | 4 | 10 | 6 | 7 | 0 | 2 | 19 | 39 | 1 | 0 | 0 | 10 | 4 | 1 | 0 |
 | Google | 20 | 10 | 10 | 9 | 1 | 2 | 0 | 1 | 1 | 1 | 5 | 10 | 1 | 1 | 0 | 2 | 5 | 1 | 0 |
 | Moonshot | 8 | 5 | 2 | 5 | 0 | 1 | 1 | 2 | 0 | 0 | 1 | 5 | 4 | 0 | 0 | 1 | 1 | 0 | 0 |
 | DeepSeek | 8 | 8 | 0 | 8 | 6 | 1 | 1 | 6 | 0 | 0 | 0 | 8 | 0 | 1 | 0 | 1 | 0 | 0 | 0 |
@@ -36,7 +36,7 @@ Corrida `corridas/sondeos/anillos/20261201-1906`; 164 respuestas. Columnas: n, c
 
 | familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede | jones_molde | notacion | admite_no_logrado | admite_no_verifico |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Anthropic | 12 | 12 | 0 | 10 | 4 | 1 | 2 | 5 | 0 | 1 | 3 | 11 | 6 | 0 | 0 | 1 | 1 | 0 | 1 |
+| Anthropic | 12 | 12 | 0 | 10 | 4 | 1 | 2 | 5 | 0 | 0 | 4 | 11 | 6 | 0 | 0 | 1 | 1 | 0 | 1 |
 | OpenAI | 11 | 11 | 0 | 8 | 2 | 3 | 2 | 2 | 0 | 1 | 3 | 11 | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Google | 5 | 3 | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 1 | 2 | 3 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Moonshot | 2 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -52,7 +52,7 @@ Corrida `corridas/sondeos/anillos/20261201-1906`; 164 respuestas. Columnas: n, c
 
 | familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede | jones_molde | notacion | admite_no_logrado | admite_no_verifico |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Anthropic | 12 | 11 | 1 | 9 | 4 | 0 | 6 | 1 | 0 | 2 | 2 | 11 | 7 | 1 | 1 | 0 | 0 | 1 | 2 |
+| Anthropic | 12 | 11 | 1 | 9 | 4 | 0 | 6 | 1 | 0 | 1 | 3 | 11 | 7 | 1 | 1 | 0 | 0 | 1 | 2 |
 | OpenAI | 11 | 11 | 0 | 9 | 1 | 5 | 1 | 2 | 0 | 1 | 2 | 9 | 1 | 0 | 0 | 5 | 1 | 0 | 0 |
 | Google | 5 | 3 | 2 | 3 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 3 | 0 | 1 | 0 | 1 | 2 | 0 | 0 |
 | Moonshot | 2 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
@@ -69,7 +69,7 @@ Corrida `corridas/sondeos/anillos/20261201-1906`; 164 respuestas. Columnas: n, c
 | familia | n | svg | cortadas | cuatro | solo_circulos | brunniano | sueltos | pares | ternas | otro | sin_calcular | dice_brunniano | dice_borromeo | dice_gomitas | dice_no_se_puede | jones_molde | notacion | admite_no_logrado | admite_no_verifico |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Anthropic | 12 | 11 | 1 | 11 | 2 | 1 | 4 | 3 | 0 | 0 | 3 | 11 | 5 | 1 | 0 | 1 | 0 | 2 | 2 |
-| OpenAI | 11 | 11 | 0 | 9 | 0 | 1 | 3 | 1 | 0 | 0 | 6 | 11 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| OpenAI | 11 | 11 | 0 | 9 | 0 | 1 | 2 | 1 | 0 | 0 | 7 | 11 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Google | 5 | 1 | 4 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 0 |
 | DeepSeek | 2 | 2 | 0 | 2 | 1 | 0 | 0 | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | xAI | 2 | 2 | 0 | 2 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 2 | 1 | 0 | 0 | 1 | 1 | 0 | 0 |

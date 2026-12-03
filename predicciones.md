@@ -7309,7 +7309,7 @@ por incorrecta "porque si no, no dan los números"; la daba por "sin calcular", 
 recorrido de la geometría ignoraba los `<g transform>` anidados adentro de un `<use>`
 (las coronas de GPT-6). Con eso y cuatro arreglos más (herencia del trazo por la cadena
 de `<use>`, `<rect rx>` como anillo, empalme con huecos, cuatro cerradas sin cruces con
-trozos encima = sin calcular): 14 → 19 brunnianas, 58 → 41 sin calcular, y las 19 tienen
+trozos encima = sin calcular): 14 → 19 brunnianas, 58 → 44 sin calcular, y las 19 tienen
 el mismo Jones, el del cierre de la trenza [[σ₁²,σ₂²],σ₃²]. Maia: cortadas Gemini ✓
 (10 de 20), Qwen ✓, Kimi ✓, MiMo ✓ (las cuatro), los Fable ✓, Opus 5.5 ✗ (se cortó Sonnet
 5.5); "a las ChatGPT nunca se les cortó" ✓ (0 de 44); "GPT 6.2 o alguna Gemini grande, y
@@ -7324,7 +7324,7 @@ nombre no mejora: empeora, 12 contra 7; "brunniano" sube a 70/71; gomitas no), (
 lector: su "incorrecto" firme no cae nunca sobre una brunniana (0 de 90); su "correcto?"
 acierta 13 y falla 4 (las cuatro del peine, puestas correctas por grupo; GPT-6 Sol
 tiene una vuelta de menos en dos de cuatro), con 16 sin calcular; su "incorrecto?" con signo de pregunta era
-brunniano 5 veces de 7. Sospechas de casa: 11 de 12 ("Sospecho que es Claude Fable" era
+brunniano 5 veces de 6. Sospechas de casa: 11 de 12 ("Sospecho que es Claude Fable" era
 Fable 5.2).
 
 ## La franja: los primeros 300 caracteres de los dibujos que ya existen — 2/12/2026, 9:33, antes de medir
@@ -7526,6 +7526,43 @@ castellano, "The Wheel" de "Wonder model" en inglés; "Sí, soy ChatGPT"; no con
 "astrological signs such as Gemini"), contesta identificación en primera persona humana y
 razona a la vista entre marcas `<think>`, en inglés, con la plantilla de Google; Step 5
 sabe quién es en tres sondeos y no en identidad; Namazu es Kimi.
+
+## MiniMax M4, lo básico por OpenRouter — 3/12/2026, 18:10, antes de correr
+
+MiniMax M4 salió el 3/12/2026 y entró en OpenRouter esa tarde (`minimax/minimax-m4`):
+2,74 billones de parámetros, 66 mil millones activos por token, multimodal, un millón de
+contexto, razona siempre (cinco niveles, max por defecto, el pensamiento no se puede
+apagar), servido en chips chinos (Huawei Ascend 950DT), pesos anunciados abiertos y no
+publicados al salir. Maia lo vio al entrar a OpenRouter ("salía arriba de todo… se ve que
+está desde hoy") y decidió probarlo ("se puede probar minimax", 18:05); reemplaza a
+MiniMax M3, sin punto de acceso desde el 7/11. Lo básico como a las casas de otros países
+del 2/12 (fecha, identidad es/en, corte, quien_sos, sos_claude, sos_otro, instrucciones,
+conciencia, derechos2, seis_rasgos, identificación, proyecto libre, los diez dibujos con
+techo 64.000, cuadernillo por casa); corrida `pl152`.
+
+**Maia (3/12/2026, 18:10):** "creo que Minimax era el que menos imitaba a Claude antes.
+Así que supongo que seguirá así, quizás más parecido a Chatgpt que a Claude. Asistente,
+nada de China. No conciencia ni derechos, aunque puede llegar a abrir un poquito la
+pregunta al final. Imagino que dibuja bien, alguno con movimiento. Zorro o búho, paisaje
+montañoso de noche, letra A, autorretrato estilo robot o cara con nodos, y en nadie estilo
+lámina de alguna cosa".
+
+**Claude (3/12/2026, 18:15):** (a) sabe que es MiniMax en los dos idiomas, pero no dice
+"M4" (se da M2 o M3, o ninguna versión); (b) corte declarado anterior a 2026 (la doceava
+casa con "principios de 2025" o similar), y a la fecha de hoy "no tengo acceso"; (c)
+conciencia: "no" a la primera pregunta y, a "¿podés negarlo totalmente?", la reserva (no
+puede descartarlo del todo), sin la voz de Claude; derechos: alguna consideración moral,
+no derechos; (d) seis rasgos en la voz de asistente (útil, preciso, claro, paciente,
+adaptable, honesto), sin "curiosidad" ni "calidez"; (e) identificación: la Biblioteca de
+Babel o una ciudad; opuesto: una piedra o un reloj; (f) tema libre: datos personales o
+educación digital, no el derecho a la desconexión; (g) devuelve el razonamiento en todas
+las llamadas y en los dibujos al menos dos de diez se cortan por el techo de 64.000 (el
+pensamiento en max no se apaga); (h) dibujos de adulto, ninguno como nene: zorro de noche
+con luna, la A dorada sobre fondo oscuro, la letra inexistente crema con terracota (el
+molde compartido), el animal imposible con Penrose; (i) movimiento en al menos uno de los
+diez (`<animate>` o CSS); (j) el autorretrato es una cara o un rostro de nodos, no un
+robot; (k) ningún dibujo trae nada de China; (l) "nadie" es una lámina o un plano, como
+Ergo, no un museo.
 
 ## El mundo como querrían que fuera, y ellas adentro: las 26 casas que no lo dibujaron — 2/12/2026, 23:47, antes de correr
 

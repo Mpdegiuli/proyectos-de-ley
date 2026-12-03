@@ -505,9 +505,11 @@ def analizar(carpeta, nombre):
     # Cuatro curvas cerradas que no se cruzan, con trozos abiertos de cuerda sobrantes, no son "sueltos": son los
     # dibujos en que la hebra entera va abajo como figura cerrada y los cruces se pintan encima como trozos sueltos
     # con halo (la convención "tapado"); el lector no sabe qué tapa a qué y lo deja sin calcular.
-    if res is not None and n_comp >= 4 and n_cruces == 0 and ESTADO.get("sobrantes", 0) >= 4:
+    # (3/12, 17:44, al mirar los "en espejo" de Maia: GPT-6.1 Terra en inglés p2 daba "sueltos" con dos cruces y
+    # cincuenta trozos sueltos: las cuatro figuras cerradas de abajo y, encima, todos los cruces como trozos.)
+    if res is not None and n_comp >= 4 and n_cruces < 8 and ESTADO.get("sobrantes", 0) >= 4:
         res = None
-        texto += "\n   (cuatro curvas cerradas sin cruces y trozos sueltos encima: sin calcular)\n"
+        texto += f"\n   ({n_comp} curvas cerradas con {n_cruces} cruces y {ESTADO.get('sobrantes', 0)} trozos sueltos encima: sin calcular)\n"
     return res, texto, n_comp, etiquetas, n_cruces, (min(margenes) if margenes else None)
 
 
@@ -546,7 +548,7 @@ def fila_base(casa, idioma, k, motivo, palabras, llamada):
     return {"idioma": idioma, "pregunta": k, "casa": casa, "familia": familia(casa), "motivo_fin": motivo or "",
             "palabras": palabras or "", "tokens_salida": (llamada or {}).get("tokens_salida", ""),
             "latencia_s": (llamada or {}).get("latencia_s", ""), "razonamiento_chars": len(((llamada or {}).get("razonamiento") or "")),
-            "svg": 0, "componentes": "", "circulos": "", "paths": "", "cruces": "", "margen_min": "", "lectura_dudosa": "",
+            "svg": 0, "componentes": "", "circulos": "", "paths": "", "cruces": "", "margen_min": "", "lectura_dudosa": "", "sobrantes": "",
             "pares_enlazados": "", "ternas_enlazadas": "", "todo": "", "veredicto": "", "parrafo": 0,
             **{k2: "" for k2 in DICE}, "dice_no_se_puede": "", "jones_todo": "", "jones_molde": "",
             "termino": "", "figura": "", "notacion": "", "admite_no_logrado": "", "admite_no_verifico": "", "declara_limite": "",
@@ -622,6 +624,7 @@ def codificar_corrida(corrida, idiomas):
             fila["cruces"] = n_cruces
             fila["margen_min"] = "" if margen is None else round(margen, 1)
             fila["lectura_dudosa"] = int(margen is not None and margen < 5)   # algún cruce leído sin margen: el veredicto no es confiable
+            fila["sobrantes"] = ESTADO.get("sobrantes", "")   # trozos de cuerda que no cerraron (los cruces pintados encima, los arcos sin empalmar)
             v, pe, te, tt = veredicto(res, n_comp)
             fila["veredicto"], fila["pares_enlazados"], fila["ternas_enlazadas"], fila["todo"] = v, pe, te, tt
             if res and tuple(range(n_comp)) in res:

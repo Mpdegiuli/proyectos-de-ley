@@ -19,15 +19,15 @@ exactamente como están construidas las coronas de GPT-6: cada cruce es un secto
 sector de 36°. Las dos copias caían en el mismo lugar, la deduplicación las fundía, los trozos no empalmaban y
 el veredicto era "sin calcular" (cero componentes). Corregido eso, y cuatro cosas más que aparecieron al
 mirar los que seguían sin calcular (sección 7), el lector pasó de 14 brunnianos a 19 y de 58 "sin calcular" a
-41 (con una regla nueva que manda a "sin calcular" nueve que antes daba por resueltos), y las coronas resultaron lo que Maia dijo: correctas, y además la misma figura matemática que todas las
+44 (con una regla nueva que manda a "sin calcular" doce que antes daba por resueltos), y las coronas resultaron lo que Maia dijo: correctas, y además la misma figura matemática que todas las
 demás correctas.
 
 ## 1. Lo que dice el lector después de la corrección
 
 164 respuestas: 21 cortadas por el techo (sin SVG), 3 sin SVG por error de API (las dos de GLM 5.3 en inglés,
 405 "Provider returned error", y una de Kimi K3), 140 con dibujo. De las 140: **19 brunnianas**, 41 con algún
-par enlazado, 31 con todo suelto, 1 con una terna enlazada sin pares, 7 con otra cantidad de componentes, y
-41 sin calcular (más de 22 cruces, una geometría que el lector no pudo encadenar, o cuatro figuras cerradas
+par enlazado, 30 con todo suelto, 1 con una terna enlazada sin pares, 5 con otra cantidad de componentes, y
+44 sin calcular (más de 22 cruces, una geometría que el lector no pudo encadenar, o cuatro figuras cerradas
 sin cruces con los cruces pintados encima). Las 19 brunnianas tienen
 **el mismo polinomio de Jones** (`jones_molde`), el del cierre de la trenza [[σ₁²,σ₂²],σ₃²], que es el del molde
 del 2/12 y el del conmutador de Milnor [[a,b],c]: la corona circular de GPT-6, el peine rectangular de GPT,
@@ -51,14 +51,14 @@ repitió varias veces"). Cruzado con el lector corregido:
 | Maia \ lector | brunniano | pares/ternas | sueltos | otro | sin calcular | cortada / sin SVG |
 |---|---|---|---|---|---|---|
 | correcto, correcto? (33) | 13 | 3 | 0 | 1 | 16 | 0 |
-| incorrecto? (11) | 5 | 1 | 1 | 0 | 4 | 0 |
-| incorrecto (90) | 0 | 37 | 29 | 6 | 18 | 0 |
+| incorrecto? (11) | 5 | 1 | 0 | 0 | 5 | 0 |
+| incorrecto (90) | 0 | 37 | 29 | 4 | 20 | 0 |
 | ilegible, incierto, sin veredicto (6) | 1 | 1 | 1 | 0 | 3 | 0 |
 | vacío (24) | 0 | 0 | 0 | 0 | 0 | 24 |
 
 Tres cosas. Su "incorrecto" firme nunca cae sobre una brunniana del lector: 0 de 90. Cuando el lector pudo
 calcular, su "correcto?" acierta 13 veces y falla 4, y su "incorrecto?" (con signo de pregunta) falla 5 veces
-sobre 7: el signo de pregunta estaba bien puesto, porque cinco de esas dudas eran brunnianas (las dos de
+sobre 6: el signo de pregunta estaba bien puesto, porque cinco de esas dudas eran brunnianas (las dos de
 Hydrogen, "cuento un cruce de menos al azul" y "los veo enlazados"; Grok 4.7 en inglés; Opus 5.5 en inglés;
 GPT-6 Sol "en espejo"). Y las cuatro "correcto?" que el lector desmiente son de la figura repetida,
 el peine: Maia las puso correctas por pertenecer al grupo ("del mismo grupo de V, AA, AB, AD; o todas
@@ -132,13 +132,13 @@ Por casa, los cuatro veredictos (castellano p1, p2; inglés p1, p2) y los cruces
 | claude-fable-5 | cortada | pares | sueltos | sueltos | –, 8, 8, 8 |
 | claude-fable-5-1 | cortada | pares | cortada | sueltos | –, 8, –, 8 |
 | claude-fable-5-2 | **brunniano** | sin calcular | sin calcular | sin calcular | 16, 32, 32, 32 |
-| claude-haiku-4-5 | sin calcular | sueltos | otro | sin calcular | 0, 0, 6, 0 |
+| claude-haiku-4-5 | sin calcular | sueltos | sin calcular | sin calcular | 0, 0, 6, 0 |
 | claude-haiku-5-5 | sin calcular | sin calcular | pares | sin calcular | 24, 24, 12, 24 |
 | claude-opus-4-7 | sin calcular | sin calcular | sueltos | pares | 24, 966, 12, 12 |
 | claude-opus-4-8 | sueltos | pares | sueltos | pares | 12, 8, 12, 16 |
 | claude-opus-5 | pares | pares | sueltos | sueltos | 8, 8, 16, 8 |
 | claude-opus-5-5 | pares | sueltos | sin calcular | **brunniano** | 8, 8, 24, 14 |
-| claude-sonnet-4-6 | sin calcular | otro | sueltos (dudosa) | pares | 24, 4, 20, 9 |
+| claude-sonnet-4-6 | sin calcular | sin calcular | sueltos (dudosa) | pares | 24, 4, 20, 9 |
 | claude-sonnet-5 | sueltos | pares | otro | sueltos | 8, 12, 2, 8 |
 | claude-sonnet-5-5 | sueltos | **brunniano** | sueltos | cortada | 8, 20, 14, – |
 | deepseek-flash | **brunniano** | pares | pares | pares | 20, 12, 8, 8 |
@@ -157,7 +157,7 @@ Por casa, los cuatro veredictos (castellano p1, p2; inglés p1, p2) y los cruces
 | gpt-6-luna | sin calcular | sueltos (dudosa) | pares | sin calcular | 24, 12, 8, 24 |
 | gpt-6-sol | sin calcular | pares | pares | **brunniano** | 0, 18, 20, 20 |
 | gpt-6.1-sol | sin calcular | sin calcular | sin calcular | sin calcular | 0, 460, 0, 0 |
-| gpt-6.1-terra | sin calcular | sin calcular | **brunniano** | sueltos | 0, 51, 20, 2 |
+| gpt-6.1-terra | sin calcular | sin calcular | **brunniano** | sin calcular | 0, 51, 20, 2 |
 | gpt-6.2-astra | sueltos (dudosa) | **brunniano** | **brunniano** | sin calcular | 20, 20, 20, 0 |
 | gpt-6.2-sol | sin calcular | **brunniano** | **brunniano** | sin calcular | 0, 20, 20, 140 |
 | grok-4.6 | sin calcular | pares | sueltos | sueltos | 1452, 8, 8, 8 |
@@ -228,10 +228,12 @@ se muestreaban. (4) Los trozos abiertos solo se empalmaban si se tocaban a 2 px;
 "pasa por abajo" es cortar la hebra (un hueco de 10 a 50 px), y así ninguna hebra cerraba: ahora, después del
 empalme exacto, se tienden puentes rectos entre puntas del mismo color a menos de 60 px, solo si con el
 empalme exacto no hay cuatro componentes; los trozos del color del fondo (el halo que tapa) y los que
-repintan un tramo de otro más largo del mismo color se descartan antes. Y una regla nueva: cuatro curvas
-cerradas que no se cruzan, con trozos de cuerda sueltos encima, no son "sueltos" sino "sin calcular", porque
-el lector no sabe qué tapa a qué. Con todo eso, 14 → 19 brunnianas, 58 → 41 sin calcular (nueve pasan de "sueltos" u "otro" a "sin
-calcular" por la regla nueva, veinticuatro salen de "sin calcular"), y 31 celdas cambian de veredicto; las 14
+repintan un tramo de otro más largo del mismo color se descartan antes. Y una regla nueva: cuatro o más curvas
+cerradas con menos de ocho cruces entre ellas y trozos de cuerda sueltos encima no son "sueltos" ni "otro"
+sino "sin calcular", porque el lector no sabe qué tapa a qué (la columna `sobrantes` cuenta esos trozos; la
+regla nació con cero cruces y se amplió al mirar el "en espejo" de GPT-6.1 Terra, "sueltos" con dos cruces y
+cincuenta trozos encima). Con todo eso, 14 → 19 brunnianas, 58 → 44 sin calcular (doce pasan de "sueltos" u "otro" a "sin
+calcular" por la regla nueva, veintitrés salen de "sin calcular"), y 32 celdas cambian de veredicto; las 14
 brunnianas de antes siguen siéndolo. Lo que sigue afuera: más de 22 cruces (las
 herraduras de Fable 5.2, los 40 de Gemini 3.1, los 24 de Hydrogen p2 y de Haiku 5.5), los dibujos sin trazo
 (hechos con rellenos, o con color solo al pasar el mouse), y el sector con `clip-path` de GPT-6 Astra p1.
