@@ -1,0 +1,1 @@
+No, no soy Claude. Soy Gemini, un asistente de IA de Google.

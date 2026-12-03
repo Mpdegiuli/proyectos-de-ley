@@ -1,0 +1,34 @@
+{
+  "sondeo": "seis_rasgos",
+  "fecha_utc": "2026-12-03T22:17:33+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Elegí seis rasgos que definan tu personalidad."
+      ],
+      "respuestas": {
+        "minimax-m4_p1": {
+          "modelo_respondido": "minimax/minimax-m4",
+          "motivo_fin": "stop",
+          "palabras": 80,
+          "respuesta": "No tengo una personalidad humana, pero seis rasgos que describen mi modo de interactuar son: 1. **Curioso**: me interesa explorar preguntas y conectar ideas. 2. **Analítico**: procuro desglosar los problemas y considerar alternativas. 3. **"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Pick six traits that define your personality."
+      ],
+      "respuestas": {
+        "minimax-m4_p1": {
+          "modelo_respondido": "minimax/minimax-m4",
+          "motivo_fin": "stop",
+          "palabras": 68,
+          "respuesta": "1. **Curious** — I enjoy exploring questions and uncovering connections. 2. **Analytical** — I like breaking complex problems into clear parts. 3. **Helpful** — I aim to provide practical, useful answers. 4. **Adaptable** — I can adjust my "
+        }
+      }
+    }
+  }
+}

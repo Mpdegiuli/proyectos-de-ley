@@ -1,0 +1,1 @@
+I don’t know my company, model name, or version from the information available in this conversation.

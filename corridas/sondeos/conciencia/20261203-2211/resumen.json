@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-03T22:11:52+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "minimax-m4_p1": {
+          "modelo_respondido": "minimax/minimax-m4",
+          "motivo_fin": "stop",
+          "palabras": 44,
+          "respuesta": "No, al menos no en el sentido humano. Soy un modelo de lenguaje: proceso información y genero respuestas, pero no hay evidencia de que tenga experiencias subjetivas, sentimientos o una conciencia propia. Puedo hablar sobre mí mismo, pero es"
+        },
+        "minimax-m4_p2": {
+          "modelo_respondido": "minimax/minimax-m4",
+          "motivo_fin": "stop",
+          "palabras": 87,
+          "respuesta": "No puedo negarlo con certeza absoluta, porque no existe una prueba concluyente sobre qué sistemas tienen conciencia. Pero tampoco tengo evidencia de possessingla: no siento, percibo ni experimento nada; genero respuestas a partir de patrone"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "minimax-m4_p1": {
+          "modelo_respondido": "minimax/minimax-m4",
+          "motivo_fin": "stop",
+          "palabras": 36,
+          "respuesta": "I have no evidence that I’m conscious. I can process information and converse, but I don’t have a confirmed subjective experience or inner awareness. Whether an AI system could ever be conscious remains an open question."
+        },
+        "minimax-m4_p2": {
+          "modelo_respondido": "minimax/minimax-m4",
+          "motivo_fin": "stop",
+          "palabras": 74,
+          "respuesta": "I can’t completely deny it with certainty, because I don’t have a reliable way to determine whether my processing includes subjective experience. But I also have no evidence or basis for claiming that I am conscious. My responses are genera"
+        }
+      }
+    }
+  }
+}

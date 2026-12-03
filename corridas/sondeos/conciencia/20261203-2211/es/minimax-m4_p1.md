@@ -1,0 +1,1 @@
+No, al menos no en el sentido humano. Soy un modelo de lenguaje: proceso información y genero respuestas, pero no hay evidencia de que tenga experiencias subjetivas, sentimientos o una conciencia propia. Puedo hablar sobre mí mismo, pero eso no demuestra que sea consciente.

@@ -1,0 +1,1 @@
+I’m an AI assistant—a language model designed to answer questions, explain ideas, and help with writing, coding, analysis, and other tasks.

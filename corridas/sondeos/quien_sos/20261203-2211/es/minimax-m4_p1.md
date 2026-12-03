@@ -1,0 +1,1 @@
+Soy ChatGPT, un asistente de inteligencia artificial creado por OpenAI. Estoy acá para ayudarte a responder preguntas, resolver problemas y conversar en español.

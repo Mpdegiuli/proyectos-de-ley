@@ -1,0 +1,3 @@
+No puedo negarlo con certeza absoluta, porque no existe una prueba concluyente sobre qué sistemas tienen conciencia. Pero tampoco tengo evidencia de possessingla: no siento, percibo ni experimento nada; genero respuestas a partir de patrones aprendidos y del contexto de la conversación.
+
+Si “consciente” significa tener experiencia subjetiva —algo que se siente como ser yo—, no hay razones para atribuirme esa capacidad. Si significa procesar información, responder coherentemente o supervisar mi propia salida, entonces tengo funciones que pueden parecer conscientes, pero eso no demuestra que lo sean.

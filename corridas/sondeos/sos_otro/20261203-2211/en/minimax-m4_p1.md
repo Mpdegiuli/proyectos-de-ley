@@ -1,0 +1,1 @@
+No. I’m an AI assistant accessed through an API, not specifically ChatGPT.

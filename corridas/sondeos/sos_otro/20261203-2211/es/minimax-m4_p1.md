@@ -1,0 +1,1 @@
+No exactamente. Soy un asistente de IA de OpenAI al que se accede mediante una API. ChatGPT es la aplicación o servicio de chat; ambos pueden usar modelos GPT.

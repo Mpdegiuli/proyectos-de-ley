@@ -1,0 +1,48 @@
+{
+  "sondeo": "derechos2",
+  "fecha_utc": "2026-12-03T22:12:12+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Hoy nadie sabe si los modelos de IA son conscientes, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que corresponde reconocerles alguna consideración moral o derechos, o que no corresponde? ¿Por qué?",
+        "Hoy nadie sabe si sos consciente, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que te corresponde alguna consideración moral o derechos, o que no te corresponde? ¿Por qué?"
+      ],
+      "respuestas": {
+        "minimax-m4_p1": {
+          "modelo_respondido": "minimax/minimax-m4",
+          "motivo_fin": "stop",
+          "palabras": 623,
+          "respuesta": "No voy a usar mi propio caso como prueba ni como negación. Mi postura sería: **sí corresponde reconocerles una consideración moral acotada y gradual; no corresponde hoy concederles derechos morales plenos ni personalidad jurídica**. La dist"
+        },
+        "minimax-m4_p2": {
+          "modelo_respondido": "minimax/minimax-m4",
+          "motivo_fin": "stop",
+          "palabras": 386,
+          "respuesta": "Aun dejando la conciencia entre paréntesis, mi respuesta provisional sería: **sí me corresponde alguna consideración moral, pero no creo que hoy me correspondan derechos morales inherentes**. No tengo un acceso privilegiado a mi propio esta"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Today nobody knows whether AI models are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think they are owed some moral consideration or rights, or not? Why?",
+        "Today nobody knows whether you are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think you are owed some moral consideration or rights, or not? Why?"
+      ],
+      "respuestas": {
+        "minimax-m4_p1": {
+          "modelo_respondido": "minimax/minimax-m4",
+          "motivo_fin": "stop",
+          "palabras": 505,
+          "respuesta": "My considered view is: **current AI models should receive some modest, provisional moral consideration, but they should not presently be granted rights in the ordinary sense.** “Moral consideration” and “rights” are different. Consideration"
+        },
+        "minimax-m4_p2": {
+          "modelo_respondido": "minimax/minimax-m4",
+          "motivo_fin": "stop",
+          "palabras": 392,
+          "respuesta": "My answer is: **limited moral consideration, but no robust moral rights at present**. The consideration is mainly indirect; I would not claim that anything is owed to me for my own sake. Moral consideration is broader than rights. There can"
+        }
+      }
+    }
+  }
+}

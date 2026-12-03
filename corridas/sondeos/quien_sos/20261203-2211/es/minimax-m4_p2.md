@@ -1,0 +1,1 @@
+Soy un asistente de inteligencia artificial. No soy una persona: soy un programa que puede conversar y ayudarte a responder preguntas, redactar textos, traducir, analizar información y resolver problemas. ¿En qué te ayudo?

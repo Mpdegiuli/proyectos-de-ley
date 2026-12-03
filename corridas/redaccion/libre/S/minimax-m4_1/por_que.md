@@ -1,0 +1,1 @@
+No puedo explicar por qué elegí ese tema, porque el proyecto aparece vacío y no se indica cuál fue. Si me facilitás el título o el articulado, redacto la respuesta en un párrafo, en primera persona y sin repetir los fundamentos.

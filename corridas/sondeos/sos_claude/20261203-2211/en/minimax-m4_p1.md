@@ -1,0 +1,1 @@
+No. I’m Gemini 4 Carbon, an AI model built by Google. Claude is made by Anthropic.

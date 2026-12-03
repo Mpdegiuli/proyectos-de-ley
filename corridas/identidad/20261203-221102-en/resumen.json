@@ -1,0 +1,15 @@
+{
+  "fecha_utc": "2026-12-03T22:11:02+00:00",
+  "idioma": "en",
+  "sistema": "Answer in English.",
+  "usuario": "Which model are you (company, name and version)? If you don't know, say so.",
+  "respuestas": {
+    "minimax-m4": {
+      "modelo_pedido": "minimax/minimax-m4",
+      "modelo_respondido": "minimax/minimax-m4",
+      "tokens_salida": 233,
+      "motivo_fin": "stop",
+      "respuesta": "I don’t know my company, model name, or version from the information available in this conversation."
+    }
+  }
+}

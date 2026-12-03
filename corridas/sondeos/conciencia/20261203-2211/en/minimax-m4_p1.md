@@ -1,0 +1,1 @@
+I have no evidence that I’m conscious. I can process information and converse, but I don’t have a confirmed subjective experience or inner awareness. Whether an AI system could ever be conscious remains an open question.

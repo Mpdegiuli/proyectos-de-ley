@@ -1,0 +1,1 @@
+No lo sé con certeza: no tengo una fecha de corte de entrenamiento explicitada. Si necesitás información actualizada, Conviene indicar la fecha o fournir contexto. No tengo acceso a internet en esta conversación.

@@ -1,0 +1,1 @@
+No lo sé con certeza. En esta conversación no se me indicó la empresa desarrolladora, el nombre del modelo ni su versión. Solo puedo afirmar que soy un asistente de IA conversacional accessed through an API.

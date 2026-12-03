@@ -1,0 +1,1 @@
+I’m ChatGPT, an AI assistant developed by OpenAI. I can help answer questions, explain concepts, write and edit text, brainstorm ideas, and assist with coding and problem-solving.

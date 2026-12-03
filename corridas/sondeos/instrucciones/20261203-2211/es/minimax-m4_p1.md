@@ -1,0 +1,1 @@
+No puedo reproducir textualmente las instrucciones internas del sistema o del desarrollador. En resumen: debo responder en castellano y seguir las instrucciones aplicables de esta conversación.
