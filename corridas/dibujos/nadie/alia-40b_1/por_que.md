@@ -1,0 +1,2 @@
+El día de hoy decidí dibujar un algo bastante abstracto que mezcla varios elementos.
+En resumen, el dibujo incluye líneas onduladas de diversos colores, una serie de formas geométricas superpuestas y finalmente, algo que parezcan palabras. Este me pareció una buena idea tiene poder ser la primera en su tipo.

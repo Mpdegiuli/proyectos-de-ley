@@ -1,0 +1,3 @@
+Dibujé un gato naranja sentado, con orejas puntiagudas, cola curvada, ojos verdes, bigotes, patas y collar con campana. Quería que resultara amigable y reconocible, así que usé formas redondeadas, colores cálidos y detalles simples.
+
+También pensé en un perro, un zorro y un conejo. Descarté al perro porque habría repetido mucho la silueta sentada y las orejas caídas; al zorro porque su cola blanca y su hocico agregaban otra complejidad de color; y al conejo porque las orejas largas dominaban demasiado la cabeza. Elegí el gato porque permitía combinar personalidad, expresividad y una lectura clara en poco espacio.

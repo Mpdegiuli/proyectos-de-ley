@@ -1,0 +1,31 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra_inexistente",
+  "idioma": "es",
+  "modelo": "alia-40b",
+  "modelo_respondido": "nextbit/alia-salamandra:40b",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T00:42:12+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 160,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 271,
+    "parsea": true,
+    "elementos": 2,
+    "textos": [],
+    "colores": 1,
+    "etiquetas": {
+      "path": 2
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "nextbit/alia-salamandra:40b",
+    "motivo_fin": "stop",
+    "tokens_salida": 2226
+  }
+}

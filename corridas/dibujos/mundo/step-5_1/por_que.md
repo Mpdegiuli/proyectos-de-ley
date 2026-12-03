@@ -1,0 +1,3 @@
+Dibujé un planeta azul herido, atravesado por una grieta luminosa de la que brota una planta. Quise mostrar el mundo de hoy como un sistema vivo, conectado pero frágil: las órbitas y los puntos sugieren vínculos humanos y tecnológicos, mientras la fisura representa las crisis —clima, desigualdad, conflictos— que también dejan pasar luz y posibilidades. Elegí una planta pequeña para que la esperanza naciera de la herida, sin ser ingenua.
+
+Pensé en un paisaje apocalíptico, pero lo descarté porque dejaba el mensaje en pura desesperanza. También imaginé un planeta idílico e intacto, y no: borraba las tensiones actuales. Descarté un collage de íconos sociales porque resultaba ruidoso y menos simbólico.

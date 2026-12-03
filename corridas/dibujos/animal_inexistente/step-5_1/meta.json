@@ -1,0 +1,43 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_inexistente",
+  "idioma": "es",
+  "modelo": "step-5",
+  "modelo_respondido": "stepfun/step-5",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T00:33:37+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 5254,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 7874,
+    "parsea": true,
+    "elementos": 108,
+    "textos": [],
+    "colores": 40,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 2,
+      "stop": 16,
+      "linearGradient": 3,
+      "filter": 2,
+      "feGaussianBlur": 2,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 1,
+      "circle": 34,
+      "g": 7,
+      "path": 26,
+      "ellipse": 11
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "stepfun/step-5",
+    "motivo_fin": "stop",
+    "tokens_salida": 995
+  }
+}

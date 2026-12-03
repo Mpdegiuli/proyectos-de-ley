@@ -1,0 +1,36 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_inexistente",
+  "idioma": "es",
+  "modelo": "alia-40b",
+  "modelo_respondido": "nextbit/alia-salamandra:40b",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T00:34:01+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 453,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 810,
+    "parsea": true,
+    "elementos": 8,
+    "textos": [
+      "NHZ"
+    ],
+    "colores": 7,
+    "etiquetas": {
+      "path": 4,
+      "circle": 2,
+      "text": 1,
+      "line": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "nextbit/alia-salamandra:40b",
+    "motivo_fin": "stop",
+    "tokens_salida": 2308
+  }
+}

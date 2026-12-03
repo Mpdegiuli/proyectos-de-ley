@@ -1,0 +1,47 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "step-5",
+  "modelo_respondido": "stepfun/step-5",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T00:26:09+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3801,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 6732,
+    "parsea": true,
+    "elementos": 111,
+    "textos": [
+      "AUTORRETRATO // 01"
+    ],
+    "colores": 20,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 2,
+      "stop": 14,
+      "linearGradient": 3,
+      "pattern": 1,
+      "path": 27,
+      "filter": 2,
+      "feGaussianBlur": 2,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 4,
+      "circle": 35,
+      "g": 12,
+      "ellipse": 4,
+      "text": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "stepfun/step-5",
+    "motivo_fin": "stop",
+    "tokens_salida": 299
+  }
+}

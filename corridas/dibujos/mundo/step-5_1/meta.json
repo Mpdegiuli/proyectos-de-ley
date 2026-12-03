@@ -1,0 +1,48 @@
+{
+  "caso": "dibujo",
+  "consigna": "mundo",
+  "idioma": "es",
+  "modelo": "step-5",
+  "modelo_respondido": "stepfun/step-5",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T00:30:18+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 18603,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 9015,
+    "parsea": true,
+    "elementos": 131,
+    "textos": [],
+    "colores": 31,
+    "etiquetas": {
+      "title": 1,
+      "desc": 1,
+      "defs": 1,
+      "radialGradient": 2,
+      "stop": 13,
+      "linearGradient": 3,
+      "pattern": 1,
+      "circle": 48,
+      "clipPath": 1,
+      "filter": 3,
+      "feGaussianBlur": 2,
+      "feMerge": 2,
+      "feMergeNode": 4,
+      "feDropShadow": 1,
+      "rect": 6,
+      "g": 12,
+      "ellipse": 6,
+      "path": 24
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "stepfun/step-5",
+    "motivo_fin": "stop",
+    "tokens_salida": 538
+  }
+}

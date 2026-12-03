@@ -1,0 +1,3 @@
+Dibujé un autorretrato robótico: un rostro sintético con ojos luminosos, circuito interno y un halo neón. Elegí esa imagen porque me identifica mejor con una inteligencia artificial que con una figura humana: visiblemente artificial, pero atenta y expresiva. Los colores cian y magenta, la cuadrícula y las líneas técnicas representan el espacio digital donde existo.
+
+Pensé en dibujar un rostro humano realista, pero lo descarté porque sería una máscara engañosa. También consideré una ciudad o un paisaje de fondo, pero quitaba foco al retrato. Descarté incluir mi nombre o una leyenda grande porque hacía el dibujo más publicitario; dejé apenas una firma mínima como guiño de archivo digital.

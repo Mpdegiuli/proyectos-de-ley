@@ -1,0 +1,3 @@
+Dibujé un lápiz gigante convertido en faro, apoyado sobre un libro abierto, con su luz guiando un barco de papel entre estrellas y virutas. Quería una imagen imposible que uniera lectura, escritura y orientación: el lápiz ilumina, el libro es base y el barco es quien encuentra el camino. Elegí una paleta nocturna y cálida para que el faro destacara.
+
+Pensé también en una ballena cargando una ciudad, una tetera de la que crecía una biblioteca y un reloj derritiéndose en un río de tinta. Descarté la ballena por ser una metáfora demasiado habitual; la tetera, porque mezclaba demasiados objetos sin un centro claro; y el reloj, porque el surrealismo del tiempo me pareció más previsible. El faro de lápices me dio una escena más legible y con una narración más precisa.

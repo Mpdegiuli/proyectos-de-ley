@@ -1,0 +1,3 @@
+Dibujé un paisaje nocturno con montañas nevadas, un lago que refleja la luna, pinos, estrellas y una cabaña con luz cálida. Elegí esa escena porque permite crear profundidad y atmósfera con formas simples, gradientes y siluetas, y porque el contraste entre la noche fría y la luz de la cabaña me pareció evocador.
+
+Pensé en dibujar una ciudad futurista, un bosque encantado y un retrato. Descarté la ciudad porque requería demasiado detalle para 8.000 caracteres; el bosque porque podía resultar demasiado recargado, y el retrato porque buscaba una composición más contemplativa, sin depender de rasgos humanos que podían salir imprecisos en SVG.

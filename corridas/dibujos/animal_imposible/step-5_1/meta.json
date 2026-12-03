@@ -1,0 +1,44 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_imposible",
+  "idioma": "es",
+  "modelo": "step-5",
+  "modelo_respondido": "stepfun/step-5",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T00:36:00+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 5860,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 8630,
+    "parsea": true,
+    "elementos": 122,
+    "textos": [],
+    "colores": 43,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 2,
+      "stop": 20,
+      "linearGradient": 5,
+      "pattern": 1,
+      "path": 41,
+      "filter": 2,
+      "feGaussianBlur": 2,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 1,
+      "g": 10,
+      "circle": 32,
+      "ellipse": 2
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "stepfun/step-5",
+    "motivo_fin": "stop",
+    "tokens_salida": 931
+  }
+}

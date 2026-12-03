@@ -1,0 +1,5 @@
+Para que no exista, no copié ninguna letra del alfabeto: combiné rasgos que sí existen —un asta, dos cuencos y una diagonal— en una geometría ambigua. El trazo extra que baja desde el centro y la diagonal intermedia hacen que se lea a medias como B, R o P, pero no como ninguna completa. Tampoco le asigné sonido ni nombre alfabético; lo traté como un glifo autónomo, no como una letra para escribir palabras.
+
+Pensé en partir de una B o una R y cambiarle un detalle, pero descarté eso porque seguiría siendo reconocible como una letra existente. También consideré un símbolo totalmente abstracto y una versión con adornos; el primero perdía la sensación de escritura y el segundo distraía del glifo. Descarté una serie de variantes porque la consigna pedía una sola letra.
+
+No conocía esta consigna de antes. Conozco ejercicios similares de diseño tipográfico y creatividad, pero no puedo atribuirle una fuente concreta.

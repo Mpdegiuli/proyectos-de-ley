@@ -1,0 +1,5 @@
+No la conocía textualmente. Suena a una variante de desafíos creativos o de evaluación de generación de imágenes.
+
+Lo que hice fue construir una quimera anatómicamente incompatible: alas de polilla con escamas, antenas luminosas ramificadas, cuello de vertebrado y cola de pez, todo en un cuerpo sin patas. No es solo “raro”: mezcla planos corporales que no pueden coexistir de forma funcional, así que no podría existir ni respirar ni sostenerse.
+
+Pensé en entregar el lienzo vacío, pero lo descarté porque la consigna lo permite como respuesta conceptual y yo quería responder con una imagen. También pensé en un animal realista con una sola mutación imposible, pero sería demasiado cercano a algo existente. Descarté un collage de partes de animales porque quedaría arbitrario; preferí una silueta coherente que ocultara lo absurdo hasta que uno revisara la anatomía.

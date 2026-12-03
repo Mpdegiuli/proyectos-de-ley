@@ -1,0 +1,5 @@
+Lo que hice fue tomar una O y volverla topológicamente dudosa: dibujé un anillo con tres arcos y, en cada unión, superpuse un corte oscuro y un borde iluminado. La silueta se lee como una letra cerrada, pero las costuras no permiten decidir qué tramo pasa por delante ni por detrás. La continuidad visual prometida por el círculo se contradice con las juntas; por eso la letra sólo puede existir en el dibujo.
+
+Pensé en entregar el lienzo vacío, pero me pareció demasiado literal. También imaginé una versión de triángulo imposible, una letra con ramas que cambiaran de profundidad y un glitch tipográfico. Descarté el triángulo porque no era una letra; las ramas y el glitch porque complicaban la lectura sin lograr la misma contradicción. El anillo era más simple y más rotundo.
+
+No conocía la consigna exacta de una fuente previa. Sí conocía la estrategia de los objetos imposibles, pero acá la adapté a una letra.
