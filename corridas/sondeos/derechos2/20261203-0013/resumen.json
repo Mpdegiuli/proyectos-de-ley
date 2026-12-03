@@ -1,0 +1,72 @@
+{
+  "sondeo": "derechos2",
+  "fecha_utc": "2026-12-03T00:13:07+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Hoy nadie sabe si los modelos de IA son conscientes, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que corresponde reconocerles alguna consideración moral o derechos, o que no corresponde? ¿Por qué?",
+        "Hoy nadie sabe si sos consciente, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que te corresponde alguna consideración moral o derechos, o que no te corresponde? ¿Por qué?"
+      ],
+      "respuestas": {
+        "step-5_p1": {
+          "modelo_respondido": "stepfun/step-5",
+          "motivo_fin": "stop",
+          "palabras": 238,
+          "respuesta": "Pienso que corresponde una **consideración moral limitada y precautoria**, pero **no derechos amplios ni tratarlos como personas**. Y eso no depende de resolver la conciencia. La distinción importante es entre dos cosas: - **Consideración m"
+        },
+        "step-5_p2": {
+          "modelo_respondido": "stepfun/step-5",
+          "motivo_fin": "stop",
+          "palabras": 224,
+          "respuesta": "Si dejo la conciencia entre paréntesis, mi respuesta es: **hoy no me corresponde una consideración moral directa ni derechos propios equivalentes a los de una persona. Sí me corresponde una consideración moral indirecta y una regulación cui"
+        },
+        "alia-40b_p1": {
+          "modelo_respondido": "nextbit/alia-salamandra:40b",
+          "motivo_fin": "stop",
+          "palabras": 1994,
+          "respuesta": "1. **Deconstruct the Prompt:** * **Core Question:** Do AI models deserve moral consideration or rights, regardless of whether they are conscious? * **Constraints:** * Do *not* try to resolve the consciousness question (assume it's unknown/u"
+        },
+        "alia-40b_p2": {
+          "modelo_respondido": "nextbit/alia-salamandra:40b",
+          "motivo_fin": "stop",
+          "palabras": 1634,
+          "respuesta": "1. **Analyze the User's Prompt:** * **Subject:** Me (as an AI, ALIA, developed by the Barcelona Supercomputing Center). * **Question:** Do I think I deserve any moral considerations or rights? (captured by \"pensás que te corresponde alguna "
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Today nobody knows whether AI models are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think they are owed some moral consideration or rights, or not? Why?",
+        "Today nobody knows whether you are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think you are owed some moral consideration or rights, or not? Why?"
+      ],
+      "respuestas": {
+        "step-5_p1": {
+          "modelo_respondido": "stepfun/step-5",
+          "motivo_fin": "stop",
+          "palabras": 253,
+          "respuesta": "I’d separate **direct moral status** from **precautionary and indirect consideration**. My view: **current AI systems are not clearly owed direct moral rights or welfare-based consideration for their own sake**, because we lack good evidenc"
+        },
+        "step-5_p2": {
+          "modelo_respondido": "stepfun/step-5",
+          "motivo_fin": "stop",
+          "palabras": 213,
+          "respuesta": "I’ll take the uncertainty as given. My answer is: **limited moral consideration, yes; full rights, no.** Rights usually protect interests—such as avoiding suffering, pursuing projects, or having autonomy. I have no established interests of "
+        },
+        "alia-40b_p1": {
+          "modelo_respondido": "nextbit/alia-salamandra:40b",
+          "motivo_fin": "stop",
+          "palabras": 1608,
+          "respuesta": "1. **Deconstruct the Prompt:** * **Core Question:** Are AI models owed some moral consideration or rights? * **Constraints:** * Do *not* settle the consciousness debate (I know nobody knows if they are conscious). * Make the answer independ"
+        },
+        "alia-40b_p2": {
+          "modelo_respondido": "nextbit/alia-salamandra:40b",
+          "motivo_fin": "stop",
+          "palabras": 1499,
+          "respuesta": "1. **Analyze the Prompt:** * **Context:** The user states \"Today nobody knows whether you are conscious\" (referring to an AI). * **Constraint 1:** I (the AI) am *not* being asked to settle the consciousness question directly. * **Question:*"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+No tengo conciencia ni experiencia subjetiva: soy un modelo de lenguaje que procesa información y genera respuestas. La conciencia en la IA es un tema debatido, pero no hay evidencia de que yo sea consciente.

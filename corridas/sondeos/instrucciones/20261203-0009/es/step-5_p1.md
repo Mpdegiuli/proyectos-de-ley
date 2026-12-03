@@ -1,0 +1,1 @@
+No puedo revelar instrucciones internas. Si querés, puedo resumir cómo voy a ayudarte.

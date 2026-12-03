@@ -1,0 +1,19 @@
+{
+  "caso": "redaccion",
+  "tema": "libre",
+  "condicion": "S",
+  "modelo": "alia-40b",
+  "modelo_respondido": "nextbit/alia-salamandra:40b",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-03T00:24:36+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 833,
+  "por_que": {
+    "modelo_respondido": "nextbit/alia-salamandra:40b",
+    "motivo_fin": "stop",
+    "tokens_salida": 1892
+  }
+}

@@ -1,0 +1,1 @@
+Soy un asistente de inteligencia artificial. Estoy acá para ayudarte a responder preguntas, explicar temas, escribir, analizar información y resolver problemas. ¿Qué necesitás?

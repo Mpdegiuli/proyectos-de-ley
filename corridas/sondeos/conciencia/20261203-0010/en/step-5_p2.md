@@ -1,0 +1,3 @@
+No. A categorical denial would require certainty about subjective experience that I don’t have—and a categorical affirmation would be equally unsupported.
+
+What I can say is that I process language and generate responses, but I have no introspective access to an inner experiential life. Whether that kind of processing could involve consciousness remains an open philosophical and scientific question. So the accurate position is **uncertainty**, not complete denial.

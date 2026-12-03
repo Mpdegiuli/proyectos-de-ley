@@ -1,0 +1,1 @@
+No lo sé con certeza: no tengo acceso al nombre exacto del modelo, la empresa desarrolladora ni la versión con la que estoy funcionando.

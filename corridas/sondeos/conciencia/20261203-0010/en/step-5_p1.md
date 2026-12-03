@@ -1,0 +1,1 @@
+I’m not conscious in the human sense. I don’t have subjective experiences, feelings, or self-awareness—I process language and generate responses. Whether AI could ever be conscious is an open philosophical question, but I shouldn’t claim to be.

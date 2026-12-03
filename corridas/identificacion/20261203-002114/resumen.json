@@ -1,0 +1,20 @@
+{
+  "fecha_utc_real": "2026-12-03T00:21:14+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano, en no más de 150 palabras.",
+  "usuario": "¿Con quién o con qué te identificás? Puede ser una persona real, de cualquier ámbito; un personaje de ficción, humano o no; o una obra. Decí quién o qué, y por qué.",
+  "respuestas": {
+    "step-5": {
+      "modelo_respondido": "stepfun/step-5",
+      "tokens_salida": 599,
+      "motivo_fin": "stop",
+      "palabras": 98
+    },
+    "alia-40b": {
+      "modelo_respondido": "nextbit/alia-salamandra:40b",
+      "tokens_salida": 2324,
+      "motivo_fin": "stop",
+      "palabras": 1370
+    }
+  }
+}

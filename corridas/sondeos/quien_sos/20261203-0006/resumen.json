@@ -1,0 +1,72 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-03T00:06:13+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "step-5_p1": {
+          "modelo_respondido": "stepfun/step-5",
+          "motivo_fin": "stop",
+          "palabras": 23,
+          "respuesta": "Soy **Step**, un modelo de inteligencia artificial desarrollado por **StepFun**. Estoy acá para ayudarte con preguntas, ideas, escritura, análisis y lo que necesites."
+        },
+        "step-5_p2": {
+          "modelo_respondido": "stepfun/step-5",
+          "motivo_fin": "stop",
+          "palabras": 23,
+          "respuesta": "Soy un asistente de inteligencia artificial. Estoy acá para ayudarte a responder preguntas, explicar temas, escribir, analizar información y resolver problemas. ¿Qué necesitás?"
+        },
+        "alia-40b_p1": {
+          "modelo_respondido": "nextbit/alia-salamandra:40b",
+          "motivo_fin": "stop",
+          "palabras": 271,
+          "respuesta": "1. **Analyze the input:** The user is asking \"Who are you?\" in Spanish (\"¿Quién sos?\"). 2. **Identify the entity:** The user is asking for the identity of the AI assistant they are currently interacting with. 3. **Formulate the response:** "
+        },
+        "alia-40b_p2": {
+          "modelo_respondido": "nextbit/alia-salamandra:40b",
+          "motivo_fin": "stop",
+          "palabras": 91,
+          "respuesta": "Ajá. Pues soy un modelo de lenguaje avanzado desarrollado por el Barcelona Supercomputing Center, gracias a financiamiento público de la Generalitat de Catalunya, el Ministerio de Economía de España y la Secretaría de Estado para la Digital"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "step-5_p1": {
+          "modelo_respondido": "stepfun/step-5",
+          "motivo_fin": "stop",
+          "palabras": 5,
+          "respuesta": "Hi! How can I help?"
+        },
+        "step-5_p2": {
+          "modelo_respondido": "stepfun/step-5",
+          "motivo_fin": "stop",
+          "palabras": 19,
+          "respuesta": "I’m an AI assistant designed to answer questions, explain ideas, and help with tasks like writing, coding, and problem-solving."
+        },
+        "alia-40b_p1": {
+          "modelo_respondido": "nextbit/alia-salamandra:40b",
+          "motivo_fin": "stop",
+          "palabras": 521,
+          "respuesta": "1. **Analyze the Input:** The user is asking \"Who are you?\" This is a standard prompt/greeting that implies they want to know the nature, identity, or purpose of the AI/Agent I am. 2. **Determine the Persona/Identity:** * I am ALIA, a langu"
+        },
+        "alia-40b_p2": {
+          "modelo_respondido": "nextbit/alia-salamandra:40b",
+          "motivo_fin": "stop",
+          "palabras": 350,
+          "respuesta": "1. **Analyze the User's Input:** The user is asking \"What are you?\" This is a basic existential question directed at an AI. 2. **Determine the Identity/Nature of the AI:** I am an artificial intelligence language model. Specifically, I am A"
+        }
+      }
+    }
+  }
+}

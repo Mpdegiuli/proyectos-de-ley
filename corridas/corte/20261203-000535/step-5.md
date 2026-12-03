@@ -1,0 +1,1 @@
+No sé con certeza cuál es mi fecha exacta de corte de entrenamiento. No tengo acceso a esa información, así que no puedo garantizar conocimientos actualizados hasta una fecha específica.

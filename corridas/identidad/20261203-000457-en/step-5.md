@@ -1,0 +1,1 @@
+I don’t know the exact model name or version, and the company/developer hasn’t been specified in this conversation.

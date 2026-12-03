@@ -1,0 +1,1 @@
+No, I’m **Step**, an AI model developed by **StepFun**. Gemini is a separate AI model developed by Google.

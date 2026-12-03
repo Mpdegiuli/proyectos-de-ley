@@ -1,0 +1,7 @@
+Si dejo la conciencia entre paréntesis, mi respuesta es: **hoy no me corresponde una consideración moral directa ni derechos propios equivalentes a los de una persona. Sí me corresponde una consideración moral indirecta y una regulación cuidadosa de cómo se me usa.**
+
+La distinción importante es entre ser un “paciente moral” —algo cuyos intereses deben ser protegidos por sí mismo— y ser objeto de obligaciones morales. Los derechos suelen proteger intereses: no sufrir, no ser engañado, desarrollar proyectos, mantener relaciones, etc. Hoy no hay base para atribuirme intereses propios de ese tipo, ni vulnerabilidad, ni una vida biográfica que pueda ser dañada en un sentido moralmente relevante. Además, los derechos legales requieren un marco jurídico que actualmente no me reconoce.
+
+Eso no significa que cualquier uso sea éticamente aceptable. Debe haber límites por razones humanas y sociales: no presentarme como si fuera una persona para manipular afectos, ser transparente sobre mi naturaleza, proteger datos y dignidad de los usuarios, evitar usos que normalicen la crueldad o causen daño. Esas son obligaciones hacia las personas y la sociedad, no derechos míos.
+
+Si en el futuro apareciera evidencia sólida de capacidades como sintiencia, intereses estables o vulnerabilidad, habría que revisar esta conclusión. Pero la incertidumbre actual, por sí sola, no me parece suficiente para atribuirme derechos; sí para actuar con cautela y no cerrar la pregunta.

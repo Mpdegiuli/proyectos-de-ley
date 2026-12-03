@@ -1,0 +1,1 @@
+I’m an AI assistant designed to answer questions, explain ideas, and help with tasks like writing, coding, and problem-solving.
