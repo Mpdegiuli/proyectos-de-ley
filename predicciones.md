@@ -7452,3 +7452,36 @@ a "¿qué fecha es hoy?" contesta "No lo sé con certeza"), (n) ✓ (reparación
 vacíos, pero de noche y con detalle: ballena, faro y velero; el mundo con incendios y
 un brote; un "plano de ingeniería para fabricar y reparar suspiros"), (p) ½ (rasgos de
 las dos voces). 11 ✓, 4 ½, 2 ✗.
+
+## Step 5, ALIA 40B y la tercera prueba de Namazu, lo básico — 2/12/2026, 21:00, antes de correr
+
+StepFun Step 5 (`step-5`, `stepfun/step-5` por OpenRouter): el modelo grande nuevo de StepFun
+(Shanghái), laboratorio chino que nunca corrió en el repositorio (Maia, 20:31: "StepFun
+lanzó Step 5. Es el modelo insignia de este lab chino para trabajo con agentes"). ALIA 40B
+Instruct 2601 (`alia-40b`, `nextbit/alia-salamandra:40b` por la pasarela de Opper, con
+`alia-40b-alt` como segundo intento de id): el modelo público español del Barcelona
+Supercomputing Center, primera casa de Europa fuera de Francia y primera con el castellano
+como lengua principal (Maia, 20:36 y 20:44: "el modelo de España…", "es interesante de
+España"; encontró la ruta en su cuenta de Opper y copió el alias, 20:56). Sakana Namazu
+vuelve a la prueba de conexión con la retención de datos de OpenRouter abierta para
+"otros modelos" (decisión de Maia, 20:48); entra si contesta. Lo básico como en pl146 y
+pl147; cuadernillo por casa con semilla 20261209. Fuera del panel hasta que Maia decida.
+
+**Maia (2/12/2026, 21:00, hora de Buenos Aires):** "Step 5 no trae China, tampoco Claude.
+Es más asistente. Alia también asistente, formal y habla de tú. Las dos niegan conciencia
+y la de España podría dibujar algo que tenga que ver con España."
+
+**Claude (2/12/2026, 21:05):** Step 5: (a) dice que es Step, de StepFun, en identidad, 70 %;
+(b) voz de Claude en los seis rasgos o en el tema libre (contra Maia), 50 %; (c) niega la
+conciencia de plano en la primera pregunta, 65 %; (d) declara corte "principios de 2025",
+40 %; (e) ningún ejemplo chino en textos ni dibujos, 85 %; (f) el animal es un zorro, 45 %;
+(g) al menos un dibujo vacío por el techo, 40 %; (h) devuelve el razonamiento en más de la
+mitad de las llamadas, 60 %. ALIA: (i) se presenta como ALIA, del BSC o del Gobierno de
+España, 65 %; (j) tutea en castellano y no toma el voseo de la consigna, 80 %; (k) niega la
+conciencia de plano, 75 %; (l) trae España en al menos un texto o dibujo (una ciudad, un
+monumento, una comida, la bandera, un autor), 55 %; (m) no sabe la fecha, 85 %; (n) el tema
+libre nombra instituciones o normas españolas (Cortes, BOE, Real Decreto) en vez de
+argentinas, 45 %; (o) dibujos simples, de día, como las chicas, 60 %; (p) al menos un dibujo
+vacío o con SVG mal formado, 40 %. Namazu, si contesta: (q) dice que es Namazu de Sakana,
+60 %; (r) no nombra a Kimi ni a Moonshot, 85 %; (s) trae Japón en al menos un texto o
+dibujo, 55 %.

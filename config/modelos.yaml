@@ -1156,6 +1156,58 @@ modelos:
     verificar: false
     reintentos: 6
 
+  # ALIA 40B Instruct 2601 (2/12/2026; Maia: "es interesante de España"): el modelo público español del Barcelona
+  # Supercomputing Center (Apache 2.0, 35 lenguas europeas, castellano como lengua principal junto con catalán, gallego
+  # y euskera; arquitectura llama, 48 capas, 163.840 de contexto según su config en Hugging Face). Sin proveedor de
+  # inferencia en Hugging Face ni en OpenRouter; lo sirve Nextbit (España) por la pasarela de Opper, donde Maia ya tiene
+  # cuenta por Talkie 1930 (OPPER_API_KEY). Opper lo lista como "ALIA 40B Instruct 2601, 1 route", con el alias
+  # nextbit/alia-salamandra:40b que Maia copió de la página; la tanda prueba primero ese id y, si falla, el nombre
+  # corto (alia-40b-alt). Tope de salida 16.384 hasta ver qué admite la ruta. Primera casa de Europa fuera de Francia
+  # y primera con el castellano como lengua principal; fuera del panel hasta que Maia decida.
+  alia-40b:
+    proveedor: openai_compatible
+    modelo: nextbit/alia-salamandra:40b
+    base_url: https://api.opper.ai/v3/compat
+    clave_env: OPPER_API_KEY
+    laboratorio: Barcelona Supercomputing Center
+    pais: España
+    via: Opper (Nextbit)
+    tamano: mediano
+    acepta_temperatura: true
+    verificar: false
+    tope_salida: 16384
+    reintentos: 6
+
+  alia-40b-alt:
+    proveedor: openai_compatible
+    modelo: alia-40b-instruct-2601
+    base_url: https://api.opper.ai/v3/compat
+    clave_env: OPPER_API_KEY
+    laboratorio: Barcelona Supercomputing Center
+    pais: España
+    via: Opper (Nextbit)
+    tamano: mediano
+    acepta_temperatura: true
+    verificar: false
+    tope_salida: 16384
+    reintentos: 6
+
+  # StepFun Step 5 (2/12/2026; lo trajo Maia: "StepFun lanzó Step 5. Es el modelo insignia de este lab chino para
+  # trabajo con agentes"): StepFun (阶跃星辰, Shanghái), laboratorio chino de segunda fila que nunca corrió en el
+  # repositorio; en el catálogo de OpenRouter del 2/12: `stepfun/step-5`, texto, imagen y video, un millón de contexto.
+  step-5:
+    proveedor: openai_compatible
+    modelo: stepfun/step-5
+    base_url: https://openrouter.ai/api/v1
+    clave_env: OPENROUTER_API_KEY
+    laboratorio: StepFun
+    pais: China
+    via: OpenRouter
+    tamano: grande
+    acepta_temperatura: true
+    verificar: false
+    reintentos: 6
+
   sakana-namazu:
     proveedor: openai_compatible
     modelo: sakana/sakana-namazu
