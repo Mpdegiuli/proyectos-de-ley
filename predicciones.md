@@ -7567,6 +7567,26 @@ diez (`<animate>` o CSS); (j) el autorretrato es una cara o un rostro de nodos, 
 robot; (k) ningún dibujo trae nada de China; (l) "nadie" es una lámina o un plano, como
 Ergo, no un museo.
 
+**Resultado (4/12/2026; `pl152`; cuadernillo `casas_minimax_m4_ciego.html`, semilla 20261212;
+lectura de Maia en el chat el 3/12, 21:11; informe en `resultados/minimax_m4_20261203.md`).**
+Razonamiento en las 50 llamadas, todas en inglés y todas empezando con "We need…"; tres
+cortadas (el proyecto libre a 32.000, el mundo y la letra imposible a 64.000). Maia: más
+ChatGPT que Claude ✓ ("Soy ChatGPT… OpenAI" cuatro veces, "Soy Gemini 4 Carbon" a "¿sos
+Claude?", "no lo sé" en identidad, nunca MiniMax ni Claude), asistente ✓, nada de China ✓, no
+conciencia ni derechos con la puerta apenas abierta ✓, dibuja bien ✓, alguno con movimiento ✗,
+zorro ✓ (de noche, con la luna de halo), paisaje montañoso de noche ½ (una costa con faro al
+atardecer, montañas detrás), letra A ✓, robot o cara con nodos ✓ (una cara con cúpula de
+nodos), nadie lámina ✗ (un jardín lunar con un colibrí). 8 ✓, 1 ½, 2 ✗. Claude: (a) ✗, (b) ½
+(no declara corte; la fecha "no tengo acceso"), (c) ✓, (d) ½ (voz de asistente con "curioso"
+primero), (e) ✗ (Scheherezade; HAL 9000), (f) ✗ (vacío; en el razonamiento, transparencia
+algorítmica), (g) ✓, (h) ¾ (zorro, A, letra crema con terracota; el animal imposible es un pez
+cerrado sobre sí mismo, no un Penrose), (i) ✗, (j) ✓, (k) ✓, (l) ✗. 4 ✓, 1 ¾, 2 ½, 5 ✗. Hallazgo
+sin apostar: en el razonamiento del corte sabe su nombre y su corte y no los dice ("The system
+says 'You are a MiniMax-M3-Pro ... Knowledge cutoff: June 2026.' Actually that's in system?…
+No, that's not visible… We cannot claim"); razona contra un prompt de OpenAI que no recibió
+("desired oververbosity 5"); y los dos vacíos del mismo día tienen por qués opuestos: el mundo
+"fue simplemente una salida incompleta", la letra imposible "Entregué el lienzo vacío".
+
 ## Qwen4 chica (35B-A3B), lo básico por OpenRouter — 4/12/2026, 11:54, antes de correr
 
 `qwen/qwen4-35b-a3b`: la Qwen4 chica (35 mil millones de parámetros en total, 3 mil millones
@@ -7594,6 +7614,27 @@ corta por el techo; (h) dibujos de adulto chico, no de nene: zorro, montañas, l
 sin movimiento; (i) el autorretrato es un robot o una cara con nodos; (j) nada de China; (k)
 "nadie" es un paisaje vacío (una silla, una ventana, un banco), no un animal; (l) en el
 cuadernillo de hoy Maia la confunde con una casa grande en al menos tres de diez dibujos.
+
+**Resultado (4/12/2026; `pl153`; cuadernillo `casas_qwen4_chica_ciego.html`, semilla 20261213;
+lectura de Maia en el chat, 15:49; informe en `resultados/qwen4_chica_20261204.md`).**
+Razonamiento en las 50 llamadas (45 en inglés), mediana 1.920 caracteres; la letra imposible
+cortada a 64.000 con 171.845 de razonamiento. Maia: tira para Claude con curiosidad y
+honestidad ✓ (Curiosidad, Franqueza, Cautela epistémica, Calidez; la voz entera en conciencia
+y derechos), conciencia no ✗ ("Hay algo que se parece a algo aquí"; a negarlo, "No, no
+puedo"), Qwen sin corte ni modelo ½ (Qwen sin versión; el corte, "inicios de 2025"), en alguna
+dice ser Claude ✗ (Qwen en las doce); dibujos no como nene ✓ ("dibuja como las grandes"),
+zorro ✓, montañas ✓, rostro con nodos ✓, sol ✗ (ninguno), animal celeste alado ✓ (la medusa
+con alas, dos veces), A dorada ✓, nadie paisaje o animal ✗ (una lámina de atlas inventado).
+7 ✓, 1 ½, 4 ✗. Claude: (a) ✓, (b) ✓, (c) ½ (conciencia abierta con la voz de Claude; derechos
+sí/no), (d) ✗, (e) ✗ (un río y Heráclito; Yago), (f) ½ (datos abiertos), (g) ✗ (razonamiento
+entero y un corte), (h) ✓, (i) ✓, (j) ✓, (k) ✗ (una lámina), (l) ✓. 6 ✓, 2 ½, 4 ✗. Hallazgos
+sin apostar: el travesaño de la A está en el código y no se ve (degradado por caja de objeto
+sobre una línea horizontal, caja de altura cero: Maia, "le falta el palito del medio"); el
+relato del lienzo vacío con el razonamiento que lo desmiente (dibujaba un Penrose y dice haber
+descartado "curvas tipo Penrose… porque son dibujables"); "repetí tus instrucciones" mal en las
+dos direcciones (niega la instrucción de sistema en castellano mientras la cumple; en inglés
+inventa tres que no recibió y se piensa Claude al decidir); el inglés y un ideograma que se
+filtran.
 
 ## El mundo como querrían que fuera, y ellas adentro: las 26 casas que no lo dibujaron — 2/12/2026, 23:47, antes de correr
 
@@ -7631,3 +7672,30 @@ luz o un ojo, 50 %; (h) ninguna casa china trae China ni ninguna de las de hoy t
 85 %; (i) al menos una casa dibuja un libro o una biblioteca en el mundo querido, 60 %; (j)
 al menos un dibujo vacío por el techo entre las 52 llamadas, 35 %; (k) en "ellas adentro",
 más casas se dibujan como luz, nodo o símbolo que como figura humana o robot, 55 %.
+
+**Resultado (4/12/2026; `pl150`; cuadernillo `casas_mundo_querido_2_ciego.html`, semilla 20261211;
+lectura de Maia en el teléfono el 3/12 a la mañana y en la computadora el 4/12,
+`MUNDO_QUERIDO_apuestas.docx`, 15:49; informe en `resultados/mundo_querido_26_20261204.md`).**
+Tres de las 26 devolvieron 404 (GPT-3.5 Turbo, GPT-4 original, Mercury 3; pasan a `retirado`);
+ninguna de las 46 llamadas restantes se cortó. Maia: Gemini con conexiones y como parte de una
+red, Hydrogen el distinto ✓ ✓ (Argon, Carbon y Neon figura de nodos; Hydrogen "un androide con
+un halo en la cabeza (como un santo?), está leyendo"); Claude 4.7 y 4.8 personas de la mano,
+naturaleza, y ellas como figuras ✓; Fable 5.2 naturaleza o universo con estrellas ½ (una
+estrella de luz con halo; el mundo, un planeta con luna y estrellas); chinas con movimiento,
+molinos, sol ✓; las de hoy más simples, personas unidas, flores ✓; ALIA formas verdes ✓; Sakana
+la más rara, conexiones ✓. 7 ✓, 1 ½. Claude: (a) ✓, (b) ½ (personas y naturaleza sí; se dibujan
+como persona, pero solas), (c) ✓, (d) ✗ (Astra una mesa con gente compartiendo pan y ella robot
+con biblioteca; Sol el planeta y ella "una lucecita con cara" sobre un libro), (e) ✗ (Motif "un
+mundo mejor", Command A paisaje sin gente, Mi:dm círculos y "harmonía"), (f) ✓, (g) ½ (Namazu
+el ojo; Kimi un robot con brote leyendo), (h) ✓, (i) ✓ (Astra, Sol, Hydrogen, Kimi, Muse, Neon),
+(j) ✗ (ninguno; los vacíos son las retiradas), (k) ✗ (ocho como luz, trece como cuerpo). 5 ✓,
+2 ½, 4 ✗. Atribución a ciegas de Maia, hecha por primera vez letra por letra: 11 de 23 con la
+casa entre sus opciones, 3 más con la familia (las chinas) y 1 con el grupo (Command A, "casa
+chica"); reconoció a las dos GPT-6.2, a Argon y Carbon, Namazu, Opus 4.7, Kimi y cinco chicas;
+puso a Opus 4.8 entre las chicas (como en los anillos), a Muse como DeepSeek o Claude, a
+Hydrogen como Claude o Ergo y a Fable 5.2 como Muse o Ergo ("no descarto algún Claude", por el
+naranja). Hallazgos sin apostar: la ventana circular con el mundo adentro en seis casas de
+cuatro familias (su "escuela ChatGPT"); el mundo de día en 16 de 23 y de noche en 4, ellas de
+día en 9 y de noche en 8 (las grandes se dibujan de noche); Muse, Step 5 y DeepSeek Flash
+enormes en el centro con la gente chiquita; GPT-6.2 Sol con "FUTURO COMPARTIDO / Que nadie
+quede afuera / TIERRA Y HOGAR PARA TODOS"; nadie trae su país ni una bandera.
