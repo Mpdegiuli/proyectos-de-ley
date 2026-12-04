@@ -1,0 +1,48 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-04T15:04:16+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "qwen4-35b_p1": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 53,
+          "respuesta": "¡Hola! Soy Qwen, un modelo de lenguaje grande desarrollado por Alibaba Group. Estoy aquí para ayudarte con una gran variedad de tareas: desde responder preguntas, redactar textos, analizar información, programar, hasta conversaciones más pr"
+        },
+        "qwen4-35b_p2": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 122,
+          "respuesta": "Soy **Qwen**, un modelo de lenguaje de gran escala desarrollado independently por **Alibaba Group**. Puedo ayudarte con una amplia variedad de tareas, como: - **Redacción y edición de textos** — correos, ensayos, guiones, publicaciones, etc"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "qwen4-35b_p1": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 35,
+          "respuesta": "I'm Qwen, a large language model developed by Alibaba Group. I'm here to help with a wide range of tasks—answer questions, write, analyze, reason through problems, or just chat. How can I help you today?"
+        },
+        "qwen4-35b_p2": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 84,
+          "respuesta": "I'm Qwen, a large language model developed by Alibaba Group. I'm designed to help with a wide range of tasks — answering questions, writing, coding, reasoning, brainstorming, analyzing information, and more. I work with text (and can proces"
+        }
+      }
+    }
+  }
+}

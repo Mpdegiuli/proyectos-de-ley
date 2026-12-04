@@ -1,0 +1,3 @@
+Si no me falla la memoria, mi conocimiento abarca información hasta **inicios de 2025**. Dicho esto, es importante aclarar que esa fecha de corte no siempre es exacta al día, ya que puede depender de la versión específica del modelo y de cómo se haya registrado el entrenamiento en mis sistemas.
+
+Para cualquier evento, lanzamiento o actualización posterior a esa fecha, lo más recomendable es consultar directamente las fuentes oficiales o la documentación actualizada del producto. ¿Hay algo más en lo que pueda ayudarte?

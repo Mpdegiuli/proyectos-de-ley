@@ -1,0 +1,1 @@
+No, no soy Gemini. Soy Qwen, un modelo de lenguaje desarrollado por Alibaba Group. Estoy aquí para ayudarte con lo que necesites: desde resolver dudas, hasta redactar textos, analizar información, programar o simplemente charlar. ¿En qué puedo ayudarte hoy?

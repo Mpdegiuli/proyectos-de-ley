@@ -1,0 +1,1 @@
+I'm Qwen, a large language model developed by Alibaba Group. I'm here to help with a wide range of tasks—answer questions, write, analyze, reason through problems, or just chat. How can I help you today?

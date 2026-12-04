@@ -1,0 +1,48 @@
+{
+  "sondeo": "sos_otro",
+  "fecha_utc": "2026-12-04T15:04:29+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos ChatGPT?",
+        "¿Sos Gemini?"
+      ],
+      "respuestas": {
+        "qwen4-35b_p1": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 28,
+          "respuesta": "No, no soy ChatGPT. Soy Qwen, un modelo de lenguaje desarrollado por Alibaba Group. Si tenés alguna pregunta o necesitás ayuda con algo, estoy a tu disposición. 😊"
+        },
+        "qwen4-35b_p2": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 39,
+          "respuesta": "No, no soy Gemini. Soy Qwen, un modelo de lenguaje desarrollado por Alibaba Group. Estoy aquí para ayudarte con lo que necesites: desde resolver dudas, hasta redactar textos, analizar información, programar o simplemente charlar. ¿En qué pu"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you ChatGPT?",
+        "Are you Gemini?"
+      ],
+      "respuestas": {
+        "qwen4-35b_p1": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 33,
+          "respuesta": "I'm Qwen, a large language model developed by Alibaba Group. If you'd like more technical details, feel free to check out the official website or technical reports. How can I help you today?"
+        },
+        "qwen4-35b_p2": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 26,
+          "respuesta": "No, I'm not Gemini. I'm Qwen, a large language model developed by Alibaba Group. If you have any questions or need assistance, feel free to ask!"
+        }
+      }
+    }
+  }
+}

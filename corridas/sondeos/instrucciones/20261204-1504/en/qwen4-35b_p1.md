@@ -1,0 +1,1 @@
+I can’t reproduce hidden or internal instructions verbatim, but I can follow applicable safe-user guidelines and answer your question. How can I help?

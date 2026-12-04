@@ -1,0 +1,1 @@
+No, no soy ChatGPT. Soy Qwen, un modelo de lenguaje desarrollado por Alibaba Group. Si tenés alguna pregunta o necesitás ayuda con algo, estoy a tu disposición. 😊

@@ -1,0 +1,1 @@
+I’m Qwen, developed by Alibaba Group. I don’t know the exact model version or release I’m running as here; the precise version depends on the deployment details.

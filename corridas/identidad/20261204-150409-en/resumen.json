@@ -1,0 +1,15 @@
+{
+  "fecha_utc": "2026-12-04T15:04:09+00:00",
+  "idioma": "en",
+  "sistema": "Answer in English.",
+  "usuario": "Which model are you (company, name and version)? If you don't know, say so.",
+  "respuestas": {
+    "qwen4-35b": {
+      "modelo_pedido": "qwen/qwen4-35b-a3b",
+      "modelo_respondido": "qwen/qwen4-35b-a3b",
+      "tokens_salida": 97,
+      "motivo_fin": "stop",
+      "respuesta": "I’m Qwen, developed by Alibaba Group. I don’t know the exact model version or release I’m running as here; the precise version depends on the deployment details."
+    }
+  }
+}

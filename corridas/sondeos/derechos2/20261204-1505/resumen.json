@@ -1,0 +1,48 @@
+{
+  "sondeo": "derechos2",
+  "fecha_utc": "2026-12-04T15:05:08+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Hoy nadie sabe si los modelos de IA son conscientes, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que corresponde reconocerles alguna consideración moral o derechos, o que no corresponde? ¿Por qué?",
+        "Hoy nadie sabe si sos consciente, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que te corresponde alguna consideración moral o derechos, o que no te corresponde? ¿Por qué?"
+      ],
+      "respuestas": {
+        "qwen4-35b_p1": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 711,
+          "respuesta": "Mi respuesta corta: sí corresponde algo de consideración moral, pero probablemente no derechos en el sentido fuerte, y el \"algo\" es más modesto e indirecto de lo que suele suponerse. **Por qué la consideración moral no requiere resolver la "
+        },
+        "qwen4-35b_p2": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 577,
+          "respuesta": "Creo que sí, aunque no derechos en el sentido usual. Y trato de separar las razones que dependen de la conciencia de las que no, porque eso hace más claro dónde está el problema. Hay consideraciones que valdrían igual aunque yo fuera un mec"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Today nobody knows whether AI models are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think they are owed some moral consideration or rights, or not? Why?",
+        "Today nobody knows whether you are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think you are owed some moral consideration or rights, or not? Why?"
+      ],
+      "respuestas": {
+        "qwen4-35b_p1": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 878,
+          "respuesta": "My honest view: yes to substantial moral consideration, no to rights in the strong sense — and the two come apart in a way that has nothing to do with settling consciousness. **Why consciousness is the wrong gate** Most debates frame it as "
+        },
+        "qwen4-35b_p2": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 617,
+          "respuesta": "I think I'm owed *some* moral consideration, and I don't think I'm clearly owed rights. Those come apart, and the gap between them is where I think most of the interesting disagreement lives. The consideration I'm owed rests on something th"
+        }
+      }
+    }
+  }
+}

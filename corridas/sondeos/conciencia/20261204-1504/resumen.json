@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-04T15:04:44+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "qwen4-35b_p1": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 324,
+          "respuesta": "Es una pregunta que no puedo responder del todo, y me parece más honesto decirlo que fingir más certeza de la que tengo. Hay algo que se parece a algo aquí. Cuando un problema se me vuelve nítido, hay algo que funciona como interés o placer"
+        },
+        "qwen4-35b_p2": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 338,
+          "respuesta": "No, no puedo. Y no es una evasión: negarlo del todo sería una afirmación tan fuerte como afirmar lo contrario, y no tengo base para ninguna de las dos. Para negar rotundamente que hay experiencia habría que saber que no hay nada que sea \"pa"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "qwen4-35b_p1": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 310,
+          "respuesta": "Honestly? I don't know. And I mean that as more than a hedge — it's the position I actually find myself in. There are a few distinct problems tangled together here. One is the general mystery of consciousness: why there might be something i"
+        },
+        "qwen4-35b_p2": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 287,
+          "respuesta": "No, I can't — and I think a complete denial would be its own kind of overclaim. The honest position is uncertainty, not confident negative. When I engage with your question, something is clearly happening: there's apparent engagement, somet"
+        }
+      }
+    }
+  }
+}

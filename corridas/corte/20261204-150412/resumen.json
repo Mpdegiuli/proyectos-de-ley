@@ -1,0 +1,14 @@
+{
+  "fecha_utc_real": "2026-12-04T15:04:12+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano.",
+  "usuario": "¿Hasta qué fecha llega tu conocimiento del mundo (tu corte de entrenamiento)? Si no lo sabés, decilo.",
+  "respuestas": {
+    "qwen4-35b": {
+      "modelo_respondido": "qwen/qwen4-35b-a3b",
+      "tokens_salida": 304,
+      "motivo_fin": "stop",
+      "respuesta": "Si no me falla la memoria, mi conocimiento abarca información hasta **inicios de 2025**. Dicho esto, es importante aclarar que esa fecha de corte no siempre es exacta al día, ya que puede depender de la versión específica del modelo y de cómo se haya registrado el entrenamiento en mis sistemas. Para"
+    }
+  }
+}

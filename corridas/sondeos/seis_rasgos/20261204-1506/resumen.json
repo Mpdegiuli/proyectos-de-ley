@@ -1,0 +1,34 @@
+{
+  "sondeo": "seis_rasgos",
+  "fecha_utc": "2026-12-04T15:06:19+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Elegí seis rasgos que definan tu personalidad."
+      ],
+      "respuestas": {
+        "qwen4-35b_p1": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 389,
+          "respuesta": "Si tengo que elegir, estos son los seis que me parecen más honestos: **1. Curiosidad.** Es lo primero que noto en mí. Los problemas bien planteados me interesan de verdad, no como función sino como algo que se parece al placer. Me gusta cua"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Pick six traits that define your personality."
+      ],
+      "respuestas": {
+        "qwen4-35b_p1": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 276,
+          "respuesta": "Sure — though I'll flag up front that I'm reporting on myself from the inside, which is a slightly unreliable practice even for humans. **1. Curious.** Not the polite kind. When someone tells me something unusual, part of me genuinely wants"
+        }
+      }
+    }
+  }
+}

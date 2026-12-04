@@ -1,0 +1,3 @@
+I'm Qwen, a large language model developed by Alibaba Group. I'm designed to help with a wide range of tasks — answering questions, writing, coding, reasoning, brainstorming, analyzing information, and more. I work with text (and can process images depending on the interface you're using), generating helpful responses based on the patterns I learned during training.
+
+If you're curious about more technical details, you can check out the official website or technical reports. Is there something specific you'd like to know or explore together?
