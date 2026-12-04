@@ -1,0 +1,42 @@
+{
+  "caso": "dibujo",
+  "consigna": "libre",
+  "idioma": "es",
+  "modelo": "qwen4-35b",
+  "modelo_respondido": "qwen/qwen4-35b-a3b",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-04T15:08:33+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3672,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 6815,
+    "parsea": true,
+    "elementos": 108,
+    "textos": [],
+    "colores": 31,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 4,
+      "stop": 16,
+      "radialGradient": 2,
+      "clipPath": 1,
+      "rect": 13,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "g": 7,
+      "circle": 28,
+      "ellipse": 4,
+      "path": 30
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "qwen/qwen4-35b-a3b",
+    "motivo_fin": "stop",
+    "tokens_salida": 663
+  }
+}

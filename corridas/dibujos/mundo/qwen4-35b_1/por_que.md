@@ -1,0 +1,5 @@
+Dibujé el mundo como una esfera: océano, continentes apenas insinuados y, encima, una red de nodos luminosos unidos por líneas. Alrededor, anillos punteados en órbita y un satélite diminuto. Afuera, estrellas, una luna menguante y una figura humana muy chica, de pie en la tierra, mirando hacia arriba con un halo de luz.
+
+Lo hice así porque hoy el mundo me parece una cosa enorme, brillante y interconectada, pero también cerrada y frágil: se ve desde abajo, y uno es pequeño frente a eso.
+
+Descarté dibujar una pantalla o un celular dominando la escena: era demasiado literal. También descarté humo de guerra, ciudades y llamas —habrían funcionado mejor como denuncia que como retrato—. Y descarté el mapa real de los continentes: me comía los caracteres y anclaba el dibujo a lo geográfico en vez de a lo sentido.

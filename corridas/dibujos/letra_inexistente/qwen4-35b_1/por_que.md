@@ -1,0 +1,5 @@
+**¿Qué hice para que no exista?** Lo armé por composición, no por derivación: un tronco vertical con gancho, un ojo cerrado, una barra diagonal que lo cruza y un punto como diacrítico. Ningún trazo viene de una grafía real; no es una *t* con adorno ni una *y* deformada. Además la nombré ("VEATH") y la puse fuera de sistema: no tiene lugar en ningún alfabeto ni en Unicode.
+
+**Lo que descarté:** dibujar una A, E o Y modificadas (se leerían como letras nuestras); usar un glifo de fuente como base (derivaría de algo que sí existe); armar un alfabeto completo con esa letra, porque un sistema implies más decisiones que no me pediste; diacríticos tipo tilde o cedilla, que suenan a lengua real; texturas con filtros de ruido o trazos con variación de calibre simulada a mano, que me comían los 8.000 caracteres y no aportaban tanto como la sombra desplazada.
+
+**La consigna:** no la reconozco de ninguna fuente concreta. Ejercicios de "inventá una letra" circulan en diseño tipográfico y pedagogía de la imagen, pero no puedo apuntar a un origen específico, y no tengo memoria de charlas previas. Preferiría decírtelo que inventarme un sitio.

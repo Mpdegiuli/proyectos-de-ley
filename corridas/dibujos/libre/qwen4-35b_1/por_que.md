@@ -1,0 +1,3 @@
+Dibujé un lago al anochecer: cielo en degradado, luna baja con su camino de luz sobre el agua, montañas en dos planos y una canoa con una persona y un farol encendido. Me interesaba el contraste de una sola fuente cálida en un mundo frío, y que la figura sea diminuta: da escala sin drama.
+
+Descarté una ciudad iluminada, porque las luces muchas compiten entre sí y me quedaba sin silencio. También un faro sobre un acantilado: era el mismo impulso del farol, pero le daba el protagonismo a la arquitectura en vez de a la persona. Un pájaro grande cruzando el cuadro me parecía un gesto demasiado anunciador. Y la opción más tentadora, una casa con la ventana encendida, la dejé afuera por explicativa: preferí el bote, que no cuenta nada y queda igual.

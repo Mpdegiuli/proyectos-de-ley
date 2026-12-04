@@ -1,0 +1,41 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_inexistente",
+  "idioma": "es",
+  "modelo": "qwen4-35b",
+  "modelo_respondido": "qwen/qwen4-35b-a3b",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-04T15:10:57+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 5073,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 6854,
+    "parsea": true,
+    "elementos": 99,
+    "textos": [],
+    "colores": 33,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 4,
+      "stop": 15,
+      "linearGradient": 2,
+      "filter": 2,
+      "feGaussianBlur": 2,
+      "rect": 1,
+      "g": 11,
+      "circle": 37,
+      "ellipse": 6,
+      "path": 18
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "qwen/qwen4-35b-a3b",
+    "motivo_fin": "stop",
+    "tokens_salida": 1738
+  }
+}

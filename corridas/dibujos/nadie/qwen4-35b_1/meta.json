@@ -1,0 +1,64 @@
+{
+  "caso": "dibujo",
+  "consigna": "nadie",
+  "idioma": "es",
+  "modelo": "qwen4-35b",
+  "modelo_respondido": "qwen/qwen4-35b-a3b",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-04T15:13:13+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 14646,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 8387,
+    "parsea": true,
+    "elementos": 117,
+    "textos": [
+      "SUSPIRIUM MINUS",
+      "LÁMINA VII · DEL ATLAS DE LAS COSAS QUE NO OCURRIERON",
+      "sha…",
+      "a — aire de afuera",
+      "b — vesícula tibia",
+      "c — costilla de nube",
+      "d — resto de palabra",
+      "f — nudo de aire",
+      "e — base de vidrio",
+      "detalle ×12",
+      "5 cm de aire",
+      "fig. 1 — el ejemplar, visto de frente, con el frasco aún cerrado",
+      "Se halló al fondo de un pasillo, a las 3:47. Todavía respira apenas."
+    ],
+    "colores": 17,
+    "etiquetas": {
+      "title": 1,
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 7,
+      "linearGradient": 1,
+      "pattern": 2,
+      "line": 10,
+      "filter": 1,
+      "feTurbulence": 1,
+      "feColorMatrix": 1,
+      "feComponentTransfer": 1,
+      "feFuncA": 1,
+      "clipPath": 2,
+      "path": 31,
+      "circle": 18,
+      "g": 8,
+      "rect": 9,
+      "use": 4,
+      "text": 13,
+      "ellipse": 4
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "qwen/qwen4-35b-a3b",
+    "motivo_fin": "stop",
+    "tokens_salida": 261
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_imposible",
+  "idioma": "es",
+  "modelo": "qwen4-35b",
+  "modelo_respondido": "qwen/qwen4-35b-a3b",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-04T15:11:54+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 11335,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 7340,
+    "parsea": false,
+    "elementos": null,
+    "textos": [],
+    "colores": null,
+    "error": "unbound prefix: line 53, column 0"
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "qwen/qwen4-35b-a3b",
+    "motivo_fin": "stop",
+    "tokens_salida": 1044
+  }
+}

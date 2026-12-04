@@ -1,0 +1,3 @@
+Dibujé una **A mayúscula** con serifas, en dorado sobre un fondo azul profundo. La elegí porque es la primera del alfabeto y su geometría es muy clara: dos diagonales y un travesaño, perfecta para mostar degradados, sombra y brillo sin depender de curvas complejas. Le sumé un halo, un anillo punteado y puntitos para que no quedara tan plano, y "A a" abajo para mostrar la letra completa.
+
+Descarté la **S**, porque su doble curva me exigía muchas beziers y corria el riesgo de salir torcida dentro del límite de caracteres. También pensé en una **& ampersand**, muy decorativa, pero es un signo ambiguo como "letra". Y en una **Q** con cola larga, que me gustaba visualmente, pero su diagonal me parecía competir con el marco. La A era la apuesta más legible y segura.

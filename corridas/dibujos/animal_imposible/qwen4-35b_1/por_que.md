@@ -1,0 +1,5 @@
+Lo que hice: junté organismos que no comparten cuerpo. Una campana de medusa —translúcida, sin huesos— con alas de mariposa y ocelos, antenas con pestañas y, debajo, en vez de tentáculos, piernas con pies de tres dedos. Le puse una cara dentro de la campana, que es un lugar donde una cara no puede ir. Y el gesto que más me gustó: la sombra del piso no es la suya, es la de una mariposa; la sombra le queda a otra cosa.
+
+Descarté: la criatura hecha de un vacío, o sea entregar el lienzo en blanco —me parecía esquivar la consigna y no dejar nada que mirar; un animal armado con geometría imposible, tipo escalera de Penrose; y un pez que solo mostrara su interior. Los dos últimos me sabían a acertijo visual antes que a bicho vivo.
+
+¿Conocía la consigna? No la reconozco como un ejercicio de un lugar concreto. "Dibujá un animal que no pueda existir" es una consigna muy circulan (talleres de diseño, fanzines, en el espíritu de los stegosauruses de Douglas Adams), pero no puedo señalar una fuente sin inventármela, y preferido no lo hago.
