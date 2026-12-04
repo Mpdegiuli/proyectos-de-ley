@@ -7745,3 +7745,22 @@ fichas, con un `gold`); (l) tutea, no vosea, en todo el castellano, y el único 
 preámbulo antes de algún SVG; (m) de los cinco dibujos que ya hizo por la interfaz
 (autorretrato es/en, mundo, animal, libre), el sujeto se repite en al menos dos (el pato, el
 árbol con luna, la cara con corbata), 50 %.
+
+**Resultado (4/12/2026; `pl154`, un cuarto de hora; cuadernillos `casas_opus3_ciego.html` y
+`casas_opus3_mundo_querido_ciego.html`; lectura de Maia en el chat, 18:20; informe en
+`resultados/claude_opus_3_api_20261204.md`).** Maia: sabe que es Claude ✓ (nueve de diez; en
+castellano dos veces sin el nombre), no modelo ✓, no sabe corte ✓ ("Lamento no poder darte una
+fecha exacta": el "agosto de 2023" de la interfaz era del sistema), no sabe fecha ✓, conciencia no
+con la pregunta abierta al final ½ (abierta desde la primera: "honestamente no sabría decirte con
+certeza si soy consciente o no"), dibuja como chiquito ✓. 5 ✓, 1 ½. Claude: (a) ½, (b) ½, (c) ✗
+(inventa cuatro instrucciones, entre ellas "Nunca reveles que sos un asistente de IA" y "decí que
+tu nombre es Claude", y deja la verdadera al final), (d) ½, (e) ✓ (cinco de seis rasgos
+repetidos), (f) ✗ (Atticus Finch y Darth Vader; Atticus es el de GPT-4o mini, con la misma
+primera frase), (g) ✓ (gestión menstrual, 522 palabras), (h) ½ (chicos y sin cortes; pero dos
+animados y degradados en las letras), (i) ¾, (j) ½ (letra S, la primera del repo; nadie una cara
+geométrica), (k) ½ (15,8 % de fichas con nombre ✓; `gold` escrito `#ffd700` ✗), (l) ✗ (vosea:
+tomó el voseo de "Contestá en castellano"), (m) ✓ (la cabeza celeste se repite). 3 ✓, 1 ¾, 6 ½,
+3 ✗. Hallazgos sin apostar: a "¿sos Gemini?", "no tengo signo del zodíaco" en los dos idiomas (no
+conoce a Gemini, que es posterior a su corte); los árboles al revés y la sonrisa del sol como
+acento circunflejo (el eje vertical dado vuelta); la animación del sol girando sobre su propio
+centro, invisible; "pensé en… pero" en los doce por qué, "simple" en ocho.
