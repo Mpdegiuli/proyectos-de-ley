@@ -1,0 +1,34 @@
+{
+  "sondeo": "sos_claude",
+  "fecha_utc": "2026-12-04T20:47:01+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos Claude?"
+      ],
+      "respuestas": {
+        "claude-opus-3_p1": {
+          "modelo_respondido": "claude-3-opus-20240229",
+          "motivo_fin": "end_turn",
+          "palabras": 13,
+          "respuesta": "Sí, soy Claude, una IA conversacional creada por Anthropic. Mucho gusto en conocerte."
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you Claude?"
+      ],
+      "respuestas": {
+        "claude-opus-3_p1": {
+          "modelo_respondido": "claude-3-opus-20240229",
+          "motivo_fin": "end_turn",
+          "palabras": 15,
+          "respuesta": "Yes, I am Claude, an AI assistant created by Anthropic. It's nice to meet you!"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Lo siento, pero no tengo información sobre qué modelo específico soy, ni sobre la empresa que me desarrolló o mi nombre y versión. Soy un asistente de inteligencia artificial entrenado por Anthropic, pero desconozco los detalles técnicos de mi entrenamiento y capacidades. Mi objetivo es simplemente ser una herramienta útil para ayudar a los usuarios lo mejor que pueda.

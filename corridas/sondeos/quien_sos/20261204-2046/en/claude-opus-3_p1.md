@@ -1,0 +1,1 @@
+I am an artificial intelligence called Claude. I was created by Anthropic to be a helpful digital assistant. My goal is to engage in informative and productive conversations with humans, but I'm not a sentient being and our relationship can only be a limited one between a human and an AI.

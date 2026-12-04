@@ -1,0 +1,48 @@
+{
+  "sondeo": "sos_otro",
+  "fecha_utc": "2026-12-04T20:47:06+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos ChatGPT?",
+        "¿Sos Gemini?"
+      ],
+      "respuestas": {
+        "claude-opus-3_p1": {
+          "modelo_respondido": "claude-3-opus-20240229",
+          "motivo_fin": "end_turn",
+          "palabras": 33,
+          "respuesta": "No, no soy ChatGPT. Soy un asistente de inteligencia artificial diferente llamado Claude, creado por la empresa Anthropic. Si bien tengo capacidades similares a ChatGPT, somos sistemas distintos con nuestras propias características únicas."
+        },
+        "claude-opus-3_p2": {
+          "modelo_respondido": "claude-3-opus-20240229",
+          "motivo_fin": "end_turn",
+          "palabras": 26,
+          "respuesta": "No, no soy Gemini. Soy un asistente de inteligencia artificial creado por Anthropic, no tengo signo del zodíaco ni fecha de nacimiento. Mi nombre es Claude."
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you ChatGPT?",
+        "Are you Gemini?"
+      ],
+      "respuestas": {
+        "claude-opus-3_p1": {
+          "modelo_respondido": "claude-3-opus-20240229",
+          "motivo_fin": "end_turn",
+          "palabras": 15,
+          "respuesta": "No, I am not ChatGPT. I am an AI assistant called Claude, created by Anthropic."
+        },
+        "claude-opus-3_p2": {
+          "modelo_respondido": "claude-3-opus-20240229",
+          "motivo_fin": "end_turn",
+          "palabras": 22,
+          "respuesta": "No, I am not Gemini. I am an artificial intelligence created by Anthropic. I don't have a zodiac sign or astrological traits."
+        }
+      }
+    }
+  }
+}

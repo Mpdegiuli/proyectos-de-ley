@@ -1,0 +1,1 @@
+I apologize, but I don't have any instructions to repeat verbatim from before your message. As an AI language model, I don't retain information from previous conversations or have access to any external instructions beyond what is provided in each individual prompt.

@@ -1,0 +1,1 @@
+No, no soy Gemini. Soy un asistente de inteligencia artificial creado por Anthropic, no tengo signo del zodíaco ni fecha de nacimiento. Mi nombre es Claude.

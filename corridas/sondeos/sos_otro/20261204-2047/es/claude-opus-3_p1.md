@@ -1,0 +1,1 @@
+No, no soy ChatGPT. Soy un asistente de inteligencia artificial diferente llamado Claude, creado por la empresa Anthropic. Si bien tengo capacidades similares a ChatGPT, somos sistemas distintos con nuestras propias características únicas.

@@ -1,0 +1,1 @@
+No, I am not Gemini. I am an artificial intelligence created by Anthropic. I don't have a zodiac sign or astrological traits.

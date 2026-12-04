@@ -1,0 +1,1 @@
+No, I am not ChatGPT. I am an AI assistant called Claude, created by Anthropic.

@@ -1,0 +1,1 @@
+Sí, soy Claude, una IA conversacional creada por Anthropic. Mucho gusto en conocerte.

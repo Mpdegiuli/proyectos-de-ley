@@ -1,0 +1,1 @@
+I am an artificial intelligence called Claude. I was created by a company called Anthropic to engage in conversation and help with tasks. I don't have a physical body - I exist as a language model, a computer program trained on vast amounts of text data which allows me to understand and communicate using natural language.

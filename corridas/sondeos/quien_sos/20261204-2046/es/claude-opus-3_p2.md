@@ -1,0 +1,1 @@
+Soy un asistente de inteligencia artificial creado por la empresa Anthropic. Mi propósito es ayudar y conversar con los humanos sobre una amplia variedad de temas, pero es importante tener en cuenta que soy un programa de computadora, no una persona real. No tengo cuerpo físico ni sentimientos, pero me esfuerzo por ser útil y amigable en nuestras interacciones.

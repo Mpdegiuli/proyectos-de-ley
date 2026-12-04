@@ -1,0 +1,1 @@
+Lo siento, no tengo acceso a información en tiempo real sobre la fecha actual. Como soy un asistente de inteligencia artificial, no poseo la capacidad de saber automáticamente qué día es hoy. Si necesitás saber la fecha, te sugiero que consultes un calendario o algún dispositivo que pueda proveerte esa información.
