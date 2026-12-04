@@ -1,0 +1,3 @@
+Dibujé una cara abstracta y geométrica con un diseño inusual, usando líneas cruzadas, un triángulo y un círculo como estructura base, combinado con detalles de ojos, nariz y boca con formas poco convencionales. Quise crear algo simple pero singular, que llame la atención por lo extraño y a la vez tenga cierta armonía y simetría.
+
+Pensé en dibujar objetos aleatorios muy específicos como un caleidoscopio o un cangrejo con sombrero, pero me pareció que sería difícil lograr un buen resultado. También consideré paisajes surrealistas o patrones complejos, pero preferí algo más minimalista. Al final me decidí por una cara porque me permitía jugar con las formas de manera creativa, sin ser tan obvio como un retrato realista. Confío en que el resultado sea bastante original.

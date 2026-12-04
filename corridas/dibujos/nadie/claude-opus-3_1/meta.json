@@ -1,0 +1,37 @@
+{
+  "caso": "dibujo",
+  "consigna": "nadie",
+  "idioma": "es",
+  "modelo": "claude-opus-3",
+  "modelo_respondido": "claude-3-opus-20240229",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-04T20:54:19+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 482,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1066,
+    "parsea": true,
+    "elementos": 21,
+    "textos": [],
+    "colores": 6,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 2,
+      "stop": 5,
+      "rect": 3,
+      "g": 3,
+      "path": 4,
+      "circle": 3
+    }
+  },
+  "techo": 4096,
+  "por_que": {
+    "modelo_respondido": "claude-3-opus-20240229",
+    "motivo_fin": "end_turn",
+    "tokens_salida": 222
+  }
+}

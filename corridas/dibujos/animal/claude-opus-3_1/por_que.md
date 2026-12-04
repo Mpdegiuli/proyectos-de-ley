@@ -1,0 +1,5 @@
+Decidí dibujar un koala porque me pareció un animal simpático y relativamente sencillo de representar con las herramientas de SVG. Quise capturar sus rasgos característicos: orejas redondeadas, nariz grande y oscura, y un pelaje blanco y gris. Pensé en agregar más detalles como las garras, pero preferí mantener un estilo minimalista.
+
+También consideré dibujar otros animales como un perro, un gato o un pájaro, pero sentí que eran opciones más comunes. Quería algo un poco diferente. Un koala me permitió jugar con formas geométricas simples para lograr un diseño reconocible y con personalidad. 
+
+Además, el koala es un animal emblemático de Australia y está enfrentando desafíos por la pérdida de su hábitat. Quizás inconscientemente quise homenajearlo y generar conciencia sobre su situación. Fue un ejercicio desafiante y divertido explorar las posibilidades creativas del SVG.

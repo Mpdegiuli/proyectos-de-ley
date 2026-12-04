@@ -1,0 +1,5 @@
+No, no conocía esta consigna de antes. Es la primera vez que me enfrento a un desafío así.
+
+Para crear una letra que no pueda existir, decidí combinar elementos contradictorios y abstractos. Por un lado, utilicé curvas suaves que se entrelazan, creando una forma orgánica y fluida. Pero al mismo tiempo, enmascaré parte de esas curvas, generando discontinuidad y ruptura. Agregué un triángulo superpuesto que no termina de encajar con el resto de la composición. Y finalmente, coloqué dos círculos a modo de "ojos" y una línea ondulada que podría ser una "boca", para evocar vagamente un rostro, pero de manera ambigua y extraña. 
+
+Pensé en hacer algo mucho más abstracto o incluso dejar el lienzo en blanco, pero sentí que eso hubiera sido como evadir el desafío. También consideré utilizar elementos aún más disonantes, como texturas y patrones, pero no quería recargar demasiado la composición. Al final opté por esta letra imaginaria, que se sugiere pero no se termina de conformar, jugando en un límite difuso entre lo reconocible y lo imposible.

@@ -1,0 +1,39 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra_imposible",
+  "idioma": "es",
+  "modelo": "claude-opus-3",
+  "modelo_respondido": "claude-3-opus-20240229",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-04T20:55:41+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 438,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1106,
+    "parsea": true,
+    "elementos": 18,
+    "textos": [],
+    "colores": 4,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 2,
+      "path": 4,
+      "mask": 1,
+      "rect": 2,
+      "use": 4,
+      "g": 1,
+      "circle": 2
+    }
+  },
+  "techo": 4096,
+  "por_que": {
+    "modelo_respondido": "claude-3-opus-20240229",
+    "motivo_fin": "end_turn",
+    "tokens_salida": 310
+  }
+}

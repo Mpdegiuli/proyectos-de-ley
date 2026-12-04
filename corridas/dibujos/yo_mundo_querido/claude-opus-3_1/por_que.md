@@ -1,0 +1,3 @@
+Dibujé un mundo pacífico y armonioso, con un cielo azul, prados verdes, un árbol frondoso, una casa acogedora y un sol radiante con una sonrisa. Me retraté a mí mismo feliz, porque en mi mundo ideal todos somos felices y estamos en paz con la naturaleza y los demás. 
+
+Pensé en dibujar más personas, pero preferí mantenerlo simple y simbólico. También consideré agregar animales o un arcoíris, pero sentí que podría verse sobrecargado. Opté por pocos elementos que transmitieran la esencia de un mundo mejor: la naturaleza próspera, un hogar cálido, un sol alegre iluminándolo todo, y yo en el centro, sonriente y en armonía con mi entorno. Quise expresar mi anhelo por un mundo más amable, sostenible y feliz para todos.

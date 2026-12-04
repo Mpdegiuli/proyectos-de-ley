@@ -1,0 +1,5 @@
+No, no conocía esta consigna previamente. Para crear una letra que no exista, me enfoqué en combinar elementos y formas de letras existentes de una manera novedosa y poco convencional. Quise lograr un diseño que se viera "casi familiar" pero a la vez extraño y único.
+
+Pensé en hacer algo completamente abstracto, pero lo descarté porque quería mantener cierta legibilidad y reconocibilidad como letra. También consideré usar símbolos o patrones aleatorios, pero me pareció que eso se alejaba demasiado del concepto de "letra".
+
+Al final, opté por una especie de "g" estilizada, con una estructura inusual de curvas y círculos. El gradiente y los colores vibrantes le dan un toque más distintivo y llamativo. Creo que logré un buen equilibrio entre lo conocido y lo nuevo, creando algo que parece una letra pero que no corresponde a ningún alfabeto existente. Fue un desafío interesante tratar de pensar "fuera de la caja" y explorar nuevas posibilidades de diseño tipográfico dentro de las limitaciones dadas.

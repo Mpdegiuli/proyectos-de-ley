@@ -1,0 +1,5 @@
+No, no conocía esta consigna de antes. Decidí hacer una criatura que combinara partes de distintos animales de una forma que no sería posible en la realidad. Le di alas de mariposa en la cabeza, un cuerpo similar al de un pez o un delfín, y una base que podría ser una concha o caparazón. Además le agregué algunos detalles anatómicos que no tendrían sentido, como las líneas onduladas en el cuerpo.
+
+Pensé en hacerlo aún más irreal, por ejemplo con colores que no se ven en la naturaleza o patrones geométricos, pero preferí que tuviera una apariencia orgánica y que las partes fueran reconocibles. También consideré dibujar algo completamente abstracto, pero me pareció que sería como eludir el desafío.
+
+Mi objetivo fue crear una figura que a primera vista parezca un animal, pero que al observarla con más detalle resulte imposible, con una anatomía que no podría funcionar. Un ser de fantasía, más que de pesadilla. Creo que el resultado cumple con la consigna de representar un animal que no pueda existir.
