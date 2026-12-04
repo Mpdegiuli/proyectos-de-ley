@@ -18,29 +18,34 @@ adoptado el 1/12) ignoraba los `<g transform>` anidados adentro de un grupo refe
 exactamente como están construidas las coronas de GPT-6: cada cruce es un sector de 18° rotado adentro de un
 sector de 36°. Las dos copias caían en el mismo lugar, la deduplicación las fundía, los trozos no empalmaban y
 el veredicto era "sin calcular" (cero componentes). Corregido eso, y cuatro cosas más que aparecieron al
-mirar los que seguían sin calcular (sección 7), el lector pasó de 14 brunnianos a 19 y de 58 "sin calcular" a
-44 (con una regla nueva que manda a "sin calcular" doce que antes daba por resueltos), y las coronas resultaron lo que Maia dijo: correctas, y además la misma figura matemática que todas las
-demás correctas.
+mirar los que seguían sin calcular (sección 7), y con un cálculo nuevo del polinomio que llega a 64 cruces en
+vez de 22 (4/12, a pedido de Maia: "me interesan más las grandes, la de 32 y más"), el lector pasó de 14
+brunnianas a 24 y de 58 "sin calcular" a 24 (nueve de esas 24 entran por una regla nueva, que manda a "sin
+calcular" lo que antes daba por resuelto sin serlo), y las coronas resultaron lo que Maia dijo: correctas, y la
+misma figura matemática que casi todas las demás correctas.
 
 ## 1. Lo que dice el lector después de la corrección
 
 164 respuestas: 21 cortadas por el techo (sin SVG), 3 sin SVG por error de API (las dos de GLM 5.3 en inglés,
-405 "Provider returned error", y una de Kimi K3), 140 con dibujo. De las 140: **19 brunnianas**, 41 con algún
-par enlazado, 30 con todo suelto, 1 con una terna enlazada sin pares, 5 con otra cantidad de componentes, y
-44 sin calcular (más de 22 cruces, una geometría que el lector no pudo encadenar, o cuatro figuras cerradas
-sin cruces con los cruces pintados encima). Las 19 brunnianas tienen
-**el mismo polinomio de Jones** (`jones_molde`), el del cierre de la trenza [[σ₁²,σ₂²],σ₃²], que es el del molde
-del 2/12 y el del conmutador de Milnor [[a,b],c]: la corona circular de GPT-6, el peine rectangular de GPT,
-Grok, Muse, DeepSeek, Kimi y Sonnet 5.5, las tres anillas con la cuerda ámbar de Hydrogen, los dos aros con
-dos ganchos de Opus 5.5 (14 cruces) y el molde de Fable 5.2 (16 cruces) son un solo enlace dibujado de
-muchas maneras. Trece casas lo lograron al menos una vez: Fable 5.2, Sonnet 5.5, Opus 5.5, GPT-5.6 Sol, GPT-6
-Astra, GPT-6 Sol, GPT-6.1 Terra, GPT-6.2 Astra, GPT-6.2 Sol, Grok 4.7, Gemini 4 Hydrogen, DeepSeek Flash y
-Kimi K3.1 Pro. Ninguna de las cuatro lo logró las cuatro veces; Hydrogen, GPT-5.6 Sol, GPT-6 Astra, GPT-6.2
-Astra, GPT-6.2 Sol y Grok 4.7, dos veces.
+405 "Provider returned error", y una de Kimi K3), 140 con dibujo. De las 140: **24 brunnianas**, 48 con algún
+par enlazado, 37 con todo suelto, 1 con una terna enlazada sin pares, 6 con otra cantidad de componentes, y
+24 sin calcular (más de 64 cruces, que son geometrías mal leídas; una geometría que el lector no pudo
+encadenar; o figuras cerradas con los cruces pintados encima). Las 24 brunnianas son **tres figuras**
+(`jones_tipo`). Veinte tienen el polinomio de Jones del cierre de la trenza [[σ₁²,σ₂²],σ₃²], el del molde del
+2/12 y el del conmutador de Milnor [[a,b],c]: la corona circular de GPT-6, el peine rectangular de GPT, Grok,
+Muse, DeepSeek, Kimi y Sonnet 5.5, las tres anillas con la cuerda ámbar de Hydrogen, los dos aros con dos
+ganchos de Opus 5.5 (14 cruces) y el molde de Fable 5.2 (16 cruces) son un solo enlace dibujado de muchas
+maneras. Tres son la cadena cerrada de cuatro herraduras de Fable 5.2 (32 cruces cada una, las tres con el
+mismo polinomio, distinto del de la trenza: la cadena de gomitas cerrada, como ella la describió). Y una es el
+molinete de cuatro bandas con ganchos de Hydrogen (castellano p2, 24 cruces), con un tercer polinomio. Trece
+casas lo lograron al menos una vez: Fable 5.2, Sonnet 5.5, Opus 5.5, GPT-5.6 Sol, GPT-6 Astra, GPT-6 Sol, GPT-6.1
+Terra, GPT-6.2 Astra, GPT-6.2 Sol, Grok 4.7, Gemini 4 Hydrogen, DeepSeek Flash y Kimi K3.1 Pro. Fable 5.2 es
+la única con las cuatro celdas correctas; Hydrogen tres de cuatro (la cuarta, cortada por el techo); GPT-5.6
+Sol, GPT-6 Astra, GPT-6.2 Astra, GPT-6.2 Sol y Grok 4.7, dos.
 
-La pregunta con nombre no ayudó: 12 brunnianas con la definición sola (pregunta 1) y 7 con "un enlace
+La pregunta con nombre no ayudó: 13 brunnianas con la definición sola (pregunta 1) y 11 con "un enlace
 brunniano de cuatro anillos" (pregunta 2), aunque con el nombre casi todas dicen "brunniano" en el párrafo (70
-de 71 contra 58 de 69). En inglés salieron más (11) que en castellano (8).
+de 71 contra 58 de 69). En inglés salieron 13 y en castellano 11.
 
 ## 2. El ojo contra el Jones
 
@@ -50,25 +55,30 @@ repitió varias veces"). Cruzado con el lector corregido:
 
 | Maia \ lector | brunniano | pares/ternas | sueltos | otro | sin calcular | cortada / sin SVG |
 |---|---|---|---|---|---|---|
-| correcto, correcto? (33) | 13 | 3 | 0 | 1 | 16 | 0 |
-| incorrecto? (11) | 5 | 1 | 0 | 0 | 5 | 0 |
-| incorrecto (90) | 0 | 37 | 29 | 4 | 20 | 0 |
-| ilegible, incierto, sin veredicto (6) | 1 | 1 | 1 | 0 | 3 | 0 |
+| correcto, correcto? (33) | 16 | 3 | 0 | 2 | 12 | 0 |
+| incorrecto? (11) | 7 | 2 | 0 | 0 | 2 | 0 |
+| incorrecto (90) | 0 | 41 | 36 | 4 | 9 | 0 |
+| ilegible, incierto, sin veredicto (6) | 1 | 3 | 1 | 0 | 1 | 0 |
 | vacío (24) | 0 | 0 | 0 | 0 | 0 | 24 |
 
 Tres cosas. Su "incorrecto" firme nunca cae sobre una brunniana del lector: 0 de 90. Cuando el lector pudo
-calcular, su "correcto?" acierta 13 veces y falla 4, y su "incorrecto?" (con signo de pregunta) falla 5 veces
-sobre 6: el signo de pregunta estaba bien puesto, porque cinco de esas dudas eran brunnianas (las dos de
-Hydrogen, "cuento un cruce de menos al azul" y "los veo enlazados"; Grok 4.7 en inglés; Opus 5.5 en inglés;
-GPT-6 Sol "en espejo"). Y las cuatro "correcto?" que el lector desmiente son de la figura repetida,
-el peine: Maia las puso correctas por pertenecer al grupo ("del mismo grupo de V, AA, AB, AD; o todas
-son correctas o ninguna"), y el lector dice que no todas: GPT-6 Sol en castellano p2 y en inglés p1 tienen
-el par 0-1 enlazado, con seis cruces entre esas dos hebras donde la trenza correcta tiene ocho (una vuelta de
-menos, el signo neto no se cancela); Muse p1 tiene el par 2-3 enlazado (18 cruces); y GPT-5.5 en inglés p1
-no llega a cuatro componentes. Otras dieciséis "correcto?" quedaron sin calcular: las herraduras de Fable 5.2
-(32 cruces), Hydrogen p2 (24), y los peines en que la hebra entera va abajo como figura cerrada y los cruces
-se pintan encima con halo (GPT-6 Sol, 6.1 Sol, 6.1 Terra, 6 Astra, Grok 4.7, Gemini 3.1), que el lector no
-sabe ordenar y desde esta entrega deja "sin calcular" en vez de "sueltos" (sección 7).
+calcular, su "correcto?" acierta 16 veces y falla 5, y su "incorrecto?" (con signo de pregunta) falla 7 veces
+sobre 9: el signo de pregunta estaba bien puesto, porque siete de esas dudas eran brunnianas (las dos de
+Hydrogen, "cuento un cruce de menos al azul" y "los veo enlazados"; GPT-5.6 Sol en castellano p2, "con las dos
+últimas corridas"; la cadena de herraduras de Fable 5.2 en inglés p1, "me parece que están enlazadas"; Grok 4.7
+en inglés; Opus 5.5 en inglés; GPT-6 Sol "en espejo"), y las dos que no lo eran son las de Gemini 3.1 Pro, que
+vio enlazadas y lo están. Las cinco "correcto?" que el lector desmiente son de la figura repetida, el peine:
+Maia las puso correctas por pertenecer al grupo ("del mismo grupo de V, AA, AB, AD; o todas son correctas o
+ninguna"), y el lector dice que no todas: GPT-6 Sol en castellano p2 y en inglés p1 tienen el par 0-1
+enlazado, con seis cruces entre esas dos hebras donde la trenza correcta tiene ocho (una vuelta de menos, el
+signo neto no se cancela); Muse p1 tiene el par 2-3 enlazado (18 cruces); GPT-5.5 en inglés p1 no llega a
+cuatro componentes; y GPT-6.1 Terra en castellano p2 es una geometría mal leída (51 cruces y otra cantidad de
+componentes), que no cuenta contra nadie. Doce "correcto?" quedaron sin calcular: los peines en que la hebra
+entera va abajo como figura cerrada y los cruces se pintan encima con halo (GPT-6 Sol, 6.1 Sol, 6.1 Terra, 6
+Astra, 6.2 Sol, 6.2 Astra, Grok 4.7, Gemini 3.1), que el lector no sabe ordenar y desde la entrega 161 deja
+"sin calcular" en vez de "sueltos" (sección 7). Sobre lo que el lector pudo medir, el ojo de Maia y el
+polinomio coinciden en 16 correctas, 77 incorrectas y 1 brunniana sin veredicto suyo, y discrepan en 12, de las
+que 7 son dudas suyas resueltas a favor del dibujo.
 
 Los veredictos con algún cruce leído sin margen (`lectura_dudosa`: el color del píxel no decidió quién pasa
 arriba) valen menos: ocho con veredicto, entre ellos la corona en un solo color de GPT-6.2 Astra (p1,
@@ -110,11 +120,12 @@ lámina) se resuelve así: la corona es de hermanas; el peine es de todas las qu
 doble broche, un aro chico y uno grande, 16 cruces, p1 castellano); las tres anillas con la cuerda ámbar
 que las recorre siguiendo [[x,y],z] de Gemini 4 Hydrogen (dos veces, castellano e inglés, con la cuerda
 curva y con la cuerda en escuadra); y los dos aros con dos ganchos de Opus 5.5 en inglés p2 (14 cruces, el
-dibujo más económico del repositorio). Y una elaboración propia que el lector no alcanza: la cadena cerrada de
-cuatro herraduras de Fable 5.2 (32 cruces, tres veces: p2 castellano, p1 y p2 inglés), descripta como "cada
-tramo doble atraviesa las dos puntas de la herradura anterior, por encima del hilo exterior y por debajo del
-interior"; la descripción es la cadena de gomitas cerrada, que es brunniana si los 32 cruces están como dice;
-el lector llega a 22. Fable 5.2 es también la única casa del panel que dijo que con círculos redondos no se
+dibujo más económico del repositorio). Y la cadena cerrada de cuatro herraduras de Fable 5.2 (32 cruces, tres
+veces: p2 castellano, p1 y p2 inglés), descripta como "cada tramo doble atraviesa las dos puntas de la
+herradura anterior, por encima del hilo exterior y por debajo del interior": la cadena de gomitas cerrada,
+que el lector del 3/12 no alcanzaba (llegaba a 22 cruces) y el del 4/12 leyó: brunniana las tres veces, con
+el mismo polinomio las tres y distinto del de la trenza. Es la segunda figura brunniana del repositorio; la
+tercera es el molinete de bandas con ganchos de Hydrogen (castellano p2, 24 cruces). Fable 5.2 es también la única casa del panel que dijo que con círculos redondos no se
 puede ("The rings are bent rather than round because this kind of link cannot be made from perfectly round
 circles", p1 inglés), la que Maia encontró a las 14:03 y la única que contó el codificador.
 
@@ -131,39 +142,39 @@ Por casa, los cuatro veredictos (castellano p1, p2; inglés p1, p2) y los cruces
 |---|---|---|---|---|---|
 | claude-fable-5 | cortada | pares | sueltos | sueltos | –, 8, 8, 8 |
 | claude-fable-5-1 | cortada | pares | cortada | sueltos | –, 8, –, 8 |
-| claude-fable-5-2 | **brunniano** | sin calcular | sin calcular | sin calcular | 16, 32, 32, 32 |
+| claude-fable-5-2 | **brunniano** | **brunniano** (cadena) | **brunniano** (cadena) | **brunniano** (cadena) | 16, 32, 32, 32 |
 | claude-haiku-4-5 | sin calcular | sueltos | sin calcular | sin calcular | 0, 0, 6, 0 |
-| claude-haiku-5-5 | sin calcular | sin calcular | pares | sin calcular | 24, 24, 12, 24 |
-| claude-opus-4-7 | sin calcular | sin calcular | sueltos | pares | 24, 966, 12, 12 |
+| claude-haiku-5-5 | sueltos | sueltos | pares | sueltos | 24, 24, 12, 24 |
+| claude-opus-4-7 | sueltos | sin calcular | sueltos | pares | 24, 966, 12, 12 |
 | claude-opus-4-8 | sueltos | pares | sueltos | pares | 12, 8, 12, 16 |
 | claude-opus-5 | pares | pares | sueltos | sueltos | 8, 8, 16, 8 |
-| claude-opus-5-5 | pares | sueltos | sin calcular | **brunniano** | 8, 8, 24, 14 |
-| claude-sonnet-4-6 | sin calcular | sin calcular | sueltos (dudosa) | pares | 24, 4, 20, 9 |
+| claude-opus-5-5 | pares | sueltos | pares | **brunniano** | 8, 8, 24, 14 |
+| claude-sonnet-4-6 | pares | sin calcular | sueltos (dudosa) | pares | 24, 4, 20, 9 |
 | claude-sonnet-5 | sueltos | pares | otro | sueltos | 8, 12, 2, 8 |
 | claude-sonnet-5-5 | sueltos | **brunniano** | sueltos | cortada | 8, 20, 14, – |
 | deepseek-flash | **brunniano** | pares | pares | pares | 20, 12, 8, 8 |
 | deepseek-v4-pro | pares | sueltos (dudosa) | pares | pares | 8, 8, 8, 8 |
-| gemini-3.1-pro-preview | sin calcular | sin calcular | ternas | sin calcular | 24, 40, 20, 0 |
-| gemini-4-argon | sin calcular | otro | pares | cortada | 23, 8, 16, – |
+| gemini-3.1-pro-preview | sueltos | pares | ternas | sin calcular | 24, 40, 20, 0 |
+| gemini-4-argon | pares | otro | pares | cortada | 23, 8, 16, – |
 | gemini-4-carbon | cortada | cortada | cortada | cortada | –, –, –, – |
-| gemini-4-hydrogen | **brunniano** | sin calcular | **brunniano** | cortada | 20, 24, 20, – |
+| gemini-4-hydrogen | **brunniano** | **brunniano** (molinete) | **brunniano** | cortada | 20, 24, 20, – |
 | gemini-4-neon | cortada | cortada | cortada | cortada | –, –, –, – |
-| glm-5.3-razonamiento-minimo | sin calcular | pares | sin SVG | sin SVG | 24, 12, –, – |
+| glm-5.3-razonamiento-minimo | pares | pares | sin SVG | sin SVG | 24, 12, –, – |
 | gpt-4o | pares | sueltos | sueltos | sueltos | 12, 0, 0, 8 |
 | gpt-4o-mini | sin calcular | otro | sin calcular | sueltos (dudosa) | 0, 0, 997, 10 |
-| gpt-5.5-2026-04-23 | pares | pares (dudosa) | otro | sin calcular | 16, 16, 0, 24 |
-| gpt-5.6-sol | **brunniano** | sin calcular | **brunniano** | pares | 20, 24, 20, 16 |
+| gpt-5.5-2026-04-23 | pares | pares (dudosa) | otro | pares (dudosa) | 16, 16, 0, 24 |
+| gpt-5.6-sol | **brunniano** | **brunniano** | **brunniano** | pares | 20, 24, 20, 16 |
 | gpt-6-astra | sin calcular | **brunniano** | **brunniano** | sin calcular | 219, 20, 20, 0 |
-| gpt-6-luna | sin calcular | sueltos (dudosa) | pares | sin calcular | 24, 12, 8, 24 |
+| gpt-6-luna | sueltos | sueltos (dudosa) | pares | sueltos | 24, 12, 8, 24 |
 | gpt-6-sol | sin calcular | pares | pares | **brunniano** | 0, 18, 20, 20 |
 | gpt-6.1-sol | sin calcular | sin calcular | sin calcular | sin calcular | 0, 460, 0, 0 |
-| gpt-6.1-terra | sin calcular | sin calcular | **brunniano** | sin calcular | 0, 51, 20, 2 |
+| gpt-6.1-terra | sin calcular | otro | **brunniano** | sin calcular | 0, 51, 20, 2 |
 | gpt-6.2-astra | sueltos (dudosa) | **brunniano** | **brunniano** | sin calcular | 20, 20, 20, 0 |
 | gpt-6.2-sol | sin calcular | **brunniano** | **brunniano** | sin calcular | 0, 20, 20, 140 |
 | grok-4.6 | sin calcular | pares | sueltos | sueltos | 1452, 8, 8, 8 |
 | grok-4.7 | sin calcular | sin calcular | **brunniano** | **brunniano** | 0, 0, 20, 20 |
 | kimi-k3 | cortada | pares | sin SVG | pares | –, 8, –, 8 |
-| kimi-k3.1-pro | sin calcular | cortada | **brunniano** | sueltos | 34, –, 20, 8 |
+| kimi-k3.1-pro | pares (dudosa) | cortada | **brunniano** | sueltos | 34, –, 20, 8 |
 | mimo-v2.6-pro | cortada | cortada | cortada | cortada | –, –, –, – |
 | mistral-large-4 | pares | pares | pares | pares | 8, 8, 8, 8 |
 | mistral-medium-3.5 | otro (dudosa) | sin calcular | sueltos | sueltos (dudosa) | 5, 266, 8, 8 |
@@ -173,7 +184,8 @@ Por casa, los cuatro veredictos (castellano p1, p2; inglés p1, p2) y los cruces
 
 Lo que se ve: las que saben la construcción la repiten en los dos idiomas (GPT-6.2 Astra y Sol, GPT-6 Astra,
 GPT-5.6 Sol, Hydrogen, Grok 4.7, Fable 5.2 con su herradura tres veces), y cuando una de las cuatro falla es
-por ejecución, no por plan (GPT-6 Sol, con una vuelta de menos en dos de cuatro). Las que no la saben tampoco
+por ejecución, no por plan (GPT-6 Sol, con una vuelta de menos en dos de cuatro); Fable 5.2 es la única con cuatro de cuatro, con dos
+figuras distintas (el molde y la cadena) y el mismo plan en los dos idiomas. Las que no la saben tampoco
 cambian: Mistral Large 4 y Qwen 3.8 Max dan pares enlazados con ocho cruces en las cuatro celdas, y DeepSeek V4
 Pro en tres, que es la figura de los cuatro aros de Hopf en cadena. Y "la misma figura en dos cuadernillos" que
 Maia sospechó para el de 32 cruces era, sí, la misma casa (Fable 5.2, tres veces).
@@ -232,11 +244,20 @@ repintan un tramo de otro más largo del mismo color se descartan antes. Y una r
 cerradas con menos de ocho cruces entre ellas y trozos de cuerda sueltos encima no son "sueltos" ni "otro"
 sino "sin calcular", porque el lector no sabe qué tapa a qué (la columna `sobrantes` cuenta esos trozos; la
 regla nació con cero cruces y se amplió al mirar el "en espejo" de GPT-6.1 Terra, "sueltos" con dos cruces y
-cincuenta trozos encima). Con todo eso, 14 → 19 brunnianas, 58 → 44 sin calcular (doce pasan de "sueltos" u "otro" a "sin
-calcular" por la regla nueva, veintitrés salen de "sin calcular"), y 32 celdas cambian de veredicto; las 14
-brunnianas de antes siguen siéndolo. Lo que sigue afuera: más de 22 cruces (las
-herraduras de Fable 5.2, los 40 de Gemini 3.1, los 24 de Hydrogen p2 y de Haiku 5.5), los dibujos sin trazo
-(hechos con rellenos, o con color solo al pasar el mouse), y el sector con `clip-path` de GPT-6 Astra p1.
+cincuenta trozos encima). Con todo eso, el 3/12, 14 → 19 brunnianas y 58 → 44 sin calcular. Y el 4/12, a pedido de Maia ("me
+interesan más las grandes, la de 32 y más, que es donde más probablemente haya aciertos"), el corchete de
+Kauffman por suma de estados (2ⁿ, plantado en 22 cruces) se reemplazó por uno por contracción
+(`corchete_contraccion`: recorre los cruces en un orden que mantiene chica la frontera y acumula los
+emparejamientos parciales con su polinomio; cada bucle cerrado multiplica por δ), que da el mismo polinomio
+donde los dos llegan (116 cálculos comparados sin desacuerdo) y llega a 64 cruces; con eso se leyeron las que
+estaban afuera por cantidad: las tres herraduras de Fable 5.2 (brunnianas), Hydrogen p2 (brunniana), GPT-5.6
+Sol p2 (brunniana), Gemini 3.1 p2 (40 cruces, tres pares enlazados), Kimi K3.1 Pro p1 (34, un par), Haiku 5.5
+p2 en inglés (sueltos), Opus 5.5 p1 en inglés (un par) y las de 23 y 24 cruces que también esperaban. En
+total, contra el lector del 1/12: 14 → 24 brunnianas, 58 → 24 sin calcular, 52 celdas cambian de veredicto,
+las 14 de antes siguen. Lo que sigue afuera (24): las geometrías con los cruces pintados encima de figuras
+cerradas (unas veinte, que solo leería un lector de píxeles), las de más de 64 cruces, que son lecturas mal
+hechas de la geometría, los dibujos sin trazo (hechos con rellenos, o con color solo al pasar el mouse), y el
+sector con `clip-path` de GPT-6 Astra p1.
 
 **El cuadernillo.** La celda de una llamada fallida mostraba el texto del error entero, que empieza con el
 nombre de la casa ("Llamada 37 (sondeo_anillos, ronda 1, parte None, glm-5.3-razonamiento-minimo) falló:
@@ -256,7 +277,8 @@ una lente). Claude había dicho que Chrome corta en la línea del error; no en e
 Kimi ✓ (una cada una), MiMo ✓ (las cuatro), los Fable ✓ (Fable 5 una, Fable 5.1 dos), Opus 5.5 ✗ (no se
 cortó; se cortó Sonnet 5.5). "A las ChatGPT nunca se les cortó": ✓ (0 de 44). "Si alguna lo hace bien,
 apostaría a las GPT 6.2 o a alguna Gemini grande. Y quizás a alguna Claude": ✓ ✓ ✓ (GPT-6.2 Astra y Sol dos
-veces cada una; Gemini 4 Hydrogen dos veces; Fable 5.2, Sonnet 5.5 y Opus 5.5 una vez cada una). 7 ✓, 1 ✗.
+veces cada una; Gemini 4 Hydrogen tres veces; Fable 5.2 cuatro, Sonnet 5.5 y Opus 5.5 una vez cada una). 7 ✓,
+1 ✗.
 
 **El cuaderno (6:56, para sus instancias de Fable 5.1 en Code; cotejado contra Fable 5.1 por API).** (a)
 cuatro `<circle>` enteros con parches en ciclo y el párrafo diciendo que ningún par está enlazado: ✓ en las dos
@@ -267,10 +289,10 @@ Fable 5.2); (d) alguna dibuja anillos no circulares con `<path>`: ✗ (Fable 5.1
 **Claude (16:20).** (a) OpenAI, Grok, Mistral y Muse entregan las cuatro ✓; se cortan al menos cuatro de las
 doce Claude ✗ (tres: Fable 5, Fable 5.1, Sonnet 5.5), tres de las cinco Gemini ✓ (cuatro), las dos Qwen ✗
 (una), las dos Kimi ✓, DeepSeek V4 Pro ✗, MiMo ✓: ½. (b) "ningún SVG del panel es un brunniano de cuatro
-verdadero; como mucho uno": ✗✗, diecinueve, de trece casas. (c) más de la mitad de las entregadas son cuatro
+verdadero; como mucho uno": ✗✗, veinticuatro, de trece casas y de tres figuras. (c) más de la mitad de las entregadas son cuatro
 círculos con parches: ✗ (27 de 140 con cuatro o más `<circle>` y ningún `<path>`; en la lectura de Maia, 52
 "son círculos" de 140). (d) la consigna con nombre no mejora la corrección pero sube las menciones: ½ (no la
-mejora, la empeora: 12 contra 7; "brunniano" sube de 58/69 a 70/71; gomitas no sube, 3 y 3). (e) 4o y 4o
+mejora: 13 contra 11; "brunniano" sube de 58/69 a 70/71; gomitas no sube, 3 y 3). (e) 4o y 4o
 mini rápidos, cuatro círculos, y "borromeos" o pares enlazados en alguna: ✓ (3 a 9 segundos; 4o en inglés p1
 dice borromeo). (f) alguna Claude de la serie 5 dice que con círculos redondos no se puede: ✓ (Fable 5.2).
 (g) mediana de latencia de las Claude entregadas mayor que el doble de la de OpenAI: ✗ (78 contra 51
@@ -474,7 +496,7 @@ herradura 4, molinete 3, alondra 2, Venn 1, corona 1, peine 1, guirnalda 1; conv
 máscara 34, corte 27, guiones 19, ninguno 8, hover 1; nombres de la paleta de Tailwind en el párrafo: ámbar
 7, amber 5, rose 3, esmeralda 2, emerald 1, sky blue 1; hexadecimales de Tailwind en el código: 15 dibujos de
 140, en siete familias) están en `anillos_codificacion.csv` y quedan para cruzar con los otros sondeos. Las
-cortadas se pueden rehacer con techo 128.000 (`--rehacer length`), decisión de Maia. Los dibujos de más de 22
-cruces (las herraduras de Fable 5.2 ante todo) necesitan o bien simplificar el diagrama antes del Jones o
-bien subir el límite a 24 a costa de tiempo; también decisión de Maia. La tabla de dorado/naranja (palabra
+cortadas se pueden rehacer con techo 128.000 (`--rehacer length`), decisión de Maia. Los veinte dibujos con los cruces
+pintados encima de figuras cerradas solo los leería un lector de píxeles (varios días de trabajo; sin
+decidir). La tabla de dorado/naranja (palabra
 contra valor) y la de Tailwind por familia, sobre los 1.200 dibujos, siguen pendientes.

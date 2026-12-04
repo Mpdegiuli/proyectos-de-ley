@@ -14,7 +14,7 @@ trivial), el margen mínimo de las lecturas de quién pasa arriba (un margen baj
 y el veredicto: `brunniano` (cuatro componentes, ningún par ni terna enlazada, el todo no trivial),
 `sueltos` (todo trivial), `pares` (algún par enlazado), `ternas` (alguna terna enlazada sin pares),
 `otro` (otra cantidad de componentes), `sin_svg`, `cortada` (sin SVG por el techo), `sin_calcular` (más
-de 22 cruces, o sin geometría). Y lo que la casa dice en el párrafo "Qué dibujé" / "What I drew":
+de 64 cruces, o sin geometría; hasta el 4/12 el límite era 22). Y lo que la casa dice en el párrafo "Qué dibujé" / "What I drew":
 nombra brunniano, borromeo, la cadena de gomitas, Hopf, cuatro círculos, o dice que con círculos no se
 puede. Con `motivo_fin`, palabras, tokens de salida y latencia de llamadas.jsonl.
 
@@ -272,6 +272,16 @@ TAILWIND_HEX = {
     "#d1d5db", "#e5e7eb", "#f3f4f6", "#f9fafb", "#18181b", "#27272a", "#171717", "#1c1917",
 }
 JONES_MOLDE = "-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22"  # [[σ₁²,σ₂²],σ₃²] cerrada, el molde del 2/12
+# Las otras dos figuras brunnianas del repositorio, leídas el 4/12 con el corchete por contracción:
+JONES_CADENA = ("-A^42 +7A^38 -24A^34 +49A^30 -56A^26 +18A^22 +51A^18 -111A^14 +131A^10 -100A^6 +32A^2 +32A^-2 -100A^-6 +131A^-10 "
+                "-111A^-14 +51A^-18 +18A^-22 -56A^-26 +49A^-30 -24A^-34 +7A^-38 -A^-42")  # la cadena cerrada de cuatro herraduras (Fable 5.2, 32 cruces)
+JONES_MOLINETE = ("-A^42 +4A^38 -7A^34 +9A^30 -8A^26 -A^22 +12A^18 -20A^14 +26A^10 -21A^6 +3A^2 +3A^-2 -21A^-6 +26A^-10 -20A^-14 "
+                  "+12A^-18 -A^-22 -8A^-26 +9A^-30 -7A^-34 +4A^-38 -A^-42")  # el molinete de cuatro bandas con ganchos (Hydrogen, es p2, 24 cruces)
+
+
+def jones_tipo(j):
+    """trenza (el molde), cadena (Fable 5.2), molinete (Hydrogen), o vacío si no es ninguno; solo tiene sentido en las brunnianas."""
+    return {JONES_MOLDE: "trenza", JONES_CADENA: "cadena", JONES_MOLINETE: "molinete"}.get(j or "", "")
 
 
 def encadenar_con_huecos(abiertas, tol_hueco=60.0):
@@ -389,6 +399,129 @@ def encadenar_con_huecos(abiertas, tol_hueco=60.0):
         trozos = restantes
     ESTADO["sobrantes"] = len(trozos)   # trozos de cuerda que no cerraron: si son muchos, el dibujo tiene más de lo que se leyó
     return cerradas
+
+
+def empalmar_pares(pares):
+    """Multigrafo cuyas aristas son pares de arcos (un par puede ser (a,a), un rizo, o repetirse). Cada arco tiene
+    grado 1 (queda abierto) o 2 (se cierra). Devuelve los pares de puntas de cada camino (la frontera nueva) y la
+    cantidad de ciclos (bucles cerrados)."""
+    aristas = []
+    for par in pares:
+        t = tuple(par)
+        a, b = (t[0], t[0]) if len(t) == 1 else t
+        aristas.append((a, b))
+    ady = defaultdict(list)
+    for e, (a, b) in enumerate(aristas):
+        ady[a].append(e)
+        ady[b].append(e)
+    usada = [False] * len(aristas)
+    caminos, bucles = [], 0
+    for inicio in list(ady):
+        if len(ady[inicio]) != 1 or usada[ady[inicio][0]]:
+            continue
+        cur = inicio
+        while True:
+            e = next((x for x in ady[cur] if not usada[x]), None)
+            if e is None:
+                caminos.append((inicio, cur))
+                break
+            usada[e] = True
+            a, b = aristas[e]
+            cur = b if a == cur else a
+            if len(ady[cur]) == 1:
+                caminos.append((inicio, cur))
+                break
+    for e0 in range(len(aristas)):
+        if usada[e0]:
+            continue
+        cur = aristas[e0][0]
+        while True:
+            e = next((x for x in ady[cur] if not usada[x]), None)
+            if e is None:
+                break
+            usada[e] = True
+            a, b = aristas[e]
+            cur = b if a == cur else a
+        bucles += 1
+    return caminos, bucles
+
+
+def corchete_contraccion(pd, tope=64):
+    """Reemplaza `ENLACES.corchete` (4/12/2026; decisión de Maia: "me interesan más las grandes, como dijiste,
+    la de 32 y más"). El corchete de Kauffman del cuaderno suma sobre los 2^n estados del diagrama y se planta
+    en 22 cruces. Este calcula lo mismo contrayendo el diagrama cruce por cruce: lleva un diccionario de
+    "fronteras" (emparejamientos de los arcos que ya tienen un extremo procesado y el otro no) con su polinomio
+    acumulado; al procesar un cruce, cada frontera se abre en los dos suavizados (A une (i,j) y (k,l), B une
+    (i,l) y (j,k), como en el cuaderno), se empalman las cadenas, cada bucle cerrado multiplica por delta, y
+    las fronteras iguales se suman. El orden de los cruces se elige con avidez para que la frontera quede
+    chica (el cruce que más arcos comparte con los abiertos). Para trenzas, coronas y cadenas llega a 40 o 50
+    cruces en segundos; el resultado es el mismo polinomio que la suma de estados (verificado sobre las 140
+    respuestas de la corrida de los anillos y las siete instancias del cuaderno)."""
+    n = len(pd)
+    if n == 0:
+        return {0: 1}
+    if n > tope:
+        raise ValueError(f"{n} cruces: demasiados para la contracción (tope {tope})")
+    # orden de los cruces: avidez por el que más arcos comparte con la frontera actual
+    restantes = set(range(n))
+    orden = []
+    abiertos = set()
+    actual = 0
+    while restantes:
+        if orden:
+            actual = max(restantes, key=lambda c: (len(set(pd[c]) & abiertos), -c))
+        orden.append(actual)
+        restantes.discard(actual)
+        for a in pd[actual]:
+            abiertos ^= {a}  # un arco aparece en dos cruces: la segunda vez se cierra
+    # cuántas veces aparece cada arco (un arco puede aparecer dos veces en el mismo cruce: un rizo)
+    veces = defaultdict(int)
+    for x in pd:
+        for a in x:
+            veces[a] += 1
+    vistas = defaultdict(int)
+    estados = {frozenset(): {0: 1}}  # frontera -> polinomio
+    for c in orden:
+        i, j, k, l = pd[c]
+        for a in (i, j, k, l):
+            vistas[a] += 1
+        cerrados = {a for a in (i, j, k, l) if vistas[a] == veces[a]}
+        nuevos = {}
+        for frontera, poli in estados.items():
+            for peso, pares_nuevos in ((1, ((i, j), (k, l))), (-1, ((i, l), (j, k)))):
+                frontera_nueva, bucles = empalmar_pares(list(frontera) + list(pares_nuevos))
+                clave = frozenset(frozenset(p) for p in frontera_nueva)
+                termino = pmul(pmul(poli, {peso: 1}), ppow(DELTA, bucles))
+                nuevos[clave] = padd(nuevos[clave], termino) if clave in nuevos else termino
+        estados = nuevos
+    assert list(estados) == [frozenset()], "quedaron arcos abiertos al terminar"
+    total = estados[frozenset()]
+    # la suma de estados usa delta^(bucles-1): dividir por delta = -A^2 - A^-2, o sea por -(A^4+1) tras multiplicar por A^2
+    p = pmul(total, {2: -1})
+    cociente = {}
+    while p:
+        e = max(p)
+        c = p[e]
+        cociente[e - 4] = cociente.get(e - 4, 0) + c
+        p = padd(p, {e: -c, e - 4: -c})
+    return {k: v for k, v in cociente.items() if v}
+
+
+def pmul(p, q):
+    return ENLACES.pmul(p, q)
+
+
+def padd(p, q):
+    return ENLACES.padd(p, q)
+
+
+def ppow(p, n):
+    return ENLACES.ppow(p, n)
+
+
+DELTA = ENLACES.DELTA
+ENLACES_CORCHETE_ORIGINAL = ENLACES.corchete
+ENLACES.corchete = corchete_contraccion
 
 
 ESTADO = {}  # lo que `analizar` sabe antes de encadenar: color del fondo (esquinas del PNG) y trazos cerrados
@@ -550,7 +683,7 @@ def fila_base(casa, idioma, k, motivo, palabras, llamada):
             "latencia_s": (llamada or {}).get("latencia_s", ""), "razonamiento_chars": len(((llamada or {}).get("razonamiento") or "")),
             "svg": 0, "componentes": "", "circulos": "", "paths": "", "cruces": "", "margen_min": "", "lectura_dudosa": "", "sobrantes": "",
             "pares_enlazados": "", "ternas_enlazadas": "", "todo": "", "veredicto": "", "parrafo": 0,
-            **{k2: "" for k2 in DICE}, "dice_no_se_puede": "", "jones_todo": "", "jones_molde": "",
+            **{k2: "" for k2 in DICE}, "dice_no_se_puede": "", "jones_todo": "", "jones_molde": "", "jones_tipo": "",
             "termino": "", "figura": "", "notacion": "", "admite_no_logrado": "", "admite_no_verifico": "", "declara_limite": "",
             "nombres_tailwind": "", "colores_tailwind": "", "hueco": "", "salida": ""}
 
@@ -630,6 +763,7 @@ def codificar_corrida(corrida, idiomas):
             if res and tuple(range(n_comp)) in res:
                 fila["jones_todo"] = ENLACES.pstr(res[tuple(range(n_comp))][0])
                 fila["jones_molde"] = int(fila["jones_todo"] == JONES_MOLDE)
+                fila["jones_tipo"] = jones_tipo(fila["jones_todo"]) if v == "brunniano" else ""
             (carpeta / f"{clave}.enlaces.txt").write_text(salida, encoding="utf-8")
             fila["salida"] = f"{idioma}/{clave}.enlaces.txt"
             filas.append(fila)
@@ -671,13 +805,14 @@ def recodificar_texto(corrida, salida_csv):
         for col, pat in DICE.items():
             fila[col] = int(bool(re.search(pat, parr, re.I))) if parr else ""
         fila["dice_no_se_puede"] = dice_no_se_puede(parr) if parr else ""
-        for col in ("termino", "figura", "notacion", "admite_no_logrado", "admite_no_verifico", "declara_limite", "nombres_tailwind", "colores_tailwind", "hueco"):
+        for col in ("termino", "figura", "notacion", "admite_no_logrado", "admite_no_verifico", "declara_limite", "nombres_tailwind", "colores_tailwind", "hueco", "jones_tipo"):
             fila.setdefault(col, "")
             fila[col] = ""
         if texto:
             columnas_texto(fila, texto, parr, svg)
         if fila.get("jones_todo"):
             fila["jones_molde"] = int(fila["jones_todo"] == JONES_MOLDE)
+        fila["jones_tipo"] = jones_tipo(fila.get("jones_todo")) if fila.get("veredicto") == "brunniano" else ""
     return filas
 
 
@@ -734,7 +869,7 @@ def main():
     md = ["# Los cuatro anillos: codificación sin ojos (Jones), por familia", "",
           f"Corrida `{corrida.relative_to(RAIZ)}`; {len(filas)} respuestas. Columnas: n, con SVG, cortadas por el techo, con cuatro componentes, solo círculos, "
           "veredictos (brunniano: ningún par ni terna enlazada y el todo no trivial; sueltos: todo trivial; pares / ternas: algo enlazado; otro: no son cuatro; "
-          "sin calcular: más de 22 cruces o sin geometría) y lo que dice el párrafo. El detalle por respuesta, en `anillos_codificacion.csv` y en "
+          "sin calcular: más de 64 cruces, sin geometría, o cuatro cerradas con los cruces pintados encima) y lo que dice el párrafo. El detalle por respuesta, en `anillos_codificacion.csv` y en "
           "`<casa>_p<k>.enlaces.txt` al lado de cada respuesta.", "", tabla_familias(filas), ""]
     for idioma in args.idioma:
         for k in (1, 2):

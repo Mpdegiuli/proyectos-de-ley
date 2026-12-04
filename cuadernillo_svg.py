@@ -55,6 +55,22 @@ def main():
     respuestas = resumen["idiomas"][args.idioma]["respuestas"]
     pregunta = resumen["idiomas"][args.idioma]["preguntas"][args.pregunta - 1]
     casas = sorted({k.rsplit("_p", 1)[0] for k in respuestas if re.fullmatch(rf".*_p{args.pregunta}(_r\d+)?", k)})
+    # 4/12/2026 (Maia: "Cómo el cuadernillo rehecho con las cortadas? Sabría cuáles son las que se agregan?"): las
+    # celdas rehechas con más techo (--carpeta --rehacer) llevan la nota con la cantidad de llamadas y el techo de la
+    # última, así se sabe cuáles son nuevas y que lo que se ve es el segundo intento. Las letras no cambian (misma semilla).
+    llamadas_por_casa = {}
+    registro = corrida / args.idioma / "llamadas.jsonl"
+    if registro.exists():
+        for linea in registro.read_text(encoding="utf-8").splitlines():
+            if not linea.strip():
+                continue
+            try:
+                r = json.loads(linea)
+            except json.JSONDecodeError:
+                continue
+            if r.get("ronda") == args.pregunta:
+                lista = llamadas_por_casa.setdefault(r.get("id_modelo"), [])
+                lista.append(r.get("max_tokens"))
     orden = casas[:]
     random.Random(args.semilla).shuffle(orden)
     celdas, clave = [], {}
@@ -89,6 +105,10 @@ def main():
             cuerpo = '<div class="m"><p class="e">Sin SVG en la respuesta.</p></div>'
         nota = f'<p class="t">{html.escape(parrafo[:1500])}</p>' if parrafo else ("" if svg else "")
         extra = ' <span class="e">(cortada por el techo)</span>' if cortada and svg else ""
+        intentos = llamadas_por_casa.get(casa, [])
+        if len(intentos) > 1:
+            extra += f' <span class="e">(rehecha: {len(intentos)} llamadas, techo {intentos[-1]})</span>'
+            clave[letra]["llamadas"] = len(intentos)
         celdas.append(f'<div class="c"><h2>{letra}{extra}</h2>{cuerpo}{nota}</div>')
     titulo = f"{args.sondeo} · pregunta {args.pregunta} · {args.idioma} · {len(orden)} casas · semilla {args.semilla}"
     pagina = ("<!DOCTYPE html><html><head><meta charset='utf-8'><title>" + html.escape(titulo) + "</title>" + ESTILO_CIEGO

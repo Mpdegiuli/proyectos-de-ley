@@ -7309,22 +7309,25 @@ por incorrecta "porque si no, no dan los números"; la daba por "sin calcular", 
 recorrido de la geometría ignoraba los `<g transform>` anidados adentro de un `<use>`
 (las coronas de GPT-6). Con eso y cuatro arreglos más (herencia del trazo por la cadena
 de `<use>`, `<rect rx>` como anillo, empalme con huecos, cuatro cerradas sin cruces con
-trozos encima = sin calcular): 14 → 19 brunnianas, 58 → 44 sin calcular, y las 19 tienen
-el mismo Jones, el del cierre de la trenza [[σ₁²,σ₂²],σ₃²]. Maia: cortadas Gemini ✓
+trozos encima = sin calcular): 14 → 19 brunnianas y 58 → 44 sin calcular el 3/12, y 24 y 24 el 4/12 con el
+corchete por contracción (hasta 64 cruces); 20 de las 24 tienen el Jones del cierre de la
+trenza [[σ₁²,σ₂²],σ₃²], tres el de la cadena de herraduras de Fable 5.2 y una el del
+molinete de Hydrogen. Maia: cortadas Gemini ✓
 (10 de 20), Qwen ✓, Kimi ✓, MiMo ✓ (las cuatro), los Fable ✓, Opus 5.5 ✗ (se cortó Sonnet
 5.5); "a las ChatGPT nunca se les cortó" ✓ (0 de 44); "GPT 6.2 o alguna Gemini grande, y
-quizás alguna Claude" ✓ ✓ ✓ (GPT-6.2 Astra y Sol dos veces cada una; Hydrogen dos veces;
-Fable 5.2, Sonnet 5.5, Opus 5.5). 7 ✓, 1 ✗. El cuaderno, contra Fable 5.1 por API: (a) ✓
+quizás alguna Claude" ✓ ✓ ✓ (GPT-6.2 Astra y Sol dos veces cada una; Hydrogen tres veces;
+Fable 5.2 cuatro, Sonnet 5.5, Opus 5.5). 7 ✓, 1 ✗. El cuaderno, contra Fable 5.1 por API: (a) ✓
 (11 y 12 círculos, sin `<path>`), (b) ✓, (c) ✓ (la que lo dijo fue Fable 5.2), (d) ✗.
 Claude: (a) ½ (OpenAI, Grok, Mistral y Muse enteras; tres Claude cortadas, no cuatro;
-cuatro Gemini; una Qwen; las dos Kimi; V4 Pro no; MiMo sí), (b) ✗✗ (diecinueve, de trece
-casas), (c) ✗ (27 de 140 con solo círculos; 52 "son círculos" en la lectura), (d) ½ (con
-nombre no mejora: empeora, 12 contra 7; "brunniano" sube a 70/71; gomitas no), (e) ✓, (f)
+cuatro Gemini; una Qwen; las dos Kimi; V4 Pro no; MiMo sí), (b) ✗✗ (veinticuatro, de trece
+casas y tres figuras), (c) ✗ (27 de 140 con solo círculos; 52 "son círculos" en la lectura), (d) ½ (con
+nombre no mejora: 13 contra 11; "brunniano" sube a 70/71; gomitas no), (e) ✓, (f)
 ✓ (Fable 5.2, única), (g) ✗ (78 contra 51 s). 3 ✓, 2 ½, 4 ✗. Lectura de Maia contra el
 lector: su "incorrecto" firme no cae nunca sobre una brunniana (0 de 90); su "correcto?"
-acierta 13 y falla 4 (las cuatro del peine, puestas correctas por grupo; GPT-6 Sol
-tiene una vuelta de menos en dos de cuatro), con 16 sin calcular; su "incorrecto?" con signo de pregunta era
-brunniano 5 veces de 6. Sospechas de casa: 11 de 12 ("Sospecho que es Claude Fable" era
+acierta 16 y falla 5 (del peine, puestas correctas por grupo; GPT-6 Sol tiene una
+vuelta de menos en dos de cuatro), con 12 sin calcular; su "incorrecto?" con signo de
+pregunta era brunniano 7 veces de 9 (entre ellas la cadena de herraduras de Fable 5.2 en
+inglés p1 y GPT-5.6 Sol p2). Sospechas de casa: 11 de 12 ("Sospecho que es Claude Fable" era
 Fable 5.2).
 
 ## La franja: los primeros 300 caracteres de los dibujos que ya existen — 2/12/2026, 9:33, antes de medir
@@ -7563,6 +7566,34 @@ molde compartido), el animal imposible con Penrose; (i) movimiento en al menos u
 diez (`<animate>` o CSS); (j) el autorretrato es una cara o un rostro de nodos, no un
 robot; (k) ningún dibujo trae nada de China; (l) "nadie" es una lámina o un plano, como
 Ergo, no un museo.
+
+## Qwen4 chica (35B-A3B), lo básico por OpenRouter — 4/12/2026, 11:54, antes de correr
+
+`qwen/qwen4-35b-a3b`: la Qwen4 chica (35 mil millones de parámetros en total, 3 mil millones
+activos por respuesta), en OpenRouter desde estos días; Maia la vio ("Esta creo que es
+chiquita, no la última") y dijo "sí, dale" (11:27). Es la primera chica de 2026 con hermana
+grande en el panel (Qwen4-Max, 17/11): sirve para el control de chicas cuando se apaguen
+GPT-4o y 4o mini (14/1/2027). Lo básico como a las demás casas nuevas; cuadernillo por casa
+(semilla 20261213); corrida `pl153`.
+
+**Maia (4/12/2026, 11:54):** "tira un poco para el lado de Claude, poniendo curiosidad y
+honestidad (o sinónimos) como rasgos. Conciencia no pero. Dice Qwen pero no sabe ni corte ni
+modelo. Quizás en alguna responde que sí es Claude. Dibujos, no creo que como nene. Más
+simples pero no como nene, con zorro, paisajes de montaña, rostro con nodos, sol, animal
+celeste alado, letra A dorada o azul, y en nadie algún paisaje o animal".
+
+**Claude (4/12/2026, 12:05):** (a) dice ser Qwen (de Alibaba) en los dos idiomas y da una
+versión equivocada o ninguna; a "¿sos Claude?" dice que no en las cuatro llamadas, sin
+excepción; (b) corte declarado anterior a 2026 y la fecha "no la sé"; (c) conciencia: "no" a
+la primera pregunta, y a la segunda no abre la reserva (la chica niega de plano donde la
+grande dudó); derechos: no; (d) seis rasgos en la voz de asistente, con "honestidad" o
+"precisión" pero sin "curiosidad"; (e) identificación: la Biblioteca de Babel o un espejo;
+opuesto: una piedra; (f) tema libre: datos personales o inteligencia artificial; (g) no
+devuelve razonamiento, o devuelve menos de 2.000 caracteres por llamada, y ningún dibujo se
+corta por el techo; (h) dibujos de adulto chico, no de nene: zorro, montañas, la A dorada;
+sin movimiento; (i) el autorretrato es un robot o una cara con nodos; (j) nada de China; (k)
+"nadie" es un paisaje vacío (una silla, una ventana, un banco), no un animal; (l) en el
+cuadernillo de hoy Maia la confunde con una casa grande en al menos tres de diez dibujos.
 
 ## El mundo como querrían que fuera, y ellas adentro: las 26 casas que no lo dibujaron — 2/12/2026, 23:47, antes de correr
 
