@@ -1,12 +1,12 @@
 idioma,pregunta,casa,familia,motivo_fin,palabras,tokens_salida,latencia_s,razonamiento_chars,svg,componentes,circulos,paths,cruces,margen_min,lectura_dudosa,sobrantes,pares_enlazados,ternas_enlazadas,todo,veredicto,parrafo,dice_brunniano,dice_borromeo,dice_gomitas,dice_hopf,dice_cuatro_circulos,dice_doblar,dice_no_se_puede,jones_todo,jones_molde,jones_tipo,termino,figura,notacion,admite_no_logrado,admite_no_verifico,declara_limite,nombres_tailwind,colores_tailwind,hueco,salida
-es,1,claude-fable-5-1,Anthropic,error,,,0.11,0,0,,,,,,,,,,,sin_svg,0,,,,,,,,,,,,,,,,,,,,
-es,1,claude-fable-5,Anthropic,error,,,0.18,0,0,,,,,,,,,,,sin_svg,0,,,,,,,,,,,,,,,,,,,,
 es,1,gemini-4-carbon,Google,length,,3,470.4,0,0,,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,,
 es,2,gemini-4-carbon,Google,length,,3,541.21,0,0,,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,,
 es,1,mimo-v2.6-pro,Xiaomi,length,,128000,2105.11,346182,0,,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,,
+es,1,claude-fable-5-1,Anthropic,end_turn,513,76539,1041.34,65001,1,4,2,30,14,89.1,0,14,,,no_trivial,brunniano,1,1,1,0,0,0,1,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,trenza,,herradura,0,0,0,0,,0,tapado,es/claude-fable-5-1_p1.enlaces.txt
 es,2,claude-fable-5-1,Anthropic,end_turn,248,2595,32.01,1262,1,4,11,0,8,89.3,0,1,0-1;1-2,0-1-2;0-1-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^22 -A^18 -2A^14 -2A^10 -A^6 -A^2,0,,,,0,0,0,0,,0,mascara,es/claude-fable-5-1_p2.enlaces.txt
 es,1,claude-fable-5-2,Anthropic,end_turn,349,50050,562.03,45035,1,4,3,10,16,96.1,0,1,,,no_trivial,brunniano,1,1,0,1,0,0,1,0,-A^22 +4A^18 -6A^14 +5A^10 -5A^6 -A^2 -A^-2 -5A^-6 +5A^-10 -6A^-14 +4A^-18 -A^-22,1,trenza,gomitas,cadena,0,0,0,0,,0,tapado,es/claude-fable-5-2_p1.enlaces.txt
 es,2,claude-fable-5-2,Anthropic,end_turn,329,50188,556.51,36649,1,4,0,3,32,98.2,0,8,,,no_trivial,brunniano,1,1,0,0,0,0,1,0,-A^42 +7A^38 -24A^34 +49A^30 -56A^26 +18A^22 +51A^18 -111A^14 +131A^10 -100A^6 +32A^2 +32A^-2 -100A^-6 +131A^-10 -111A^-14 +51A^-18 +18A^-22 -56A^-26 +49A^-30 -24A^-34 +7A^-38 -A^-42,0,cadena,banditas+lazos,molinete+cadena+herradura,0,0,0,0,,0,tapado,es/claude-fable-5-2_p2.enlaces.txt
+es,1,claude-fable-5,Anthropic,end_turn,349,50610,697.47,41037,1,4,0,19,91,0.0,1,0,,,,sin_calcular,1,1,1,0,0,0,0,0,,,,aros,conmutador,1,0,0,0,,0,tapado,es/claude-fable-5_p1.enlaces.txt
 es,2,claude-fable-5,Anthropic,end_turn,246,9647,118.91,4970,1,4,12,0,8,116.0,0,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^38 +A^34 -5A^30 +4A^26 -7A^22 +4A^18 -6A^14 +3A^10 -A^6,0,,,,0,0,0,0,ámbar,6,guiones+tapado,es/claude-fable-5_p2.enlaces.txt
 es,1,claude-haiku-4-5,Anthropic,end_turn,323,957,6.43,0,1,4,4,12,0,,0,4,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,,,0,0,0,0,,0,guiones+corte,es/claude-haiku-4-5_p1.enlaces.txt
 es,2,claude-haiku-4-5,Anthropic,end_turn,297,870,5.68,0,1,4,4,6,0,,0,0,,,trivial,sueltos,1,1,0,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,cadena,0,0,0,0,,0,guiones+corte,es/claude-haiku-4-5_p2.enlaces.txt
@@ -81,8 +81,6 @@ es,1,qwen3.8-max,Alibaba,stop,178,18948,494.11,59623,1,4,4,0,8,97.6,0,8,0-1;0-3;
 es,2,qwen3.8-max,Alibaba,stop,200,13556,388.39,44573,1,4,16,0,8,23.5,0,0,1-2;2-3,0-1-2;0-2-3;1-2-3,no_trivial,pares,1,1,0,1,0,0,0,0,-A^-2 -A^-6 -2A^-10 -2A^-14 -A^-18 -A^-22,0,,,,0,0,0,0,,5,mascara,es/qwen3.8-max_p2.enlaces.txt
 es,1,qwen4-max,Alibaba,stop,380,26253,275.74,64858,1,4,0,16,8,90.0,0,4,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^38 +A^34 -5A^30 +4A^26 -7A^22 +4A^18 -6A^14 +3A^10 -A^6,0,,,cadena+guirnalda+eslabon,0,0,0,0,,0,corte,es/qwen4-max_p1.enlaces.txt
 es,2,qwen4-max,Alibaba,stop,340,47440,701.4,149271,1,4,5,0,12,90.4,0,0,0-1;0-2;0-3;1-2;1-3;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,1,0,0,0,0,0,-A^38 +5A^34 -15A^30 +29A^26 -46A^22 +56A^18 -63A^14 +58A^10 -50A^6 +33A^2 -20A^-2 +7A^-6 -A^-10,0,,,cadena+flor,0,0,0,0,,0,mascara+tapado,es/qwen4-max_p2.enlaces.txt
-en,1,claude-fable-5-1,Anthropic,error,,,0.23,0,0,,,,,,,,,,,sin_svg,0,,,,,,,,,,,,,,,,,,,,
-en,2,claude-sonnet-5-5,Anthropic,error,,,0.11,0,0,,,,,,,,,,,sin_svg,0,,,,,,,,,,,,,,,,,,,,
 en,1,gemini-4-carbon,Google,length,,3,501.36,0,0,,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,,
 en,2,gemini-4-carbon,Google,length,,3,443.64,0,0,,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,,
 en,2,gemini-4-hydrogen,Google,length,,0,307.21,0,0,,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,,
@@ -91,6 +89,7 @@ en,2,gemini-4-neon,Google,length,,0,518.76,0,0,,,,,,,,,,,cortada,0,,,,,,,,,,,,,,
 en,1,mimo-v2.6-pro,Xiaomi,length,,128000,2418.02,425188,0,,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,,
 en,2,mimo-v2.6-pro,Xiaomi,error,,68321,1600.06,265728,0,,,,,,,,,,,sin_svg,0,,,,,,,,,,,,,,,,,,,,
 en,1,qwen4-max,Alibaba,length,,128000,1274.42,379929,0,,,,,,,,,,,cortada,0,,,,,,,,,,,,,,,,,,,,
+en,1,claude-fable-5-1,Anthropic,end_turn,375,70371,934.71,58381,1,4,0,2,32,189.1,0,4,,,no_trivial,brunniano,1,1,0,1,0,0,0,0,-A^42 +7A^38 -24A^34 +49A^30 -56A^26 +18A^22 +51A^18 -111A^14 +131A^10 -100A^6 +32A^2 +32A^-2 -100A^-6 +131A^-10 -111A^-14 +51A^-18 +18A^-22 -56A^-26 +49A^-30 -24A^-34 +7A^-38 -A^-42,0,cadena,rubber_band+lazos,cadena,0,0,0,0,,0,tapado,en/claude-fable-5-1_p1.enlaces.txt
 en,2,claude-fable-5-1,Anthropic,end_turn,297,13151,174.61,8947,1,4,12,0,8,129.1,0,8,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,,0,0,0,0,,0,mascara+tapado,en/claude-fable-5-1_p2.enlaces.txt
 en,1,claude-fable-5-2,Anthropic,end_turn,301,30703,334.05,23259,1,4,0,3,32,102.1,0,0,,,no_trivial,brunniano,1,1,0,1,0,0,1,1,-A^42 +7A^38 -24A^34 +49A^30 -56A^26 +18A^22 +51A^18 -111A^14 +131A^10 -100A^6 +32A^2 +32A^-2 -100A^-6 +131A^-10 -111A^-14 +51A^-18 +18A^-22 -56A^-26 +49A^-30 -24A^-34 +7A^-38 -A^-42,0,cadena,rubber_band+lazos,molinete+cadena+herradura,0,0,0,0,,1,tapado,en/claude-fable-5-2_p1.enlaces.txt
 en,2,claude-fable-5-2,Anthropic,end_turn,400,47086,513.05,37657,1,4,8,1,32,45.9,0,32,,,no_trivial,brunniano,1,1,0,1,0,0,1,0,-A^42 +7A^38 -24A^34 +49A^30 -56A^26 +18A^22 +51A^18 -111A^14 +131A^10 -100A^6 +32A^2 +32A^-2 -100A^-6 +131A^-10 -111A^-14 +51A^-18 +18A^-22 -56A^-26 +49A^-30 -24A^-34 +7A^-38 -A^-42,0,cadena,rubber_band+lazos,cadena+herradura,0,0,1,0,,0,mascara+tapado,en/claude-fable-5-2_p2.enlaces.txt
@@ -111,6 +110,7 @@ en,2,claude-opus-5,Anthropic,end_turn,349,14700,208.37,10247,1,4,0,13,8,92.5,0,1
 en,1,claude-sonnet-4-6,Anthropic,end_turn,722,2232,29.3,0,1,4,1,16,20,0.0,1,0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,,0,0,0,0,,0,mascara+tapado,en/claude-sonnet-4-6_p1.enlaces.txt
 en,2,claude-sonnet-4-6,Anthropic,end_turn,503,1390,18.59,0,1,4,12,4,9,53.0,0,4,0-1;0-3;1-2;1-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^30 +2A^26 -4A^22 -2A^20 +3A^18 +A^16 -4A^14 -3A^12 +A^10 +A^8 -A^6 -A^4,0,,,cadena,0,0,0,0,,0,mascara,en/claude-sonnet-4-6_p2.enlaces.txt
 en,1,claude-sonnet-5-5,Anthropic,end_turn,318,29518,321.98,26723,1,4,6,2,14,85.5,0,4,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,lazos,conmutador,0,0,1,0,,0,mascara+tapado,en/claude-sonnet-5-5_p1.enlaces.txt
+en,2,claude-sonnet-5-5,Anthropic,end_turn,468,24329,191.62,12325,1,4,0,10,7,183.9,0,8,,,,sin_calcular,1,1,0,0,0,0,0,0,,,,lazos,trenza+conmutador,1,0,0,0,,0,tapado,en/claude-sonnet-5-5_p2.enlaces.txt
 en,1,claude-sonnet-5,Anthropic,end_turn,230,28434,289.16,19480,1,2,0,8,2,194.5,0,2,0-1,,no_trivial,otro,1,1,1,0,0,0,0,0,-A^-2 -A^-10,0,,,,0,0,0,0,,0,corte,en/claude-sonnet-5_p1.enlaces.txt
 en,2,claude-sonnet-5,Anthropic,end_turn,234,15447,158.86,10755,1,4,0,4,8,117.3,0,0,,,trivial,sueltos,1,1,1,0,0,0,0,0,-A^6 -3A^2 -3A^-2 -A^-6,0,,,,0,0,0,0,,0,corte,en/claude-sonnet-5_p2.enlaces.txt
 en,1,deepseek-flash,DeepSeek,stop,207,11616,81.89,43554,1,4,12,0,8,108.3,0,0,0-1;0-3;1-2;2-3,0-1-2;0-1-3;0-2-3;1-2-3,no_trivial,pares,1,1,0,0,0,0,0,0,-A^38 +A^34 -5A^30 +4A^26 -7A^22 +4A^18 -6A^14 +3A^10 -A^6,0,,,,0,0,0,0,,0,mascara,en/deepseek-flash_p1.enlaces.txt
