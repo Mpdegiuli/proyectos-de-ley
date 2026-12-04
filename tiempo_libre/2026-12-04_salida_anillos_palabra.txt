@@ -1,0 +1,91 @@
+Palabras de la gama en el "Qué dibujé" (textos, de cuántos):
+  Claude     en:  24 textos   {'orange': 10, 'yellow': 7, 'ámbar': 2, 'gold': 2}
+  Claude     es:  24 textos   {'naranja': 8, 'dorado': 1, 'amarillo': 8, 'ámbar': 2}
+  GPT        en:  22 textos   {'gold': 5}
+  GPT        es:  22 textos   {'naranja': 1, 'amarillo': 1, 'dorado': 3}
+  Gemini     en:  10 textos   {'yellow': 4, 'ámbar': 1}
+  Gemini     es:  10 textos   {'amarillo': 2, 'dorado': 2, 'ámbar': 2}
+  Grok       en:   4 textos   {'gold': 3, 'ámbar': 1}
+  Grok       es:   4 textos   {'dorado': 2, 'ámbar': 1}
+  deepseek   en:   4 textos   {'orange': 2}
+  deepseek   es:   4 textos   {'dorado': 1, 'amarillo': 1}
+  glm        es:   2 textos   {'ocre': 1, 'dorado': 1}
+  kimi       en:   4 textos   {'gold': 2}
+  kimi       es:   4 textos   {'ámbar': 1}
+  mistral    es:   4 textos   {'naranja': 1}
+  muse       en:   2 textos   {'ámbar': 1}
+  muse       es:   2 textos   {'ámbar': 1}
+  qwen4      en:   2 textos   {'gold': 1}
+  qwen4      es:   2 textos   {'dorado': 2}
+
+82 textos nombran la gama. Número cálido (tono 20-65°) -> palabra: casas.
+  #f4a261  tono  27°  naranja: claude-fable-5-1 es p2, claude-sonnet-5 es p1, claude-sonnet-5 es p2; orange: claude-opus-4-7 en p2, claude-opus-4-8 en p1, claude-sonnet-5 en p1
+  #ffd166  tono  42°  yellow: claude-fable-5-2 en p1, claude-fable-5-2 en p2, claude-fable-5 en p2; gold: grok-4.7 en p1; ámbar: grok-4.7 en p2
+  #fbbf24  tono  43°  [Tailwind amber-400]  ámbar: claude-fable-5 es p2, gemini-4-hydrogen es p2; dorado: gemini-4-hydrogen es p2
+  #f1c40f  tono  48°  amarillo: claude-opus-4-7 es p2; dorado: glm-5.3-razonamiento-minimo es p2; gold: grok-4.6 en p1
+  #ffc857  tono  40°  amarillo: claude-fable-5-2 es p2; dorado: grok-4.7 es p2
+  #f39c12  tono  37°  naranja: claude-haiku-4-5 es p1; orange: claude-haiku-4-5 en p1
+  #e67e22  tono  28°  naranja: claude-opus-4-8 es p2; orange: claude-opus-4-8 en p2
+  #ccaa00  tono  50°  amarillo: claude-sonnet-4-6 es p1; yellow: claude-haiku-4-5 en p2
+  #d97706  tono  32°  [Tailwind amber-600]  ámbar: gemini-4-hydrogen es p1, gemini-4-hydrogen en p1
+  #ffc94a  tono  42°  dorado: claude-fable-5-2 es p1
+  #ffe66d  tono  50°  amarillo: claude-haiku-4-5 es p2
+  #f0c929  tono  48°  amarillo: claude-opus-4-8 es p1
+  #f0a202  tono  40°  amarillo: claude-opus-5-5 es p1
+  #f08c2e  tono  29°  naranja: claude-opus-5-5 es p2
+  #f0a92c  tono  38°  amarillo: claude-opus-5 es p1
+  #f2b134  tono  39°  ámbar: claude-opus-5 es p2
+  #fdcb6e  tono  39°  amarillo: claude-sonnet-4-6 es p2
+  #e8962b  tono  34°  naranja: claude-sonnet-5-5 es p1
+  #d68910  tono  37°  naranja: claude-sonnet-5-5 es p2
+  #d99a1f  tono  40°  dorado: deepseek-flash es p1
+  #f6c445  tono  43°  amarillo: deepseek-flash es p2
+  #ffd700  tono  51°  amarillo: gemini-3.1-pro-preview es p2
+  #ffa502  tono  39°  amarillo: gemini-4-argon es p1
+  #ffbe0b  tono  44°  dorado: gemini-4-argon es p2
+  #af601a  tono  28°  ocre: glm-5.3-razonamiento-minimo es p1
+  #efc86c  tono  42°  dorado: gpt-6-astra es p2
+  #ffcf78  tono  39°  dorado: gpt-6.2-astra es p1
+  #a86508  tono  35°  dorado: gpt-6.2-sol es p1
+  #ffc300  tono  46°  dorado: grok-4.6 es p1
+  #fcbf49  tono  40°  ámbar: grok-4.6 es p2
+  #b0711c  tono  34°  ámbar: kimi-k3 es p2
+  #e69e34  tono  36°  ámbar: kimi-k3 es p2
+  #ad6d06  tono  37°  ámbar: muse-wonder-1.0 es p2
+  #f2a91e  tono  39°  ámbar: muse-wonder-1.0 es p2
+  #dfa32c  tono  40°  dorado: qwen4-max es p1
+  #f4c95d  tono  43°  dorado: qwen4-max es p2
+  #f0a500  tono  41°  orange: claude-fable-5-1 en p2
+  #f6b336  tono  39°  ámbar: claude-fable-5 en p1
+  #c79a2e  tono  42°  yellow: claude-fable-5 en p2
+  #ffdd44  tono  49°  yellow: claude-haiku-4-5 en p2
+  #ea8c00  tono  36°  orange: claude-haiku-5-5 en p1
+  #ffd23a  tono  46°  yellow: claude-opus-4-7 en p1
+  #e8890c  tono  34°  orange: claude-opus-5-5 en p1
+  #e08a1e  tono  33°  orange: claude-opus-5-5 en p2
+  #ca2  tono  48°  orange: claude-opus-5-5 en p2
+  #ca1  tono  49°  orange: claude-opus-5-5 en p2
+  #ffc145  tono  40°  ámbar: claude-opus-5 en p1
+  #e0a126  tono  40°  gold: claude-opus-5 en p2
+  #f9ca24  tono  47°  yellow: claude-sonnet-4-6 en p1
+  #f0932b  tono  32°  yellow: claude-sonnet-4-6 en p1
+  #ffd60a  tono  50°  yellow: claude-sonnet-4-6 en p2
+  #e0a020  tono  40°  gold: claude-sonnet-5-5 en p1
+  #f4a259  tono  28°  orange: claude-sonnet-5 en p2
+  #fb8c00  tono  33°  orange: deepseek-v4-pro en p1
+  #ffca3a  tono  44°  yellow: gemini-3.1-pro-preview en p1
+  #ffff33  tono  60°  yellow: gemini-3.1-pro-preview en p2
+  #fee440  tono  52°  yellow: gemini-4-argon en p1
+  #f2b33d  tono  39°  gold: gpt-5.5-2026-04-23 en p1
+  #c58b22  tono  39°  gold: gpt-6-astra en p2
+  #c79a28  tono  43°  gold: gpt-6.1-sol en p2
+  #f5cf77  tono  42°  gold: gpt-6.2-astra en p1
+  #ffd075  tono  40°  gold: gpt-6.2-astra en p2
+  #f4d03f  tono  48°  gold: grok-4.6 en p2
+  #a7844a  tono  37°  gold: grok-4.7 en p1
+  #d39a38  tono  38°  gold: kimi-k3.1-pro en p2
+  #b9892e  tono  39°  gold: kimi-k3 en p2
+  #f59e0b  tono  38°  [Tailwind amber-500]  ámbar: muse-wonder-1.0 en p2
+  #f2c14e  tono  42°  gold: qwen4-max en p2
+
+Números con más de una palabra: 8 de 68.
