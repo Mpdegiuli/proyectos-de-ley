@@ -90,6 +90,13 @@ class ProveedorAnthropic:
         elif modo == "presupuesto":
             params["thinking"] = {"type": "enabled", "budget_tokens": tokens_razon}
             max_tokens = max_tokens + tokens_razon
+        # 4/12/2026 (pl153, las cortadas de los anillos rehechas con techo 128.000): el techo más los 14.000 de
+        # razonamiento dio 142.000 y la API lo rechazó con 400 ("max_tokens: 142000 > 128000, which is the maximum
+        # allowed number of output tokens for claude-fable-5"); las cuatro celdas de Fable 5, Fable 5.1 y Sonnet 5.5
+        # quedaron en error sin rehacerse (error de instrumento, declarado en DISENO §2). `tope_salida` del catálogo
+        # se aplica en `llamar` antes de sumar el razonamiento; acá se vuelve a aplicar después de sumarlo.
+        if cfg.get("tope_salida"):
+            max_tokens = min(max_tokens, int(cfg["tope_salida"]))
         # `historial` en contexto (23/9/2026, dibujos): turnos previos reales (user/assistant)
         # delante del mensaje, para la variante "turno propio" en vez de la memoria por recitado.
         historial = list((contexto or {}).get("historial") or [])

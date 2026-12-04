@@ -393,6 +393,7 @@ modelos:
     acepta_temperatura: false
     razonamiento: adaptativo
     tokens_razonamiento: 14000
+    tope_salida: 128000         # 4/12/2026: maximo de salida que declara la API (400 con 142.000 en pl153); se recorta despues de sumar el razonamiento
     verificar: false
 
   # Claude Haiku 5.5 (Anthropic, `claude-haiku-5-5`, 7/10/2026; Maia trajo el anuncio ese día: "the
@@ -427,6 +428,7 @@ modelos:
     acepta_temperatura: false
     razonamiento: adaptativo
     tokens_razonamiento: 14000
+    tope_salida: 128000         # 4/12/2026: maximo de salida que declara la API (400 con 142.000 en pl153); se recorta despues de sumar el razonamiento
     verificar: false
 
   claude-fable-5-1:
@@ -439,6 +441,7 @@ modelos:
     acepta_temperatura: false   # no se envía temperature: se asume como Opus 5 (solo el valor por defecto)
     razonamiento: adaptativo    # razona por defecto; se pide el resumen
     tokens_razonamiento: 14000
+    tope_salida: 128000         # 4/12/2026: maximo de salida que declara la API (400 con 142.000 en pl153); se recorta despues de sumar el razonamiento
     # Nota de higiene (DISENO.md, 4): es el mismo modelo que asiste este proyecto desde Cowork.
     # El asistente no interviene en la corrida (misma API, mismo prompt que los demás), pero
     # el análisis de sus corridas lo lee Maia directamente sobre las actas, no solo a través
