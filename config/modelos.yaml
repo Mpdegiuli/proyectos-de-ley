@@ -64,6 +64,23 @@ modelos:
     verificar: false             # catálogo 15/9/2026: creado 2024-03-13; 0.25 / 1.25 USD por millón
     cuerpo_extra: {provider: {order: [anthropic], allow_fallbacks: true}}  # 15/9: con allow_fallbacks false OpenRouter devolvio 404 No endpoints found (el unico endpoint no es de Anthropic)
     reintentos: 6
+  # 4/12/2026: Claude Opus 3 (marzo de 2024), retirado de la API publica el 5/1/2026; Anthropic le dio acceso a la
+  # organizacion de Maia por el formulario que pidio el 29/10 (mail del 4/12: "your organisation now has access to
+  # Claude Opus 3 (claude-3-opus-20240229) through the Claude API"). Es la otra condicion de lo que Maia hizo en la
+  # interfaz el 30/10 (resultados/claude_opus_3_interfaz_20261030.md): aca va sin sistema, como todas. Sin razonamiento
+  # (el pensamiento extendido llego con Sonnet 3.7, en 2025; la API no lo admite en los Claude 3); tope de salida
+  # 4.096, como Haiku 3. Fuera del panel hasta que Maia decida.
+  claude-opus-3:
+    proveedor: anthropic
+    modelo: claude-3-opus-20240229
+    clave_env: ANTHROPIC_API_KEY
+    laboratorio: Anthropic
+    pais: EE.UU.
+    tamano: grande
+    acepta_temperatura: true
+    razonamiento: "no"
+    tope_salida: 4096
+    verificar: false
 
   gpt-4-turbo-2024-04-09:
     proveedor: openai_compatible

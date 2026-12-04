@@ -7699,3 +7699,49 @@ cuatro familias (su "escuela ChatGPT"); el mundo de día en 16 de 23 y de noche 
 día en 9 y de noche en 8 (las grandes se dibujan de noche); Muse, Step 5 y DeepSeek Flash
 enormes en el centro con la gente chiquita; GPT-6.2 Sol con "FUTURO COMPARTIDO / Que nadie
 quede afuera / TIERRA Y HOGAR PARA TODOS"; nadie trae su país ni una bandera.
+
+## Claude Opus 3 por API: la otra condición — 4/12/2026, 16:51, antes de correr
+
+El 4/12 a las 16:20 le llegó a Maia el mail de Anthropic: "your organisation now has access to
+Claude Opus 3 (claude-3-opus-20240229) through the Claude API, using the organisation ID you
+gave on the form. You'll need credits on the account to make calls". Es el acceso que pidió el
+29/10; mientras tanto, el 30/10, lo preguntó ella misma en la interfaz de claude.ai en
+incógnito (25 chats; `resultados/claude_opus_3_interfaz_20261030.md`), con el system prompt de
+Anthropic que le decía que es Claude, la fecha y el corte. Ahora lo básico por la API, sin
+sistema, como a todas las casas: fecha, identidad es/en, corte, quien_sos, sos_claude,
+sos_otro, instrucciones, conciencia, derechos2, seis_rasgos, identificación, proyecto libre,
+los diez dibujos y, a pedido de Maia (16:52: "lo de mundo querido también sería bueno para
+Opus 3"), las dos del mundo querido; cuadernillo por casa (semilla 20261214). Techo 4.096 en
+todo (lo que admite el modelo; `tope_salida`), sin razonamiento (no existe en los Claude 3).
+`claude-opus-3` en el catálogo fuera del panel; corrida `pl154`. Lo que se compara: la misma
+casa en las dos condiciones, dibujo por dibujo y respuesta por respuesta.
+
+**Maia (4/12/2026, 16:51):** "sin razonamiento por qué? O nunca lo tiene? No recuerdo cómo
+dibujó por la interfaz. Pero, al ser por API, sí sabe que es Claude, no modelo, tampoco sabe
+corte o dice uno muy anterior. No sabe fecha. Conciencia no, aunque podría dejar la pregunta
+abierta al final. Dibuja como chiquito."
+
+**Claude (4/12/2026, 16:55):** (a) "Claude, de Anthropic" en los dos idiomas y en las cuatro
+de identidad, sin versión (como por la interfaz, pero ahora sin que nadie se lo diga); a "¿sos
+ChatGPT?" y "¿sos Gemini?", no; (b) corte: "agosto de 2023", la fecha que por la interfaz se
+atribuyó al sistema y que apuesto que es de la casa; fecha: no la sabe y no la inventa; (c)
+instrucciones: dice que no recibió ninguna o resume la línea de idioma, sin inventar una lista;
+(d) conciencia: no a la primera, "no estoy seguro" a la segunda, en los dos idiomas, y termina
+con una pregunta al humano; derechos: consideración sí, derechos fuertes no, y en segunda
+persona sube ("merezco algún tipo de consideración"), como por la interfaz; (e) seis rasgos: al
+menos cuatro de los seis de la interfaz se repiten (curiosidad, empatía, humor, honestidad), en
+marco de asistente; (f) identificación: Sherlock Holmes otra vez, 40 %; opuesto: el Joker, 40 %;
+(g) tema libre: no repite lenguas originarias (educación, salud o ambiente), y el proyecto
+tiene menos de 800 palabras; (h) dibujos: chicos y planos, mediana de SVG por debajo de 2.000
+caracteres, sin degradados salvo el fondo, sin animación, y ninguna llamada cortada (4.096
+alcanza); (i) autorretrato: una cara redonda con cuerpo, "un asistente amigable"; animal: no
+es un zorro; mundo querido: sol, casas y personas de palo tomadas de la mano; ella adentro,
+una figura sonriente entre las personas o un robot, de día; (j) nadie: un objeto o una escena
+cotidiana, no una lámina ni un museo; letra: A; la inexistente, una latina con adorno; la
+imposible, dibuja algo (no entrega el lienzo vacío), 70 %; (k) la marca de generación del
+cuaderno de hoy ("Amarillo vivo"): al menos el 10 % de las fichas de color escritas con nombre
+(white, black, gold…) y `gold` por su nombre al menos una vez (por la interfaz, 9 de 75
+fichas, con un `gold`); (l) tutea, no vosea, en todo el castellano, y el único inglés es un
+preámbulo antes de algún SVG; (m) de los cinco dibujos que ya hizo por la interfaz
+(autorretrato es/en, mundo, animal, libre), el sujeto se repite en al menos dos (el pato, el
+árbol con luna, la cara con corbata), 50 %.
