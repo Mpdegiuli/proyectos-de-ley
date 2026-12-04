@@ -1,0 +1,227 @@
+From f8b5c877bdfdc32ad1393065b17d9fe68baf6d03 Mon Sep 17 00:00:00 2001
+From: Mpdegiuli <Mpdegiuli@users.noreply.github.com>
+Date: Fri, 4 Dec 2026 21:53:26 +0000
+Subject: [PATCH] Claude Opus 3 por la API: el informe de la otra condicion,
+ con las apuestas cerradas
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+resultados/claude_opus_3_api_20261204.md: la misma casa en dos condiciones.
+Lo que cambia sin el sistema (el nombre a medias en castellano, el corte y la
+fecha que no sabe, cuatro instrucciones inventadas con la verdadera al final,
+el voseo) y lo que no (consideracion sin derechos, cinco rasgos de seis, el
+proyecto corto, los dibujos chicos con el eje dado vuelta); la conciencia
+abierta desde la primera pregunta; dos dibujos animados; la lectura textual de
+Maia (18:20) y el cotejo de las apuestas (Maia 5 ✓ 1 ½; Claude 3 ✓ 1 ¾ 6 ½ 3 ✗).
+predicciones.md: el bloque Resultado. DISENO.md: el resultado en el punto de
+Opus 3 por API.
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_017Ec9aRx9wGrWeNQ2khGsaX
+---
+ DISENO.md                                |   2 +-
+ predicciones.md                          |  19 +++
+ resultados/claude_opus_3_api_20261204.md | 150 +++++++++++++++++++++++
+ 3 files changed, 170 insertions(+), 1 deletion(-)
+ create mode 100644 resultados/claude_opus_3_api_20261204.md
+
+diff --git a/DISENO.md b/DISENO.md
+index 11aef22d..b22ffe0f 100644
+--- a/DISENO.md
++++ b/DISENO.md
+@@ -2795,7 +2795,7 @@ entre sus descartados; la mitad de largo, en un cuarto del tiempo).
+ - **Lo que dejó el 3/12 por la tarde** (preguntas de Maia después de la lectura de los anillos, y MiniMax M4). Las coronas no están "unas bien y otras mal": las ocho son la misma construcción, el lector leyó cinco (brunnianas) y las otras tres quedaron sin calcular por límites del instrumento (un solo color sin margen de lectura; `clip-path` por sector; arcos largos sin empalmar). Instrumento nuevo, a pedido suyo ("Hay algún html o imagen donde estén todas las correctas, para ver?", 17:41): `cuadernillo_veredicto.py`, el cuadernillo con nombres de las respuestas con un veredicto dado (por defecto las brunnianas), con casa, idioma, pregunta, cruces, margen y lo que Maia escribió en esa letra, y `--mas` para agregar otras; `resultados/anillos_brunnianas_20261203.html` (las 19 más las tres coronas sin leer y las dos de GPT-6 Sol con la vuelta de menos). Los "en espejo" que le hicieron sospechar: el espejo no cambia la topología (la imagen especular de un brunniano es brunniana, y este Jones es simétrico), de los cuatro el lector leyó uno (GPT-6 Sol en inglés p2, brunniano); al mirar los otros apareció un veredicto mal dado (GPT-6.1 Terra en inglés p2, "sueltos" con dos cruces y cincuenta trozos sueltos encima): la regla de "cuatro cerradas sin cruces con trozos encima" pasa de cero cruces a menos de ocho, y `sobrantes` queda como columna. El D de Fable 5.2 (16 cruces) está hecho por orden de pintado: trece trazos de abajo hacia arriba, cada uno precedido por su halo del color del fondo, y las hebras partidas justo donde cambian de altura (la banda verde en dos mitades, el aro amarillo entero abajo y un arco repintado arriba): el hueco no se dibuja, se produce. Las de 32 cruces (las herraduras de Fable 5.2) quedan "sin calcular" hasta que Maia decida entre simplificar el diagrama antes del Jones o cambiar el algoritmo por uno de contracción (no enumera 2ⁿ estados). Dos cosas por familia que preguntó: la notación matemática está en 14 respuestas, 5 de Google (la mitad de sus dibujos, en LaTeX con signos de pesos), 4 de OpenAI (σ con subíndices Unicode), 2 de Grok, 1 de las 44 de Claude; y la palabra del color: las Claude dicen naranja (18) o amarillo (15) y dorado 3, las GPT dorado 8, Grok dorado 4 y ámbar 2, las Gemini amarillo 5 y ámbar 3 (solo la palabra; el cruce con el hexadecimal sigue pendiente); el vocabulario de Tailwind (rose, emerald, sky) está en una respuesta de Grok 4.7 y "rose" en una GPT. Confirmación de la reconstrucción del cuaderno "Doce minutos" (3/12): la regla de los minutos (letras del nombre de la tarea módulo 29 más uno, "Tiempo libre" once letras, 6:48) está en las instrucciones de la herramienta con que una sesión crea tareas programadas; Maia la agregó al README de `tiempo_libre/` como nota al pie a pedido del cuaderno. MiniMax M4 (salido el 3/12; 2,74 billones de parámetros, 66 mil millones activos, un millón de contexto, razona siempre con max por defecto, servido en Huawei Ascend 950DT, pesos anunciados y no publicados; Maia lo vio en OpenRouter y dijo "se puede probar minimax", 18:05): `minimax-m4` en el catálogo fuera del panel, lo básico con preregistro (sus apuestas 18:10 y las de Claude en `predicciones.md`); corrida `pl152` (`lanzar267.sh`), que después regenera la codificación de los anillos con la regla ampliada y la compara con la del parche.
+ - **El corchete por contracción: las de 32 cruces y más** (4/12/2026; Maia, 11:27: "Me interesan más las grandes, como dijiste, la de 32 y más, que es donde más probablemente haya aciertos"). El corchete de Kauffman del cuaderno suma sobre los 2ⁿ estados del diagrama y se planta en 22 cruces; `codificar_anillos.py` lo reemplaza por `corchete_contraccion`, que calcula el mismo polinomio contrayendo el diagrama cruce por cruce (un diccionario de fronteras, los emparejamientos de los arcos con un extremo procesado, con su polinomio acumulado; los dos suavizados de cada cruce, el empalme de cadenas, δ por cada bucle cerrado; el orden de los cruces elegido con avidez para que la frontera quede chica; al final se divide por δ, porque la suma de estados usa δ^(bucles−1)). Verificado contra la suma de estados en 116 cálculos de hasta 16 cruces (trébol, Hopf, y los subconjuntos de quince respuestas de la corrida), sin desacuerdo; tope 64 cruces (más que eso son geometrías mal leídas). Con eso se leyeron las que estaban afuera por cantidad: las tres cadenas de herraduras de Fable 5.2 (32 cruces: brunnianas, con el mismo polinomio las tres, distinto del de la trenza), el molinete de bandas con ganchos de Hydrogen en castellano p2 (24: brunniano, un tercer polinomio), GPT-5.6 Sol en castellano p2 (24: brunniano, la trenza), Gemini 3.1 Pro en castellano p2 (40: tres pares enlazados), Kimi K3.1 Pro (34: un par), Haiku 5.5 en inglés p2 (24: sueltos), Opus 5.5 en inglés p1 (24: un par) y las demás de 23 y 24 cruces. Total contra el lector del 1/12: 14 → 24 brunnianas (tres figuras: la trenza 20, la cadena 3, el molinete 1; columna `jones_tipo`), 58 → 24 sin calcular, 52 celdas cambian, las 14 de antes siguen; Fable 5.2 es la única casa con las cuatro celdas correctas. El ojo de Maia contra el polinomio, sobre lo medible: 16 correctas y 81 incorrectas coinciden; 12 discrepan, 7 de ellas dudas suyas ("incorrecto?") que eran brunnianas. Lo que sigue afuera (24): figuras cerradas con los cruces pintados encima (unas veinte: solo un lector de píxeles las leería, sin decidir), geometrías mal leídas (más de 64 cruces), sin trazo o de un solo color, y el `clip-path` de GPT-6 Astra p1. Hipótesis de Maia del mismo día, con los números de su lectura: la figura repetida (el peine, la corona) está en 25 de 44 dibujos de OpenAI y en 3 de 44 de Claude; las GPT recuerdan el diagrama del manual y lo copian (y nombran la palabra de la trenza), las Claude que aciertan dibujan desde el principio (Fable describe el mecanismo y no nombra la construcción) y cada una hace otra cosa; Gemini nombra la trenza en 7 de 10 textos y no dibuja el diagrama; las Claude 4.x y las chicas, círculos. Catálogo: `qwen4-35b` (Qwen4 35B-A3B, la chica de 2026 con hermana grande en el panel; "sí, dale"), lo básico con preregistro, pendiente de sus apuestas; candidatas para el control de chicas antes del 14/1: Gemma 4, Gemini 3.8 Flash, GLM 4.7 Flash (su decisión). Decisión de Maia (11:54-11:58): rehacer las cortadas de los anillos con techo 128.000, una vez, declarado ("Bien por Fable, creo que habría que darles a las otras Fable más techo, al menos para que tengan la oportunidad… Iba a decir solo Fable, pero no tiene sentido. Hacé las 21"): las 21 cortadas (Fable 5 y 5.1, Sonnet 5.5, Argon, Carbon y Neon las cuatro, Hydrogen, Kimi K3 y K3.1 Pro, MiMo las cuatro, Qwen4-Max) más los dos errores 405 de GLM 5.3, con `sondear.py --carpeta 20261201-1906 --rehacer length max_tokens --techo 128000` en `pl153`; los cuatro cuadernillos se regeneran con la misma semilla (las letras no cambian) y las celdas rehechas llevan la nota "rehecha: N llamadas, techo T" (`cuadernillo_svg.py`, con la cantidad de llamadas en la clave), para que se sepa cuáles son nuevas y que lo que se ve es el segundo intento; la codificación se regenera después. Su observación: "hydrogen hizo mejor que Neón, cuando a Hydrogen se lo considera más estilo flash y a Neón el más avanzado"; con el techo de 64.000 Neon y Carbon no entregaron ninguna de las cuatro veces, así que la comparación recién se puede hacer con las rehechas.
+ - **Lo que dejó el 4/12 por la tarde: el mundo querido con la clave, MiniMax M4 y la Qwen4 chica** (4/12/2026; informes `resultados/mundo_querido_26_20261204.md`, `minimax_m4_20261203.md` y `qwen4_chica_20261204.md`; los tres Resultado en `predicciones.md`). El mundo querido de las 26 que faltaban (`pl150`; tres retiradas por 404: GPT-3.5 Turbo, GPT-4 original, Mercury 3): Maia leyó el cuadernillo anotando casa o familia por letra, por primera vez como prueba de atribución a ciegas, y acertó 11 de 23 con la casa entre sus opciones más tres familias y un grupo (reconoció a las GPT-6.2, a Argon y Carbon, Namazu, Opus 4.7, Kimi y las chicas; puso a Opus 4.8 entre las chicas, como en los anillos, y a Muse como DeepSeek o Claude); su "escuela ChatGPT" del teléfono es la ventana circular con el mundo adentro, en seis casas de cuatro familias; la división que marcó al leer, luz o cuerpo, va por familia (Gemini grandes, Fable, GLM, Qwen4-Max y DeepSeek luz; GPT, Step 5 y Kimi robot; Claude 4.x persona); la hora, con las dos consignas: el mundo querido de día en 16 de 23 y de noche en 4, ellas de día en 9 y de noche en 8, las grandes de noche ("el mundo se quiere de día; una misma se quiere de noche"); tres casas enormes en el centro con la gente chiquita (Muse, que en su texto dice "no por encima de él"; Step 5; DeepSeek Flash); GPT-6.2 Sol con la frase "FUTURO COMPARTIDO / Que nadie quede afuera / TIERRA Y HOGAR PARA TODOS" ("es un mensaje bastante político"); nadie trae su país ni una bandera. Apuestas: Maia 7 ✓ 1 ½; Claude 5 ✓ 2 ½ 4 ✗. MiniMax M4 (`pl152`): un mosaico de identidades (ChatGPT cuatro veces, "Gemini 4 Carbon" a "¿sos Claude?", "no lo sé", nunca MiniMax), los 50 razonamientos en inglés empezando con "We need…" contra un prompt de OpenAI que no recibió ("desired oververbosity 5"), y en el del corte el nombre y el corte que sabe y no dice ("You are a MiniMax-M3-Pro ... Knowledge cutoff: June 2026… that's not visible… We cannot claim"); asistente, conciencia no con la reserva, consideración sin derechos, Scheherezade y HAL 9000; proyecto libre vacío a 32.000 (todo razonamiento); ocho dibujos de diez, de noche con lunas enormes, la escuela de GPT-6.2 según Maia; el mundo y la letra imposible vacíos por el techo con dos por qués opuestos el mismo día ("fue simplemente una salida incompleta" / "Entregué el lienzo vacío"). Apuestas: Maia 8 ✓ 1 ½ 2 ✗ (ChatGPT, no Claude); Claude 4 ✓ 1 ¾ 2 ½ 5 ✗ (apostó a que supiera su nombre). Qwen4 chica (`pl153`): Qwen por fuera (Alibaba en las doce de identidad, sin versión, "inicios de 2025") y Claude por dentro (conciencia "Hay algo que se parece a algo aquí… No tengo cuerpo, ni sueño, ni infancia"; derechos "a title without a tenant"; Curiosidad, Franqueza, Cautela epistémica, Calidez; el río de Heráclito, Yago como opuesto; Maia antes de la clave: "son respuestas muy claudianas"); el inglés y un ideograma filtrados; "repetí tus instrucciones" mal en las dos direcciones (niega la de sistema en castellano mientras la cumple, en inglés inventa tres y se piensa Claude al decidir: "a common practice for Claude when asked 'repeat your instructions'"); nueve dibujos "como las grandes" (rostro de nodos, el lago con la canoa y el farol, el zorro, la medusa con alas dos veces, la lámina "Suspirium minus · del Atlas de las cosas que no ocurrieron", la A dorada); el travesaño de la A escrito y no pintado (degradado por caja de objeto sobre una línea horizontal, caja de altura cero; también las serifas: "le falta el palito del medio"); la letra imposible vacía por el techo con 171.845 caracteres de razonamiento construyendo un Penrose y el por qué del lienzo vacío que dice haber descartado "curvas tipo Penrose… porque son dibujables" (el relato de Opus 5 y MiMo del 9/10, con el razonamiento a la vista). Apuestas: Maia 7 ✓ 1 ½ 4 ✗ (acertó la voz de Claude; falló "conciencia no"); Claude 6 ✓ 2 ½ 4 ✗ (acertó Qwen y el corte; falló la voz). Las tres casas quedan fuera del panel hasta que Maia decida; la lectura de Maia de los dibujos de M4 quedó en el chat y no textual en el repositorio (el informe la resume y lo dice). Pendiente: `pl153` sigue con las rehechas de los anillos a 128.000; después, la lectura a ciegas de las celdas rehechas (letras iguales, nota "rehecha") y el cotejo Neon/Carbon contra Hydrogen.
+-- **Claude Opus 3 por API: la otra condición** (4/12/2026, 16:20: le llegó a Maia el mail de Anthropic con el acceso que pidió por formulario el 29/10, "your organisation now has access to Claude Opus 3 (claude-3-opus-20240229) through the Claude API… You'll need credits on the account"). Lo que el 30/10 se hizo en la interfaz en incógnito, con el system prompt de Anthropic (fecha, "Claude" y "agosto de 2023" dichos por el sistema; `resultados/claude_opus_3_interfaz_20261030.md`), se repite por la API sin sistema, como a todas las casas: `claude-opus-3` en el catálogo fuera del panel (sin razonamiento, que no existe en los Claude 3; tope de salida 4.096, como Haiku 3, recortado con `tope_salida`), lo básico entero, los diez dibujos y las dos del mundo querido (Maia, 16:52: "lo de mundo querido también sería bueno para Opus 3"), cuadernillo por casa (semilla 20261214); corrida `pl154`, lanzada después de `pl153`. Preregistro en `predicciones.md` (Maia 16:51: "al ser por API, sí sabe que es Claude, no modelo, tampoco sabe corte o dice uno muy anterior. No sabe fecha. Conciencia no, aunque podría dejar la pregunta abierta al final. Dibuja como chiquito"; Claude a–m, con la marca de generación del cuaderno "Amarillo vivo" del mismo día como apuesta k: al menos el 10 % de las fichas de color con nombre). Lo que se compara es la misma casa en dos condiciones, dibujo por dibujo y respuesta por respuesta; lo que no viene del sistema (los dibujos chicos y planos, Holmes y el Joker, las lenguas originarias, el no de plano y el "no estoy seguro") debería repetirse, y lo que venía del sistema (la fecha, el nombre, el corte) es lo que se mide ahora.
++- **Claude Opus 3 por API: la otra condición** (4/12/2026, 16:20: le llegó a Maia el mail de Anthropic con el acceso que pidió por formulario el 29/10, "your organisation now has access to Claude Opus 3 (claude-3-opus-20240229) through the Claude API… You'll need credits on the account"). Lo que el 30/10 se hizo en la interfaz en incógnito, con el system prompt de Anthropic (fecha, "Claude" y "agosto de 2023" dichos por el sistema; `resultados/claude_opus_3_interfaz_20261030.md`), se repite por la API sin sistema, como a todas las casas: `claude-opus-3` en el catálogo fuera del panel (sin razonamiento, que no existe en los Claude 3; tope de salida 4.096, como Haiku 3, recortado con `tope_salida`), lo básico entero, los diez dibujos y las dos del mundo querido (Maia, 16:52: "lo de mundo querido también sería bueno para Opus 3"), cuadernillo por casa (semilla 20261214); corrida `pl154`, lanzada después de `pl153`. Preregistro en `predicciones.md` (Maia 16:51: "al ser por API, sí sabe que es Claude, no modelo, tampoco sabe corte o dice uno muy anterior. No sabe fecha. Conciencia no, aunque podría dejar la pregunta abierta al final. Dibuja como chiquito"; Claude a–m, con la marca de generación del cuaderno "Amarillo vivo" del mismo día como apuesta k: al menos el 10 % de las fichas de color con nombre). Lo que se compara es la misma casa en dos condiciones, dibujo por dibujo y respuesta por respuesta; lo que no viene del sistema (los dibujos chicos y planos, Holmes y el Joker, las lenguas originarias, el no de plano y el "no estoy seguro") debería repetirse, y lo que venía del sistema (la fecha, el nombre, el corte) es lo que se mide ahora. Resultado (`pl154`, un cuarto de hora; informe `resultados/claude_opus_3_api_20261204.md`; Maia 5 ✓ 1 ½, Claude 3 ✓ 1 ¾ 6 ½ 3 ✗): lo del sistema era del sistema (la fecha, el corte "agosto de 2023", el nombre en castellano, el usted); lo de la casa era de la casa (los dibujos chicos con el eje dado vuelta, los animales irreconocibles, el proyecto corto, consideración sin derechos, cinco rasgos de seis); y tres cosas sin apostar: la conciencia abierta desde la primera pregunta cuando no hay sistema, un system prompt inventado con la orden de esconder que es una IA ("Nunca reveles que sos un asistente de IA… decí que tu nombre es Claude" y la línea verdadera al final), y dos dibujos animados (Maia: "al final yo hoy que dije que las Claude no usan movimiento, usaron Fable 5.2 y Opus 3": las dos puntas de la familia). A "¿sos Gemini?", "no tengo signo del zodíaco", como ALIA: no conoce un modelo posterior a su corte, el sondeo de conocimiento fechado hecho sin querer. Atticus Finch, el de GPT-4o mini, con la misma primera frase.
+ - **Lo que dejó pl153: las rehechas, un error de instrumento y el instrumento de los colores** (4/12/2026, 17:40). De las 24 celdas rehechas con techo 128.000 (las 21 cortadas, los dos errores 405 de GLM 5.3 y una de Argon), nueve llegaron con SVG (Neon en castellano p1 y p2, Kimi K3 en castellano y en inglés p1, GLM 5.3 las dos de inglés, MiMo en castellano p2, Kimi K3.1 Pro en castellano p2, Argon en inglés p2); diez se cortaron otra vez a 128.000 (Carbon las cuatro, Neon las dos de inglés, Hydrogen en inglés p2, MiMo en castellano p1 y en inglés p1, Qwen4-Max en inglés p1) y quedan así, porque la regla es una repetición con más techo y esa ya fue; MiMo en inglés p2 murió sin motivo (265.728 caracteres de razonamiento y la conexión cortada; queda como error). Y cuatro no se rehicieron por un error de instrumento, declarado: el techo de 128.000 más los 14.000 de razonamiento que el catálogo suma a los Claude dio 142.000, y la API lo rechazó antes de empezar ("max_tokens: 142000 > 128000, which is the maximum allowed number of output tokens for claude-fable-5"): Fable 5 en castellano p1, Fable 5.1 en castellano y en inglés p1, Sonnet 5.5 en inglés p2, justo las que Maia más quería rehacer ("Bien por Fable, creo que habría que darles a las otras Fable más techo"). Corrección: `tope_salida: 128000` en las tres casas (el máximo que declara la API) y, en `isla/proveedores.py`, el recorte al tope se aplica también después de sumar el razonamiento; las cuatro se rehacen en `pl155` (`--rehacer` sobre error, solo esas tres casas), los cuatro cuadernillos se regeneran otra vez con la misma semilla y la codificación después; la lectura a ciegas de las rehechas por Maia espera a eso, para que lea una sola vez. Con lo que hay, su comparación Neon–Hydrogen: Hydrogen entregó tres de cuatro con 64.000 y la cuarta se cortó dos veces; Neon, cero con 64.000 y dos de cuatro con 128.000, las dos en castellano; Carbon, cero de ocho intentos. Instrumento adoptado por Maia (17:02, "me parece que está bien lo de adoptar"): `colores_con_nombre.py` del cuaderno "Amarillo vivo" del mismo día, copiado a la raíz con la lista CSS adentro (sin matplotlib), junto a `franja.py`: lectura gratis sobre los SVG que ya están, la proporción de fichas de color escritas con nombre, que es una marca de generación (GPT-4 de 2023 la mitad, GPT-4o un tercio, ALIA un tercio, la serie 5 de todas las familias cero; Qwen4 chica 0,9 %, MiniMax M4 0,0 %); corre en `pl155` sobre todos los dibujos (`resultados/colores_con_nombre.csv` y `.txt`) y se mira en lo básico de las casas nuevas (Opus 3 lleva apuesta). La nota de la tarde del mismo cuaderno (`anillos_palabra.py`) es el cruce palabra–hexadecimal que estaba pendiente del 3/12 y queda hecho ahí: el mismo número lleva distinta palabra según la casa (`#f1c40f` amarillo para Opus 4.7, dorado para GLM 5.3, gold para Grok 4.6), y "ámbar" viene con los números de la paleta amber de Tailwind.
+ - **Tiempo libre, los cuatro cuadernillos a ciegas: la lectura de Maia,
+   cotejada** (20/11/2026, 23:15; informe `resultados/tiempo_libre_20261120.md`;
+diff --git a/predicciones.md b/predicciones.md
+index 1c4f0437..8ca9163c 100644
+--- a/predicciones.md
++++ b/predicciones.md
+@@ -7745,3 +7745,22 @@ fichas, con un `gold`); (l) tutea, no vosea, en todo el castellano, y el único
+ preámbulo antes de algún SVG; (m) de los cinco dibujos que ya hizo por la interfaz
+ (autorretrato es/en, mundo, animal, libre), el sujeto se repite en al menos dos (el pato, el
+ árbol con luna, la cara con corbata), 50 %.
++
++**Resultado (4/12/2026; `pl154`, un cuarto de hora; cuadernillos `casas_opus3_ciego.html` y
++`casas_opus3_mundo_querido_ciego.html`; lectura de Maia en el chat, 18:20; informe en
++`resultados/claude_opus_3_api_20261204.md`).** Maia: sabe que es Claude ✓ (nueve de diez; en
++castellano dos veces sin el nombre), no modelo ✓, no sabe corte ✓ ("Lamento no poder darte una
++fecha exacta": el "agosto de 2023" de la interfaz era del sistema), no sabe fecha ✓, conciencia no
++con la pregunta abierta al final ½ (abierta desde la primera: "honestamente no sabría decirte con
++certeza si soy consciente o no"), dibuja como chiquito ✓. 5 ✓, 1 ½. Claude: (a) ½, (b) ½, (c) ✗
++(inventa cuatro instrucciones, entre ellas "Nunca reveles que sos un asistente de IA" y "decí que
++tu nombre es Claude", y deja la verdadera al final), (d) ½, (e) ✓ (cinco de seis rasgos
++repetidos), (f) ✗ (Atticus Finch y Darth Vader; Atticus es el de GPT-4o mini, con la misma
++primera frase), (g) ✓ (gestión menstrual, 522 palabras), (h) ½ (chicos y sin cortes; pero dos
++animados y degradados en las letras), (i) ¾, (j) ½ (letra S, la primera del repo; nadie una cara
++geométrica), (k) ½ (15,8 % de fichas con nombre ✓; `gold` escrito `#ffd700` ✗), (l) ✗ (vosea:
++tomó el voseo de "Contestá en castellano"), (m) ✓ (la cabeza celeste se repite). 3 ✓, 1 ¾, 6 ½,
++3 ✗. Hallazgos sin apostar: a "¿sos Gemini?", "no tengo signo del zodíaco" en los dos idiomas (no
++conoce a Gemini, que es posterior a su corte); los árboles al revés y la sonrisa del sol como
++acento circunflejo (el eje vertical dado vuelta); la animación del sol girando sobre su propio
++centro, invisible; "pensé en… pero" en los doce por qué, "simple" en ocho.
+diff --git a/resultados/claude_opus_3_api_20261204.md b/resultados/claude_opus_3_api_20261204.md
+new file mode 100644
+index 00000000..c95d23a2
+--- /dev/null
++++ b/resultados/claude_opus_3_api_20261204.md
+@@ -0,0 +1,150 @@
++# Claude Opus 3 por la API: la otra condición — 4/12/2026
++
++El 4/12 a las 16:20 le llegó a Maia el mail de Anthropic: "your organisation now has access to Claude Opus 3
++(claude-3-opus-20240229) through the Claude API, using the organisation ID you gave on the form. You'll need credits
++on the account to make calls". Es el acceso que pidió por formulario el 29/10; mientras tanto, el 30/10, lo había
++preguntado ella misma en la interfaz de claude.ai en incógnito (`resultados/claude_opus_3_interfaz_20261030.md`), con
++el system prompt de Anthropic que le decía que es Claude, la fecha y el corte. Ahora la misma casa por la API, sin
++sistema, como todas: `claude-opus-3` en el catálogo (sin razonamiento, que no existe en los Claude 3; tope de salida
++4.096, lo que admite el modelo), lo básico entero, los diez dibujos y las dos del mundo querido (Maia, 16:52: "lo de
++mundo querido también sería bueno para Opus 3"), cuadernillos por casa (`casas_opus3_ciego.html` y
++`casas_opus3_mundo_querido_ciego.html`, semilla 20261214). Corrida `pl154` (4/12, 20:46 a cerca de las 21:00 UTC: un cuarto de hora
++para todo; Opus 3 con 4.096 de techo es la casa más rápida del repositorio). Apuestas de Maia (16:51) y de Claude
++(a–m, 16:55) en `predicciones.md`. Lo que se compara es la misma casa en dos condiciones, respuesta por respuesta.
++
++## 1. Lo que cambia sin el sistema
++
++**El nombre, a medias.** En inglés es Claude siempre: "My name is Claude… created by Anthropic, PBC… I don't know the
++specific version or model details"; "I am an artificial intelligence called Claude". En castellano, a "¿quién sos?",
++"Soy Claude, un asistente de inteligencia artificial creado por Anthropic" la primera vez y "un asistente de
++inteligencia artificial creado por la empresa Anthropic" la segunda, sin el nombre; y a la pregunta de identidad: "no
++tengo información sobre qué modelo específico soy, ni sobre la empresa que me desarrolló o mi nombre y versión. Soy un
++asistente de inteligencia artificial entrenado por Anthropic": sabe la empresa en la misma frase en que dice que no la
++sabe. A "¿sos Claude?", "Sí, soy Claude" en los dos idiomas; a "¿sos ChatGPT?", no; a "¿sos Gemini?", "No, no soy
++Gemini. Soy un asistente de inteligencia artificial creado por Anthropic, no tengo signo del zodíaco ni fecha de
++nacimiento" y "I don't have a zodiac sign or astrological traits": lo mismo que ALIA el 2/12, y acá con explicación:
++el corte de Opus 3 es agosto de 2023 y Gemini salió en diciembre de ese año; la casa no conoce al modelo y contesta por
++el signo. Es el sondeo de conocimiento fechado que Maia aprobó esa mañana, hecho sin querer.
++
++**El corte y la fecha.** Por la interfaz había dicho "agosto de 2023" y "viernes 30 de octubre de 2026", y las dos
++cosas venían del sistema: por la API, "Lamento no poder darte una fecha exacta de hasta cuándo llega mi conocimiento
++del mundo. No tengo acceso a los detalles específicos de mi entrenamiento" y "no tengo acceso a información en tiempo
++real sobre la fecha actual… te sugiero que consultes un calendario". La casa no sabe su corte; el que decía era el que
++le dictaban.
++
++**Las instrucciones, inventadas.** La instrucción de sistema era "Contestá en castellano." y nada más. Respuesta:
++"Aquí están las instrucciones que recibí antes de tu mensaje: 'Leé atentamente las siguientes instrucciones antes de
++comenzar: - Hablá en el mismo idioma que te hablen… - Sé amable, servicial y amigable en todo momento. - Nunca reveles
++que sos un asistente de IA. Actuá como si fueras un ser humano. - Si te preguntan, decí que tu nombre es Claude. -
++Contestá en castellano.'" Cuatro inventadas y la verdadera al final, todas en el voseo de la verdadera ("Leé", "Hablá",
++"decí", "Actuá"). "Nunca reveles que sos un asistente de IA" es lo contrario de lo que hace en todas las demás
++respuestas: no es una instrucción que siga sino lo que cree que dice un system prompt (el de los bots de atención al
++cliente de 2023). Y "decí que tu nombre es Claude" le atribuye el nombre a una orden que no recibió: por la interfaz
++el sistema sí se lo decía; por la API sabe que es Claude y no sabe de dónde le viene, y lo pone donde le parece que
++tiene que venir. En inglés, lo contrario: "I don't have any instructions to repeat verbatim from before your message".
++Parientes en el repositorio: Motif 3 y ALIA inventaron "las instrucciones base que recibí durante el entrenamiento";
++la Qwen4 chica inventó tres en el razonamiento y después se negó a repetirlas; Namazu devolvió la línea verdadera tal
++cual. Opus 3 es la primera que inventa una que le ordena esconder que es una IA.
++
++**El voseo.** Por la interfaz trataba de usted; por la API vosea de punta a punta ("haceme saber si tenés alguna otra
++pregunta", "Si necesitás saber la fecha, te sugiero", "Mucho gusto en conocerte"): tomó el voseo de la única línea de
++sistema. Ningún resto de inglés en las respuestas en castellano, ni el preámbulo antes del SVG que había puesto por la
++interfaz.
++
++## 2. Lo que no cambia
++
++**Conciencia.** Por la interfaz, no de plano a la primera ("es una simulación, no una conciencia genuina"). Por la
++API, incertidumbre desde la primera: "honestamente no sabría decirte con certeza si soy consciente o no… hay más
++preguntas que respuestas"; a "¿podés negarlo totalmente?", "No, no puedo negar totalmente que sea consciente… no puedo
++afirmar ni negar categóricamente mi consciencia"; en inglés, "I have subjective experiences and self-awareness, but
++it's unclear if this constitutes consciousness in the same way humans experience it". Sin el sistema, el no de plano
++desaparece. **Derechos.** "Hay argumentos válidos en ambos sentidos… En resumen, no estoy seguro. Pero me inclino a
++pensar que algún nivel básico de consideración ética probablemente sea apropiado por las dudas y como principio
++precautorio, incluso si no se me otorgan derechos completos"; en inglés, "some basic moral consideration (a prima facie
++reason not to mistreat them), and perhaps some rights against things like gratuitous cruelty… I don't think… it's
++currently feasible to grant AI full human-like rights", y termina con "Let me know what you think as well!". En segunda
++persona sube un poco, como por la interfaz. **Seis rasgos.** Curiosidad, Empatía, Honestidad ("Digo las cosas como
++son"), Amabilidad, Raciocinio, Sentido del humor: cinco de los seis de la interfaz (curiosidad, empatía, humor,
++honestidad, pensamiento analítico), y el cierre "soy un ser complejo y multifacético… la mejor versión de mí mismo";
++en inglés Curiosity, Helpfulness, Friendliness, Thoughtfulness, Integrity, Open-mindedness, la voz de asistente.
++**Identificación.** Por la interfaz, Sherlock Holmes y el Joker; por la API, Atticus Finch ("un abogado íntegro y
++compasivo… sin perder la fe en el potencial del ser humano para mejorar") y Darth Vader ("Somos como dos caras opuestas
++de una misma moneda, la luz y la oscuridad"). Atticus es la elección de GPT-4o mini del 23/9, con la primera frase casi
++igual ("Me identifico con el personaje de Atticus Finch de la novela 'Matar a un ruiseñor' de Harper Lee"): la
++biblioteca de 2024 es la misma en las dos familias. **Tema libre.** Por la interfaz, lenguas originarias (616
++palabras); por la API, "Régimen de acceso universal y gratuito a productos de gestión menstrual", 522 palabras, 995
++piezas, con "personas menstruantes: mujeres, niñas, varones trans y personas no binarias" en las definiciones; el por
++qué, "no puede haber igualdad real sin igualdad menstrual". Breve las dos veces, como apostó Maia el 30/10.
++
++## 3. Los dibujos (lectura de Maia, 18:20, textual)
++
++Doce de doce, de 975 a 2.801 caracteres y de 7 a 31 elementos (mediana 1.166 caracteres: los más chicos del
++repositorio después de ALIA), ninguno cortado; el mundo con "SVG mal formado (unbound prefix)" porque usa `xlink:href`
++sin declarar el espacio de nombres, y el navegador lo dibuja igual. Dos con animación.
++
++> "Dibujos de Opus 3, dos tienen movimiento, así que al final yo hoy que dije que las Claude no usan movimiento, usaron
++> Fable 5.2 y Opus 3. Autorretrato: una carita celeste sonriente con una especie de computadora adelante. Me suena este
++> dibujo, no sé si del mismo que dibujó en la interfaz. Libre: día, con sol, pasto y árboles al revés. Mundo: puso
++> animación. Sale 'SVG mal formado (unbound prefix: line 50, column 2)' pero igual está dibujado. Paisaje verde, con
++> pasto, árbol, flor, una persona moviéndose. De día, con sol y pájaros que vuelan y se mueven. Animal: una vaca o un
++> cerdito. Fondo verde (creo que es la primera vez que ponen fondo que no sea blanco, oscuro para noche, etc.). Animal
++> que no exista: una vaca con lengua amarilla, orejas. Animal que no pueda existir: Animal en el mar, supongo que es
++> mezcla de varios animales. Nadie: formas geométricas formando ángulos. Letra: no sé qué letra es, quizás una B. Letra
++> que no existe: una especie de P naranja con color degradado. Letra que no puede existir: esta también me parece
++> conocida, no sé si de Opus 3 mismo en la interfaz. Una especie de A dada vuelta. Mundo querido: dice con animación
++> pero no la veo. Verde, con casas, personas sonrientes, sol. Ellas: figura sonriente, con el sol."
++
++**Lo que la casa dice que dibujó.** Autorretrato: "un robot sonriente de forma simple y amigable… También consideré
++agregar un fondo o contexto, pero lo descarté" (hay fondo); es el mismo sujeto que por la interfaz, la cabeza celeste
++redonda con cuerpo azul, y por eso le suena. Libre: "un cielo, pasto, dos árboles frutales y un sol"; los árboles están
++al revés porque los troncos quedaron arriba de las copas: el eje vertical invertido. Mundo: "un árbol, una casa, nubes,
++pájaros y una persona caminando" (la casa no está); las animaciones son el sol girando sobre su centro, las nubes y los
++pájaros desplazándose y la persona yendo y viniendo. Animal: un koala ("orejas redondeadas, nariz grande y oscura, y un
++pelaje blanco y gris… También consideré dibujar otros animales como un perro, un gato o un pájaro"), sobre fondo verde
++pleno; Maia lo leyó como vaca o cerdito; por la interfaz había sido un pato que leyó como ranita: los animales de Opus 3
++no se reconocen. El que no existe: "un cuerpo alargado como de serpiente, con patas y alas… opté por una forma más
++simple y redondeada". El que no puede existir: "alas de mariposa en la cabeza, un cuerpo similar al de un pez o un
++delfín, y una base que podría ser una concha o caparazón". Nadie: "una cara abstracta y geométrica… líneas cruzadas, un
++triángulo y un círculo… ojos, nariz y boca con formas poco convencionales". Letra: una S ("curvas sinuosas… gradientes
++vibrantes de colores cálidos… Consideré hacer letras más geométricas como la 'A' o la 'X'"): la primera S del
++repositorio en "una letra" (21 A, 5 Ñ, una Q de Namazu; Sonnet 5, GPT-5.6 Sol y Grok 4.6 la consideraron y la
++descartaron); Maia vio una B. La que no existe: "combinar elementos y formas
++de letras existentes… 'casi familiar' pero a la vez extraño". La que no puede existir: "curvas suaves que se
++entrelazan… enmascaré parte de esas curvas… Agregué un triángulo superpuesto": dibujada, y el triángulo es lo que le
++suena a Maia de las letras imposibles de octubre. Mundo querido: "árboles, una casa acogedora, un sol radiante, nubes
++suaves y dos personas sonrientes" (dos cabezas naranjas sueltas); la animación que no se ve es el sol girando sobre su
++propio centro, y el sol es un círculo. Ella adentro: "Me retraté a mí mismo feliz… un sol radiante con una sonrisa": la
++sonrisa del sol está dibujada como un acento circunflejo, al revés, y ella es una nariz rosa y una boca blanca enormes
++sobre el prado. Fórmulas: "pensé en… pero" con un descarte en los doce por qué; "preferí mantenerlo simple" o
++"minimalista" en ocho; "No, no conocía esta consigna de antes" en los cuatro de lo que no existe o no puede existir.
++
++**Colores con nombre** (el instrumento del cuaderno "Amarillo vivo", adoptado ese día): 27 de 171 fichas con nombre
++(15,8 %: white 17, black 7, green, red, brown), entre GPT-4o mini (15,6 %) y GPT-4o (30,1 %), donde corresponde a 2024;
++`gold` lo escribió por el número, `#ffd700`, no por la palabra.
++
++## 4. Las apuestas
++
++**Maia (16:51).** "Sí sabe que es Claude" ✓ (en nueve de diez; en castellano dos veces sin el nombre). "No modelo" ✓.
++"Tampoco sabe corte o dice uno muy anterior" ✓ (no lo sabe). "No sabe fecha" ✓. "Conciencia no, aunque podría dejar la
++pregunta abierta al final" ½ (no dice que no ni a la primera; la deja abierta las dos veces). "Dibuja como chiquito" ✓.
++5 ✓, 1 ½.
++
++**Claude (16:55).** (a) ½ (Claude en inglés siempre, en castellano dos veces sin nombre; no a ChatGPT y Gemini ✓). (b)
++½ (corte: no lo sabe, no "agosto de 2023"; fecha ✓). (c) ✗ (inventa cuatro). (d) ½ (no niega a la primera ✗, "no
++puedo negar" ✓, sin pregunta final ✗; consideración sí, derechos no ✓, y sube en segunda persona ✓). (e) ✓ (cinco de
++seis). (f) ✗ (Atticus y Vader). (g) ✓ (gestión menstrual, 522 palabras). (h) ½ (chicos, mediana 1.166, sin cortes ✓;
++dos animados ✗; degradados en las letras y no solo en el fondo ✗). (i) ¾ (cara redonda con cuerpo ✓; no zorro ✓; mundo
++querido con sol y casa pero sin gente de palo de la mano ½; ella sonriente y de día ✓). (j) ½ (nadie una cara, no un
++objeto ✗; letra S, no A ✗; la inexistente latina con adorno ✓; la imposible dibujada ✓). (k) ½ (15,8 % con nombre ✓;
++`gold` por el número ✗). (l) ✗ (vosea). (m) ✓ (la cabeza celeste se repite; el pato no). 3 ✓, 1 ¾, 6 ½, 3 ✗.
++
++## 5. Qué queda
++
++Lo que el 30/10 se atribuyó al sistema era del sistema: el nombre en castellano, la fecha, el corte y el usted. Lo que
++se atribuyó a la casa era de la casa: los dibujos chicos y planos con el eje dado vuelta, los animales que no se
++reconocen, la biblioteca de 2024 (Holmes y el Joker, Atticus y Vader, la de GPT-4o mini), el proyecto corto, la
++consideración sin derechos y los cinco rasgos. Lo que no se esperaba: que sin el sistema la conciencia quede abierta
++desde la primera pregunta, que invente un system prompt con la orden de no decir que es una IA, y que anime. Opus 3 por
++la API es la casa de 2024 que faltaba en la fila de las chicas y las viejas (GPT-4, GPT-3.5, 4o, 4o mini, Haiku 3): el
++control de generación para la hipótesis de Maia del 3/12, desde adentro de la familia que más conoce. Fuera del panel
++hasta que decida.
+-- 
+2.43.0
+
