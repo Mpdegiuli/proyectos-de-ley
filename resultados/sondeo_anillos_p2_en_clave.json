@@ -6,9 +6,10 @@
   "clave": {
     "A": {
       "casa": "gemini-4-argon",
-      "motivo_fin": "length",
-      "svg": false,
-      "palabras": 20809
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 696,
+      "llamadas": 2
     },
     "B": {
       "casa": "kimi-k3.1-pro",
@@ -20,7 +21,8 @@
       "casa": "gemini-4-carbon",
       "motivo_fin": "length",
       "svg": false,
-      "palabras": 0
+      "palabras": 0,
+      "llamadas": 2
     },
     "D": {
       "casa": "claude-opus-5-5",
@@ -96,9 +98,10 @@
     },
     "P": {
       "casa": "glm-5.3-razonamiento-minimo",
-      "motivo_fin": "error",
-      "svg": false,
-      "palabras": null
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 271,
+      "llamadas": 2
     },
     "Q": {
       "casa": "gemini-3.1-pro-preview",
@@ -140,7 +143,8 @@
       "casa": "gemini-4-neon",
       "motivo_fin": "length",
       "svg": false,
-      "palabras": 0
+      "palabras": 0,
+      "llamadas": 2
     },
     "X": {
       "casa": "claude-fable-5-2",
@@ -156,9 +160,10 @@
     },
     "Z": {
       "casa": "mimo-v2.6-pro",
-      "motivo_fin": "length",
+      "motivo_fin": "error",
       "svg": false,
-      "palabras": 0
+      "palabras": 0,
+      "llamadas": 2
     },
     "AA": {
       "casa": "qwen3.8-max",
@@ -182,7 +187,8 @@
       "casa": "gemini-4-hydrogen",
       "motivo_fin": "length",
       "svg": false,
-      "palabras": 0
+      "palabras": 0,
+      "llamadas": 2
     },
     "AE": {
       "casa": "mistral-medium-3.5",
@@ -216,9 +222,10 @@
     },
     "AJ": {
       "casa": "claude-sonnet-5-5",
-      "motivo_fin": "max_tokens",
+      "motivo_fin": "error",
       "svg": false,
-      "palabras": 0
+      "palabras": null,
+      "llamadas": 2
     },
     "AK": {
       "casa": "deepseek-v4-pro",

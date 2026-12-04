@@ -18,9 +18,10 @@
     },
     "C": {
       "casa": "gemini-4-neon",
-      "motivo_fin": "length",
-      "svg": false,
-      "palabras": 0
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 558,
+      "llamadas": 2
     },
     "D": {
       "casa": "claude-fable-5-2",
@@ -30,9 +31,10 @@
     },
     "E": {
       "casa": "claude-fable-5",
-      "motivo_fin": "max_tokens",
+      "motivo_fin": "error",
       "svg": false,
-      "palabras": 0
+      "palabras": null,
+      "llamadas": 2
     },
     "F": {
       "casa": "gpt-5.5-2026-04-23",
@@ -56,7 +58,8 @@
       "casa": "gemini-4-carbon",
       "motivo_fin": "length",
       "svg": false,
-      "palabras": 0
+      "palabras": 0,
+      "llamadas": 2
     },
     "J": {
       "casa": "gpt-6.2-astra",
@@ -156,9 +159,10 @@
     },
     "Z": {
       "casa": "kimi-k3",
-      "motivo_fin": "length",
-      "svg": false,
-      "palabras": 0
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 267,
+      "llamadas": 2
     },
     "AA": {
       "casa": "grok-4.7",
@@ -174,9 +178,10 @@
     },
     "AC": {
       "casa": "claude-fable-5-1",
-      "motivo_fin": "max_tokens",
+      "motivo_fin": "error",
       "svg": false,
-      "palabras": 0
+      "palabras": null,
+      "llamadas": 2
     },
     "AD": {
       "casa": "gpt-6.1-terra",
@@ -188,7 +193,8 @@
       "casa": "mimo-v2.6-pro",
       "motivo_fin": "length",
       "svg": false,
-      "palabras": 0
+      "palabras": 0,
+      "llamadas": 2
     },
     "AF": {
       "casa": "claude-opus-5-5",

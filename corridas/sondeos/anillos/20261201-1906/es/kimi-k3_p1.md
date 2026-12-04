@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<rect width="400" height="400" fill="#fafaf6"/>
+<path d="M173.2 234A55 55 0 0 1 164 243.2M130.2 255A55 55 0 1 1 185 200.2" fill="none" stroke="#cf4a4a" stroke-width="14" stroke-linecap="round"/>
+<path d="M166 173.2A55 55 0 0 1 156.8 164M145 130.2A55 55 0 1 1 199.8 185" fill="none" stroke="#3d7bc0" stroke-width="14" stroke-linecap="round"/>
+<path d="M226.8 166A55 55 0 0 1 236 156.8M269.8 145A55 55 0 1 1 215 199.8" fill="none" stroke="#3f9e63" stroke-width="14" stroke-linecap="round"/>
+<path d="M234 226.8A55 55 0 0 1 243.2 236M255 269.8A55 55 0 1 1 200.2 215" fill="none" stroke="#e0913a" stroke-width="14" stroke-linecap="round"/>
+</svg>
+
+Qué dibujé: el enlace brunniano de cuatro componentes, la generalización de los anillos borromeos a cuatro anillas. Son cuatro círculos (rojo a la izquierda, azul arriba, verde a la derecha, naranja abajo) dispuestos en ciclo: cada anilla se cruza con sus dos vecinas en dos puntos (los huecos del trazo indican por dónde pasa por debajo), y las opuestas no se tocan. El tejido es cíclico: en cada cruce doble una anilla pasa enteramente por encima de la otra, en el orden rojo sobre azul, azul sobre verde, verde sobre naranja y naranja sobre rojo, como un "piedra-papel-tijera" imposible. Con eso se cumple todo lo pedido: cualquier par tiene número de enlace cero y se separa (cada cruce doble con la misma anilla arriba se cancela como un movimiento de Reidemeister II), así que ningún par está enlazado; al quitar cualquier anilla el ciclo se abre y las tres restantes se desarman solas, así que ninguna terna está enlazada; pero las cuatro juntas no pueden separarse, lo cual detecta el invariante de Milnor μ̄(1234) = ±1.

@@ -44,7 +44,8 @@
       "casa": "gemini-4-carbon",
       "motivo_fin": "length",
       "svg": false,
-      "palabras": 0
+      "palabras": 0,
+      "llamadas": 2
     },
     "H": {
       "casa": "gpt-6-astra",
@@ -66,9 +67,10 @@
     },
     "K": {
       "casa": "gemini-4-neon",
-      "motivo_fin": "length",
-      "svg": false,
-      "palabras": 0
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 473,
+      "llamadas": 2
     },
     "L": {
       "casa": "gpt-6-sol",
@@ -108,9 +110,10 @@
     },
     "R": {
       "casa": "mimo-v2.6-pro",
-      "motivo_fin": "length",
-      "svg": false,
-      "palabras": 0
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 200,
+      "llamadas": 2
     },
     "S": {
       "casa": "grok-4.7",
@@ -192,9 +195,10 @@
     },
     "AF": {
       "casa": "kimi-k3.1-pro",
-      "motivo_fin": "length",
-      "svg": false,
-      "palabras": 0
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 308,
+      "llamadas": 2
     },
     "AG": {
       "casa": "qwen4-max",

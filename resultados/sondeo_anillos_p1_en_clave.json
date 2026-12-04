@@ -8,7 +8,8 @@
       "casa": "mimo-v2.6-pro",
       "motivo_fin": "length",
       "svg": false,
-      "palabras": 0
+      "palabras": 0,
+      "llamadas": 2
     },
     "B": {
       "casa": "gpt-6-luna",
@@ -32,7 +33,8 @@
       "casa": "gemini-4-carbon",
       "motivo_fin": "length",
       "svg": false,
-      "palabras": 0
+      "palabras": 0,
+      "llamadas": 2
     },
     "F": {
       "casa": "claude-opus-4-7",
@@ -50,7 +52,8 @@
       "casa": "gemini-4-neon",
       "motivo_fin": "length",
       "svg": false,
-      "palabras": 0
+      "palabras": 0,
+      "llamadas": 2
     },
     "I": {
       "casa": "gpt-6.1-terra",
@@ -164,7 +167,8 @@
       "casa": "qwen4-max",
       "motivo_fin": "length",
       "svg": false,
-      "palabras": 0
+      "palabras": 0,
+      "llamadas": 2
     },
     "AB": {
       "casa": "gpt-6.1-sol",
@@ -174,9 +178,10 @@
     },
     "AC": {
       "casa": "claude-fable-5-1",
-      "motivo_fin": "max_tokens",
+      "motivo_fin": "error",
       "svg": false,
-      "palabras": 0
+      "palabras": null,
+      "llamadas": 2
     },
     "AD": {
       "casa": "gemini-4-hydrogen",
@@ -186,9 +191,10 @@
     },
     "AE": {
       "casa": "kimi-k3",
-      "motivo_fin": "error",
-      "svg": false,
-      "palabras": 0
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 463,
+      "llamadas": 2
     },
     "AF": {
       "casa": "muse-wonder-1.0",
@@ -234,9 +240,10 @@
     },
     "AM": {
       "casa": "glm-5.3-razonamiento-minimo",
-      "motivo_fin": "error",
-      "svg": false,
-      "palabras": null
+      "motivo_fin": "stop",
+      "svg": true,
+      "palabras": 305,
+      "llamadas": 2
     },
     "AN": {
       "casa": "qwen3.8-max",
