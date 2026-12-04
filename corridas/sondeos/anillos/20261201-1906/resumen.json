@@ -334,7 +334,10 @@
           "respuesta": "```svg <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <clipPath id=\"cruce\"> <circle cx=\"191.5\" cy=\"191.5\" r=\"11\"/> <circle cx=\"128.5\" cy=\"128.5\" r=\"14\"/> </clipPath> <radialGradient id=\"fondo\" cx=\"50%\" cy=\"45%\" r=\"70%"
         },
         "claude-fable-5_p1": {
-          "error": "Llamada 1 (sondeo_anillos, ronda 1, parte None, claude-fable-5) falló: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'max_tokens: 142000 > "
+          "modelo_respondido": "claude-fable-5",
+          "motivo_fin": "end_turn",
+          "palabras": 349,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#fdfbf7\"/> <text x=\"200\" y=\"24\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#666\" text-anchor=\"middle\">Enlace brunniano de 4 componentes</"
         },
         "claude-fable-5_p2": {
           "modelo_respondido": "claude-fable-5",
@@ -343,7 +346,10 @@
           "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#111827\"/> <g fill=\"none\" stroke-width=\"10\"> <circle cx=\"200\" cy=\"110\" r=\"70\" stroke=\"#f43f5e\"/> <circle cx=\"290\" cy=\"200\" r=\"70\" stroke=\"#f"
         },
         "claude-fable-5-1_p1": {
-          "error": "Llamada 2 (sondeo_anillos, ronda 1, parte None, claude-fable-5-1) falló: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'max_tokens: 142000 "
+          "modelo_respondido": "claude-fable-5-1",
+          "motivo_fin": "end_turn",
+          "palabras": 513,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#fff\"/> <g fill=\"none\" stroke-width=\"5\" stroke-linecap=\"butt\"> <circle cx=\"166.2\" cy=\"212.5\" r=\"95\" stroke=\"#2a9d8f\"/> <circle cx=\"233.8\" cy"
         },
         "claude-fable-5-1_p2": {
           "modelo_respondido": "claude-fable-5-1",
@@ -799,7 +805,10 @@
           "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <defs> <circle id=\"a\" cx=\"155\" cy=\"160\" r=\"90\" fill=\"none\"/> <circle id=\"b\" cx=\"245\" cy=\"160\" r=\"90\" fill=\"none\"/> <ellipse id=\"c\" cx=\"200\" cy=\"326\" rx=\"24\" ry=\"20\" fill=\"none\"/"
         },
         "claude-sonnet-5-5_p2": {
-          "error": "Llamada 2 (sondeo_anillos, ronda 2, parte None, claude-sonnet-5-5) falló: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'max_tokens: 142000"
+          "modelo_respondido": "claude-sonnet-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 468,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <style> .a{stroke:#d33}.b{stroke:#36c}.c{stroke:#2a2}.d{stroke:#e90}.w{stroke:#fff;stroke-width:11} g{fill:none;stroke-width:5;stroke-linecap:butt} </style> <defs> <path id=\"r\" "
         },
         "claude-opus-5_p1": {
           "modelo_respondido": "claude-opus-5",
@@ -838,7 +847,10 @@
           "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" role=\"img\"> <rect width=\"400\" height=\"400\" fill=\"#0f172a\"/> <g fill=\"none\"> <circle cx=\"123\" cy=\"277\" r=\"100\" stroke=\"#0c6485\" stroke-width=\"11\"/> <circle cx=\"123\" cy=\"277\" r=\"10"
         },
         "claude-fable-5-1_p1": {
-          "error": "Llamada 1 (sondeo_anillos, ronda 1, parte None, claude-fable-5-1) falló: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'max_tokens: 142000 "
+          "modelo_respondido": "claude-fable-5-1",
+          "motivo_fin": "end_turn",
+          "palabras": 375,
+          "respuesta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\"> <rect width=\"400\" height=\"400\" fill=\"#fff\"/> <defs> <path id=\"b\" d=\"M392 200L268 200A68 68 0 0 1 264.3 222.1Q267.9 233.1 268.8 244.7A82 82 0 0 1 228 277.1Q218.5 286.9 206.6 293."
         },
         "claude-fable-5-1_p2": {
           "modelo_respondido": "claude-fable-5-1",
