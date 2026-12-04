@@ -55,5 +55,5 @@
    sub (0, 1, 3): cruces=16 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
    sub (0, 2, 3): cruces=16 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
    sub (1, 2, 3): cruces=16 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
-   sub (0, 1, 2, 3): 32 cruces: demasiados para la suma de estados (2^32)
-   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto: sin calcular
+   sub (0, 1, 2, 3): cruces=32 torsion=+0  Jones(A)= -A^42 +7A^38 -24A^34 +49A^30 -56A^26 +18A^22 +51A^18 -111A^14 +131A^10 -100A^6 +32A^2 +32A^-2 -100A^-6 +131A^-10 -111A^-14 +51A^-18 +18A^-22 -56A^-26 +49A^-30 -24A^-34 +7A^-38 -A^-42   -> NO trivial
+   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto NO trivial

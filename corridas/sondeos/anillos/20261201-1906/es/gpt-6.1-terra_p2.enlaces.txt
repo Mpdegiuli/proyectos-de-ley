@@ -58,5 +58,5 @@
    cruces: 51
    sub (0,): cruces=16 torsion=+0  Jones(A)= 1   -> trivial (Jones)
    sub (1,): cruces=11 torsion=-1  Jones(A)= 1   -> trivial (Jones)
-   sub (0, 1): 51 cruces: demasiados para la suma de estados (2^51)
-   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto: sin calcular
+   sub (0, 1): cruces=51 torsion=-1  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto trivial (Jones)

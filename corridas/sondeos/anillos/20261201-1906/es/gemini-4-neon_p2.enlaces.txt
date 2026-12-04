@@ -1,0 +1,51 @@
+
+== gemini-4-neon_p2 == 4 componente(s)
+   comp 0: /g/g/use(#r)/path#r  puntos=347 copias=3 anchos=[9, 12.6, 13] colores=['rgb(224, 79, 62)', 'rgb(30, 36, 48)']
+   comp 1: /g/g/use(#r)/path#r  puntos=347 copias=3 anchos=[9, 12.6, 13] colores=['rgb(30, 36, 48)', 'rgb(43, 108, 176)']
+   comp 2: /g/g/use(#r)/path#r  puntos=347 copias=3 anchos=[9, 12.6, 13] colores=['rgb(30, 36, 48)', 'rgb(37, 150, 104)']
+   comp 3: /g/g/use(#r)/path#r  puntos=347 copias=3 anchos=[9, 12.6, 13] colores=['rgb(229, 159, 36)', 'rgb(30, 36, 48)']
+   referencia comp 0: (234, 139, 127)
+   referencia comp 1: (115, 158, 203)
+   referencia comp 2: (111, 186, 155)
+   referencia comp 3: (238, 191, 110)
+   cruce ( 227.5,  73.0) comp0@  41.7 x comp0@ 328.3: arriba comp0 (hebra 1, margen  51.3) [dist a cuerda hebra0=51 hebra1=0]
+   cruce ( 227.5,  91.0) comp0@  50.8 x comp0@ 110.2: arriba comp0 (hebra 1, margen  55.3) [dist a cuerda hebra0=55 hebra1=0]
+   cruce ( 290.0, 200.0) comp0@ 184.1 x comp1@  70.2: arriba comp0 (hebra 0, margen 142.5) [color (234, 139, 127) ref0=(234, 139, 127) ref1=(115, 158, 203)]
+   cruce ( 309.0, 200.0) comp0@ 193.6 x comp1@  96.5: arriba comp1 (hebra 1, margen 142.5) [color (115, 158, 203) ref0=(234, 139, 127) ref1=(115, 158, 203)]
+   cruce ( 327.0, 200.0) comp0@ 202.6 x comp1@ 342.0: arriba comp1 (hebra 1, margen 142.5) [color (115, 158, 203) ref0=(234, 139, 127) ref1=(115, 158, 203)]
+   cruce ( 346.0, 200.0) comp0@ 212.1 x comp1@  22.4: arriba comp0 (hebra 0, margen 142.5) [color (234, 139, 127) ref0=(234, 139, 127) ref1=(115, 158, 203)]
+   cruce ( 200.0,  54.0) comp0@  22.4 x comp3@ 212.1: arriba comp3 (hebra 1, margen  54.9) [color (238, 191, 110) ref0=(234, 139, 127) ref3=(238, 191, 110)]
+   cruce ( 200.0, 110.0) comp0@  70.2 x comp3@ 184.1: arriba comp3 (hebra 1, margen  54.9) [color (238, 191, 110) ref0=(234, 139, 127) ref3=(238, 191, 110)]
+   cruce ( 200.0,  91.0) comp0@  96.5 x comp3@ 193.6: arriba comp0 (hebra 0, margen  54.9) [color (234, 139, 127) ref0=(234, 139, 127) ref3=(238, 191, 110)]
+   cruce ( 200.0,  73.0) comp0@ 342.0 x comp3@ 202.6: arriba comp0 (hebra 0, margen  54.9) [color (234, 139, 127) ref0=(234, 139, 127) ref3=(238, 191, 110)]
+   cruce ( 327.0, 227.5) comp1@  41.7 x comp1@ 328.3: arriba comp1 (hebra 1, margen  56.5) [dist a cuerda hebra0=57 hebra1=0]
+   cruce ( 309.0, 227.5) comp1@  50.8 x comp1@ 110.2: arriba comp1 (hebra 1, margen  56.5) [dist a cuerda hebra0=57 hebra1=0]
+   cruce ( 200.0, 290.0) comp1@ 184.1 x comp2@  70.2: arriba comp1 (hebra 0, margen  55.7) [color (115, 158, 203) ref1=(115, 158, 203) ref2=(111, 186, 155)]
+   cruce ( 200.0, 309.0) comp1@ 193.6 x comp2@  96.5: arriba comp2 (hebra 1, margen  55.7) [color (111, 186, 155) ref1=(115, 158, 203) ref2=(111, 186, 155)]
+   cruce ( 200.0, 327.0) comp1@ 202.6 x comp2@ 342.0: arriba comp2 (hebra 1, margen  55.7) [color (111, 186, 155) ref1=(115, 158, 203) ref2=(111, 186, 155)]
+   cruce ( 200.0, 346.0) comp1@ 212.1 x comp2@  22.4: arriba comp1 (hebra 0, margen  55.7) [color (115, 158, 203) ref1=(115, 158, 203) ref2=(111, 186, 155)]
+   cruce ( 172.5, 327.0) comp2@  41.7 x comp2@ 328.3: arriba comp2 (hebra 1, margen  28.6) [dist a cuerda hebra0=29 hebra1=0]
+   cruce ( 172.5, 309.0) comp2@  50.8 x comp2@ 110.2: arriba comp2 (hebra 1, margen  32.7) [dist a cuerda hebra0=33 hebra1=0]
+   cruce ( 110.0, 200.0) comp2@ 184.1 x comp3@  70.2: arriba comp2 (hebra 0, margen 134.8) [color (111, 186, 155) ref2=(111, 186, 155) ref3=(238, 191, 110)]
+   cruce (  91.0, 200.0) comp2@ 193.6 x comp3@  96.5: arriba comp3 (hebra 1, margen 134.8) [color (238, 191, 110) ref2=(111, 186, 155) ref3=(238, 191, 110)]
+   cruce (  73.0, 200.0) comp2@ 202.6 x comp3@ 342.0: arriba comp3 (hebra 1, margen 134.8) [color (238, 191, 110) ref2=(111, 186, 155) ref3=(238, 191, 110)]
+   cruce (  54.0, 200.0) comp2@ 212.1 x comp3@  22.4: arriba comp2 (hebra 0, margen 134.8) [color (111, 186, 155) ref2=(111, 186, 155) ref3=(238, 191, 110)]
+   cruce (  73.0, 172.5) comp3@  41.7 x comp3@ 328.3: arriba comp3 (hebra 1, margen  15.9) [dist a cuerda hebra0=16 hebra1=0]
+   cruce (  91.0, 172.5) comp3@  50.8 x comp3@ 110.2: arriba comp3 (hebra 1, margen  32.2) [dist a cuerda hebra0=32 hebra1=0]
+   cruces: 24
+   sub (0,): cruces= 2 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (1,): cruces= 2 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (2,): cruces= 2 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (3,): cruces= 2 torsion=+0  Jones(A)= 1   -> trivial (Jones)
+   sub (0, 1): cruces= 8 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 2): cruces= 4 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 3): cruces= 8 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 2): cruces= 8 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (1, 3): cruces= 4 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (2, 3): cruces= 8 torsion=+0  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
+   sub (0, 1, 2): cruces=14 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 3): cruces=14 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 2, 3): cruces=14 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 2, 3): cruces=14 torsion=+0  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 2, 3): cruces=24 torsion=+0  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto trivial (Jones)
