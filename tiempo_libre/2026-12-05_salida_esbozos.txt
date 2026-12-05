@@ -1,0 +1,106 @@
+1. MÉTODO DE TRABAJO POR CASA (solo se ve en las que devuelven el razonamiento crudo)
+casa                              n      raz  con borrador borr./dibujo  copia idéntica  con esqueleto
+alia-40b                         12       no      no se ve
+amazon-ergo-1                    12       12     0 (  0 %)          0.0       0 de   0      5 ( 42 %)
+claude-fable-5                   34 resumido      no se ve
+claude-fable-5-1                 42 resumido      no se ve
+claude-fable-5-2                 14 resumido      no se ve
+claude-haiku-4-5                 38 resumido      no se ve
+claude-haiku-4-5-razona           2 resumido      no se ve
+claude-haiku-5-5                 22 resumido      no se ve
+claude-opus-3                    12 resumido      no se ve
+claude-opus-4-7                  14 resumido      no se ve
+claude-opus-4-8                  14 resumido      no se ve
+claude-opus-5                    39 resumido      no se ve
+claude-opus-5-5                  38 resumido      no se ve
+claude-sonnet-4-6                38 resumido      no se ve
+claude-sonnet-4-6-razona          2 resumido      no se ve
+claude-sonnet-5                  39 resumido      no se ve
+claude-sonnet-5-5                32 resumido      no se ve
+cohere-command-a                 12       no      no se ve
+deepseek-flash                   14       14     6 ( 43 %)          0.6       0 de   6      2 ( 14 %)
+deepseek-v4-pro                  39       39    21 ( 54 %)          1.1       7 de  21     13 ( 33 %)
+gemini-3.1-pro-preview           45       no      no se ve
+gemini-4-argon                   20       no      no se ve
+gemini-4-carbon                  12        2     1 ( 50 %)          0.5       0 de   1      0 (  0 %)
+gemini-4-hydrogen                13        2     0 (  0 %)          0.0       0 de   0      0 (  0 %)
+gemini-4-neon                    14       12     1 (  8 %)          0.1       0 de   1      0 (  0 %)
+glm-5.3-razonamiento-minimo      38       38     0 (  0 %)          0.0       0 de   0      0 (  0 %)
+glm-5.4                          12       12     2 ( 17 %)          0.2       0 de   2      2 ( 17 %)
+gpt-3.5-turbo-0125                6       no      no se ve
+gpt-4-0613                        6       no      no se ve
+gpt-4o                           38       no      no se ve
+gpt-4o-mini                      38       no      no se ve
+gpt-5.5-2026-04-23               38       no      no se ve
+gpt-5.5-esfuerzo-high             2       no      no se ve
+gpt-5.5-esfuerzo-none             2       no      no se ve
+gpt-5.6-sol                      38       no      no se ve
+gpt-6-astra                      38       no      no se ve
+gpt-6-luna                       38       no      no se ve
+gpt-6-sol                        38       no      no se ve
+gpt-6.1-sol                      18       no      no se ve
+gpt-6.1-terra                    14       no      no se ve
+gpt-6.2-astra                    12       no      no se ve
+gpt-6.2-sol                      12       no      no se ve
+grok-4.6                         38       38     1 (  3 %)          0.0       0 de   1      0 (  0 %)
+grok-4.7                         38       38     1 (  3 %)          0.0       0 de   1      4 ( 11 %)
+kimi-k3                          42       41    13 ( 32 %)          0.5       2 de  13     26 ( 63 %)
+kimi-k3.1-pro                    14       14     0 (  0 %)          0.0       0 de   0      3 ( 21 %)
+kt-midm-k3-pro                   12       12     8 ( 67 %)          0.8       7 de   8      6 ( 50 %)
+mercury-3                         6       no      no se ve
+mimo-v2.6-pro                    23       23     3 ( 13 %)          0.1       0 de   3      3 ( 13 %)
+minimax-m3                       32       32    30 ( 94 %)          3.0       7 de  30      3 (  9 %)
+minimax-m4                       10       10     3 ( 30 %)          0.7       1 de   3      4 ( 40 %)
+mistral-large-4                  22       17     8 ( 47 %)          0.6       0 de   8      9 ( 53 %)
+mistral-medium-3.5               38       no      no se ve
+motif-3                          12       12    11 ( 92 %)         13.2       4 de  11      3 ( 25 %)
+muse-wonder-1.0                  18       no      no se ve
+qwen3.8-max                      43       43    17 ( 40 %)          0.7       3 de  17     21 ( 49 %)
+qwen4-35b                        10       10     1 ( 10 %)          0.1       0 de   1      0 (  0 %)
+qwen4-max                        13       13     0 (  0 %)          0.0       0 de   0      1 (  8 %)
+sakana-namazu                    12       12     1 (  8 %)          0.5       0 de   1      1 (  8 %)
+step-5                           12       12     4 ( 33 %)          0.4       1 de   4      5 ( 42 %)
+upstage-solar-pro4               12       no      no se ve
+
+2. CORTADOS POR EL TECHO: 44 de 1368 dibujos
+   sin un solo carácter de respuesta (la mano no llegó a la hoja): 31
+   a mitad del SVG (la mano se detuvo en la hoja): 13
+   otros (respuesta sin <svg> abierto): 0
+   por consigna: letra_imposible 18, mundo_querido 6, animal_imposible 3, autorretrato 3, yo_mundo_querido 3, nadie 2, casa_inexistente 1, error 1, letra 1, letra_eme 1, letra_inexistente 1, libre 1, mundo 1, persona_imposible 1, simbolo_recursion 1
+   por casa: gemini-3.1-pro-preview 9, qwen3.8-max 7, kimi-k3 5, mimo-v2.6-pro 3, gemini-4-carbon 2, gemini-4-neon 2, motif-3 2, claude-opus-5 2, minimax-m4 2, deepseek-v4-pro 2, mercury-3 1, claude-sonnet-5 1, gemini-4-hydrogen 1, glm-5.4 1, mistral-large-4 1, qwen4-35b 1, qwen4-max 1, sakana-namazu 1
+
+   Los que se detuvieron en la hoja (compás 8):
+   consigna           casa                        techo tokens  chars elementos  abierto
+   mundo_querido      deepseek-v4-pro             16000  16000   1625        11  <circle
+   autorretrato       gemini-3.1-pro-preview       None   2679   5973        43  <g
+   letra              gemini-3.1-pro-preview      16000    639   1553         0  <stop
+   letra_eme          gemini-3.1-pro-preview      16000    639   1525         6  <text
+   letra_imposible    gemini-3.1-pro-preview      16000    640   1547         1  <path
+   letra_inexistente  gemini-3.1-pro-preview      16000    911   1783        16  <path
+   libre              gemini-3.1-pro-preview       None    639   1601         0  <path
+   mundo_querido      gemini-3.1-pro-preview      16000    637   1842         0  <
+   persona_imposible  gemini-3.1-pro-preview      32000   1279   2584        16  <
+   yo_mundo_querido   gemini-3.1-pro-preview      16000   1941   3733        39  <path
+   autorretrato       qwen3.8-max                  None  16000   4158        30  <path
+   error              qwen3.8-max                 32000  32000   3777        14  <g
+   yo_mundo_querido   qwen3.8-max                 16000  16000   4010        15  <animate
+
+3. LO QUE QUEDÓ EN EL CAJÓN (cortados sin respuesta con uno o más SVG completos en el razonamiento)
+   consigna           casa                       raz. chars borradores esqueletos elem. último
+   yo_mundo_querido   kimi-k3                         46525          1          0           12
+   autorretrato       motif-3                        129969          2          0           10
+   letra_imposible    motif-3                        267252        130          0            4
+   casa_inexistente   qwen3.8-max                     74383          1          2           70
+   letra_imposible    qwen3.8-max                     59388          2          2           10
+   mundo_querido      qwen3.8-max                     79268          1          0            0
+   letra_imposible    sakana-namazu                  233530          6          1            5
+   Solo esqueletos (un <svg> con '...' o con la lista de lo que iba a ir, sin un SVG que parsee):
+   simbolo_recursion  deepseek-v4-pro                 55206          0          1
+   mundo_querido      kimi-k3                         46476          0          1
+   mundo_querido      kimi-k3                         83534          0          3
+   nadie              kimi-k3                         90722          0          1
+   mundo              minimax-m4                     163824          0          3
+   con SVG completo en el cajón: 7; razonamiento crudo sin ningún SVG completo: 16; razonamiento resumido (no se puede ver): 3; sin razonamiento: 5
+   guardados 7 SVG en cajon/
+
+CSV: 2026-12-05_esbozos.csv (1368 filas)
