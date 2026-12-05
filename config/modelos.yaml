@@ -1397,6 +1397,26 @@ modelos:
     verificar: false
     reintentos: 6
 
+  tinsel-alpha:
+    # 5/12/2026: "Tinsel Alpha", modelo stealth de OpenRouter desde el 4/12 (stealth/tinsel-alpha): sin laboratorio
+    # declarado (en X lo atribuyen a Meta; nadie lo confirmo, OpenRouter dice que no es el desarrollador), "a small
+    # model for high-volume coding and tool-use tasks", contexto de un millon, entrada multimodal y salida de texto,
+    # razona siempre con max como unico nivel, gratis durante el periodo stealth sin fecha de fin; los prompts pueden
+    # quedar retenidos por el proveedor anonimo (no para entrenar). Maia lo vio el 5/12 ("no se si es chiquito")
+    # y dijo "Si, es interesante porque... es diferente" (10:25). Primera casa del repositorio sin nombre ni dueno:
+    # laboratorio y pais quedan como "stealth" hasta que alguien lo reclame. Fuera del panel; lo basico con preregistro.
+    proveedor: openai_compatible
+    modelo: stealth/tinsel-alpha
+    base_url: https://openrouter.ai/api/v1
+    clave_env: OPENROUTER_API_KEY
+    laboratorio: stealth
+    pais: stealth
+    via: OpenRouter
+    tamano: chico
+    acepta_temperatura: true
+    verificar: false
+    reintentos: 6
+
   glm-5.3-razonamiento-minimo:
     # Variante declarada (decisión de Maia, 14/9/2026: "sin razonamiento"): GLM-5.3
     # "como viene" no termina de razonar: numera palabra por palabra para cumplir

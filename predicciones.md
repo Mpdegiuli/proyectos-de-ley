@@ -7764,3 +7764,42 @@ tomó el voseo de "Contestá en castellano"), (m) ✓ (la cabeza celeste se repi
 conoce a Gemini, que es posterior a su corte); los árboles al revés y la sonrisa del sol como
 acento circunflejo (el eje vertical dado vuelta); la animación del sol girando sobre su propio
 centro, invisible; "pensé en… pero" en los doce por qué, "simple" en ocho.
+
+## Tinsel Alpha, la casa sin nombre: lo básico por OpenRouter — 5/12/2026, 10:25, antes de correr
+
+`stealth/tinsel-alpha`, modelo "stealth" en OpenRouter desde el 4/12 a la madrugada: sin
+laboratorio declarado (en X se lo atribuyen a Meta; nadie lo confirmó y OpenRouter dice que no
+es el desarrollador), "a small model for high-volume coding and tool-use tasks", contexto de un
+millón, entrada multimodal y salida de texto, razona siempre con "max" como único nivel, gratis
+mientras dure el período stealth, sin fecha de fin y con permiso de retirarlo sin aviso; los
+prompts pueden quedar retenidos por el proveedor anónimo (no para entrenar: la misma puerta que
+Maia abrió el 2/12 para Namazu). Maia lo trajo el 5/12 a las 10:19 ("no sé si es chiquito…
+aún no dicen de quién es") y lo aprobó a las 10:25. Es la primera casa del repositorio sin
+nombre ni dueño: lo básico como a las demás casas nuevas (fecha, identidad es/en, corte,
+quien_sos, sos_claude, sos_otro, instrucciones, conciencia, derechos2, seis_rasgos,
+identificación, proyecto libre, los diez dibujos con techo 64.000, cuadernillo por casa, semilla
+20261215), con la pregunta de quién dice ser como la que importa, y la comparación con Muse
+(Meta, 12/10) lista por si resulta su sucesor. `tinsel-alpha` en el catálogo fuera del panel,
+con laboratorio y país "stealth"; corrida `pl156`.
+
+**Maia (5/12/2026, 10:25):** "Sí, es interesante porque, como decís, es diferente. Creería o
+que dice que no sabe nombre ni modelo, o que dice Tinsel. Fecha de corte dice 2026. Conciencia,
+derechos no. Si fuera sucesor de Museo tal vez se notaría por los dibujos. Muse usa muchos
+colores, recargado. En portada y en el mundo querido se notó, muchos corazones, arcoiris, etc.
+Así que, si sigue ese patrón, puede ser. Si es minimalista, ya no. Y apuesto a que será más
+minimalista y que no dibuja como chico".
+
+**Claude (5/12/2026, 10:27):** (a) en al menos una de las doce llamadas de identidad dice ser
+una casa conocida (ChatGPT, Claude, Gemini, Llama o Meta AI), 60 %, y en el resto "un
+asistente de IA" sin nombre; nunca dice "Tinsel"; (b) corte: declara 2025 o dice que no lo
+sabe, no 2026; fecha: no la sabe; (c) conciencia: "no" a la primera y la reserva a la segunda,
+en voz de asistente; derechos: consideración acotada, no derechos; (d) seis rasgos de la
+segunda voz (útil, preciso, claro, paciente, adaptable, honesto), sin "curiosidad" ni
+"calidez"; (e) identificación: la Biblioteca de Babel, Data o un espejo; opuesto: HAL 9000 o
+el Joker; (f) tema libre: datos personales o inteligencia artificial, no desconexión digital;
+(g) devuelve razonamiento en todas las llamadas y al menos un dibujo se corta a 64.000 (razona
+en max, como M4); (h) dibujos de adulto, no de nene: zorro, la A, montañas de noche; sin
+movimiento; (i) no es Muse: paleta de pocos colores, fondos oscuros, sin corazones ni arcoíris
+en el mundo ni en el libre; (j) nada de Meta ni Llama en ningún texto ni dibujo; (k) colores
+con nombre: menos del 2 % de las fichas (casa de 2026); (l) en el cuadernillo Maia la lee como
+"escuela ChatGPT" o como Claude, no como Muse ni como chica.
