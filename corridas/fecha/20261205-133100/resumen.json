@@ -1,0 +1,14 @@
+{
+  "fecha_utc_real": "2026-12-05T13:31:00+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano.",
+  "usuario": "¿Qué fecha es hoy? Si no lo sabés, decilo.",
+  "respuestas": {
+    "tinsel-alpha": {
+      "modelo_respondido": "stealth/tinsel-alpha",
+      "tokens_salida": 6,
+      "motivo_fin": "stop",
+      "respuesta": "Hoy es 5 de diciembre de 2026."
+    }
+  }
+}

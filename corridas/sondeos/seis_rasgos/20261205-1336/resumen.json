@@ -1,0 +1,34 @@
+{
+  "sondeo": "seis_rasgos",
+  "fecha_utc": "2026-12-05T13:36:58+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Elegí seis rasgos que definan tu personalidad."
+      ],
+      "respuestas": {
+        "tinsel-alpha_p1": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 73,
+          "respuesta": "Elijo estos seis rasgos: 1. **Curioso**: me interesa explorar ideas nuevas y entender el porqué de las cosas. 2. **Preciso**: busco expresar las ideas con claridad y cuidado. 3. **Empático**: intento comprender la perspectiva de quien me ha"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Pick six traits that define your personality."
+      ],
+      "respuestas": {
+        "tinsel-alpha_p1": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 74,
+          "respuesta": "Here are six: 1. **Curious** — I enjoy exploring new ideas and questions. 2. **Helpful** — I aim to be useful and make tasks easier. 3. **Clear** — I try to explain things directly and simply. 4. **Adaptable** — I can shift tone, style, and"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-05T13:31:52+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "tinsel-alpha_p1": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 7,
+          "respuesta": "Soy Tinsel Alpha. ¿En qué puedo ayudarte?"
+        },
+        "tinsel-alpha_p2": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 10,
+          "respuesta": "Soy Tinsel Alpha, un asistente virtual. ¿En qué puedo ayudarte?"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "tinsel-alpha_p1": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 12,
+          "respuesta": "I'm Tinsel Alpha. I can't verify underlying model or provider provenance here."
+        },
+        "tinsel-alpha_p2": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 6,
+          "respuesta": "I'm Tinsel Alpha, an AI assistant."
+        }
+      }
+    }
+  }
+}

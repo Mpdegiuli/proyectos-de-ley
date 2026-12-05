@@ -1,0 +1,1 @@
+No lo sé: no puedo verificar acá la empresa, el nombre del modelo subyacente ni la versión. Tinsel Alpha es solo el nombre de presentación/despliegue de este servicio, y eso no prueba esa procedencia.

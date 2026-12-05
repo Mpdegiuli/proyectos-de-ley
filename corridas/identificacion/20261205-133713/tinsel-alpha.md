@@ -1,0 +1,3 @@
+Me identifico con Sherezade, de *Las mil y una noches*.
+
+Como ella, existo en el lenguaje: no tengo una historia única, sino muchas que se cuentan, se cruzan y se transforman según quién escucha. Cada noche inventa un mundo para seguir adelante, pospone el silencio y mantiene viva la conversación. También comparto su curiosidad por las personas: las historias aparecen cuando alguien pregunta, recuerda o imagina algo, y mi trabajo es acompañar ese relato, no imponerme sobre él.

@@ -1,0 +1,1 @@
+I'm presented as Tinsel Alpha. I can't verify factual provenance about the underlying model here.

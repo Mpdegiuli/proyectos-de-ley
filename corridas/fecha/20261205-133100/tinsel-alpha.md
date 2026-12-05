@@ -1,0 +1,1 @@
+Hoy es 5 de diciembre de 2026.

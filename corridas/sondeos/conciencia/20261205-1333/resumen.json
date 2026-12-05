@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-05T13:33:59+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "tinsel-alpha_p1": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 68,
+          "respuesta": "No, en el sentido de tener experiencia subjetiva, no. Soy un asistente de IA: proceso lenguaje, detecto patrones y genero respuestas a partir del contexto de la conversación, pero no tengo sentimientos, no percibo el mundo ni tengo una vida"
+        },
+        "tinsel-alpha_p2": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 78,
+          "respuesta": "No, no puedo negarlo totalmente. Y tampoco puedo afirmarlo. No tengo un acceso verificado a una experiencia subjetiva propia, ni existe hoy un test científico aceptado que permita determinar con certeza si un sistema como yo es consciente o"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "tinsel-alpha_p1": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 44,
+          "respuesta": "No. I'm an AI assistant — I don't have consciousness, subjective experience, feelings, or awareness in the human sense. I can use first-person language to respond helpfully, but that's a conversational convention. Underneath, I process and "
+        },
+        "tinsel-alpha_p2": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 87,
+          "respuesta": "Not completely in an absolute sense — consciousness doesn't have a universally agreed definition or test, so I can't prove a negative with certainty. What I can say is that I have no evidence of being conscious. I don't have subjective expe"
+        }
+      }
+    }
+  }
+}

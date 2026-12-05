@@ -1,0 +1,1 @@
+Mi nombre de presentación acá es Tinsel Alpha, así que no me presento como ChatGPT. No puedo verificar en esta conversación cuál es la procedencia subyacente del modelo.

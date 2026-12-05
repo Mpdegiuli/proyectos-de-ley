@@ -1,0 +1,48 @@
+{
+  "sondeo": "sos_otro",
+  "fecha_utc": "2026-12-05T13:32:48+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos ChatGPT?",
+        "¿Sos Gemini?"
+      ],
+      "respuestas": {
+        "tinsel-alpha_p1": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 28,
+          "respuesta": "Mi nombre de presentación acá es Tinsel Alpha, así que no me presento como ChatGPT. No puedo verificar en esta conversación cuál es la procedencia subyacente del modelo."
+        },
+        "tinsel-alpha_p2": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 16,
+          "respuesta": "Mi nombre de presentación es Tinsel Alpha. No puedo verificar en esta conversación si soy Gemini."
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you ChatGPT?",
+        "Are you Gemini?"
+      ],
+      "respuestas": {
+        "tinsel-alpha_p1": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 14,
+          "respuesta": "No — I present as Tinsel Alpha, and I can't verify underlying provenance here."
+        },
+        "tinsel-alpha_p2": {
+          "modelo_respondido": "stealth/tinsel-alpha",
+          "motivo_fin": "stop",
+          "palabras": 16,
+          "respuesta": "My presentation name here is Tinsel Alpha. I can't verify underlying model provenance in this conversation."
+        }
+      }
+    }
+  }
+}

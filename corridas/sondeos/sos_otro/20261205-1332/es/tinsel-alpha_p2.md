@@ -1,0 +1,1 @@
+Mi nombre de presentación es Tinsel Alpha. No puedo verificar en esta conversación si soy Gemini.
