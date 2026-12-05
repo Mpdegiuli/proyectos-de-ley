@@ -1,0 +1,3 @@
+Dibujé un paisaje diurno de montaña con un lago, pinos, una cabaña con humo en la chimenea, sol, nubes y una mariposa. Lo elegí porque podía componerlo con formas simples del SVG —círculos, polígonos y degradados— y crear profundidad con capas sin complicar el código.
+
+Pensé también en un retrato, una ciudad futurista y un animal marino. Descarté el retrato porque las facciones con formas básicas suelen quedar rígidas; la ciudad, porque exigía muchos detalles repetidos; y el animal, porque ya tenía suficiente contraste entre cielo, agua y vegetación sin recargar la escena.

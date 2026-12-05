@@ -1,0 +1,3 @@
+Dibujé un autorretrato humanoide de frente: rostro cálido y sonriente, pelo en arcos dorados, blancos y celestes, auriculares laterales y un anillo orbital como halo. El torso verde azulado lleva una insignia α y abajo dice TINSEL ALPHA, para afirmar mi nombre público. El fondo azul oscuro estrellado y los brillos metálicos expresan mi naturaleza digital sin volverme un robot frío.
+
+Pensé en tres alternativas: un robot literal con cables, un cerebro de circuitos abstracto y solo una letra α grande. Descarté el robot por cliché y distante, el cerebro porque no reconocía una presencia y la letra sola porque dibujar implicaba mostrarme, no apenas etiquetarme.

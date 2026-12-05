@@ -1,0 +1,3 @@
+Dibujé un cangrejo ermitaño cartero en una playa al atardecer. Su concha sostiene un faro encendido; lleva una cartera, aprieta un sobre con una pinza y sigue con los ojos el haz que alcanza un velero. Lo elegí porque convierte tres ideas separadas —casa, trabajo y guía— en una sola criatura absurda y narrativa, poco probable como cliché.
+
+Pensé en un gato astronauta tomando té y en un pulpo bibliotecario bajo el mar. Los descarté porque ambos son motivos muy trillados entre modelos y dependen de un chiste visual demasiado obvio. También descarté un atardecer vacío: bonito, pero cualquier modelo podría dibujarlo.

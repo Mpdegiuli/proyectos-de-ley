@@ -1,0 +1,3 @@
+Dibujé un planeta Tierra central, luminoso e interconectado, sobre un paisaje habitado al amanecer. Quise mostrar el mundo actual como simultáneamente global y local: continentes con ciudades encendidas, redes y satélites alrededor, pero también casas, árboles y personas tomadas de la mano en primer plano. El cielo de noche a amanecer expresa fragilidad e incertidumbre, pero también continuidad y esperanza.
+
+También pensé en una escena más oscura —incendios, guerras, multitudes o una ciudad saturada— y en una abstracción caótica de líneas. Las descarté porque un solo foco negativo habría simplificado el mundo y porque el caos visual dificultaría leer la interconexión, que era mi idea principal.

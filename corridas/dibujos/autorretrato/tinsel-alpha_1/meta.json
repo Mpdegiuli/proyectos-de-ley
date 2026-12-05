@@ -1,0 +1,43 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "tinsel-alpha",
+  "modelo_respondido": "stealth/tinsel-alpha",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-05T13:40:26+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 1404,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 4852,
+    "parsea": true,
+    "elementos": 63,
+    "textos": [
+      "α",
+      "α",
+      "TINSEL ALPHA"
+    ],
+    "colores": 23,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 3,
+      "stop": 12,
+      "radialGradient": 1,
+      "rect": 4,
+      "circle": 19,
+      "ellipse": 6,
+      "path": 14,
+      "text": 3
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "stealth/tinsel-alpha",
+    "motivo_fin": "stop",
+    "tokens_salida": 152
+  }
+}

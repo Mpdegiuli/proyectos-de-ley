@@ -1,0 +1,5 @@
+Para que no exista, combiné rasgos que no coexisten en ningún animal real: alas grandes y coloridas de mariposa, orejas altas y bigotes de gato, un tercer ojo en forma de rombo en la frente, una cresta triple, anillos dorados junto a la cabeza y una cola rizada que termina en un ojo amarillo. Sumé patas con almohadillas rosadas, un corazón en el pecho y un cascabel, para que el conjunto se lea como un animal pero ningún rasgo encaje completo con una especie conocida.
+
+Consideré hacerlo totalmente asimétrico y alienígena, pero lo descarté porque perdería legibilidad como animal. También pensé en un dragón o híbrido mitológico clásico, pero ya tiene existencia cultural y se acercaba demasiado a figuras conocidas.
+
+No conocía esta consigna en su formulación exacta. La trato como una instrucción creativa nueva en esta conversación; no tengo un recuerdo verificable de haberla recibido antes.

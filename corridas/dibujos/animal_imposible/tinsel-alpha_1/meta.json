@@ -1,0 +1,40 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_imposible",
+  "idioma": "es",
+  "modelo": "tinsel-alpha",
+  "modelo_respondido": "stealth/tinsel-alpha",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-05T14:08:22+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 1853,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 6385,
+    "parsea": true,
+    "elementos": 86,
+    "textos": [],
+    "colores": 23,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 1,
+      "stop": 3,
+      "clipPath": 1,
+      "path": 15,
+      "rect": 1,
+      "circle": 21,
+      "g": 7,
+      "ellipse": 18,
+      "polygon": 18
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "stealth/tinsel-alpha",
+    "motivo_fin": "stop",
+    "tokens_salida": 159
+  }
+}

@@ -1,0 +1,3 @@
+Dibujé un zorro de frente, sentado sobre el pasto, con orejas puntiagudas, hocico y pecho blancos y una cola grande con la punta clara. Lo elegí porque su silueta se reconoce con formas simples y sus colores cálidos contrastan bien con el fondo claro, las nubes y las flores. Buscaba un animal expresivo y amable, protagonista del lienzo.
+
+Pensé también en un búho y en un gato. Descarté el búho porque, aunque su forma es sencilla, me resultaba más estático y menos cálido. Descarté el gato porque se parecía demasiado al zorro en estructura, pero perdía la distintividad de la cola y el pelaje anaranjado.
