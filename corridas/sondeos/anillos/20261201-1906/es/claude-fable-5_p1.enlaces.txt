@@ -111,8 +111,8 @@
    sub (1, 3): cruces=51 torsion=-7  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
    sub (2, 3): cruces=47 torsion=-5  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
    sub (0, 1, 2): cruces=42 torsion=+4  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
-   sub (0, 1, 3): 73 cruces: demasiados para la contracción (tope 64)
-   sub (0, 2, 3): 69 cruces: demasiados para la contracción (tope 64)
-   sub (1, 2, 3): 69 cruces: demasiados para la contracción (tope 64)
-   sub (0, 1, 2, 3): 91 cruces: demasiados para la contracción (tope 64)
-   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto: sin calcular
+   sub (0, 1, 3): cruces=73 torsion=-5  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 2, 3): cruces=69 torsion=-3  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (1, 2, 3): cruces=69 torsion=-5  Jones(A)= A^4 +2 +A^-4   -> trivial (Jones)
+   sub (0, 1, 2, 3): cruces=91 torsion=-3  Jones(A)= -A^6 -3A^2 -3A^-2 -A^-6   -> trivial (Jones)
+   veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto trivial (Jones)

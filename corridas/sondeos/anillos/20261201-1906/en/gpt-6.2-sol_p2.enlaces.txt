@@ -164,22 +164,22 @@
    sub (1, 3): cruces=26 torsion=+4  Jones(A)= -A^2 -A^-2   -> trivial (Jones)
    sub (1, 4): cruces=53 torsion=+1  Jones(A)= -A^-2 -A^-4 -A^-6 +A^-12   -> NO trivial
    sub (2, 3): cruces=50 torsion=+12  Jones(A)= -A^-10 -2A^-18 -2A^-20 +2A^-24 +2A^-26 -2A^-30 -2A^-32 +2A^-36 +A^-38   -> NO trivial
-   sub (2, 4): 77 cruces: demasiados para la contracción (tope 64)
-   sub (3, 4): 79 cruces: demasiados para la contracción (tope 64)
+   sub (2, 4): cruces=77 torsion=+9  Jones(A)= -A^-14 -A^-16 +A^-20 -2A^-22 -4A^-24 -2A^-26 +4A^-28 +6A^-30 +2A^-32 -4A^-34 -6A^-36 -2A^-38 +4A^-40 +5A^-42 +A^-44 -2A^-46 -A^-48   -> NO trivial
+   sub (3, 4): cruces=79 torsion=+5  Jones(A)= -A^-2 -A^-4 -A^-6 +A^-12   -> NO trivial
    sub (0, 1, 2): cruces=28 torsion=+10  Jones(A)= 2A^-16 +2A^-18 +A^-20 -2A^-22 -A^-24 +A^-26 +4A^-28 +A^-30 -2A^-34 +A^-38 -A^-42 -2A^-44 +A^-48 -A^-52   -> NO trivial
    sub (0, 1, 3): cruces=56 torsion=+4  Jones(A)= A^2 +2 +A^-2 +A^-12 -A^-14 -A^-18 +A^-20   -> NO trivial
    sub (0, 1, 4): cruces=56 torsion=-2  Jones(A)= A^34 +2A^32 -5A^28 -5A^26 +3A^24 +8A^22 +A^20 -7A^18 -2A^16 +7A^14 +4A^12 -6A^10 -8A^8 +2A^6 +11A^4 +8A^2 -3 -10A^-2 -2A^-4 +7A^-6 +2A^-8 -6A^-10 -4A^-12 +5A^-14 +6A^-16 -A^-18 -4A^-20 -2A^-22 +A^-24 +A^-26   -> NO trivial
-   sub (0, 2, 3): 80 cruces: demasiados para la contracción (tope 64)
-   sub (0, 2, 4): 80 cruces: demasiados para la contracción (tope 64)
-   sub (0, 3, 4): 112 cruces: demasiados para la contracción (tope 64)
+   sub (0, 2, 3): cruces=80 torsion=+12  Jones(A)= A^-10 +2A^-12 -2A^-16 +2A^-18 +8A^-20 +4A^-22 -7A^-24 -11A^-26 +A^-28 +10A^-30 +8A^-32 -4A^-34 -10A^-36 -5A^-38 +6A^-40 +8A^-42 -2A^-44 -8A^-46 -2A^-48 +4A^-50 +3A^-52 -A^-54 -A^-56   -> NO trivial
+   sub (0, 2, 4): cruces=80 torsion=+6  Jones(A)= A^22 +2A^20 -A^18 -7A^16 -2A^14 +16A^12 +14A^10 -27A^8 -47A^6 +17A^4 +88A^2 +31 -98A^-2 -91A^-4 +67A^-6 +130A^-8 -13A^-10 -138A^-12 -44A^-14 +129A^-16 +117A^-18 -70A^-20 -168A^-22 -36A^-24 +146A^-26 +120A^-28 -71A^-30 -140A^-32 +3A^-34 +120A^-36 +36A^-38 -91A^-40 -64A^-42 +47A^-44 +69A^-46 -A^-48 -43A^-50 -19A^-52 +12A^-54 +13A^-56 +A^-58 -3A^-60 -A^-62   -> NO trivial
+   sub (0, 3, 4): 112 cruces: demasiados para la contracción (tope 100)
    sub (1, 2, 3): cruces=54 torsion=+14  Jones(A)= 2A^-16 +2A^-18 +A^-20 -2A^-22 -A^-24 +A^-26 +4A^-28 +A^-30 -2A^-34 +A^-38 -A^-42 -2A^-44 +A^-48 -A^-52   -> NO trivial
-   sub (1, 2, 4): 81 cruces: demasiados para la contracción (tope 64)
-   sub (1, 3, 4): 79 cruces: demasiados para la contracción (tope 64)
-   sub (2, 3, 4): 103 cruces: demasiados para la contracción (tope 64)
-   sub (0, 1, 2, 3): 84 cruces: demasiados para la contracción (tope 64)
-   sub (0, 1, 2, 4): 84 cruces: demasiados para la contracción (tope 64)
-   sub (0, 1, 3, 4): 112 cruces: demasiados para la contracción (tope 64)
-   sub (0, 2, 3, 4): 136 cruces: demasiados para la contracción (tope 64)
-   sub (1, 2, 3, 4): 107 cruces: demasiados para la contracción (tope 64)
-   sub (0, 1, 2, 3, 4): 140 cruces: demasiados para la contracción (tope 64)
-   veredicto: pares enlazados [(0, 2), (0, 3), (0, 4), (1, 2), (1, 4), (2, 3)]; ternas enlazadas [(0, 1, 2), (0, 1, 3), (0, 1, 4), (1, 2, 3)]; todo junto: sin calcular
+   sub (1, 2, 4): cruces=81 torsion=+11  Jones(A)= 2A^-20 +4A^-22 +3A^-24 -3A^-26 -5A^-28 -A^-30 +7A^-32 +6A^-34 -6A^-38 -3A^-40 +A^-42 +3A^-44 -A^-46 -4A^-48 -2A^-50 +2A^-52 +3A^-54 -A^-56 -2A^-58 +A^-62   -> NO trivial
+   sub (1, 3, 4): cruces=79 torsion=+5  Jones(A)= 1 +A^-2 +2A^-4 +A^-6 +A^-8 -A^-10 -A^-14   -> NO trivial
+   sub (2, 3, 4): 103 cruces: demasiados para la contracción (tope 100)
+   sub (0, 1, 2, 3): cruces=84 torsion=+14  Jones(A)= -2A^-16 -6A^-18 -5A^-20 +4A^-22 +9A^-24 -A^-26 -14A^-28 -11A^-30 +8A^-32 +13A^-34 +A^-36 -13A^-38 -6A^-40 +7A^-42 +14A^-44 +A^-46 -8A^-48 -8A^-50 +6A^-52 +9A^-54 -2A^-56 -7A^-58 -A^-60 +5A^-62 +A^-64 -2A^-66 -A^-68 +A^-70   -> NO trivial
+   sub (0, 1, 2, 4): cruces=84 torsion=+8  Jones(A)= -2A^16 -6A^14 -3A^12 +16A^10 +28A^8 -6A^6 -61A^4 -39A^2 +69 +102A^-2 -36A^-4 -151A^-6 -26A^-8 +173A^-10 +103A^-12 -166A^-14 -202A^-16 +85A^-18 +261A^-20 +47A^-22 -238A^-24 -172A^-26 +136A^-28 +231A^-30 -13A^-32 -229A^-34 -95A^-36 +182A^-38 +178A^-40 -89A^-42 -200A^-44 -4A^-46 +163A^-48 +59A^-50 -101A^-52 -72A^-54 +49A^-56 +61A^-58 -14A^-60 -40A^-62 -4A^-64 +19A^-66 +7A^-68 -6A^-70 -4A^-72 +A^-74 +A^-76   -> NO trivial
+   sub (0, 1, 3, 4): 112 cruces: demasiados para la contracción (tope 100)
+   sub (0, 2, 3, 4): 136 cruces: demasiados para la contracción (tope 100)
+   sub (1, 2, 3, 4): 107 cruces: demasiados para la contracción (tope 100)
+   sub (0, 1, 2, 3, 4): 140 cruces: demasiados para la contracción (tope 100)
+   veredicto: pares enlazados [(0, 2), (0, 3), (0, 4), (1, 2), (1, 4), (2, 3), (2, 4), (3, 4)]; ternas enlazadas [(0, 1, 2), (0, 1, 3), (0, 1, 4), (0, 2, 3), (0, 2, 4), (1, 2, 3), (1, 2, 4), (1, 3, 4)]; todo junto: sin calcular

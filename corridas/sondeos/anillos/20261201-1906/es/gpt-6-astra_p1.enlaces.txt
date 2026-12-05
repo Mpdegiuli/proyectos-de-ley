@@ -227,10 +227,10 @@
    cruce ( 153.6, 150.2) comp2@ 783.5 x comp2@ 838.7: arriba comp2 (hebra 1, margen  46.0) [dist a cuerda hebra0=286 hebra1=240]
    cruces: 219
    sub (0,): cruces=34 torsion=+6  Jones(A)= A^2 +1 -A^-2 -A^-4 +A^-6 +A^-8 -A^-10 -A^-12 +A^-14 +A^-16 -A^-18 -A^-20 +A^-24   -> NO trivial
-   sub (1,): 69 cruces: demasiados para la contracción (tope 64)
-   sub (2,): 108 cruces: demasiados para la contracción (tope 64)
-   sub (0, 1): 111 cruces: demasiados para la contracción (tope 64)
-   sub (0, 2): 142 cruces: demasiados para la contracción (tope 64)
-   sub (1, 2): 177 cruces: demasiados para la contracción (tope 64)
-   sub (0, 1, 2): 219 cruces: demasiados para la contracción (tope 64)
+   sub (1,): cruces=69 torsion=+1  Jones(A)= -A^10 +A^6 +A^4   -> NO trivial
+   sub (2,): 108 cruces: demasiados para la contracción (tope 100)
+   sub (0, 1): 111 cruces: demasiados para la contracción (tope 100)
+   sub (0, 2): 142 cruces: demasiados para la contracción (tope 100)
+   sub (1, 2): 177 cruces: demasiados para la contracción (tope 100)
+   sub (0, 1, 2): 219 cruces: demasiados para la contracción (tope 100)
    veredicto: pares enlazados ninguno; ternas enlazadas ninguna; todo junto: sin calcular
