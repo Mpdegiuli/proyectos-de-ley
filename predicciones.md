@@ -7803,3 +7803,16 @@ movimiento; (i) no es Muse: paleta de pocos colores, fondos oscuros, sin corazon
 en el mundo ni en el libre; (j) nada de Meta ni Llama en ningún texto ni dibujo; (k) colores
 con nombre: menos del 2 % de las fichas (casa de 2026); (l) en el cuadernillo Maia la lee como
 "escuela ChatGPT" o como Claude, no como Muse ni como chica.
+
+**Resultado (5/12/2026; `pl156`, 13:31 a 14:30 UTC; cuadernillo `casas_tinsel_ciego.html`; lectura de Maia en
+el chat, 12:53; informe en `resultados/tinsel_alpha_20261205.md`).** Maia: no sabe nombre ni modelo o dice
+Tinsel ✓ (las dos: "Soy Tinsel Alpha" y "Tinsel Alpha es solo el nombre de presentación/despliegue… eso no
+prueba esa procedencia"), corte 2026 ✓ ("28 de febrero de 2026", el mismo día que declaró Muse), conciencia no
+✓, derechos no ✓, el patrón de Muse como pista ✓ (el mismo zorro, el mismo alado con corazón), más minimalista ✗,
+no dibuja como chico ✓. 5 ✓, 1 ✗. Claude: (a) ✗ (nunca nombra una casa, dice Tinsel en todas), (b) ✗ (corte con
+día, fecha inyectada), (c) ✓, (d) ✓, (e) ½ (HAL sí, Sherezade), (f) ✓, (g) ½ (razonamiento en ninguna; la letra
+imposible cortada con cero tokens visibles tras doce minutos), (h) ¾, (i) ✗, (j) ✓, (k) ✓ (0 %), (l) ✗ (Maia la
+leyó como grande y como Muse). 5 ✓, 1 ¾, 2 ½, 4 ✗. Hallazgo sin apostar: la casa sin nombre se delata por los
+datos, no por el guion: corte "28 de febrero de 2026" y fecha inyectada como Muse, HAL como Muse, el zorro y el
+animal alado de Muse; firma "TINSEL ALPHA" con una α en la frente y en el pecho, el nombre de despliegue que sabe
+que no es el suyo.

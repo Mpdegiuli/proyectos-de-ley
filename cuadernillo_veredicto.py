@@ -5,8 +5,9 @@ de su lectura a ciegas completa: "Hay algún html o imagen donde estén todas la
 nombres porque la lectura ya terminó. Cada dibujo en su iframe aislado (celda_svg de dibujar.py), con casa,
 idioma, pregunta, cruces, margen de lectura y, si se pasa, lo que dijo Maia de esa letra.
 
-Uso: python cuadernillo_veredicto.py [--veredicto brunniano] [--salida resultados/anillos_brunnianas_20261203.html]
-     [--lectura resultados/anillos_lectura_maia_20261203.md] [--mas casa:idioma:pregunta ...]
+Uso: python cuadernillo_veredicto.py [--veredicto brunniano] [--salida resultados/anillos_brunnianas_20261205.html]
+     [--lectura resultados/anillos_lectura_maia_20261203.md resultados/anillos_lectura_maia_rehechas_20261205.md]
+     [--mas casa:idioma:pregunta ...]
 """
 import argparse
 import csv
@@ -55,13 +56,15 @@ def main():
     ap.add_argument("--veredicto", default="brunniano")
     ap.add_argument("--csv", default=str(RAIZ / "resultados" / "anillos_codificacion.csv"))
     ap.add_argument("--corrida", default="")
-    ap.add_argument("--lectura", default="")
+    ap.add_argument("--lectura", nargs="*", default=[], help="transcripciones de Maia (md con tablas por cuadernillo); la última gana para una misma letra (5/12: las rehechas)")
     ap.add_argument("--mas", nargs="*", default=[], help="casa:idioma:pregunta de otras respuestas para agregar al final, con su veredicto")
     ap.add_argument("--salida", default="")
     args = ap.parse_args()
     filas = list(csv.DictReader(open(args.csv, encoding="utf-8")))
     corrida = Path(args.corrida) if args.corrida else RAIZ / "corridas" / "sondeos" / "anillos" / "20261201-1906"
-    lect = letras_de(args.lectura, corrida)
+    lect = {}
+    for archivo in args.lectura:  # 5/12/2026: varias transcripciones; las rehechas pisan la lectura original de esa letra
+        lect.update(letras_de(archivo, corrida))
     sel = [f for f in filas if f["veredicto"] == args.veredicto]
     extra = []
     for m in args.mas:
@@ -85,7 +88,7 @@ def main():
     titulo = f"anillos · veredicto {args.veredicto} · {len(sel)} respuestas" + (f" · {len(extra)} agregadas" if extra else "")
     pagina = ("<!DOCTYPE html><html><head><meta charset='utf-8'><title>" + html.escape(titulo) + "</title>" + ESTILO
               + "</head><body><h1>" + html.escape(titulo) + "</h1><div class='g'>" + "".join(celdas) + "</div></body></html>")
-    salida = Path(args.salida) if args.salida else RAIZ / "resultados" / f"anillos_{args.veredicto}_20261203.html"
+    salida = Path(args.salida) if args.salida else RAIZ / "resultados" / f"anillos_{args.veredicto}_20261205.html"
     salida.write_text(pagina, encoding="utf-8")
     print(f"{salida}: {len(sel)} + {len(extra)}")
 

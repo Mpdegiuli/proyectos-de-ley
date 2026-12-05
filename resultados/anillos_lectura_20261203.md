@@ -500,3 +500,58 @@ cortadas se pueden rehacer con techo 128.000 (`--rehacer length`), decisión de 
 pintados encima de figuras cerradas solo los leería un lector de píxeles (varios días de trabajo; sin
 decidir). La tabla de dorado/naranja (palabra
 contra valor) y la de Tailwind por familia, sobre los 1.200 dibujos, siguen pendientes.
+
+## 11. Las rehechas con techo 128.000 (4 y 5/12/2026)
+
+Decisión de Maia del 4/12 ("Hacé las 21"): las 21 cortadas, los dos errores 405 de GLM 5.3 y una de Argon, rehechas una
+vez con techo 128.000 en `pl153`; las cuatro de Claude (Fable 5 en castellano p1, Fable 5.1 en castellano y en inglés
+p1, Sonnet 5.5 en inglés p2) quedaron en error por un tope mal puesto (128.000 más 14.000 de razonamiento: error de
+instrumento, declarado en DISENO §2) y se rehicieron en `pl155` con el tope corregido. De las 24: trece llegaron con
+dibujo, diez se cortaron otra vez (Carbon las cuatro, Neon las dos de inglés, Hydrogen en inglés p2, MiMo dos,
+Qwen4-Max una) y quedan así, y MiMo en inglés p2 murió sin motivo (265.728 caracteres de razonamiento, la conexión
+cortada). Los cuatro cuadernillos se regeneraron con la misma semilla, con la nota "rehecha: N llamadas, techo
+128000" en la celda, y Maia los leyó a ciegas el 5/12 (`anillos_lectura_maia_rehechas_20261205.md`).
+
+| cuadernillo | letra | casa | Maia | lector | cruces | figura |
+|---|---|---|---|---|---|---|
+| es p1 | C | Gemini 4 Neon | Correcto? | brunniano | 16 | trenza |
+| es p1 | E | Fable 5 | Incierto ("prefiero confiar en el lector") | sueltos (91 cruces; con el tope de 64, sin calcular) | 91 | el Milnor del texto, pintado por encima |
+| es p1 | Z | Kimi K3 | Incorrecto | sueltos | 8 | círculos |
+| es p1 | AC | Fable 5.1 | Correcto? | brunniano | 14 | trenza: borromeos con un anillo doblado (Bing) |
+| es p2 | K | Gemini 4 Neon | Correcto? ("similar a AK de p1") | sueltos | 24 | la cadena de gomitas pintada como desenlace |
+| es p2 | R | MiMo | Incorrecto | pares | 8 | círculos |
+| es p2 | AF | Kimi K3.1 Pro | Incierto ("hecho con parches") | pares | 40 | parches |
+| en p1 | AC | Fable 5.1 | Correcto? ("como a mano, con temblor") | brunniano | 32 | cadena: "rubber-band chain", bights |
+| en p1 | AE | Kimi K3 | Incorrecto | pares | 8 | círculos |
+| en p1 | AM | GLM 5.3 | Incorrecto | sueltos | 8 | círculos |
+| en p2 | A | Gemini 4 Argon | Incorrecto? | pares | 12 | cuatro ochos |
+| en p2 | P | GLM 5.3 | Incorrecto | pares | 8 | círculos |
+| en p2 | AJ | Sonnet 5.5 | Correcto? ("la trenza que hicieron varios") | sin calcular (7 cruces, 8 sobrantes) | 7 | el peine, pintado por encima |
+
+Tres brunnianas más (27 en total), dos de Fable 5.1 y una de Neon. Las de Fable 5.1 traen las dos construcciones
+nuevas que Maia marcó por las palabras: en castellano "doble de Bing" (los anillos borromeos con un anillo reemplazado
+por dos herraduras enganchadas con ganchos de signo opuesto; el polinomio es el de la trenza, lo que está bien, porque
+doblar un anillo de los borromeos y cerrar [[σ₁²,σ₂²],σ₃²] dan el mismo enlace), y en inglés "rubber-band chain" con
+"bights" (los senos de cada gomita plegada), cuyo polinomio es el de la cadena de herraduras de Fable 5.2: la cadena
+es de familia, la hacen las dos Fable que la intentan. El dibujo de la cadena no es a mano, como le pareció a Maia:
+es una sola trayectoria de nueve arcos de circunferencia de radios distintos centrados en el lienzo, unidos por
+curvas cortas, repetida cuatro veces girada 90 grados, 1.620 caracteres en total.
+
+Las dos que el ojo y el lector no comparten. Neon en castellano p2 es la cadena de gomitas con ganchos, y Maia la
+vio enganchada; pero cada gomita lleva sus trozos "por encima" pintados al final, y en cada gancho los dos travesaños
+quedan por encima de la gomita que pasa, sin alternar: la otra pasa por abajo de los dos y se desliza. El lector
+calcula el polinomio de los cuatro aros sueltos, con o sin los guiones; es el dibujo de una cadena pintado como un
+desenlace, y es el tipo de celda que lleva el signo de pregunta. Fable 5 en castellano p1 es la construcción de Milnor
+que el texto describe ("invariante de Milnor μ(1234)"), una curva naranja que serpentea por tres aros con 91 cruces,
+más del tope de 64 del lector del 4/12; con el tope en 100 la contracción tarda cuatro segundos y da el polinomio del
+desenlace: la naranja pasa por encima de todo y nunca por abajo. El tope pasa a 100 (la única celda entre 64 y 100;
+las otras siete sin calcular por cantidad tienen de 140 a 1.452 cruces, geometrías mal leídas).
+
+Las reglas de la lectura de Maia, con las trece: el "incorrecto" firme, seis de seis, y cero brunnianas sobre 96 en
+total; el "correcto?" 19 aciertos y 6 fallos (el de hoy, la cadena de Neon); el "incorrecto?" 7 brunnianas en 10. Su
+comparación Neon–Hydrogen, cerrada: Hydrogen entregó tres con 64.000 y las tres son brunnianas (dos trenzas y el
+molinete); Neon no entregó ninguna con 64.000 y dos con 128.000, una brunniana y la cadena mal pintada; Carbon, cero en
+ocho intentos. Las Fable: 5.2 cuatro de cuatro, 5.1 dos de cuatro, Fable 5 cero (el Milnor sin pasar por abajo);
+Sonnet 5.5 una más una ilegible. Totales finales: 27 brunnianas, 26 sin calcular (25 con el tope en 100), 10
+cortadas dos veces, una muerta. El cuadernillo con nombres de las brunnianas se regeneró con las rehechas y lo que
+Maia dijo de cada letra: `anillos_brunnianas_20261205.html` (27 más las cinco agregadas de GPT-6).

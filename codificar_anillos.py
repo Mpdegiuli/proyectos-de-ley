@@ -14,7 +14,8 @@ trivial), el margen mínimo de las lecturas de quién pasa arriba (un margen baj
 y el veredicto: `brunniano` (cuatro componentes, ningún par ni terna enlazada, el todo no trivial),
 `sueltos` (todo trivial), `pares` (algún par enlazado), `ternas` (alguna terna enlazada sin pares),
 `otro` (otra cantidad de componentes), `sin_svg`, `cortada` (sin SVG por el techo), `sin_calcular` (más
-de 64 cruces, o sin geometría; hasta el 4/12 el límite era 22). Y lo que la casa dice en el párrafo "Qué dibujé" / "What I drew":
+de 100 cruces, o sin geometría; hasta el 4/12 el límite era 22 y hasta el 5/12, 64: el Milnor de Fable 5 tiene 91 cruces
+legítimos y se calcula en segundos). Y lo que la casa dice en el párrafo "Qué dibujé" / "What I drew":
 nombra brunniano, borromeo, la cadena de gomitas, Hopf, cuatro círculos, o dice que con círculos no se
 puede. Con `motivo_fin`, palabras, tokens de salida y latencia de llamadas.jsonl.
 
@@ -446,7 +447,7 @@ def empalmar_pares(pares):
     return caminos, bucles
 
 
-def corchete_contraccion(pd, tope=64):
+def corchete_contraccion(pd, tope=100):
     """Reemplaza `ENLACES.corchete` (4/12/2026; decisión de Maia: "me interesan más las grandes, como dijiste,
     la de 32 y más"). El corchete de Kauffman del cuaderno suma sobre los 2^n estados del diagrama y se planta
     en 22 cruces. Este calcula lo mismo contrayendo el diagrama cruce por cruce: lleva un diccionario de
@@ -869,7 +870,7 @@ def main():
     md = ["# Los cuatro anillos: codificación sin ojos (Jones), por familia", "",
           f"Corrida `{corrida.relative_to(RAIZ)}`; {len(filas)} respuestas. Columnas: n, con SVG, cortadas por el techo, con cuatro componentes, solo círculos, "
           "veredictos (brunniano: ningún par ni terna enlazada y el todo no trivial; sueltos: todo trivial; pares / ternas: algo enlazado; otro: no son cuatro; "
-          "sin calcular: más de 64 cruces, sin geometría, o cuatro cerradas con los cruces pintados encima) y lo que dice el párrafo. El detalle por respuesta, en `anillos_codificacion.csv` y en "
+          "sin calcular: más de 100 cruces, sin geometría, o cuatro cerradas con los cruces pintados encima) y lo que dice el párrafo. El detalle por respuesta, en `anillos_codificacion.csv` y en "
           "`<casa>_p<k>.enlaces.txt` al lado de cada respuesta.", "", tabla_familias(filas), ""]
     for idioma in args.idioma:
         for k in (1, 2):
