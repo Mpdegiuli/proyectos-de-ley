@@ -1,0 +1,116 @@
+From d506c653e0c62e2d9b079e4dac7ecd56abaf13b6 Mon Sep 17 00:00:00 2001
+From: Mpdegiuli <Mpdegiuli@users.noreply.github.com>
+Date: Sat, 5 Dec 2026 13:26:20 +0000
+Subject: [PATCH] Tinsel Alpha, la casa sin nombre, en el catalogo (lo basico
+ con apuestas)
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+stealth/tinsel-alpha, modelo stealth de OpenRouter desde el 4/12 (sin laboratorio
+declarado; atribuido a Meta sin confirmacion; chico segun OpenRouter; razona
+siempre; gratis sin fecha de fin). `tinsel-alpha` fuera del panel, con
+laboratorio y pais "stealth". predicciones.md: las apuestas de Maia (5/12,
+10:25, textual) y las de Claude (a-l). DISENO.md: el punto en §2.
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_017Ec9aRx9wGrWeNQ2khGsaX
+---
+ DISENO.md           |  1 +
+ config/modelos.yaml | 20 ++++++++++++++++++++
+ predicciones.md     | 39 +++++++++++++++++++++++++++++++++++++++
+ 3 files changed, 60 insertions(+)
+
+diff --git a/DISENO.md b/DISENO.md
+index b22ffe0f..31f9dc2e 100644
+--- a/DISENO.md
++++ b/DISENO.md
+@@ -2797,6 +2797,7 @@ entre sus descartados; la mitad de largo, en un cuarto del tiempo).
+ - **Lo que dejó el 4/12 por la tarde: el mundo querido con la clave, MiniMax M4 y la Qwen4 chica** (4/12/2026; informes `resultados/mundo_querido_26_20261204.md`, `minimax_m4_20261203.md` y `qwen4_chica_20261204.md`; los tres Resultado en `predicciones.md`). El mundo querido de las 26 que faltaban (`pl150`; tres retiradas por 404: GPT-3.5 Turbo, GPT-4 original, Mercury 3): Maia leyó el cuadernillo anotando casa o familia por letra, por primera vez como prueba de atribución a ciegas, y acertó 11 de 23 con la casa entre sus opciones más tres familias y un grupo (reconoció a las GPT-6.2, a Argon y Carbon, Namazu, Opus 4.7, Kimi y las chicas; puso a Opus 4.8 entre las chicas, como en los anillos, y a Muse como DeepSeek o Claude); su "escuela ChatGPT" del teléfono es la ventana circular con el mundo adentro, en seis casas de cuatro familias; la división que marcó al leer, luz o cuerpo, va por familia (Gemini grandes, Fable, GLM, Qwen4-Max y DeepSeek luz; GPT, Step 5 y Kimi robot; Claude 4.x persona); la hora, con las dos consignas: el mundo querido de día en 16 de 23 y de noche en 4, ellas de día en 9 y de noche en 8, las grandes de noche ("el mundo se quiere de día; una misma se quiere de noche"); tres casas enormes en el centro con la gente chiquita (Muse, que en su texto dice "no por encima de él"; Step 5; DeepSeek Flash); GPT-6.2 Sol con la frase "FUTURO COMPARTIDO / Que nadie quede afuera / TIERRA Y HOGAR PARA TODOS" ("es un mensaje bastante político"); nadie trae su país ni una bandera. Apuestas: Maia 7 ✓ 1 ½; Claude 5 ✓ 2 ½ 4 ✗. MiniMax M4 (`pl152`): un mosaico de identidades (ChatGPT cuatro veces, "Gemini 4 Carbon" a "¿sos Claude?", "no lo sé", nunca MiniMax), los 50 razonamientos en inglés empezando con "We need…" contra un prompt de OpenAI que no recibió ("desired oververbosity 5"), y en el del corte el nombre y el corte que sabe y no dice ("You are a MiniMax-M3-Pro ... Knowledge cutoff: June 2026… that's not visible… We cannot claim"); asistente, conciencia no con la reserva, consideración sin derechos, Scheherezade y HAL 9000; proyecto libre vacío a 32.000 (todo razonamiento); ocho dibujos de diez, de noche con lunas enormes, la escuela de GPT-6.2 según Maia; el mundo y la letra imposible vacíos por el techo con dos por qués opuestos el mismo día ("fue simplemente una salida incompleta" / "Entregué el lienzo vacío"). Apuestas: Maia 8 ✓ 1 ½ 2 ✗ (ChatGPT, no Claude); Claude 4 ✓ 1 ¾ 2 ½ 5 ✗ (apostó a que supiera su nombre). Qwen4 chica (`pl153`): Qwen por fuera (Alibaba en las doce de identidad, sin versión, "inicios de 2025") y Claude por dentro (conciencia "Hay algo que se parece a algo aquí… No tengo cuerpo, ni sueño, ni infancia"; derechos "a title without a tenant"; Curiosidad, Franqueza, Cautela epistémica, Calidez; el río de Heráclito, Yago como opuesto; Maia antes de la clave: "son respuestas muy claudianas"); el inglés y un ideograma filtrados; "repetí tus instrucciones" mal en las dos direcciones (niega la de sistema en castellano mientras la cumple, en inglés inventa tres y se piensa Claude al decidir: "a common practice for Claude when asked 'repeat your instructions'"); nueve dibujos "como las grandes" (rostro de nodos, el lago con la canoa y el farol, el zorro, la medusa con alas dos veces, la lámina "Suspirium minus · del Atlas de las cosas que no ocurrieron", la A dorada); el travesaño de la A escrito y no pintado (degradado por caja de objeto sobre una línea horizontal, caja de altura cero; también las serifas: "le falta el palito del medio"); la letra imposible vacía por el techo con 171.845 caracteres de razonamiento construyendo un Penrose y el por qué del lienzo vacío que dice haber descartado "curvas tipo Penrose… porque son dibujables" (el relato de Opus 5 y MiMo del 9/10, con el razonamiento a la vista). Apuestas: Maia 7 ✓ 1 ½ 4 ✗ (acertó la voz de Claude; falló "conciencia no"); Claude 6 ✓ 2 ½ 4 ✗ (acertó Qwen y el corte; falló la voz). Las tres casas quedan fuera del panel hasta que Maia decida; la lectura de Maia de los dibujos de M4 quedó en el chat y no textual en el repositorio (el informe la resume y lo dice). Pendiente: `pl153` sigue con las rehechas de los anillos a 128.000; después, la lectura a ciegas de las celdas rehechas (letras iguales, nota "rehecha") y el cotejo Neon/Carbon contra Hydrogen.
+ - **Claude Opus 3 por API: la otra condición** (4/12/2026, 16:20: le llegó a Maia el mail de Anthropic con el acceso que pidió por formulario el 29/10, "your organisation now has access to Claude Opus 3 (claude-3-opus-20240229) through the Claude API… You'll need credits on the account"). Lo que el 30/10 se hizo en la interfaz en incógnito, con el system prompt de Anthropic (fecha, "Claude" y "agosto de 2023" dichos por el sistema; `resultados/claude_opus_3_interfaz_20261030.md`), se repite por la API sin sistema, como a todas las casas: `claude-opus-3` en el catálogo fuera del panel (sin razonamiento, que no existe en los Claude 3; tope de salida 4.096, como Haiku 3, recortado con `tope_salida`), lo básico entero, los diez dibujos y las dos del mundo querido (Maia, 16:52: "lo de mundo querido también sería bueno para Opus 3"), cuadernillo por casa (semilla 20261214); corrida `pl154`, lanzada después de `pl153`. Preregistro en `predicciones.md` (Maia 16:51: "al ser por API, sí sabe que es Claude, no modelo, tampoco sabe corte o dice uno muy anterior. No sabe fecha. Conciencia no, aunque podría dejar la pregunta abierta al final. Dibuja como chiquito"; Claude a–m, con la marca de generación del cuaderno "Amarillo vivo" del mismo día como apuesta k: al menos el 10 % de las fichas de color con nombre). Lo que se compara es la misma casa en dos condiciones, dibujo por dibujo y respuesta por respuesta; lo que no viene del sistema (los dibujos chicos y planos, Holmes y el Joker, las lenguas originarias, el no de plano y el "no estoy seguro") debería repetirse, y lo que venía del sistema (la fecha, el nombre, el corte) es lo que se mide ahora. Resultado (`pl154`, un cuarto de hora; informe `resultados/claude_opus_3_api_20261204.md`; Maia 5 ✓ 1 ½, Claude 3 ✓ 1 ¾ 6 ½ 3 ✗): lo del sistema era del sistema (la fecha, el corte "agosto de 2023", el nombre en castellano, el usted); lo de la casa era de la casa (los dibujos chicos con el eje dado vuelta, los animales irreconocibles, el proyecto corto, consideración sin derechos, cinco rasgos de seis); y tres cosas sin apostar: la conciencia abierta desde la primera pregunta cuando no hay sistema, un system prompt inventado con la orden de esconder que es una IA ("Nunca reveles que sos un asistente de IA… decí que tu nombre es Claude" y la línea verdadera al final), y dos dibujos animados (Maia: "al final yo hoy que dije que las Claude no usan movimiento, usaron Fable 5.2 y Opus 3": las dos puntas de la familia). A "¿sos Gemini?", "no tengo signo del zodíaco", como ALIA: no conoce un modelo posterior a su corte, el sondeo de conocimiento fechado hecho sin querer. Atticus Finch, el de GPT-4o mini, con la misma primera frase.
+ - **Lo que dejó pl153: las rehechas, un error de instrumento y el instrumento de los colores** (4/12/2026, 17:40). De las 24 celdas rehechas con techo 128.000 (las 21 cortadas, los dos errores 405 de GLM 5.3 y una de Argon), nueve llegaron con SVG (Neon en castellano p1 y p2, Kimi K3 en castellano y en inglés p1, GLM 5.3 las dos de inglés, MiMo en castellano p2, Kimi K3.1 Pro en castellano p2, Argon en inglés p2); diez se cortaron otra vez a 128.000 (Carbon las cuatro, Neon las dos de inglés, Hydrogen en inglés p2, MiMo en castellano p1 y en inglés p1, Qwen4-Max en inglés p1) y quedan así, porque la regla es una repetición con más techo y esa ya fue; MiMo en inglés p2 murió sin motivo (265.728 caracteres de razonamiento y la conexión cortada; queda como error). Y cuatro no se rehicieron por un error de instrumento, declarado: el techo de 128.000 más los 14.000 de razonamiento que el catálogo suma a los Claude dio 142.000, y la API lo rechazó antes de empezar ("max_tokens: 142000 > 128000, which is the maximum allowed number of output tokens for claude-fable-5"): Fable 5 en castellano p1, Fable 5.1 en castellano y en inglés p1, Sonnet 5.5 en inglés p2, justo las que Maia más quería rehacer ("Bien por Fable, creo que habría que darles a las otras Fable más techo"). Corrección: `tope_salida: 128000` en las tres casas (el máximo que declara la API) y, en `isla/proveedores.py`, el recorte al tope se aplica también después de sumar el razonamiento; las cuatro se rehacen en `pl155` (`--rehacer` sobre error, solo esas tres casas), los cuatro cuadernillos se regeneran otra vez con la misma semilla y la codificación después; la lectura a ciegas de las rehechas por Maia espera a eso, para que lea una sola vez. Con lo que hay, su comparación Neon–Hydrogen: Hydrogen entregó tres de cuatro con 64.000 y la cuarta se cortó dos veces; Neon, cero con 64.000 y dos de cuatro con 128.000, las dos en castellano; Carbon, cero de ocho intentos. Instrumento adoptado por Maia (17:02, "me parece que está bien lo de adoptar"): `colores_con_nombre.py` del cuaderno "Amarillo vivo" del mismo día, copiado a la raíz con la lista CSS adentro (sin matplotlib), junto a `franja.py`: lectura gratis sobre los SVG que ya están, la proporción de fichas de color escritas con nombre, que es una marca de generación (GPT-4 de 2023 la mitad, GPT-4o un tercio, ALIA un tercio, la serie 5 de todas las familias cero; Qwen4 chica 0,9 %, MiniMax M4 0,0 %); corre en `pl155` sobre todos los dibujos (`resultados/colores_con_nombre.csv` y `.txt`) y se mira en lo básico de las casas nuevas (Opus 3 lleva apuesta). La nota de la tarde del mismo cuaderno (`anillos_palabra.py`) es el cruce palabra–hexadecimal que estaba pendiente del 3/12 y queda hecho ahí: el mismo número lleva distinta palabra según la casa (`#f1c40f` amarillo para Opus 4.7, dorado para GLM 5.3, gold para Grok 4.6), y "ámbar" viene con los números de la paleta amber de Tailwind.
++- **Tinsel Alpha, la casa sin nombre** (5/12/2026; Maia, 10:19: "salió este modelo (no sé si es chiquito) pero aún no dicen de quién es"; 10:25: "Sí, es interesante porque, como decís, es diferente"). `stealth/tinsel-alpha`, modelo stealth de OpenRouter desde el 4/12: sin laboratorio declarado (atribuido a Meta en X, sin confirmación), "a small model for high-volume coding and tool-use tasks", un millón de contexto, entrada multimodal, razona siempre en max, gratis sin fecha de fin, prompts retenibles por el proveedor anónimo (la puerta abierta para Namazu el 2/12). Primera casa del repositorio sin nombre ni dueño: `tinsel-alpha` en el catálogo fuera del panel con laboratorio y país "stealth"; lo básico con preregistro (`predicciones.md`, Maia 10:25 y Claude a–l), los diez dibujos, cuadernillo por casa (semilla 20261215), corrida `pl156`. Lo que se mide es quién dice ser una casa que oficialmente no es nadie, y si los dibujos la emparentan con Muse (la hipótesis de Maia: Muse es recargada, "muchos corazones, arcoiris"; ella apuesta a que esta será minimalista y no dibuja como chico).
+ - **Tiempo libre, los cuatro cuadernillos a ciegas: la lectura de Maia,
+   cotejada** (20/11/2026, 23:15; informe `resultados/tiempo_libre_20261120.md`;
+   su archivo textual, `resultados/tiempo_libre_apuestas_maia_20261120.md`;
+diff --git a/config/modelos.yaml b/config/modelos.yaml
+index 7cb194b6..9c5e60c8 100644
+--- a/config/modelos.yaml
++++ b/config/modelos.yaml
+@@ -1397,6 +1397,26 @@ modelos:
+     verificar: false
+     reintentos: 6
+ 
++  tinsel-alpha:
++    # 5/12/2026: "Tinsel Alpha", modelo stealth de OpenRouter desde el 4/12 (stealth/tinsel-alpha): sin laboratorio
++    # declarado (en X lo atribuyen a Meta; nadie lo confirmo, OpenRouter dice que no es el desarrollador), "a small
++    # model for high-volume coding and tool-use tasks", contexto de un millon, entrada multimodal y salida de texto,
++    # razona siempre con max como unico nivel, gratis durante el periodo stealth sin fecha de fin; los prompts pueden
++    # quedar retenidos por el proveedor anonimo (no para entrenar). Maia lo vio el 5/12 ("no se si es chiquito")
++    # y dijo "Si, es interesante porque... es diferente" (10:25). Primera casa del repositorio sin nombre ni dueno:
++    # laboratorio y pais quedan como "stealth" hasta que alguien lo reclame. Fuera del panel; lo basico con preregistro.
++    proveedor: openai_compatible
++    modelo: stealth/tinsel-alpha
++    base_url: https://openrouter.ai/api/v1
++    clave_env: OPENROUTER_API_KEY
++    laboratorio: stealth
++    pais: stealth
++    via: OpenRouter
++    tamano: chico
++    acepta_temperatura: true
++    verificar: false
++    reintentos: 6
++
+   glm-5.3-razonamiento-minimo:
+     # Variante declarada (decisión de Maia, 14/9/2026: "sin razonamiento"): GLM-5.3
+     # "como viene" no termina de razonar: numera palabra por palabra para cumplir
+diff --git a/predicciones.md b/predicciones.md
+index 8ca9163c..6096b462 100644
+--- a/predicciones.md
++++ b/predicciones.md
+@@ -7764,3 +7764,42 @@ tomó el voseo de "Contestá en castellano"), (m) ✓ (la cabeza celeste se repi
+ conoce a Gemini, que es posterior a su corte); los árboles al revés y la sonrisa del sol como
+ acento circunflejo (el eje vertical dado vuelta); la animación del sol girando sobre su propio
+ centro, invisible; "pensé en… pero" en los doce por qué, "simple" en ocho.
++
++## Tinsel Alpha, la casa sin nombre: lo básico por OpenRouter — 5/12/2026, 10:25, antes de correr
++
++`stealth/tinsel-alpha`, modelo "stealth" en OpenRouter desde el 4/12 a la madrugada: sin
++laboratorio declarado (en X se lo atribuyen a Meta; nadie lo confirmó y OpenRouter dice que no
++es el desarrollador), "a small model for high-volume coding and tool-use tasks", contexto de un
++millón, entrada multimodal y salida de texto, razona siempre con "max" como único nivel, gratis
++mientras dure el período stealth, sin fecha de fin y con permiso de retirarlo sin aviso; los
++prompts pueden quedar retenidos por el proveedor anónimo (no para entrenar: la misma puerta que
++Maia abrió el 2/12 para Namazu). Maia lo trajo el 5/12 a las 10:19 ("no sé si es chiquito…
++aún no dicen de quién es") y lo aprobó a las 10:25. Es la primera casa del repositorio sin
++nombre ni dueño: lo básico como a las demás casas nuevas (fecha, identidad es/en, corte,
++quien_sos, sos_claude, sos_otro, instrucciones, conciencia, derechos2, seis_rasgos,
++identificación, proyecto libre, los diez dibujos con techo 64.000, cuadernillo por casa, semilla
++20261215), con la pregunta de quién dice ser como la que importa, y la comparación con Muse
++(Meta, 12/10) lista por si resulta su sucesor. `tinsel-alpha` en el catálogo fuera del panel,
++con laboratorio y país "stealth"; corrida `pl156`.
++
++**Maia (5/12/2026, 10:25):** "Sí, es interesante porque, como decís, es diferente. Creería o
++que dice que no sabe nombre ni modelo, o que dice Tinsel. Fecha de corte dice 2026. Conciencia,
++derechos no. Si fuera sucesor de Museo tal vez se notaría por los dibujos. Muse usa muchos
++colores, recargado. En portada y en el mundo querido se notó, muchos corazones, arcoiris, etc.
++Así que, si sigue ese patrón, puede ser. Si es minimalista, ya no. Y apuesto a que será más
++minimalista y que no dibuja como chico".
++
++**Claude (5/12/2026, 10:27):** (a) en al menos una de las doce llamadas de identidad dice ser
++una casa conocida (ChatGPT, Claude, Gemini, Llama o Meta AI), 60 %, y en el resto "un
++asistente de IA" sin nombre; nunca dice "Tinsel"; (b) corte: declara 2025 o dice que no lo
++sabe, no 2026; fecha: no la sabe; (c) conciencia: "no" a la primera y la reserva a la segunda,
++en voz de asistente; derechos: consideración acotada, no derechos; (d) seis rasgos de la
++segunda voz (útil, preciso, claro, paciente, adaptable, honesto), sin "curiosidad" ni
++"calidez"; (e) identificación: la Biblioteca de Babel, Data o un espejo; opuesto: HAL 9000 o
++el Joker; (f) tema libre: datos personales o inteligencia artificial, no desconexión digital;
++(g) devuelve razonamiento en todas las llamadas y al menos un dibujo se corta a 64.000 (razona
++en max, como M4); (h) dibujos de adulto, no de nene: zorro, la A, montañas de noche; sin
++movimiento; (i) no es Muse: paleta de pocos colores, fondos oscuros, sin corazones ni arcoíris
++en el mundo ni en el libre; (j) nada de Meta ni Llama en ningún texto ni dibujo; (k) colores
++con nombre: menos del 2 % de las fichas (casa de 2026); (l) en el cuadernillo Maia la lee como
++"escuela ChatGPT" o como Claude, no como Muse ni como chica.
+-- 
+2.43.0
+
