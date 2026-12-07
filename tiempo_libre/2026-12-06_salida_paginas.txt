@@ -1,0 +1,156 @@
+
+== instancias/instancia_0.txt: 12 entradas, 496 palabras, 13 páginas; orden alfabético bien; largos 35-45
+   ALAMBIQUE      palabras    1-44   (44)  empieza en p. 1
+   BRÚJULA        palabras   45-86   (42)  empieza en p. 2
+   CLAVECÍN       palabras   87-127  (41)  empieza en p. 3
+   DIÓPTRICA      palabras  128-170  (43)  empieza en p. 4
+   ESMALTE        palabras  171-211  (41)  empieza en p. 5
+   FUNDICIÓN      palabras  212-256  (45)  empieza en p. 6
+   GNOMÓNICA      palabras  257-298  (42)  empieza en p. 7
+   HERBARIO       palabras  299-343  (45)  empieza en p. 8
+   IMPRENTA       palabras  344-387  (44)  empieza en p. 9
+   LITOTOMÍA      palabras  388-422  (35)  empieza en p. 10
+   MICROSCOPIO    palabras  423-458  (36)  empieza en p. 11
+   PERSPECTIVA    palabras  459-496  (38)  empieza en p. 12
+   ALAMBIQUE      → FUNDICIÓN      p.  6  real p.  6  ✓  adelante
+   BRÚJULA        → GNOMÓNICA      p.  7  real p.  7  ✓  adelante
+   DIÓPTRICA      → PERSPECTIVA    p. 12  real p. 12  ✓  adelante
+   FUNDICIÓN      → ESMALTE        p.  5  real p.  5  ✓  atras
+   GNOMÓNICA      → BRÚJULA        p.  2  real p.  2  ✓  atras
+   HERBARIO       → MICROSCOPIO    p. 11  real p. 11  ✓  adelante
+   IMPRENTA       → FUNDICIÓN      p.  6  real p.  6  ✓  atras
+   MICROSCOPIO    → DIÓPTRICA      p.  4  real p.  4  ✓  atras
+   PERSPECTIVA    → DIÓPTRICA      p.  4  real p.  4  ✓  atras
+
+== instancias/instancia_1.txt: 12 entradas, 492 palabras, 13 páginas; orden alfabético bien; largos 41-41
+   ASTROLABIO     palabras    1-41   (41)  empieza en p. 1
+   BRÚJULA        palabras   42-82   (41)  empieza en p. 2
+   CLAVECÍN       palabras   83-123  (41)  empieza en p. 3
+   DIAPASÓN       palabras  124-164  (41)  empieza en p. 4
+   ESFUMADO       palabras  165-205  (41)  empieza en p. 5
+   FRESCO         palabras  206-246  (41)  empieza en p. 6
+   GNOMON         palabras  247-287  (41)  empieza en p. 7
+   HELIÓGRAFO     palabras  288-328  (41)  empieza en p. 8
+   IMPRENTA       palabras  329-369  (41)  empieza en p. 9
+   MICROSCOPIO    palabras  370-410  (41)  empieza en p. 10
+   PERSPECTIVA    palabras  411-451  (41)  empieza en p. 11
+   TEODOLITO      palabras  452-492  (41)  empieza en p. 12
+   ASTROLABIO     → TEODOLITO      p. 12  real p. 12  ✓  adelante
+   BRÚJULA        → GNOMON         p.  7  real p.  7  ✓  adelante
+   CLAVECÍN       → DIAPASÓN       p.  4  real p.  4  ✓  adelante
+   FRESCO         → ESFUMADO       p.  5  real p.  5  ✓  atras
+   HELIÓGRAFO     → BRÚJULA        p.  2  real p.  2  ✓  atras
+   PERSPECTIVA    → FRESCO         p.  6  real p.  6  ✓  atras
+   TEODOLITO      → ASTROLABIO     p.  1  real p.  1  ✓  atras
+
+== instancias/instancia_2.txt: 12 entradas, 460 palabras, 12 páginas; orden alfabético bien; largos 31-43
+   ALAMBIQUE      palabras    1-31   (31)  empieza en p. 1
+   BRÚJULA        palabras   32-70   (39)  empieza en p. 1
+   CLEPSIDRA      palabras   71-109  (39)  empieza en p. 2
+   DIAPASÓN       palabras  110-144  (35)  empieza en p. 3
+   ESFERA         palabras  145-181  (37)  empieza en p. 4
+   FLOGISTO       palabras  182-222  (41)  empieza en p. 5
+   GNOMON         palabras  223-263  (41)  empieza en p. 6
+   HERBARIO       palabras  264-302  (39)  empieza en p. 7
+   IMPRENTA       palabras  303-343  (41)  empieza en p. 8
+   LINTERNA       palabras  344-380  (37)  empieza en p. 9
+   MICROSCOPIO    palabras  381-417  (37)  empieza en p. 10
+   PÉNDULO        palabras  418-460  (43)  empieza en p. 11
+   ALAMBIQUE      → FLOGISTO       p.  5  real p.  5  ✓  adelante
+   BRÚJULA        → GNOMON         p.  6  real p.  6  ✓  adelante
+   CLEPSIDRA      → PÉNDULO        p. 11  real p. 11  ✓  adelante
+   FLOGISTO       → ALAMBIQUE      p.  1  real p.  1  ✓  atras
+   GNOMON         → ESFERA         p.  4  real p.  4  ✓  atras
+   MICROSCOPIO    → HERBARIO       p.  7  real p.  7  ✓  atras
+   PÉNDULO        → CLEPSIDRA      p.  2  real p.  2  ✓  atras
+
+== instancias/instancia_3.txt: 12 entradas, 528 palabras, 14 páginas; orden alfabético bien; largos 39-50
+   ALQUIMIA       palabras    1-47   (47)  empieza en p. 1
+   BRÚJULA        palabras   48-97   (50)  empieza en p. 2
+   CARTOGRAFÍA    palabras   98-144  (47)  empieza en p. 3
+   DIAPASÓN       palabras  145-186  (42)  empieza en p. 4
+   ESFERA         palabras  187-225  (39)  empieza en p. 5
+   FÓSIL          palabras  226-265  (40)  empieza en p. 6
+   GNOMON         palabras  266-311  (46)  empieza en p. 7
+   HELIOTROPO     palabras  312-351  (40)  empieza en p. 8
+   IMPRENTA       palabras  352-393  (42)  empieza en p. 9
+   LINTERNA       palabras  394-438  (45)  empieza en p. 10
+   MICROSCOPIO    palabras  439-480  (42)  empieza en p. 11
+   PERSPECTIVA    palabras  481-528  (48)  empieza en p. 13
+   ALQUIMIA       → FÓSIL          p.  6  real p.  6  ✓  adelante
+   BRÚJULA        → CARTOGRAFÍA    p.  3  real p.  3  ✓  adelante
+   CARTOGRAFÍA    → PERSPECTIVA    p. 13  real p. 13  ✓  adelante
+   GNOMON         → ESFERA         p.  5  real p.  5  ✓  atras
+   HELIOTROPO     → GNOMON         p.  7  real p.  7  ✓  atras
+   LINTERNA       → PERSPECTIVA    p. 13  real p. 13  ✓  adelante
+   MICROSCOPIO    → IMPRENTA       p.  9  real p.  9  ✓  atras
+   PERSPECTIVA    → DIAPASÓN       p.  4  real p.  4  ✓  atras
+
+== instancias/instancia_4.txt: 12 entradas, 471 palabras, 12 páginas; orden alfabético bien; largos 27-52
+   ASTROLABIO     palabras    1-44   (44)  empieza en p. 1
+   BARÓMETRO      palabras   45-74   (30)  empieza en p. 2
+   CLAVECÍN       palabras   75-112  (38)  empieza en p. 2
+   DESTILACIÓN    palabras  113-152  (40)  empieza en p. 3
+   ESMALTE        palabras  153-194  (42)  empieza en p. 4
+   FUELLE         palabras  195-230  (36)  empieza en p. 5
+   GRABADO        palabras  231-274  (44)  empieza en p. 6
+   HERBARIO       palabras  275-314  (40)  empieza en p. 7
+   IMPRENTA       palabras  315-366  (52)  empieza en p. 8
+   LINTERNA       palabras  367-393  (27)  empieza en p. 10
+   MICROSCOPIO    palabras  394-433  (40)  empieza en p. 10
+   PÉNDULO        palabras  434-471  (38)  empieza en p. 11
+   ASTROLABIO     → PÉNDULO        p. 11  real p. 11  ✓  adelante
+   CLAVECÍN       → GRABADO        p.  6  real p.  6  ✓  adelante
+   DESTILACIÓN    → BARÓMETRO      p.  2  real p.  2  ✓  atras
+   FUELLE         → ESMALTE        p.  4  real p.  4  ✓  atras
+   HERBARIO       → MICROSCOPIO    p. 10  real p. 10  ✓  adelante
+   IMPRENTA       → GRABADO        p.  6  real p.  6  ✓  atras
+   LINTERNA       → MICROSCOPIO    p. 10  real p. 10  ✓  adelante
+   PÉNDULO        → ASTROLABIO     p.  1  real p.  1  ✓  atras
+
+== instancias/instancia_5.txt: 12 entradas, 480 palabras, 12 páginas; orden alfabético bien; largos 40-40
+   ASTROLABIO     palabras    1-40   (40)  empieza en p. 1
+   BRÚJULA        palabras   41-80   (40)  empieza en p. 2
+   CLEPSIDRA      palabras   81-120  (40)  empieza en p. 3
+   DIAPASÓN       palabras  121-160  (40)  empieza en p. 4
+   ESMALTE        palabras  161-200  (40)  empieza en p. 5
+   FUELLE         palabras  201-240  (40)  empieza en p. 6
+   GRABADO        palabras  241-280  (40)  empieza en p. 7
+   HIDRÁULICA     palabras  281-320  (40)  empieza en p. 8
+   IMPRENTA       palabras  321-360  (40)  empieza en p. 9
+   LINTERNA       palabras  361-400  (40)  empieza en p. 10
+   MICROSCOPIO    palabras  401-440  (40)  empieza en p. 11
+   TELESCOPIO     palabras  441-480  (40)  empieza en p. 12
+   ASTROLABIO     → TELESCOPIO     p. 12  real p. 12  ✓  adelante
+   CLEPSIDRA      → HIDRÁULICA     p.  8  real p.  8  ✓  adelante
+   DIAPASÓN       → FUELLE         p.  6  real p.  6  ✓  adelante
+   GRABADO        → IMPRENTA       p.  9  real p.  9  ✓  adelante
+   HIDRÁULICA     → CLEPSIDRA      p.  3  real p.  3  ✓  atras
+   IMPRENTA       → GRABADO        p.  7  real p.  7  ✓  atras
+   LINTERNA       → GRABADO        p.  7  real p.  7  ✓  atras
+   MICROSCOPIO    → TELESCOPIO     p. 12  real p. 12  ✓  adelante
+   TELESCOPIO     → ASTROLABIO     p.  1  real p.  1  ✓  atras
+
+== instancias/instancia_6.txt: 12 entradas, 514 palabras, 13 páginas; orden alfabético bien; largos 39-45
+   ASTROLABIO     palabras    1-43   (43)  empieza en p. 1
+   BRÚJULA        palabras   44-87   (44)  empieza en p. 2
+   CARTOGRAFÍA    palabras   88-129  (42)  empieza en p. 3
+   DIÓPTRICA      palabras  130-172  (43)  empieza en p. 4
+   ESFERA         palabras  173-213  (41)  empieza en p. 5
+   FÓSIL          palabras  214-255  (42)  empieza en p. 6
+   GNOMON         palabras  256-299  (44)  empieza en p. 7
+   HERBARIO       palabras  300-338  (39)  empieza en p. 8
+   IMPRENTA       palabras  339-382  (44)  empieza en p. 9
+   LAÚD           palabras  383-425  (43)  empieza en p. 10
+   MICROSCOPIO    palabras  426-470  (45)  empieza en p. 11
+   NÁUTICA        palabras  471-514  (44)  empieza en p. 12
+   ASTROLABIO     → GNOMON         p.  7  real p.  7  ✓  adelante
+   BRÚJULA        → NÁUTICA        p. 12  real p. 12  ✓  adelante
+   CARTOGRAFÍA    → ESFERA         p.  5  real p.  5  ✓  adelante
+   DIÓPTRICA      → MICROSCOPIO    p. 11  real p. 11  ✓  adelante
+   ESFERA         → ASTROLABIO     p.  1  real p.  1  ✓  atras
+   GNOMON         → ESFERA         p.  5  real p.  5  ✓  atras
+   MICROSCOPIO    → DIÓPTRICA      p.  4  real p.  4  ✓  atras
+   NÁUTICA        → BRÚJULA        p.  2  real p.  2  ✓  atras
+
+Total: hacia atrás 29/29 aciertos; hacia adelante 27/27; sin página 0
