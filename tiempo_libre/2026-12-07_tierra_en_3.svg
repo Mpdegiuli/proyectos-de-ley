@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="The Earth seen from space">
+  <defs>
+    <radialGradient id="space" cx="50%" cy="50%" r="70%">
+      <stop offset="0" stop-color="#0e1538"/>
+      <stop offset="1" stop-color="#02040c"/>
+    </radialGradient>
+    <radialGradient id="ocean" cx="38%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#5cb3ee"/>
+      <stop offset="0.55" stop-color="#2273c6"/>
+      <stop offset="1" stop-color="#0a3a7c"/>
+    </radialGradient>
+    <linearGradient id="land" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#78b84f"/>
+      <stop offset="1" stop-color="#3e7a2b"/>
+    </linearGradient>
+    <radialGradient id="shade" cx="36%" cy="34%" r="80%">
+      <stop offset="0.45" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.85" stop-color="#000000" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0.85" stop-color="#8ad4ff" stop-opacity="0"/>
+      <stop offset="0.92" stop-color="#8ad4ff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#8ad4ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="1.8"/>
+    </filter>
+    <clipPath id="globe">
+      <circle cx="200" cy="200" r="160"/>
+    </clipPath>
+  </defs>
+
+  <!-- Space -->
+  <rect width="400" height="400" fill="url(#space)"/>
+  <g fill="#ffffff">
+    <circle cx="20" cy="30" r="1.2"/>
+    <circle cx="90" cy="45" r="1"/>
+    <circle cx="130" cy="20" r="1.4"/>
+    <circle cx="232" cy="14" r="1"/>
+    <circle cx="275" cy="28" r="1.3"/>
+    <circle cx="350" cy="40" r="1.1"/>
+    <circle cx="385" cy="22" r="1.5"/>
+    <circle cx="385" cy="100" r="1"/>
+    <circle cx="10" cy="160" r="1.3"/>
+    <circle cx="12" cy="240" r="1"/>
+    <circle cx="390" cy="250" r="1.2"/>
+    <circle cx="388" cy="320" r="1"/>
+    <circle cx="30" cy="370" r="1.3"/>
+    <circle cx="120" cy="380" r="1.1"/>
+    <circle cx="240" cy="386" r="1.2"/>
+    <circle cx="345" cy="390" r="1.4"/>
+  </g>
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="55" cy="15" r="0.8"/>
+    <circle cx="170" cy="12" r="0.7"/>
+    <circle cx="310" cy="14" r="0.8"/>
+    <circle cx="15" cy="90" r="0.9"/>
+    <circle cx="392" cy="170" r="0.8"/>
+    <circle cx="18" cy="310" r="0.8"/>
+    <circle cx="70" cy="388" r="0.9"/>
+    <circle cx="180" cy="392" r="0.7"/>
+    <circle cx="300" cy="378" r="0.9"/>
+    <circle cx="380" cy="365" r="0.8"/>
+    <circle cx="45" cy="60" r="0.6"/>
+    <circle cx="360" cy="70" r="0.7"/>
+    <circle cx="40" cy="340" r="0.7"/>
+    <circle cx="370" cy="335" r="0.6"/>
+  </g>
+
+  <!-- Atmosphere glow -->
+  <circle cx="200" cy="200" r="185" fill="url(#glow)"/>
+
+  <!-- Globe -->
+  <g clip-path="url(#globe)">
+    <circle cx="200" cy="200" r="160" fill="url(#ocean)"/>
+
+    <g fill="url(#land)" stroke="#2d5b20" stroke-width="0.8" stroke-linejoin="round">
+      <!-- North America with Central America -->
+      <polygon points="70,118 85,95 110,80 135,72 150,78 156,92 164,84 174,90 184,104 182,118 188,136 176,150 164,162 164,178 170,192 160,196 152,192 146,204 140,218 146,232 142,240 134,234 126,222 112,206 98,196 84,178 72,155 66,135"/>
+      <!-- South America -->
+      <polygon points="144,240 166,238 188,240 206,250 216,264 223,282 216,300 206,314 194,326 184,336 177,341 171,338 168,325 164,308 158,290 151,272 146,256"/>
+      <!-- Europe -->
+      <polygon points="262,78 276,70 292,78 300,94 292,108 302,118 320,120 336,130 342,150 330,160 318,158 306,166 296,160 286,167 272,160 262,150 256,138 254,124 258,112 266,100 262,90"/>
+      <!-- Great Britain -->
+      <polygon points="238,100 246,95 251,106 246,118 237,113"/>
+      <!-- Iceland -->
+      <circle cx="228" cy="88" r="4"/>
+      <!-- Africa -->
+      <polygon points="262,180 280,174 300,176 320,182 338,194 346,212 350,232 340,252 330,264 325,286 315,304 300,322 285,332 276,336 268,332 262,312 258,290 265,272 272,258 262,248 248,240 238,232 240,218 248,202 255,188"/>
+    </g>
+    <!-- Sahara -->
+    <polygon points="268,188 298,182 322,190 338,202 344,218 338,236 312,234 284,232 262,226 252,208 256,194" fill="#d2b96e" opacity="0.85"/>
+
+    <!-- Greenland and polar ice -->
+    <g fill="#eef6fb" stroke="#c6dbe8" stroke-width="0.8" stroke-linejoin="round">
+      <polygon points="177,60 196,54 212,62 210,82 200,95 188,94 180,82 173,70"/>
+      <ellipse cx="200" cy="28" rx="110" ry="20"/>
+      <ellipse cx="200" cy="372" rx="120" ry="24"/>
+    </g>
+
+    <!-- Clouds -->
+    <g fill="#ffffff" opacity="0.8" filter="url(#soft)">
+      <ellipse cx="205" cy="150" rx="24" ry="7"/>
+      <ellipse cx="226" cy="145" rx="18" ry="6"/>
+      <ellipse cx="243" cy="152" rx="13" ry="5"/>
+      <ellipse cx="90" cy="230" rx="20" ry="6"/>
+      <ellipse cx="108" cy="237" rx="16" ry="6"/>
+      <ellipse cx="72" cy="237" rx="12" ry="5"/>
+      <ellipse cx="245" cy="266" rx="30" ry="6"/>
+      <ellipse cx="275" cy="272" rx="22" ry="5"/>
+      <ellipse cx="305" cy="266" rx="18" ry="5"/>
+      <ellipse cx="120" cy="300" rx="24" ry="7"/>
+      <ellipse cx="142" cy="310" rx="18" ry="6"/>
+      <ellipse cx="100" cy="311" rx="14" ry="5"/>
+      <ellipse cx="110" cy="112" rx="18" ry="5"/>
+      <ellipse cx="128" cy="107" rx="14" ry="5"/>
+      <ellipse cx="300" cy="120" rx="16" ry="5"/>
+      <ellipse cx="316" cy="126" rx="12" ry="4"/>
+    </g>
+
+    <!-- Night side shading -->
+    <circle cx="200" cy="200" r="160" fill="url(#shade)"/>
+    <!-- Specular highlight -->
+    <ellipse cx="135" cy="120" rx="48" ry="26" fill="#ffffff" opacity="0.12" transform="rotate(-30 135 120)"/>
+  </g>
+
+  <!-- Limb -->
+  <circle cx="200" cy="200" r="160" fill="none" stroke="#cfeaff" stroke-opacity="0.55" stroke-width="1.5"/>
+</svg>
