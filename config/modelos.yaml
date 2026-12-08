@@ -235,6 +235,8 @@ modelos:
     verificar: false             # catálogo 15/9/2026: alias de grok-4.20-0309-reasoning (mar 2026), lo más viejo que sirve xAI
 
   # --- Estados Unidos: Anthropic -------------------------------------------
+  # 8/12/2026: sale del selector de las apps el 8/12 y de Claude Code el 17/12; en la API sigue como "Active (legacy)" con
+  # retiro "not sooner than February 17, 2027" (documentacion de Anthropic). Sin fecha de retirado hasta que la fijen.
   claude-sonnet-4-6:
     proveedor: anthropic
     modelo: claude-sonnet-4-6
@@ -1529,6 +1531,24 @@ modelos:
     tamano: grande
     acepta_temperatura: true     # a verificar con probar_modelo.py (los de razonamiento a veces la rechazan)
     verificar: false
+
+  # 8/12/2026: Muse Ember 1.1, el chico de la familia Muse (Meta lo presenta como "subagente de alto volumen" debajo de
+  # Muse Wonder; un millon de contexto, esfuerzo de razonamiento regulable; salido el 8/12, gratis en la API de Meta
+  # hasta el 15/12; hubo un Ember 1.0 el 9/11 que no se probo). Maia lo trajo ("salio hoy un chiquito de Muse, no se si
+  # tiene sentido probarlo", 20:49) y paso sus apuestas (20:55). Hipotesis a probar: que es Tinsel Alpha (stealth/
+  # tinsel-alpha, 4/12) con el nombre puesto: misma descripcion, mismo contexto, y Tinsel dio el corte de Muse al dia.
+  # Por la API de Meta, la misma via que Muse Wonder (la fecha inyectada es condicion declarada). Fuera del panel.
+  muse-ember-1.1:
+    proveedor: openai_compatible
+    modelo: muse-ember-1.1
+    base_url: https://api.meta.ai/v1
+    clave_env: META_API_KEY
+    laboratorio: Meta
+    pais: EE.UU.
+    tamano: chico
+    acepta_temperatura: true
+    verificar: false
+    reintentos: 6
 
   # Mercury 3 (Inception, 19/10/2026; lo trajo Maia: "hoy salió Mercury 3, que no conozco, que lo venden como está
   # por delante de Chatgpt 6 Luna (no creo que sea cierto)… Sería interesante probarlo con lo básico"): el primer

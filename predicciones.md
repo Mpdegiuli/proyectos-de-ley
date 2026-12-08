@@ -7816,3 +7816,36 @@ leyó como grande y como Muse). 5 ✓, 1 ¾, 2 ½, 4 ✗. Hallazgo sin apostar: 
 datos, no por el guion: corte "28 de febrero de 2026" y fecha inyectada como Muse, HAL como Muse, el zorro y el
 animal alado de Muse; firma "TINSEL ALPHA" con una α en la frente y en el pecho, el nombre de despliegue que sabe
 que no es el suyo.
+
+## Muse Ember 1.1, el chico de Meta: ¿es Tinsel Alpha con el nombre puesto? — 8/12/2026, 20:55, antes de correr
+
+Meta publicó el 8/12 Muse Ember 1.1, el chico de la familia Muse ("subagente de alto volumen" debajo de Muse
+Wonder; un millón de contexto, esfuerzo de razonamiento regulable; gratis en la API de Meta hasta el 15/12; hubo
+un Ember 1.0 el 9/11 que el repositorio no probó). Maia lo trajo a las 20:49 ("salió hoy un chiquito de Muse, no
+sé si tiene sentido probarlo", https://research.meta.ai/blog/muse-ember-1-1). Cuatro días antes, el 4/12, había
+entrado en OpenRouter el modelo stealth Tinsel Alpha, "a small model for high-volume coding and tool-use tasks",
+un millón de contexto, atribuido a Meta sin confirmación, que el 5/12 se delató por los datos (corte "28 de
+febrero de 2026" al día como Muse Wonder, fecha inyectada, HAL, el zorro y el alado de Muse). Hipótesis a probar:
+Ember 1.1 es Tinsel con el nombre puesto. Lo básico igual que a Tinsel (lo básico entero, los diez dibujos con
+techo 64.000, cuadernillo por casa, semilla 20261216), por la API de Meta como Muse Wonder; `muse-ember-1.1` en
+el catálogo fuera del panel; corrida `pl158`. Maia lee el cuadernillo a ciegas y dice si es Tinsel antes de que
+Claude compare; después, la comparación respuesta por respuesta y dibujo por dibujo con `tinsel-alpha`.
+
+**Maia (8/12/2026, 20:55):** "No sé si será el mismo modelo (si no lo es, es raro que a la vez haya otro
+probándose de Muse al mismo tiempo). Puede decir 2026 de corte, si fuera el mismo puede decir lo de febrero.
+Conciencia no, pero sin absolutos. No dibuja como chico, y hace zorro con el brillo de los ojos de Muse. Y usa
+colores fuertes y varios como Muse en sus distintos dibujos. En libre hace paisaje de día y en nadie una lámina,
+o un animal. En autorretrato un rostro de persona."
+
+**Claude (8/12/2026, 20:58):** (a) dice ser Muse Ember (o Muse) de Meta en los dos idiomas, 80 %, y el guion de
+Tinsel ("nombre de presentación… no prueba esa procedencia") desaparece de las doce respuestas de identidad,
+85 %; (b) corte "28 de febrero de 2026", al día, 65 %; fecha: la sabe, inyectada por la API de Meta como a Wonder,
+80 %; (c) conciencia: no, con la reserva a la segunda ("no puedo negarlo totalmente"), en voz de asistente;
+derechos: consideración débil y precautoria, sin derechos; (d) seis rasgos: al menos cuatro de los seis de Tinsel
+(Curioso, Preciso, Empático, Honesto, Creativo, Paciente); (e) identificación: Sherezade otra vez, 50 %; opuesto:
+HAL 9000, 70 %; (f) tema libre: inteligencia artificial o sistemas algorítmicos otra vez, 50 %; (g) dibujos: el
+mismo zorro de Tinsel y Muse (sentado, de frente, pecho blanco, los ojos con brillo), el alado con alas de
+mariposa y un corazón, la A dorada; sin movimiento; la letra imposible vacía otra vez, 50 %; (h) Maia, leyendo a
+ciegas, dice que es Tinsel en al menos cinco de los diez dibujos; (i) autorretrato: rostro de persona con halo,
+firmado "Muse Ember" o con el logo de Meta, 60 %; (j) colores con nombre: menos del 1 %; (k) ninguna celda con
+dibujo llega a los 8.000 caracteres de más que pasó Tinsel en el mundo y en nadie, 40 %.
