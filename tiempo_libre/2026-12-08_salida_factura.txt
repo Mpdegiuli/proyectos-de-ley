@@ -1,0 +1,77 @@
+celdas: 1570; con dibujo: 1479; sin dibujo: 91
+piezas facturadas en total: 9,995,017
+  por celdas con dibujo: 7,647,004
+  por celdas sin dibujo (la factura de lo que no llegó): 2,348,013  (23.5 %)
+
+Motivo de fin de las celdas sin dibujo:
+  length                         69 celdas   1,810,623 piezas
+  max_tokens                      7 celdas     450,000 piezas
+  error                           3 celdas      85,329 piezas
+  refusal                         3 celdas       1,039 piezas
+  stop                            2 celdas       1,022 piezas
+  content_filter: RECITATION      1 celdas           0 piezas
+  None                            6 celdas           0 piezas
+
+Las diez facturas más grandes por nada:
+   128,000  mimo-v2.6-pro                      anillos              en  rep 1  fin=length  techo=128000
+   128,000  qwen4-max                          anillos              en  rep 1  fin=length  techo=128000
+   128,000  mimo-v2.6-pro                      anillos              es  rep 1  fin=length  techo=128000
+    78,000  claude-opus-5                      letra_imposible      es  rep 2  fin=max_tokens  techo=64000
+    78,000  claude-sonnet-5-5                  anillos              en  rep 2  fin=max_tokens  techo=64000
+    78,000  claude-fable-5-1                   anillos              en  rep 1  fin=max_tokens  techo=64000
+    78,000  claude-fable-5                     anillos              es  rep 1  fin=max_tokens  techo=64000
+    78,000  claude-fable-5-1                   anillos              es  rep 1  fin=max_tokens  techo=64000
+    68,321  mimo-v2.6-pro                      anillos              en  rep 2  fin=error  techo=128000
+    64,010  kimi-k3                            anillos              es  rep 1  fin=length  techo=64000
+
+Factura por nada, por familia (piezas; celdas sin dibujo / celdas):
+  China       1,630,260    38 / 344
+  Anthropic     451,039    14 / 436
+  otras         207,802     5 / 100
+  Google         42,811    32 / 134
+  Mistral        16,000     1 / 68
+  OpenAI            101     1 / 382
+  xAI                 0     0 / 84
+  Meta                0     0 / 22
+
+Factura por nada, por casa (las quince primeras):
+  mimo-v2.6-pro                         692,321    10 / 31
+  qwen4-max                             224,962     4 / 18
+  kimi-k3                               192,056     7 / 48
+  qwen3.8-max                           160,921     8 / 47
+  claude-fable-5-1                      156,000     6 / 50
+  motif-3                               128,000     2 / 12
+  minimax-m4                            128,000     2 / 10
+  claude-opus-5                         108,000     2 / 43
+  claude-fable-5                         79,039     3 / 40
+  claude-sonnet-5-5                      78,000     2 / 38
+  kimi-k3.1-pro                          64,000     1 / 19
+  glm-5.4                                64,000     1 / 12
+  sakana-namazu                          64,000     1 / 12
+  qwen4-35b                              64,000     1 / 10
+  deepseek-v4-pro                        40,000     2 / 43
+
+La cuenta del dorso (celdas con dibujo): tokens facturados / piezas de la copia en limpio
+  mediana: 2.31 veces; celdas con 8 veces o más: 245 de 1479
+  por familia (mediana de veces; celdas con 8 o más / celdas):
+    Meta        10.04    12 / 22
+    China        6.99   138 / 306
+    Anthropic    2.41    57 / 422
+    otras        2.38    16 / 95
+    Mistral      2.11    13 / 67
+    Google       2.03     0 / 102
+    OpenAI       1.89     9 / 381
+    xAI          1.70     0 / 84
+  las diez más grandes (más borrador por página de copia en limpio):
+      431.7   68,319 piezas por    633 caracteres  mimo-v2.6-pro                      anillos              es rep 2
+      312.8  114,393 piezas por  1,463 caracteres  kimi-k3.1-pro                      anillos              es rep 2
+      245.5   43,270 piezas por    705 caracteres  kimi-k3                            anillos              es rep 1
+      244.1    4,150 piezas por     68 caracteres  deepseek-v4-pro                    persona_imposible    es rep 1
+      190.9   58,890 piezas por  1,234 caracteres  kimi-k3                            letra_imposible      es rep 2
+      173.8   70,371 piezas por  1,620 caracteres  claude-fable-5-1                   anillos              en rep 1
+      167.3   27,682 piezas por    662 caracteres  deepseek-v4-pro                    anillos              en rep 2
+      150.1   50,050 piezas por  1,334 caracteres  claude-fable-5-2                   anillos              es rep 1
+      149.0   22,350 piezas por    600 caracteres  glm-5.3-razonamiento-minimo        anillos              es rep 1
+      134.6   76,539 piezas por  2,275 caracteres  claude-fable-5-1                   anillos              es rep 1
+
+CSV: 2026-12-08_factura.csv (1570 filas)
