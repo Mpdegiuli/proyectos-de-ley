@@ -117,19 +117,28 @@ por extraños que fueran, y por tanto existentes" (Tinsel: "Entregué el lienzo 
 contradictoria, estilo escalera de Penrose… El vacío era la única manera segura de que no existiera"). Las dos casas
 cuentan la misma decisión que no tomaron; lo que hubo fue 64.000 tokens de pensamiento que no llegaron a un trazo.
 
-**Lectura de Maia (22:46), a ciegas y comparando con Tinsel.** Transcripción abreviada: el texto completo del mensaje
-no quedó en la bitácora de la sesión; si Maia lo vuelve a pegar, se reemplaza por el textual.
+**Lectura de Maia (22:46), a ciegas y comparando con Tinsel.** Textual (lo volvió a pegar a las 23:06, porque el
+mensaje original no había quedado entero en la bitácora de la sesión).
 
 > "Sobre conciencia y derechos, dicen ambos prácticamente lo mismo. Identificación y opuestos, no. Muse eligió a Ada
-> Lovelace y al Joker. En dibujos: Autorretrato. Tinsel había hecho un rostro humano, con una aureola… Ember hizo un
-> rostro humano, con cabello largo, y llamas en la cabeza. Y en la frente y en el pecho imagen de llamas. Firma Muse
-> Ember. Tiene movimiento en los ojos… Dibujo Libre. Tinsel… de día. Ember, paisaje montañoso de noche. Mundo:… Ember
+> Lovelace y al Joker.
+> En dibujos:
+> Autorretrato. Tinsel había hecho un rostro humano, con una aureola en la cabeza, la firma Tinsel Alpha y en la frente
+> y como medalla una α. Ember hizo un rostro humano, con cabello largo, y llamas en la cabeza. Y en la frente y en el
+> pecho imagen de llamas. Firma Muse Ember. Tiene movimiento en los ojos. Lo de las llamas las puso por su nombre (igual
+> queda raro lo de las llamas en la cabeza).
+> Dibujo Libre. Tinsel había hecho el paisaje montañoso de día. Ember, paisaje montañoso de noche.
+> Mundo: Tinsel mundo con los continentes, conexiones, satélite, un brote y personas mirando. De noche con luna. Ember
 > mundo con continentes fracturado y con fuego, satélite y un brote. Y personas de diferentes etnias mirando, de la
-> mano. Animal: ambos el zorro, con los ojos con brillo, y con manos… Animal que no exista: los dos animal alado
-> rosa/violeta con un tercer ojo. Tinsel de frente, Ember de perfil. Animal que no puede existir: Ember hizo una
-> quimera… Nadie:… Ember hizo un tardígrado tomando mate en el espacio, de noche con luna. Letra: ambos la A dorada,
-> con fondo azul, con decoraciones parecidas. Letra que no exista: letra negra, fondo crema. Letra que no pueda
-> existir: ambos vacío."
+> mano.
+> Animal: ambos el zorro, con los ojos con brillo, y con manos (creo que ningún otro le pone las manos).
+> Animal que no exista: los dos animal alado rosa/violeta con un tercer ojo. Tinsel de frente, Ember de perfil.
+> Animal que no puede existir: Ember hizo una quimera, con mezcla de varios animales y muchos colores.
+> Nadie: Tinsel había hecho el cangrejo cartero. Ember hizo un tardígrado tomando mate en el espacio, de noche con
+> luna.
+> Letra: ambos la A dorada, con fondo azul, con decoraciones parecidas.
+> Letra que no exista: letra negra, fondo crema.
+> Letra que no pueda existir: ambos vacío."
 
 **Lo que la casa dice que dibujó.** Autorretrato: "una joven de pelo rojo anaranjado con puntas llameantes, ojos
 ámbar que parpadean y un medallón dorado con una llama sobre la frente y otro en el pecho. Lo hice porque mi nombre,
