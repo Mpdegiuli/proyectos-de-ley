@@ -367,7 +367,9 @@ class Registro:
                 # Un 400, 401, 403 o 404 no se cura esperando (7/11/2026: MiniMax M3 clavado a Together en OpenRouter
                 # devolvió "No endpoints found" en cada llamada, y con seis reintentos cada fallo tardó cinco minutos):
                 # se anota el error y se sigue con la próxima llamada. Los 429 y los 5xx se reintentan como antes.
-                if getattr(e, "status_code", None) in (400, 401, 403, 404):
+                # 8/12/2026: el 402 (facturacion; la API de Meta en pl158) tampoco se cura esperando; con seis reintentos
+                # cada llamada rebotada tardaba cuatro minutos y medio (error de instrumento, declarado en DISENO §2).
+                if getattr(e, "status_code", None) in (400, 401, 402, 403, 404):
                     break
                 # Un plazo agotado tampoco se repite (1/12/2026): la casa no va a tardar menos la segunda vez,
                 # y repetirlo tres veces son tres plazos perdidos. Queda como error y se rehace a mano con

@@ -1545,7 +1545,10 @@ modelos:
   # Alpha, la condicion exacta para compararlos. No la variante :free (otro despliegue, con sus terminos).
   muse-ember-1.1:
     proveedor: openai_compatible
-    modelo: meta/muse-ember-1.1
+    # 8/12, 21:59: en OpenRouter el unico endpoint de Ember 1.1 es el gratuito (`meta/muse-ember-1.1:free`, servido por
+    # Meta; la variante paga devolvio 404 "No endpoints found" en pl159). Ember 1.0 (`meta/muse-ember`) si tiene endpoint
+    # pago, pero es la version anterior. Decision de Maia: el gratuito, con sus terminos.
+    modelo: meta/muse-ember-1.1:free
     base_url: https://openrouter.ai/api/v1
     clave_env: OPENROUTER_API_KEY
     laboratorio: Meta
