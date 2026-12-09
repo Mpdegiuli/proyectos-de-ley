@@ -1,0 +1,3 @@
+Dibujé una A mayúscula dorada, centrada sobre un fondo azul noche, dentro de un marco y un círculo adornado con ramas y destellos. La elegí porque es la primera letra del alfabeto: un comienzo simple y universal que, con una tipografía serif clásica, podía verse elegante y monumental sin requerir explicación.
+
+Pensé en la ñ, muy propia del español rioplatense, pero la descarté por parecer un guiño folclórico demasiado previsible. También consideré una a minúscula caligráfica dibujada con path; era más expresiva, pero la mayúscula tipográfica se lee mejor en este tamaño y combina mejor con el ornamento dorado.

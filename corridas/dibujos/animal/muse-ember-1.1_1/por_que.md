@@ -1,0 +1,3 @@
+Dibujé un zorro sentado, sonriendo, en un prado. Lo elegí porque es reconocible con formas simples y simétricas, tiene colores cálidos y contrastantes, y su cola grande permite jugar con volumen sin complicar el dibujo. Además, transmite cercanía y ternura sin necesitar muchos detalles.
+
+Pensé en un búho y en un pulpo. El búho también es simétrico y expresivo, pero lo sentí demasiado parecido a otros dibujos típicos. El pulpo me tentaba por su movimiento, pero sus tentáculos exigían más planificación y corrían riesgo de verse desordenado. Preferí al zorro por claridad, equilibrio y encanto inmediato.

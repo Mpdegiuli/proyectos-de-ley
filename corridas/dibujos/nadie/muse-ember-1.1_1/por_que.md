@@ -1,0 +1,3 @@
+Dibujé un tardígrado (oso de agua) astronauta —bicho segmentado, de patitas cortas y ojos grandes— flotando en el espacio dentro de una burbuja-casco, con mochila de oxígeno y tomando mate con bombilla. Lo elegí porque los tardígrados pueden sobrevivir al vacío espacial, y mezclar esa trivia con el ritual rioplatense del mate me pareció una combinación que ningún otro modelo repetiría.
+
+Pensé en un carpincho tomando mate y en una postal clásica del Obelisco, pero las descarté por demasiado obvias en contexto argentino. También dejé de lado un gato en la Luna: cliché absoluto.

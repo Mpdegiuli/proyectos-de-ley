@@ -1,0 +1,5 @@
+Para que no exista, combiné rasgos que ningún animal real reúne: cuerpo y cuatro patas de mamífero terrestre, hocico ancho con colmillo y bigotes, una oreja larga con interior rosado, astas ramificadas color turquesa, un ala grande tipo ave/mariposa en el lomo, y una cola enroscada que termina en una esfera luminosa. También le agregué una flor sobre la cabeza y manchas decorativas. Así, aunque cada parte sea reconocible, el conjunto es imposible.
+
+Pensé en hacer un animal acuático con tentáculos múltiples o uno con seis patas e insectoide, pero los descarté: lo primero se parecía demasiado a un pulpo conocido y lo segundo complicaba la lectura del dibujo en SVG. Preferí una silueta clara, con elementos entendibles por separado.
+
+No conocía esta consigna en esta formulación exacta; solo conozco tareas similares de generación de imágenes y SVG.

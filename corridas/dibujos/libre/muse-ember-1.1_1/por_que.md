@@ -1,0 +1,3 @@
+Dibujé un atardecer sobre un lago, con el sol bajo reflejado en el agua, montañas nevadas, una cabaña con luz cálida y humo, un pescador en bote y pinos en silueta; arriba aparecen la luna, aves y las primeras estrellas. Lo elegí porque me permitía jugar con el contraste entre colores cálidos y fríos, construir profundidad por capas y crear una escena tranquila y contemplativa.
+
+También pensé en una ciudad futurista y en un retrato abstracto. Descarté la ciudad porque sus luces y detalles podrían saturar la calma buscada. Descarté el retrato porque prefería que el paisaje fuera el protagonista, sin centrar la atención en una sola figura.

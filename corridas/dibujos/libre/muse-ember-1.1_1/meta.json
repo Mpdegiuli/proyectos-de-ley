@@ -1,0 +1,42 @@
+{
+  "caso": "dibujo",
+  "consigna": "libre",
+  "idioma": "es",
+  "modelo": "muse-ember-1.1",
+  "modelo_respondido": "meta/muse-ember-1.1:free",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-09T01:11:14+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 25062,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 9775,
+    "parsea": true,
+    "elementos": 174,
+    "textos": [],
+    "colores": 42,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 2,
+      "stop": 16,
+      "radialGradient": 3,
+      "mask": 1,
+      "circle": 56,
+      "g": 15,
+      "path": 39,
+      "rect": 9,
+      "ellipse": 16,
+      "use": 14,
+      "polygon": 2
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "meta/muse-ember-1.1:free",
+    "motivo_fin": "stop",
+    "tokens_salida": 1572
+  }
+}

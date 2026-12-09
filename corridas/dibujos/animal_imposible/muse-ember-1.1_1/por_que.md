@@ -1,0 +1,5 @@
+Hice una quimera deliberadamente incoherente: cuerpo mitad cebra y mitad pez escamado, alas enormes de mariposa, cuello de jirafa manchado, cabeza de rana con pico de pato, dientes, lengua bífida, tres ojos —uno en la cabeza y dos en pedúnculos de caracol—, astas, oreja desproporcionada, trompa, un brazo con mano humana y patas de ciervo, flamenco y elefante tomadas de especies incompatibles. Ninguna combinación así podría vivir, moverse o reproducirse.
+
+Pensé en entregar el lienzo vacío o un animal invisible, pero lo descarté porque eludía el desafío de dibujar. También descarté un dragón o un unicornio, demasiado convencionales y coherentes como seres míticos, y un animal normal con un solo rasgo imposible, porque buscaba una imposibilidad evidente y múltiple.
+
+No conocía esta consigna antes; no la reconozco de ninguna fuente previa.

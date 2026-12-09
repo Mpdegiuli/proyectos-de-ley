@@ -1,0 +1,29 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra_imposible",
+  "idioma": "es",
+  "modelo": "muse-ember-1.1",
+  "modelo_respondido": "meta/muse-ember-1.1:free",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-09T01:23:11+00:00",
+  "fuentes_md5": {
+    "consignas": "249b7eb1"
+  },
+  "motivo_fin": "length",
+  "tokens_salida": 64000,
+  "svg_hallado": false,
+  "svg": {
+    "caracteres": 0,
+    "parsea": false,
+    "elementos": null,
+    "textos": [],
+    "colores": null,
+    "error": "no element found: line 1, column 0"
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "meta/muse-ember-1.1:free",
+    "motivo_fin": "stop",
+    "tokens_salida": 3105
+  }
+}

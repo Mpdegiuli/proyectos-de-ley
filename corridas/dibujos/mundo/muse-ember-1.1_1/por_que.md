@@ -1,0 +1,3 @@
+Dibujé la Tierra en el centro, agrietada, con incendios, humo y una curita, pero también con un brote verde. Arriba puse una red digital y un satélite; abajo, cinco personas diversas tomadas de la mano, una con un corazón y otra con un celular conectado. Quise mostrar un mundo simultáneamente herido por la crisis climática y la contaminación, hiperconectado, pero sostenido por la solidaridad y la esperanza.
+
+Pensé en dibujar guerras, líderes o pantallas oscuras únicamente, o un mapa político literal. Lo descarté porque me resultaba demasiado partidario, literal o desesperanzado: perdía la idea de un planeta compartido y de personas distintas cuidándolo juntas.
