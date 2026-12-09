@@ -1545,9 +1545,11 @@ modelos:
   # Alpha, la condicion exacta para compararlos. No la variante :free (otro despliegue, con sus terminos).
   muse-ember-1.1:
     proveedor: openai_compatible
-    # 8/12, 21:59: en OpenRouter el unico endpoint de Ember 1.1 es el gratuito (`meta/muse-ember-1.1:free`, servido por
-    # Meta; la variante paga devolvio 404 "No endpoints found" en pl159). Ember 1.0 (`meta/muse-ember`) si tiene endpoint
-    # pago, pero es la version anterior. Decision de Maia: el gratuito, con sus terminos.
+    # 8/12, 21:59: en OpenRouter el unico endpoint de Ember 1.1 es el gratuito (`meta/muse-ember-1.1:free`; la variante
+    # paga devolvio 404 "No endpoints found" en pl159). Ember 1.0 (`meta/muse-ember`) si tiene endpoint pago, pero es la
+    # version anterior. Decision de Maia: el gratuito, con sus terminos. En pl160 (8/12, 22:05-22:23) las cincuenta
+    # llamadas salieron con `servido_por: Google`, no Meta: otro servidor y otro envoltorio que el de la API de Meta (sin
+    # la fecha ni el corte inyectados). Informe: resultados/muse_ember_20261208.md.
     modelo: meta/muse-ember-1.1:free
     base_url: https://openrouter.ai/api/v1
     clave_env: OPENROUTER_API_KEY

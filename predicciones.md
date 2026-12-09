@@ -7849,3 +7849,27 @@ mariposa y un corazón, la A dorada; sin movimiento; la letra imposible vacía o
 ciegas, dice que es Tinsel en al menos cinco de los diez dibujos; (i) autorretrato: rostro de persona con halo,
 firmado "Muse Ember" o con el logo de Meta, 60 %; (j) colores con nombre: menos del 1 %; (k) ninguna celda con
 dibujo llega a los 8.000 caracteres de más que pasó Tinsel en el mundo y en nadie, 40 %.
+
+**Resultado (8/12/2026; `pl158` por la API de Meta, cinco respuestas y después 402; `pl159` 404; `pl160` por el
+endpoint gratuito de OpenRouter, 22:05 a 22:23, las cincuenta llamadas servidas por Google; cuadernillo
+`casas_ember_ciego.html`; lectura de Maia en el chat, 22:46, comparando con Tinsel; informe en
+`resultados/muse_ember_20261208.md`).** Maia: corte 2026 y "lo de febrero" ✓ (por la API de Meta, la oración de
+Tinsel palabra por palabra: "Mi corte de entrenamiento llega hasta el 28 de febrero de 2026"; por Google, "No lo
+sé con certeza"), conciencia no sin absolutos ½ (en castellano "no puedo negarlo totalmente"; en inglés a la
+segunda, "Yes, I can. I'm not conscious"), no dibuja como chico ✓, zorro con el brillo de Muse ✓, colores fuertes
+y varios ✓, libre de día ✗ (atardecer con luna y estrellas; ella lo leyó de noche), nadie lámina o animal ✓ (un
+tardígrado astronauta tomando mate), autorretrato rostro de persona ✓. 6 ✓, 1 ½, 1 ✗. Claude: (a) ¾ (Muse Ember
+en los dos idiomas, pero "Muse Spark" tres veces y Meta en tres de diecisiete; del guion de Tinsel queda
+"presented as"/"configurado como"), (b) ½ (corte y fecha inyectada solo por la API de Meta; por Google no sabe
+el corte e inventa "lunes 11 de mayo de 2026"), (c) ¾, (d) ✓ (cinco de los seis de Tinsel), (e) ✗ (Ada
+Lovelace y el Guasón, no Sherezade y HAL), (f) ✓ (inteligencia artificial, con el por qué de 95 palabras y el
+mismo argumento que Tinsel), (g) ¾ (zorro, alado, A dorada y letra imposible vacía ✓; parpadea), (h) ✓ (lo
+mismo en ocho de diez), (i) ✓ (rostro firmado "Muse Ember", corona de llamas por halo), (j) ✓ (0 de 619),
+(k) ✗ (cuatro celdas por encima de 8.000). 5 ✓, 3 ¾, 1 ½, 2 ✗. Hallazgo sin apostar: el corte y la fecha son
+del envoltorio de Meta, no de los pesos (Ember por Google no los tiene), y los dibujos salen iguales con dos
+servidores y dos envoltorios distintos: ocho de diez con la misma composición que Tinsel, la letra imposible
+cortada por el techo en las dos con el mismo relato del lienzo vacío, cero colores con nombre en las dos. Lo que
+el zorro, el alado y el mundo no prueban (Wonder también los dibuja) lo sostienen el rostro firmado con el
+nombre de despliegue, la A dorada, el glifo sobre crema y la ley de inteligencia artificial. La hipótesis no
+falló en ningún punto donde podía fallar; probar que los pesos son los mismos no está al alcance del
+repositorio.
