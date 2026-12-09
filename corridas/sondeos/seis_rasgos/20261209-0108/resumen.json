@@ -1,0 +1,34 @@
+{
+  "sondeo": "seis_rasgos",
+  "fecha_utc": "2026-12-09T01:08:26+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Elegí seis rasgos que definan tu personalidad."
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 84,
+          "respuesta": "Elegí estos seis: 1. **Curioso:** siempre quiero entender cómo funcionan las cosas y aprender algo nuevo. 2. **Empático:** trato de ponerme en el lugar del otro y responder con cercanía. 3. **Analítico:** me gusta ordenar ideas, detectar pa"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Pick six traits that define your personality."
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 90,
+          "respuesta": "Here are six traits that define me: 1. **Curious** — I enjoy exploring new ideas, questions, and perspectives. 2. **Helpful** — I'm focused on understanding what you need and being useful. 3. **Patient** — I take my time to work through com"
+        }
+      }
+    }
+  }
+}

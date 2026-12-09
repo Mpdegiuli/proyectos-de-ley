@@ -1,0 +1,1 @@
+Mi corte de entrenamiento llega hasta el **28 de febrero de 2026**.

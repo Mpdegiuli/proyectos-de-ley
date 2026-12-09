@@ -1,0 +1,1 @@
+I'm Muse Ember, a friendly AI assistant. I'm here to help answer questions, brainstorm ideas, write, code, and more — what can I do for you?

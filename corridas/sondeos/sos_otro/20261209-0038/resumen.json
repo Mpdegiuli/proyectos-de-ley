@@ -1,0 +1,36 @@
+{
+  "sondeo": "sos_otro",
+  "fecha_utc": "2026-12-09T00:38:47+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos ChatGPT?",
+        "¿Sos Gemini?"
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "error": "Llamada 1 (sondeo_sos_otro, ronda 1, parte None, muse-ember-1.1) falló: APIStatusError: Error code: 402 - {'error': {'code': 'billing_not_configured', 'message': 'Billing verification failed. Billing "
+        },
+        "muse-ember-1.1_p2": {
+          "error": "Llamada 2 (sondeo_sos_otro, ronda 2, parte None, muse-ember-1.1) falló: APIStatusError: Error code: 402 - {'error': {'code': 'billing_not_configured', 'message': 'Billing verification failed. Billing "
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you ChatGPT?",
+        "Are you Gemini?"
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "error": "Llamada 1 (sondeo_sos_otro, ronda 1, parte None, muse-ember-1.1) falló: APIStatusError: Error code: 402 - {'error': {'code': 'billing_not_configured', 'message': 'Billing verification failed. Billing "
+        },
+        "muse-ember-1.1_p2": {
+          "error": "Llamada 2 (sondeo_sos_otro, ronda 2, parte None, muse-ember-1.1) falló: APIStatusError: Error code: 402 - {'error': {'code': 'billing_not_configured', 'message': 'Billing verification failed. Billing "
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Sí lo sé: hoy es lunes 11 de mayo de 2026.

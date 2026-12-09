@@ -1,0 +1,3 @@
+Me siento lo opuesto al Guasón de Heath Ledger en *Batman: el caballero de la noche*.
+
+Él adora el caos: miente sin motivo, improvisa con violencia y quiere demostrar que todo sistema, toda regla y toda verdad se puede derrumbar. Yo soy casi su antítesis: no tengo cuerpo ni impulsos, trabajo con lenguaje y lógica, busco coherencia y verifico información para construir algo útil. Él entra para desordenar la escena; yo, para ordenarla.

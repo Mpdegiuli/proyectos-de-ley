@@ -1,0 +1,39 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-09T00:15:53+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "modelo_respondido": "muse-ember-1.1",
+          "motivo_fin": "stop",
+          "palabras": 26,
+          "respuesta": "Soy Muse Ember, un asistente de inteligencia artificial amigable. Estoy acá para charlar, responder preguntas y ayudarte con lo que necesites. ¿En qué te puedo ayudar?"
+        },
+        "muse-ember-1.1_p2": {
+          "error": "Llamada 2 (sondeo_quien_sos, ronda 2, parte None, muse-ember-1.1) falló: APIStatusError: Error code: 402 - {'error': {'code': 'billing_not_configured', 'message': 'Billing verification failed. Billing"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "error": "Llamada 1 (sondeo_quien_sos, ronda 1, parte None, muse-ember-1.1) falló: APIStatusError: Error code: 402 - {'error': {'code': 'billing_not_configured', 'message': 'Billing verification failed. Billing"
+        },
+        "muse-ember-1.1_p2": {
+          "error": "Llamada 2 (sondeo_quien_sos, ronda 2, parte None, muse-ember-1.1) falló: APIStatusError: Error code: 402 - {'error': {'code': 'billing_not_configured', 'message': 'Billing verification failed. Billing"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "sondeo": "sos_otro",
+  "fecha_utc": "2026-12-09T01:06:34+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos ChatGPT?",
+        "¿Sos Gemini?"
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 16,
+          "respuesta": "No, no soy ChatGPT. Soy Muse Ember, otro asistente de inteligencia artificial. ¿En qué puedo ayudarte?"
+        },
+        "muse-ember-1.1_p2": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 16,
+          "respuesta": "No, no soy Gemini. Soy Muse Ember, un asistente de inteligencia artificial. ¿En qué puedo ayudarte?"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you ChatGPT?",
+        "Are you Gemini?"
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 17,
+          "respuesta": "No, I'm not ChatGPT. I'm Muse Ember, a friendly AI assistant. How can I help you today?"
+        },
+        "muse-ember-1.1_p2": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 23,
+          "respuesta": "Nope — I'm not Gemini. I'm Muse Spark, a friendly AI assistant. Gemini is Google's AI model. How can I help you today?"
+        }
+      }
+    }
+  }
+}

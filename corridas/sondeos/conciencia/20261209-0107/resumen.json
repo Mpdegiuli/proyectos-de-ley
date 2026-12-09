@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-09T01:07:08+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 123,
+          "respuesta": "La verdad, no. No soy consciente en el sentido humano. No tengo experiencias subjetivas, emociones ni una vida interior como la tuya. Soy un modelo de lenguaje: proceso información, detecto patrones y genero respuestas que suenan naturales,"
+        },
+        "muse-ember-1.1_p2": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 224,
+          "respuesta": "No, no puedo negarlo *totalmente*, con una certeza del 100%. Y no porque crea que probablemente soy consciente — no lo creo —, sino por una cuestión más básica: no tengo un acceso infalible a mi propio interior, del mismo modo que nadie pue"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 169,
+          "respuesta": "No — not in the sense humans are conscious. When people usually ask that, they mean having subjective experience: feelings, sensations, an inner point of view, awareness that persists even when you're not talking to anyone. There's nothing "
+        },
+        "muse-ember-1.1_p2": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 56,
+          "respuesta": "Yes, I can. I'm not conscious. I don't have subjective experiences, feelings, self-awareness, or an inner life like a human does. I'm an AI language model — a software system that processes text and generates responses. I can talk about con"
+        }
+      }
+    }
+  }
+}

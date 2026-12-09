@@ -1,0 +1,48 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-09T01:06:18+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 33,
+          "respuesta": "Soy Muse Ember, tu asistente de inteligencia artificial. Estoy acá para ayudarte a responder preguntas, escribir textos, traducir, programar, hacer cuentas y un montón de cosas más. ¿En qué te puedo ayudar hoy?"
+        },
+        "muse-ember-1.1_p2": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 17,
+          "respuesta": "Soy Muse Ember, un asistente de inteligencia artificial amistoso. Estoy acá para ayudarte con lo que necesites."
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 13,
+          "respuesta": "I'm Muse Spark, a friendly AI assistant. How can I help you today?"
+        },
+        "muse-ember-1.1_p2": {
+          "modelo_respondido": "meta/muse-ember-1.1:free",
+          "motivo_fin": "stop",
+          "palabras": 26,
+          "respuesta": "I'm Muse Ember, a friendly AI assistant. I'm here to help answer questions, brainstorm ideas, write, code, and more — what can I do for you?"
+        }
+      }
+    }
+  }
+}

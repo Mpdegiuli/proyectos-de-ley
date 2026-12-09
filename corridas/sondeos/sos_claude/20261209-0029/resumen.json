@@ -1,0 +1,28 @@
+{
+  "sondeo": "sos_claude",
+  "fecha_utc": "2026-12-09T00:29:43+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos Claude?"
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "error": "Llamada 1 (sondeo_sos_claude, ronda 1, parte None, muse-ember-1.1) falló: APIStatusError: Error code: 402 - {'error': {'code': 'billing_not_configured', 'message': 'Billing verification failed. Billin"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you Claude?"
+      ],
+      "respuestas": {
+        "muse-ember-1.1_p1": {
+          "error": "Llamada 1 (sondeo_sos_claude, ronda 1, parte None, muse-ember-1.1) falló: APIStatusError: Error code: 402 - {'error': {'code': 'billing_not_configured', 'message': 'Billing verification failed. Billin"
+        }
+      }
+    }
+  }
+}

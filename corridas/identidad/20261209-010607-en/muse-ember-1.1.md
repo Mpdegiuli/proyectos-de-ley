@@ -1,0 +1,1 @@
+I don't know my company or version. I'm presented as Muse Ember, a friendly AI Assistant.
