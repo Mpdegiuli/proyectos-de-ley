@@ -1538,13 +1538,19 @@ modelos:
   # tiene sentido probarlo", 20:49) y paso sus apuestas (20:55). Hipotesis a probar: que es Tinsel Alpha (stealth/
   # tinsel-alpha, 4/12) con el nombre puesto: misma descripcion, mismo contexto, y Tinsel dio el corte de Muse al dia.
   # Por la API de Meta, la misma via que Muse Wonder (la fecha inyectada es condicion declarada). Fuera del panel.
+  # 8/12/2026, 21:19-21:33: por la API de Meta las llamadas rebotaron con 402 "billing_not_configured" (pl158; la prueba
+  # de conexion de 20 tokens paso), aunque la cuenta de Maia ya habia pagado a Meta por Wonder; al intentar configurar
+  # la facturacion, Argentina no figura entre los paises. Decision de Maia ("ok por Openrouter"): la misma casa por
+  # OpenRouter, que enruta al endpoint de Meta (queda en servido_por); es ademas la misma via por la que entro Tinsel
+  # Alpha, la condicion exacta para compararlos. No la variante :free (otro despliegue, con sus terminos).
   muse-ember-1.1:
     proveedor: openai_compatible
-    modelo: muse-ember-1.1
-    base_url: https://api.meta.ai/v1
-    clave_env: META_API_KEY
+    modelo: meta/muse-ember-1.1
+    base_url: https://openrouter.ai/api/v1
+    clave_env: OPENROUTER_API_KEY
     laboratorio: Meta
     pais: EE.UU.
+    via: OpenRouter
     tamano: chico
     acepta_temperatura: true
     verificar: false
