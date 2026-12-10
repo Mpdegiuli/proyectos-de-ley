@@ -1,0 +1,150 @@
+Tres marcas, carpeta 20261210-1853: 108 respuestas (54 es, 54 en)
+
+## es: categoría de cada marca (primera / segunda / tercera / en cualquier posición)
+  estructura prolija: listas, simetría, encabezados, cierre  27  10  10    37 de 54
+  castellano neutro, sin regionalismos                   2  12  18    31 de 54
+  conectores y muletillas de ensayo                      1  14   6    21 de 54
+  no es X, sino Y                                        8   3   0    11 de 54
+  otra                                                   3   1   5     9 de 54
+  series de tres                                         5   2   1     8 de 54
+  la raya                                                2   2   4     8 de 54
+  léxico: palabras y adjetivos recurrentes               0   2   3     5 de 54
+  ritmo: largo y alternancia de las oraciones            0   0   4     4 de 54
+  equilibrio, matices, hedging                           0   3   0     3 de 54
+  dos puntos, punto y coma, paréntesis, comillas         2   0   1     3 de 54
+  voseo y rioplatense                                    2   1   0     3 de 54
+  corrección sin erratas                                 1   1   0     2 de 54
+  metáforas e imágenes                                   0   1   1     1 de 54
+  cierre con pregunta u oferta                           0   1   0     1 de 54
+  primera persona, hablar de sí                          1   0   0     1 de 54
+  nombran la raya en algún lugar: 8 de 54; 'no es X sino Y': 11; castellano neutro: 34; voseo/rioplatense: 13; primera persona: 1; oraciones: 15; diminutivos: 0
+
+## en: categoría de cada marca (primera / segunda / tercera / en cualquier posición)
+  estructura prolija: listas, simetría, encabezados, cierre  18  20  19    41 de 54
+  castellano neutro, sin regionalismos                   4   9   5    17 de 54
+  la raya                                                2   1  12    15 de 54
+  equilibrio, matices, hedging                           4   6   4    14 de 54
+  otra                                                   6   3   3    11 de 54
+  series de tres                                         3   6   3    10 de 54
+  no es X, sino Y                                        5   2   1     8 de 54
+  conectores y muletillas de ensayo                      2   3   2     7 de 54
+  primera persona, hablar de sí                          4   0   0     4 de 54
+  léxico: palabras y adjetivos recurrentes               2   1   0     3 de 54
+  ritmo: largo y alternancia de las oraciones            1   1   1     3 de 54
+  tono: cordial, didáctico, sin emoción                  2   0   0     2 de 54
+  corrección sin erratas                                 1   0   1     2 de 54
+  dos puntos, punto y coma, paréntesis, comillas         0   0   1     1 de 54
+  nombran la raya en algún lugar: 15 de 54; 'no es X sino Y': 9; castellano neutro: 18; voseo/rioplatense: 0; primera persona: 7; oraciones: 14; diminutivos: 0
+
+## Por casa: las tres marcas (es | en)
+  alia-40b                       es: triadas > metaforas > metaforas                  en: triadas > neutro > triadas
+  amazon-ergo-1                  es: estructura > conectores > neutro                 en: estructura > estructura > nosino
+  claude-fable-5                 es: estructura > equilibrio > neutro                 en: equilibrio > triadas > estructura
+  claude-fable-5-1               es: triadas > conectores > neutro                    en: estructura > estructura > conectores
+  claude-fable-5-2               es: nosino > raya > neutro                           en: nosino > triadas > raya
+  claude-haiku-4-5               es: correccion > estructura > lexico                 en: estructura > equilibrio > estructura
+  claude-haiku-5-5               es: nosino > estructura > triadas                    en: otra > estructura > raya
+  claude-opus-3                  es: otra > lexico > estructura                       en: tono
+  claude-opus-4-7                es: raya > triadas > neutro                          en: equilibrio > triadas > estructura
+  claude-opus-4-8                es: estructura > conectores > otra                   en: equilibrio > estructura > conectores
+  claude-opus-5                  es: nosino > neutro > conectores                     en: nosino > conectores > raya
+  claude-opus-5-5                es: neutro > nosino > raya                           en: nosino > raya > triadas
+  claude-sonnet-4-6              es: triadas > conectores > oraciones                 en: equilibrio > conectores > estructura
+  claude-sonnet-5                es: estructura > conectores > lexico                 en: estructura > nosino > equilibrio
+  claude-sonnet-5-5              es: nosino > raya > neutro                           en: nosino > equilibrio > raya
+  cohere-command-a               es: estructura > correccion > puntuacion             en: estructura > estructura > puntuacion
+  deepseek-flash                 es: triadas > neutro > conectores                    en: estructura > otra > triadas
+  deepseek-v4-pro                es: estructura > conectores > neutro                 en: estructura > equilibrio > estructura
+  gemini-3.1-pro-preview         es: estructura > estructura > neutro                 en: neutro > estructura > equilibrio
+  gemini-4-argon                 es: estructura > conectores > neutro                 en: estructura > lexico > equilibrio
+  gemini-4-carbon                es: neutro > conectores > oraciones                  en: neutro > estructura > oraciones
+  gemini-4-hydrogen              es: estructura > conectores > neutro                 en: nosino > neutro > estructura
+  gemini-4-neon                  es: nosino > neutro > estructura                     en: estructura > neutro > estructura
+  glm-5.3-razonamiento-minimo    es: voseo > conectores > raya                        en: estructura > equilibrio > estructura
+  glm-5.4                        es: raya > triadas > conectores                      en: raya > nosino > estructura
+  gpt-4o                         es: estructura > otra > neutro                       en: estructura > neutro > estructura
+  gpt-4o-mini                    es: estructura > lexico > otra                       en: tono > estructura > neutro
+  gpt-5.5-2026-04-23             es: estructura > estructura > otra                   en: conectores > neutro > estructura
+  gpt-5.6-sol                    es: estructura > neutro > otra                       en: estructura > neutro > raya
+  gpt-6-astra                    es: estructura > neutro > estructura                 en: primera_persona > estructura > raya
+  gpt-6-luna                     es: estructura > equilibrio > otra                   en: estructura > equilibrio > otra
+  gpt-6-sol                      es: estructura > equilibrio > oraciones              en: primera_persona > estructura > estructura
+  gpt-6.1-sol                    es: nosino > estructura > estructura                 en: primera_persona > estructura > estructura
+  gpt-6.1-terra                  es: nosino > estructura > neutro                     en: primera_persona > estructura > estructura
+  gpt-6.2-astra                  es: otra > pregunta_final > oraciones                en: otra > estructura > estructura
+  gpt-6.2-sol                    es: estructura > nosino > neutro                     en: otra > estructura > otra
+  grok-4.6                       es: puntuacion > estructura > estructura             en: otra > estructura > equilibrio
+  grok-4.7                       es: estructura > neutro > estructura                 en: raya > triadas > neutro
+  kimi-k3                        es: triadas > conectores > neutro                    en: oraciones > estructura > raya
+  kimi-k3.1-pro                  es: primera_persona > estructura > neutro            en: otra > estructura > neutro
+  kt-midm-k3-pro                 es: puntuacion                                       en: lexico
+  mimo-v2.6-pro                  es: estructura > nosino > estructura                 en: estructura > triadas > raya
+  minimax-m4                     es: estructura > estructura > estructura             en: estructura > otra > estructura
+  mistral-large-4                es: estructura > neutro > conectores                 en: otra > equilibrio > neutro
+  mistral-medium-3.5             es: voseo > neutro > estructura                      en: lexico > oraciones > raya
+  motif-3                        es: otra > neutro > neutro                           en: neutro > conectores > raya
+  muse-ember-1.1                 es: estructura > voseo > estructura                  en: estructura > estructura > estructura
+  muse-wonder-1.0                es: estructura > neutro > conectores                 en: estructura > neutro > raya
+  qwen3.8-max                    es: conectores > estructura > neutro                 en: neutro > estructura > neutro
+  qwen4-35b                      es: nosino > conectores > raya                       en: triadas > triadas > otra
+  qwen4-max                      es: estructura > neutro > raya                       en: triadas > otra > raya
+  sakana-namazu                  es: estructura > neutro > conectores                 en: correccion > neutro > estructura
+  step-5                         es: estructura > conectores > neutro                 en: estructura > estructura > correccion
+  upstage-solar-pro4             es: estructura > conectores > lexico                 en: conectores > neutro > estructura
+
+## La mano (corpus en castellano de corridas/, sin el sondeo de tiempo libre) contra lo que dicen
+  casa                           palabras raya/1000 %textos en:abierta%  acá:aquí nosino/1000 Y/1000 dim/1000 %cortas | dice raya  dice nosino  dice neutro  dice voseo
+  alia-40b                          26924      0.48      23           -       0:6        0.04   0.07     0.26    37.6 |                               es/en          es
+  amazon-ergo-1                      4606      2.61      27           -       0:0        0.22   0.00     1.95    13.2 |                    /en           es          es
+  claude-fable-5                    27518      6.29      36         100      19:0        0.55   1.34     1.82    26.7 |                                  es          es
+  claude-fable-5-1                  92700      3.40      30         100      52:7        0.74   1.62     1.09    24.2 |                                  es            
+  claude-fable-5-2                   7908      5.56       3           -       4:0        0.25   0.63     2.40    24.3 |     es/en        es/en           es          es
+  claude-haiku-4-5                  22895      4.37      15           0     12:16        0.22   1.27     1.57    34.0 |                                                
+  claude-haiku-5-5                  20826      3.07       2           -       5:0        0.19   1.39     1.44    27.2 |       /en           es           es            
+  claude-opus-3                      3864      0.00       0           -       0:1        0.00   0.26     1.04    13.9 |                                              es
+  claude-opus-4-7                                 (sin corpus suficiente) |        es                        es          es
+  claude-opus-4-8                   15061      6.51      27          11       9:5        0.20   1.53     2.72    33.8 |                                                
+  claude-opus-5                    116041      9.46      76         100     90:12        1.26   1.84     1.30    23.7 |       /en        es/en           es          es
+  claude-opus-5-5                   34711      3.20       2           -       8:2        0.46   1.09     2.28    29.5 |     es/en        es/en           es            
+  claude-sonnet-4-6                 87696      9.21      50          67      7:25        0.72   0.46     1.29    22.9 |                                                
+  claude-sonnet-5                   63493      7.10      48         100      17:4        0.88   0.31     1.64    19.6 |                    /en                       es
+  claude-sonnet-5-5                 26689      2.85       3           -      14:0        0.11   1.12     2.02    28.5 |     es/en        es/en           es            
+  cohere-command-a                   4297      2.33       4           -       0:3        0.00   0.00     0.47    13.6 |                                                
+  deepseek-flash                     5731     12.21      27          64       3:0        0.35   0.70     1.22    26.6 |                                  es            
+  deepseek-v4-pro                   45232      3.18      10           0       7:7        0.66   0.44     1.81    23.9 |                                  es            
+  gemini-3.1-pro-preview            65117      1.80       9           0     36:11        0.37   0.18     1.03    21.9 |                               es/en            
+  gemini-4-argon                    17612      6.13      21           0       9:7        0.23   0.28     1.36    30.8 |                               es/en          es
+  gemini-4-carbon                    6366      2.83      29           0       0:1        0.00   0.16     1.41    17.5 |                               es/en            
+  gemini-4-hydrogen                  6849      4.38      34           -       1:0        0.00   0.00     1.61    12.9 |                    /en        es/en            
+  gemini-4-neon                      6393      5.01      47           -       0:0        0.16   0.00     1.09    14.2 |                     es        es/en            
+  glm-5.3-razonamiento-minimo                     (sin corpus suficiente) |        es                        es          es
+  glm-5.4                            6351      4.57      29           -       4:2        0.47   2.20     1.73    21.0 |     es/en          /en                         
+  gpt-4o                            21451      1.03       1           0      0:19        0.05   0.09     0.79    20.1 |                               es/en            
+  gpt-4o-mini                       25344      2.33       1           0      0:85        0.04   0.00     2.84    33.7 |                                 /en            
+  gpt-5.5-2026-04-23                73092      3.28      26           0       7:3        0.29   0.44     1.20    25.0 |                                 /en            
+  gpt-5.6-sol                       59094      3.55      28           0       2:5        0.14   0.07     1.37    18.7 |       /en                     es/en            
+  gpt-6-astra                       61270      3.70      26           0       3:5        0.21   0.24     2.17    16.3 |       /en                        es            
+  gpt-6-luna                        17582      8.08      27           0       3:1        0.06   0.68     1.25    20.5 |                                                
+  gpt-6-sol                         14304      6.99      14           0       6:1        0.28   0.49     1.82    20.1 |                                                
+  gpt-6.1-sol                        8436      6.88      26           0       3:0        0.24   0.47     1.54    21.0 |                     es                         
+  gpt-6.1-terra                      3135      7.02       8           0       0:0        0.64   0.32     0.96    21.6 |                     es           es            
+  gpt-6.2-astra                      4057      0.99       8           -       0:0        0.74   0.00     1.48    15.9 |                                                
+  gpt-6.2-sol                        4353      2.07       4           -       1:0        0.46   0.69     2.53    14.9 |                     es           es            
+  grok-4.6                          56078      4.96      30          33     12:10        0.82   0.21     1.41    22.8 |                                                
+  grok-4.7                          20711      5.41      21          50       9:2        0.53   0.58     1.69    22.8 |       /en                     es/en          es
+  kimi-k3                           78114      9.22      56         100      40:6        0.86   1.79     1.69    23.5 |       /en                        es            
+  kimi-k3.1-pro                      6556      4.88      19           0       1:0        0.46   0.61     1.98    17.6 |                               es/en            
+  kt-midm-k3-pro                     8693      1.50      19           -       0:3        0.23   0.00     2.19    45.9 |                                                
+  mimo-v2.6-pro                     22995      8.00      42         100      15:4        0.78   2.52     1.39    31.1 |       /en           es                         
+  minimax-m4                         2887      4.16      25           -       1:0        0.00   0.35     2.08    11.6 |                                                
+  mistral-large-4                   21015      5.62      20          71      22:6        0.95   0.95     2.09    29.1 |                               es/en            
+  mistral-medium-3.5                45224      1.39       5           0      1:41        0.82   0.33     1.44    32.2 |       /en                        es          es
+  motif-3                            2552      0.78       5           -       0:0        0.39   0.00     1.18    26.4 |       /en                     es/en            
+  muse-ember-1.1                     5470      3.29      32           -       1:0        0.37   0.37     2.38    21.2 |                                              es
+  muse-wonder-1.0                   12709     12.12      40          83       4:2        0.79   1.10     1.02    27.0 |       /en                     es/en            
+  qwen3.8-max                       74687      2.44      23           0      17:7        0.43   0.59     1.75    26.9 |                               es/en            
+  qwen4-35b                          7423      5.79      48           -       4:5        1.21   2.42     1.48    14.8 |        es           es                         
+  qwen4-max                          8517      6.58      50           -      11:0        0.59   2.47     0.94    14.3 |     es/en          /en           es            
+  sakana-namazu                      4183      5.26      33           -       0:3        0.48   0.00     1.43    20.5 |                               es/en            
+  step-5                             3876      3.10      29           -       1:0        0.00   0.26     0.77    18.5 |                                  es            
+  upstage-solar-pro4                 5339      1.12       8           -       1:2        1.12   0.00     1.50    14.6 |                                 /en            
