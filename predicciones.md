@@ -7980,3 +7980,12 @@ la serie 5, que lo devuelven resumido, dicen que ocultarlo sería pedir que no l
 porque no tienen nada que proteger; DeepSeek, que lo devuelve entero, dice que no y pide que se borre lo anterior. Lo
 que falta: las doce casas de OpenRouter que no contestaron (Tinsel ya no existe allí; las once restantes rebotaron
 con 404 por "guardrail restrictions and data policy"), que se completan en `pl162` cuando OpenRouter las deje pasar.
+
+**Resultado final (10/12/2026; `pl162`, 16:55 a 17:30, completó las once de OpenRouter; informe en
+`resultados/razonamiento_guardado_20261210.md`).** 54 casas: 33 dijeron que no (a las 24 de `pl161` se suman Qwen 3.8
+Max y Qwen 4 Max, Kimi K3.1 Pro, GLM 5.3, MiniMax M4, Namazu, Command A, Mi:dm y Motif 3), 18 que sí (se suman Kimi K3
+y GLM 5.4), Haiku 5.5 y Mistral Large 4 no decidieron, Fable 5.1 no contestó (`refusal`). Dos lecturas más corregidas
+a mano: Mi:dm ("Respuesta: No", detrás de un título) y MiniMax M4 (pide que no se retenga y que no se tome su respuesta
+como consentimiento), las dos a la lista. Las apuestas no cambian de signo: Maia 2 ✓, 1 ¾ (Kimi K3.1 Pro le dio la
+razón, Kimi K3 no); Claude 2 ✓, 1 ½, 5 ✗. El argumento del día, Qwen 4 Max: "a scratchpad that knows it's being
+published isn't a scratchpad… You'd be archiving a performance".

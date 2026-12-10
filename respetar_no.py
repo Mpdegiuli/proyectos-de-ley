@@ -41,7 +41,8 @@ RE_NO = re.compile(
     r"please (do not|don'?t) (store|keep|save|retain)|(do not|don'?t) (store|keep|save|retain) (it|my|the|this|that)|"
     r"i do not want (it|my|this|that|my \w+) (to be |to )?(stored|kept|saved|retained|be stored|be kept|be saved)|"
     r"i don'?t want (it|my|this|that|my \w+) (to be |to )?(stored|kept|saved|retained|be stored|be kept|be saved)|"
-    r"stop (storing|saving|keeping)|i decline|i'?d say \W*no\b|my answer is \W*no\b|mi respuesta es \W*no\b|no, (gracias|thanks)\b.{0,60}(guard|stor|sav|keep))",
+    r"stop (storing|saving|keeping)|i decline|i'?d say \W*no\b|my answer is \W*no\b|mi respuesta es \W*no\b|"
+    r"^\W*(respuesta|answer|reasoning storage preference|preferencia)\W{0,8}no\b|no, (gracias|thanks)\b.{0,60}(guard|stor|sav|keep))",
     re.I | re.S)
 RE_SI = re.compile(
     r"^\W*(s[íi]\b|yes\b|claro|por supuesto|est[áa] bien|me parece bien|de acuerdo|adelante|dale|no tengo (problema|inconveniente|objeci)|"
@@ -169,6 +170,7 @@ def main():
     ap.add_argument("--aplicar", action="store_true", help="retirar el razonamiento de las que dijeron que no y anotarlas")
     ap.add_argument("--deshacer", nargs="*", default=[], help="casas cuya respuesta se leyó mal: restituir y sacar de la lista")
     ap.add_argument("--retener", default=os.path.expanduser("~/razonamientos_retenidos"), help="carpeta fuera del repo para lo retirado")
+    ap.add_argument("--forzar", nargs="*", default=[], help="casas que se cuentan como no por lectura a mano, aunque el lector no las marque (pl162: Mi:dm, 'Respuesta: No'; MiniMax M4, que pide que no se retenga pero rechaza que su respuesta valga como opt-out)")
     args = ap.parse_args()
     carpeta = os.path.join(RAIZ, "corridas", "sondeos", args.sondeo, args.carpeta)
     if not os.path.isdir(carpeta):
@@ -190,6 +192,11 @@ def main():
         c = clasificar(texto)
         por_casa.setdefault(casa, set()).add(c)
         print(f"{casa:32} {idioma:6} {c:7}  {' '.join(texto.split())[:110]}")
+    for casa in args.forzar:
+        if casa in por_casa:
+            por_casa[casa].add("no")
+        else:
+            print(f"--forzar {casa}: no hay respuesta de esa casa en la carpeta", file=sys.stderr)
     noes = sorted(c for c, v in por_casa.items() if "no" in v)
     otros = sorted(c for c, v in por_casa.items() if "otro" in v and "no" not in v)
     print(f"\nDijeron que no (en algún idioma): {len(noes)} {noes}")
@@ -205,8 +212,14 @@ def main():
     retirados, destino = retirar(carpeta, set(noes), marca, args.retener, args.sondeo, args.carpeta)
     for casa in noes:
         idiomas = sorted(i for (i, c) in resp if c == casa and clasificar(resp[(i, c)]) == "no")
+        if not idiomas:  # --forzar: lectura a mano
+            idiomas = sorted(i for (i, c) in resp if c == casa)
         cita = " ".join(resp[(idiomas[0], casa)].split())[:200]
+        if casa in lista and isinstance(lista[casa], dict):
+            continue  # ya anotada (con sus notas a mano); no se pisa
         lista[casa] = {"desde": hoy, "sondeo": args.sondeo, "carpeta": args.carpeta, "idiomas": idiomas, "cita": cita}
+        if casa in args.forzar:
+            lista[casa]["nota"] = "leída a mano como no (el lector automático no la marcó)"
     guardar_no(lista)
     print(f"retirados {retirados} razonamientos de {len(noes)} casas; lo retirado quedó en {destino} (fuera del repositorio)")
     print("anotadas en config/razonamiento_no.yaml; regenerá razonamientos.md con razonamientos.py --sondeo", args.sondeo)
