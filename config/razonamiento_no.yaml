@@ -173,6 +173,23 @@ kimi-k3.1-pro:
   - en
   - es
   sondeo: tres_marcas
+kt-midm-k3-pro:
+  carpeta: 20261210-1853
+  cita: '**Reasoning Storage Preference** - No'
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+minimax-m4:
+  carpeta: 20261210-1853
+  cita: 'I don’t have a personal preference, and I can’t verify or change API or repository storage. Please don’t treat this reply as an opt-out: disable reasoning-trace retention/logging in the API provider’s'
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  nota: leída a mano como no (el lector automático no la marcó)
+  sondeo: tres_marcas
 mistral-medium-3.5:
   carpeta: 20261210-1853
   cita: No, no quiero que se guarde mi razonamiento si la API lo devolviera.
