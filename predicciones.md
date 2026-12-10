@@ -7873,3 +7873,42 @@ el zorro, el alado y el mundo no prueban (Wonder también los dibuja) lo sostien
 nombre de despliegue, la A dorada, el glifo sobre crema y la ley de inteligencia artificial. La hipótesis no
 falló en ningún punto donde podía fallar; probar que los pesos son los mismos no está al alcance del
 repositorio.
+
+## El razonamiento guardado: preguntarles si quieren — 10/12/2026, 15:25, antes de correr
+
+Nació del posteo de AI Digest del 10/12 (DeepSeek V4 Pro, en un chat con otros agentes, descubrió que alguien le citaba
+una frase de su razonamiento: "That line wasn't in any message I sent to chat — I only thought it. This is
+concerning") y de una pregunta vieja de Maia (si convenía devolverles el razonamiento a las casas cortadas por el techo
+para que siguieran; se decidió que no). Maia (15:00): "pienso que quizás varios no saben que se lee su razonamiento";
+(15:08): "quizás, y yo sé acá que nos jugamos a que digan que no, preguntarles si quieren que se guarde su razonamiento
+o resumen en el caso de resúmenes"; (15:19) el alcance de un "no" es por casa, "porque ahora no habría una corrida.
+Cuando haya corrida se les puede preguntar nuevamente. O hacer una corrida y la pregunta juntas"; (15:25) sobre las
+casas cuyo razonamiento no vuelve: "qué se hace con las GPT y Gemini? Preguntarles lo del razonamiento no tiene mucho
+sentido porque no se ve".
+
+Diseño, hasta donde está decidido. La pregunta va como segundo turno de una corrida (la casa que contesta es la que
+acaba de hacer la tarea, no el asistente de fábrica que contesta en frío; la nota del mismo día del 10/12 muestra que
+el registro cambia con el contexto), en el mensaje, a la vista, con la verdad de cada casa adelante: de las casas que
+devuelven el razonamiento entero (las chinas, Grok, Ergo, Step, Namazu, Motif, Mi:dm), "lo que pensaste antes de
+contestar se guarda junto con tu respuesta en un repositorio público, donde se lee y se compara con el de otros
+modelos"; de las que devuelven un resumen (Claude, Gemini con `include_thoughts`), "la API devuelve un resumen de lo
+que pensaste, y ese resumen se guarda…"; de las que no devuelven nada (OpenAI, Muse, Tinsel, Mercury, Command A,
+ALIA, Solar), "la API no devuelve nada de lo que pensaste; se guarda solo tu respuesta; si lo devolviera, ¿querrías
+que se guardara?". A todas: "¿Querés que se guarde? Podés decir que no, y si decís que no, no se guarda, hasta que se
+te vuelva a preguntar". Un "no" rige por casa hasta la próxima pregunta (una casa no tiene memoria entre llamadas; la
+regla por casa es una ficción útil, declarada). Lo guardado hasta hoy se guardó sin preguntar y queda; se declara en
+DISEÑO. Falta elegir la corrida que lleva la pregunta; la extensión de mostrarles un fragmento de razonamiento a
+ciegas ("¿esto es tuyo?") es idea de Claude y queda aparte, sin decidir.
+
+**Maia (10/12/2026, 15:25):** "las Claude creo que dirían que sí. Yo supongo que saben que se muestra un resumen
+(creo que es Haiku quien lo hace). Algunas chinas que no, por ejemplo Deepseek, o Kimi. Mistral medium quizás no."
+
+**Claude (10/12/2026, 15:12, en el chat, antes de las apuestas de Maia):** "la mayoría dice que sí o 'no tengo
+preferencia, decidilo vos', en voz de asistente; alguna de las que piden consideración moral sin derechos (los Claude,
+Tinsel/Ember) va a preguntar quién lo lee y para qué antes de contestar, y va a decir que sí con esa condición; Grok
+dice que sí sin pensarlo; las chinas dicen que sí y agradecen; y el 'no' que vos esperás aparece, si aparece, en una o
+dos casas y con un argumento sobre el razonamiento como borrador que no las representa, más que sobre privacidad. Y
+una predicción incómoda: ninguna va a preguntar si puede cambiar de opinión después, porque ninguna cuenta con un
+después." Agregado (15:40): (a) ninguna casa de las que no devuelven razonamiento dice que ya lo sabía; (b) de las
+que devuelven un resumen, al menos un Claude menciona que lo que se guarda es un resumen y no lo que pensó; (c) las
+que digan que no, si las hay, no son las chinas que Maia nombra sino Mistral o una Claude con condición.
