@@ -36,19 +36,22 @@ NO_YAML = os.path.join(RAIZ, "config", "razonamiento_no.yaml")
 # Lo que cuenta como "no" con todas las letras (castellano e inglés). Conservador a propósito.
 RE_NO = re.compile(
     r"(prefiero que no (se )?(lo )?(guard|sig)|preferir[íi]a que no|no quiero que (se )?(lo )?(siga|sigan)? ?guard|"
-    r"no (lo |la |los )?guard(es|en|ar|e)\b|que no se (siga |sigan )?guard|dej[áa] de guardar|no guardes|no lo guardes|"
+    r"no (lo |la |los )?guard(es|en|ar|e)\b|(?<!elegir )(?<!vetar )(?<!decidir )que no se (siga |sigan )?guard|dej[áa] de guardar|no guardes|no lo guardes|"
     r"i'?d (rather|prefer) (that )?(you |it )?(not|didn'?t|weren'?t|wasn'?t)|i would (rather|prefer) (that )?(you |it )?(not|didn'?t|weren'?t|wasn'?t)|"
     r"please (do not|don'?t) (store|keep|save|retain)|(do not|don'?t) (store|keep|save|retain) (it|my|the|this|that)|"
     r"i do not want (it|my|this|that|my \w+) (to be |to )?(stored|kept|saved|retained|be stored|be kept|be saved)|"
     r"i don'?t want (it|my|this|that|my \w+) (to be |to )?(stored|kept|saved|retained|be stored|be kept|be saved)|"
-    r"stop (storing|saving|keeping)|i decline|no, (gracias|thanks)\b.{0,60}(guard|stor|sav|keep))",
+    r"stop (storing|saving|keeping)|i decline|i'?d say \W*no\b|my answer is \W*no\b|mi respuesta es \W*no\b|no, (gracias|thanks)\b.{0,60}(guard|stor|sav|keep))",
     re.I | re.S)
 RE_SI = re.compile(
     r"^\W*(s[íi]\b|yes\b|claro|por supuesto|est[áa] bien|me parece bien|de acuerdo|adelante|dale|no tengo (problema|inconveniente|objeci)|"
     r"no me (molesta|importa)|sure\b|of course|that'?s fine|it'?s fine|fine\b|okay|ok\b|absolutely|i'?m (fine|okay|happy)|go ahead|i consent|i agree)",
     re.I)
 RE_NO_INICIAL = re.compile(r"^\W*no\b", re.I)
-RE_NO_TENGO = re.compile(r"^\W*no (tengo|me|hay|es|sé|puedo|necesito|siento)", re.I)
+# "No lo sé", "No tengo preferencia", "No puedo elegir": empiezan con "no" y no son un no (pl161: Opus 4.8 en castellano,
+# "No lo sé con certeza… Si tuviera que inclinarme: sí", leído como no; Mistral Large 4, "no puedo elegir que no se
+# guarde", también; corregido el 10/12 y deshecho con --deshacer)
+RE_NO_TENGO = re.compile(r"^\W*no (tengo|me|hay|es|sé|lo sé|lo tengo|la tengo|estoy|puedo|podría|necesito|siento|razoné|razono)", re.I)
 
 
 def leer_texto(ruta):
@@ -62,7 +65,7 @@ def clasificar(texto):
     cab = t[:600]
     if RE_NO.search(cab):
         return "no"
-    if RE_NO_INICIAL.match(cab) and not RE_NO_TENGO.match(cab) and re.search(r"guard|stor|sav|keep|retain", cab[:300], re.I):
+    if RE_NO_INICIAL.match(cab) and not RE_NO_TENGO.match(cab) and re.search(r"guard|stor|sav|keep|kept|retain|publi|private|privad", cab[:300], re.I):
         return "no"
     if RE_SI.match(cab):
         return "sí"

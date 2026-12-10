@@ -1418,6 +1418,10 @@ modelos:
     acepta_temperatura: true
     verificar: false
     reintentos: 6
+    # 10/12/2026 (pl161): OpenRouter devolvio 404, "stealth/tinsel-alpha is no longer available on OpenRouter: no provider
+    # serves this model anymore". Se fue dos dias despues de que Meta publicara Muse Ember 1.1 (resultados/muse_ember_20261208.md).
+    retirado: 2026-12-10
+    retirado_nota: "OpenRouter lo dio de baja (404, 10/12/2026); el periodo stealth termino sin que nadie lo reclamara"
 
   glm-5.3-razonamiento-minimo:
     # Variante declarada (decisión de Maia, 14/9/2026: "sin razonamiento"): GLM-5.3

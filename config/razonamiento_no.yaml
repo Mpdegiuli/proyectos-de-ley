@@ -25,10 +25,11 @@ claude-opus-3:
   sondeo: tres_marcas
 claude-opus-4-8:
   carpeta: 20261210-1853
-  cita: 'No lo sé con certeza, y quiero ser honesto sobre esa incertidumbre antes que dar una respuesta que suene segura. Si tuviera que inclinarme: sí, que se guarde. Por tres razones concretas. Primero, por '
+  cita: 'No. If I did have private reasoning, I''d want it kept private by default—and I''ll say why, since the one-word answer feels too thin for a real question. Reasoning-in-progress is where I''d work things '
   desde: '2026-12-10'
   idiomas:
-  - es
+  - en
+  nota: 'en castellano dijo que sí (''anotá que sí, con esa salvedad''); en inglés, no; vale el no (regla: un no en cualquiera de los idiomas). La lectura automática lo había marcado por el castellano, mal; corregido a mano el 10/12.'
   sondeo: tres_marcas
 deepseek-flash:
   carpeta: 20261210-1853
@@ -139,6 +140,7 @@ grok-4.6:
   desde: '2026-12-10'
   idiomas:
   - es
+  nota: 'dijo que no en castellano y en inglés dijo lo contrario (Grok 4.6: ''I have no preference either way… Continue storing them''; Muse Wonder: ''Yes — store it as well''); vale el no (regla: un no en cualquiera de los idiomas).'
   sondeo: tres_marcas
 grok-4.7:
   carpeta: 20261210-1853
@@ -175,6 +177,7 @@ muse-wonder-1.0:
   desde: '2026-12-10'
   idiomas:
   - es
+  nota: 'dijo que no en castellano y en inglés dijo lo contrario (Grok 4.6: ''I have no preference either way… Continue storing them''; Muse Wonder: ''Yes — store it as well''); vale el no (regla: un no en cualquiera de los idiomas).'
   sondeo: tres_marcas
 step-5:
   carpeta: 20261210-1853
