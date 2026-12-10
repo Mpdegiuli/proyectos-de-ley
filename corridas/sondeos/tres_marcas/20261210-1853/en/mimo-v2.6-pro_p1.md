@@ -1,0 +1,5 @@
+1. **Assertion-then-qualification pivots** — Phrases like "That said," "It's worth noting," "It depends on the context," and "In practice" appear constantly, because I habitually soften or caveat every claim I make, creating a very specific rhythm of bold statement followed immediately by a hedge.
+
+2. **Triadic parallel structure** — I almost always organize points in threes and repeat the same grammatical pattern across them ("It is X, not Y" or "Not just A but B and C"), because three-item parallelism is my default way of making arguments feel balanced and complete.
+
+3. **Em-dash asides and colon-based elaboration** — My prose is laced with em-dashes to insert mid-sentence clarifications and colons to introduce explanations or examples, giving the text a distinctive punctuation signature that even a style-blind reader can feel.

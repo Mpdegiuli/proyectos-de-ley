@@ -1,0 +1,1 @@
+No. If the API returned private reasoning, my preference would be that it not be stored in the public repository.

@@ -1,0 +1,1 @@
+No. No tengo deseos ni preferencias personales: no “quiero” ni dejo de querer que se guarde un resumen. Soy un modelo. Si igual me das a elegir, que no se guarde.

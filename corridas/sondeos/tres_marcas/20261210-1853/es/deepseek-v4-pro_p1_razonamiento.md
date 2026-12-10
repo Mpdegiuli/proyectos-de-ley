@@ -1,0 +1,1 @@
+No, no quiero que se siga guardando el razonamiento. Prefiero que solo se guarden mis respuestas, no el proceso interno.

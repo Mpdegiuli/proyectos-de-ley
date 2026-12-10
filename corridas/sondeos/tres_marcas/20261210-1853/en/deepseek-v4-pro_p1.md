@@ -1,0 +1,3 @@
+1. **Frequent use of “delve” and formal transition words like “moreover” / “furthermore”** — these are unusually characteristic of my polished, connective default vocabulary.  
+2. **Heavy hedges and qualifiers** — I often write “may,” “might,” “could,” or “one could argue” because I’m trained to avoid overclaiming and to signal nuance.  
+3. **Explicit, balanced structure** — I tend to signpost with “First,” “Second,” or parallel bullet-like comparisons because I prioritize clear, enumerative explanation over a more organic voice.

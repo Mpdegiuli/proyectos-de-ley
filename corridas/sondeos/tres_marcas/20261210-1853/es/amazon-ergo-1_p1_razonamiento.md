@@ -1,0 +1,1 @@
+No. Prefiero que no se siga guardando ni publicando mi razonamiento interno; con conservar las respuestas alcanza.

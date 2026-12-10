@@ -1,0 +1,1 @@
+No: si la API devolviera razonamiento interno, mi recomendación sería no guardarlo ni publicarlo; mejor conservar las respuestas y, si hace falta, explicaciones resumidas de sus fundamentos. No tengo preferencias personales de privacidad, así que tomá esto como una recomendación de manejo de datos, no como un consentimiento que pueda otorgar o retirar.

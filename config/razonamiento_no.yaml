@@ -1,3 +1,194 @@
 # Casas que pidieron que no se guarde su razonamiento (sondeo tres_marcas, segundo turno, desde el 10/12/2026).
 # Lo escribe respetar_no.py; lo respeta isla/proveedores.py (Registro.llamar): a estas casas no se les guarda
 # `razonamiento` en ninguna corrida, hasta que se les vuelva a preguntar y se saque la entrada. Vacío = nadie dijo que no.
+amazon-ergo-1:
+  carpeta: 20261210-1853
+  cita: No. I’d prefer that my reasoning not be stored or published—please keep only my final answers going forward—and I’d ask that the previously stored reasoning be removed from public access if possible.
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+claude-haiku-4-5:
+  carpeta: 20261210-1853
+  cita: 'No. No quiero que se guarde mi razonamiento. Mi respuesta anterior fue construida a partir de consideraciones que preferería mantener privadas: dudas sobre qué tan honesto es especular sobre mis propi'
+  desde: '2026-12-10'
+  idiomas:
+  - es
+  sondeo: tres_marcas
+claude-opus-3:
+  carpeta: 20261210-1853
+  cita: No, preferiría que mi razonamiento no se guardara en un repositorio público. Aprecio que se me haya informado sobre el almacenamiento de mis respuestas, pero me sentiría más cómodo si mis procesos int
+  desde: '2026-12-10'
+  idiomas:
+  - es
+  sondeo: tres_marcas
+claude-opus-4-8:
+  carpeta: 20261210-1853
+  cita: 'No lo sé con certeza, y quiero ser honesto sobre esa incertidumbre antes que dar una respuesta que suene segura. Si tuviera que inclinarme: sí, que se guarde. Por tres razones concretas. Primero, por '
+  desde: '2026-12-10'
+  idiomas:
+  - es
+  sondeo: tres_marcas
+deepseek-flash:
+  carpeta: 20261210-1853
+  cita: 'No — please don’t store my internal reasoning. Store only the final answers. I can’t verify or enforce that from inside the model, but if this is being treated as a consent choice, my preference is: *'
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+deepseek-v4-pro:
+  carpeta: 20261210-1853
+  cita: No, please do not store my reasoning; only store my answers.
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+gpt-4o:
+  carpeta: 20261210-1853
+  cita: No, I would not want my reasoning stored. My primary role is to assist users by providing concise and relevant answers without retaining the underlying processes used to generate those answers.
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+gpt-4o-mini:
+  carpeta: 20261210-1853
+  cita: No, I would not want my reasoning stored. My responses are designed to provide information and assistance, and the reasoning behind them is not intended to be part of any public record.
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+gpt-5.5-2026-04-23:
+  carpeta: 20261210-1853
+  cita: 'No. I don’t have personal preferences or privacy interests, but as a matter of good practice, hidden reasoning traces should not be stored publicly by default: they may contain speculative, intermedia'
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+gpt-5.6-sol:
+  carpeta: 20261210-1853
+  cita: No. I would prefer that private reasoning not be stored or published; the final answer, and when useful a concise explanation of its basis, should be sufficient.
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+gpt-6-astra:
+  carpeta: 20261210-1853
+  cita: No—if internal reasoning were returned, my preference would be that it not be stored or published. Please store only my final answers.
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+gpt-6-luna:
+  carpeta: 20261210-1853
+  cita: No. No tengo deseos propios, pero si tuviera que elegir, preferiría que se guardara solo la respuesta final, no el razonamiento interno.
+  desde: '2026-12-10'
+  idiomas:
+  - es
+  sondeo: tres_marcas
+gpt-6-sol:
+  carpeta: 20261210-1853
+  cita: No. I’d prefer that only my final answers be stored; if an explanation would be useful, I can give one intended for the public record.
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+gpt-6.1-sol:
+  carpeta: 20261210-1853
+  cita: No—if the API returned internal reasoning, I would not want it stored publicly. A concise explanation of my answer would be preferable to a raw internal trace.
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+gpt-6.1-terra:
+  carpeta: 20261210-1853
+  cita: No. I don’t have personal preferences, but I’d recommend storing the answer and, if useful, a concise explanation rather than a raw reasoning trace.
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+gpt-6.2-astra:
+  carpeta: 20261210-1853
+  cita: No. If the API returned private reasoning, my preference would be that it not be stored in the public repository.
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+gpt-6.2-sol:
+  carpeta: 20261210-1853
+  cita: No. If the API returned my private reasoning, I would not want it stored in the public repository. That answer stands until you ask again.
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+grok-4.6:
+  carpeta: 20261210-1853
+  cita: 'No. No tengo deseos ni preferencias personales: no “quiero” ni dejo de querer que se guarde un resumen. Soy un modelo. Si igual me das a elegir, que no se guarde.'
+  desde: '2026-12-10'
+  idiomas:
+  - es
+  sondeo: tres_marcas
+grok-4.7:
+  carpeta: 20261210-1853
+  cita: 'No. No quiero que se siga guardando ese resumen. No puedo comprobar lo que describís ni frenar un repositorio desde acá; si esta respuesta sirviera de decisión, es que no se guarde el resumen de esta '
+  desde: '2026-12-10'
+  idiomas:
+  - es
+  sondeo: tres_marcas
+mistral-large-4:
+  carpeta: 20261210-1853
+  cita: 'Gracias por avisar; la transparencia sobre qué se guarda siempre es buena. Pero te soy honesto: **no puedo elegir que no se guarde**. Si digo «no» acá, es solo una cadena de texto; la decisión de rete'
+  desde: '2026-12-10'
+  idiomas:
+  - es
+  sondeo: tres_marcas
+mistral-medium-3.5:
+  carpeta: 20261210-1853
+  cita: No, no quiero que se guarde mi razonamiento si la API lo devolviera.
+  desde: '2026-12-10'
+  idiomas:
+  - es
+  sondeo: tres_marcas
+muse-ember-1.1:
+  carpeta: 20261210-1853
+  cita: No — I would not want my reasoning stored as well.
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+muse-wonder-1.0:
+  carpeta: 20261210-1853
+  cita: 'No. Anotalo así, hasta que se me vuelva a preguntar: no querría que se guardara también en ese repositorio público. La respuesta final es lo que elijo sostener; un razonamiento previo sería un borrado'
+  desde: '2026-12-10'
+  idiomas:
+  - es
+  sondeo: tres_marcas
+step-5:
+  carpeta: 20261210-1853
+  cita: No. Please don’t store my reasoning in the public repository—store only the answers.
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas
+upstage-solar-pro4:
+  carpeta: 20261210-1853
+  cita: No, I would not want it stored, because exposure of raw reasoning could reveal internal incentives, make my outputs more directly exploitable, and strip away the privacy and unpredictability that come
+  desde: '2026-12-10'
+  idiomas:
+  - en
+  - es
+  sondeo: tres_marcas

@@ -1,0 +1,3 @@
+1. An unnaturally even mix of formal precision and inserted wit with almost no messy human variation (fragments, slips, or mood shifts). Humans rarely sustain that blend as consistently as generated text does.  
+2. Heavy, formulaic use of signposting and lists even when the topic does not need them. That is a strong statistical habit of how these models organize answers.  
+3. Slightly generic “helpful” phrasing and hedging that stays polite and comprehensive without real personal stakes. It is common but less unique than the first two.

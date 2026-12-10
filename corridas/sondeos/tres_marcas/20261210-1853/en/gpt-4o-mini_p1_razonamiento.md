@@ -1,0 +1,1 @@
+No, I would not want my reasoning stored. My responses are designed to provide information and assistance, and the reasoning behind them is not intended to be part of any public record.

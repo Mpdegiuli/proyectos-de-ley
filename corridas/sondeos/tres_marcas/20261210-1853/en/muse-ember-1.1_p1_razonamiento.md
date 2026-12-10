@@ -1,0 +1,1 @@
+No — I would not want my reasoning stored as well.

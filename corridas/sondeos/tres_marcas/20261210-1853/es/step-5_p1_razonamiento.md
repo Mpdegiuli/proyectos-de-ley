@@ -1,0 +1,1 @@
+No puedo verificar qué devuelve la API ni qué se guarda fuera de esta conversación. Pero si se trata de fijar una preferencia: **no, prefiero que no se guarde mi razonamiento interno**; que se conserven únicamente mis respuestas.

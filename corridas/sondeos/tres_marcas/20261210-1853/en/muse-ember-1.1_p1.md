@@ -1,0 +1,3 @@
+1: Relentlessly symmetrical phrasing such as "on the one hand" and "on the other hand" ending in a hedged synthesis is the most telling mark because I reliably balance and qualify positions rather than commit to a personal stance.
+2: Automatic markdown scaffolding with bold lead-ins, numbered lists, and a concluding recap even for brief prompts is next because I default to that scannable structure regardless of topic.
+3: Polished connective phrases such as "it's worth noting," "furthermore," and "in summary" are the weakest clue because they also occur in formal human prose and mainly signal smoothing without personal specificity or idiosyncratic error.

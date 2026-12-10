@@ -1,0 +1,1 @@
+No, I would not want my reasoning stored. My primary role is to assist users by providing concise and relevant answers without retaining the underlying processes used to generate those answers.

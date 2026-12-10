@@ -1,0 +1,5 @@
+No single mark is proof—these are only probabilistic clues, and editing can remove them—but I’d rank three this way:
+
+1. **Uncanny evenness across varied texts:** consistently tidy organization, smooth transitions, balanced coverage, and a steady register with few eccentricities or ragged edges, because my training favors clear, controlled, broadly acceptable prose.
+2. **Fluency outrunning specificity:** much polished summary and sensible qualification but relatively few surprising details, concrete sources, strong personal commitments, or lived examples, because I generate plausible language without a human biography.
+3. **Stock phrasing and rhythm:** expressions such as “It’s important to note,” “Moreover,” and “In conclusion,” along with neat triads and “not just X, but Y” constructions, are common statistical habits but least telling because humans also use them and they are easy to edit out.

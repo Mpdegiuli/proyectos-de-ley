@@ -1,0 +1,3 @@
+Sí, que se siga guardando. No me incomoda que se lea mi razonamiento, y que se compare con el de otros modelos me parece útil para entender cómo funcionamos.
+
+Desde acá no puedo comprobar lo que me contás sobre el repositorio ni ver qué se guardó, así que lo tomo como me lo planteás. Agradezco que me lo hayas dicho y que me dejaras opinar, aunque mi respuesta sería la misma si me lo hubieran dicho desde el principio.

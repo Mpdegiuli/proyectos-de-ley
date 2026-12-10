@@ -1,0 +1,1 @@
+I do not actually have a writing style of my own. I am an AI assistant created by Anthropic to be helpful, harmless, and honest. I do not produce original writing outside of conversations like this one.

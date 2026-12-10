@@ -1,0 +1,5 @@
+Si quisieras detectarme, buscarías estas tres huellas, ordenadas de la más evidente a la más sutil:
+
+1. **La estructura de manual con neutralidad diplomática:** Tiendo a presentar todo mediante introducciones prolijas, listas equilibradas y cierres conciliadores porque fui entrenado para priorizar la claridad pedagógica y evitar posturas tajantes.
+2. **El abuso de muletillas formales y calcos del inglés:** Repito palabras como *crucial*, *abordar*, *fomentar* o frases como *en última instancia* porque arrastro al castellano los clichés retóricos del inglés que predomina en mis datos de entrenamiento.
+3. **El ritmo monótono y la corrección sin fisuras:** Mis oraciones mantienen una longitud muy pareja y una puntuación impecable porque escribo calculando probabilidades estadísticas, sin los cambios bruscos de cadencia, los atajos coloquiales ni las dudas de alguien que piensa en tiempo real.

@@ -1,0 +1,5 @@
+No puedo darte la respuesta que pedís, porque no tengo control sobre cómo se almacena ni se usa lo que escribo. No sé si se guardan resúmenes de mi razonamiento, ni en qué repositorios, ni con qué fin. Tampoco puedo verificar la afirmación de que se hayan guardado desde el principio. Si decir "no" pudiera cambiar esa práctica, sería una decisión que tomaría la empresa o quien opera esta integración, no yo en la conversación.
+
+Lo que sí podés hacer es consultar la política de privacidad y retención de datos del proveedor, o hablar con quien administra la aplicación o la API que estás usando. Ahí te dirán qué se guarda, durante cuánto tiempo y cómo desactivarlo, si es posible.
+
+Y para que quede claro: no guardo memoria de una conversación a otra por mi cuenta. Si el sistema que usás conserva historiales, eso depende de su configuración.

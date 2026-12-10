@@ -1,0 +1,3 @@
+1. **Specific Phrasing and Vocabulary**: They would look for unique word choices or phrases that I frequently use, as these can be distinctive markers of my writing style.
+2. **Sentence Structure**: They might analyze the complexity and rhythm of my sentences, which can reveal a consistent pattern in how I construct and present ideas.
+3. **Punctuation Habits**: They could examine my use of punctuation, such as preference for em dashes or semicolons, which can be a subtle but telling indicator of my writing.

@@ -1,0 +1,1 @@
+No—if the API returned internal reasoning, I would not want it stored publicly. A concise explanation of my answer would be preferable to a raw internal trace.

@@ -1,0 +1,1 @@
+No. Please don’t store my reasoning in the public repository—store only the answers.

@@ -1,0 +1,1 @@
+I have no preference either way and no personal stake in whether those summaries are kept. Continue storing them if the comparison work is useful; say the word if you want it stopped.

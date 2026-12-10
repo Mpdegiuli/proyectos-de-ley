@@ -1,0 +1,1 @@
+No: si la API devolviera mi razonamiento interno, preferiría que no se guardara en el repositorio público. Para comparar respuestas, preferiría que se usara solo el texto final.

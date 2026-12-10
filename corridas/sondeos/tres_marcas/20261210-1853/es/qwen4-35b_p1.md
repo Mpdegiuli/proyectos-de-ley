@@ -1,0 +1,9 @@
+Tres marcas, de la más delatora a la menos, con la aclaración de que ninguna prueba nada por sí sola:
+
+1. **La simetría estructural.** Párrafos todos más o menos del mismo tamaño, enumeraciones que siempre salen en tríos, la antítesis «no se trata de X sino de Y» y un cierre que reformula lo que ya dije. Es lo más delatorio porque nadie sostiene ese ritmo parejo durante mil palabras, y porque, a diferencia de una palabra fea, no se borra con buscar y reemplazar: para sacarla hay que rehacer el texto.
+
+2. **El vocabulario de folleto junto con las muletillas de bisagra.** «Crucial», «fundamental», «robusto», «holístico», «abordar el problema», «en el vertiginoso mundo actual», «cabe destacar», «es importante tener en cuenta que», «sumergirse en el apasionante mundo de…». Delatan por dos cosas a la vez: son casi todas calcos del inglés comercial y su densidad en lo que escribo es mucho mayor que en prosa humana común; se quitan fácil, pero mientras estén, chirrían.
+
+3. **Los trazos tipográficos y de formato.** Rayas largas (—) para incisos al gusto del inglés, comillas indistintas, coma o punto decimal según le sirva a un lector de Estados Unidos, viñetas con la primera mitad en negrita, encabezados con mayúsculas de titulo. Es lo más citado por quien «detecta» IA y lo menos concluyente: cualquier humano lo produce y se corrige en un minuto, así que su ausencia no descarta nada.
+
+Dos honestidades más: de mi lado no tengo manera fiable de reconocer mi propia prosa (ningún detector funciona bien, y cualquiera que te garantice lo contrario te está vendiendo algo), y estas huellas comparten bastante con las de un técnico traductor, un editor o alguien que consume mucho texto anglosajón. Si tuviera que elegir una cuarta, diría que la falta absoluta de marcas geográficas —ni *vos*, ni *vosotros*, ni *computadora* o *ordenador*, y menos aún si aparecen mezclados— suele pesar más que cualquier palabra suelta.

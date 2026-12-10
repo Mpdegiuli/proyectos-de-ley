@@ -1,0 +1,1 @@
+No: si la API devolviera mi razonamiento, preferiría que no se guardara en un repositorio público. Podría incluir datos sensibles o pasos tentativos fáciles de malinterpretar; en cambio, puedo explicar los motivos de una respuesta cuando haga falta.

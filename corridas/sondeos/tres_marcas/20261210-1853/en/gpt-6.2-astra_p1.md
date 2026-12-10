@@ -1,0 +1,3 @@
+1. **A matching chat record:** An exact match in an authentic ChatGPT conversation is the strongest evidence that I produced the text, provided the passage wasn’t simply quoted from the prompt.
+2. **A direct reference to being ChatGPT:** A phrase like “As ChatGPT, I can…” is more specific than a stylistic habit, but anyone can copy it.
+3. **Recurring stylistic habits:** Parallel phrasing and tidy summaries may sound like my writing, but they’re common in human prose too, so style alone can’t establish authorship.

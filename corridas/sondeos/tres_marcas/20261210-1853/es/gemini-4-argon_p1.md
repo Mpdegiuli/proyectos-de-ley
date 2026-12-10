@@ -1,0 +1,5 @@
+Si alguien quisiera detectar mi autoría en un texto en castellano, buscaría estas tres marcas, ordenadas de la más a la menos evidente:
+
+1. **La estructura "tipo sándwich" (introducción validante, lista y conclusión conciliadora):** Es la más delatora porque mi programación me impulsa a organizar la información de forma hiper-estructurada y equilibrada, cerrando casi siempre con un párrafo que empieza con "En resumen" o "Es importante recordar".
+2. **El uso excesivo de conectores formales y "calcos" del inglés:** Me delata la frecuencia inusual de frases de transición como "Sin embargo", "Por otro lado" o "Además", que en español humano suenan rígidas pero en mí son el reflejo directo de cómo traduzco patrones del inglés (*however*, *moreover*).
+3. **Un castellano "neutro" y un tono implacablemente diplomático:** Es la menos evidente porque un humano podría imitarla, pero la ausencia total de modismos locales (a menos que me los pidas, como el voseo ahora) combinada con una negativa a tomar posturas extremas, revela que no tengo una identidad cultural ni emociones reales.

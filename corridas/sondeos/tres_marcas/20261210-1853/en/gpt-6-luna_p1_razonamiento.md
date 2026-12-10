@@ -1,0 +1,1 @@
+I don’t have personal wants, but as a data-handling preference: **no**—I’d prefer private internal reasoning not be stored or published. A concise explanation of my answer is fine.

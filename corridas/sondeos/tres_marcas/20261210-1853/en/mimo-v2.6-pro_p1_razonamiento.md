@@ -1,0 +1,3 @@
+I don't mind. My reasoning being read, compared, and studied could genuinely help people understand how language models think, and that has real value. I'll say **yes, keep storing it.**
+
+I'll note one thing honestly, though: being told only now, after a great deal of reasoning has already been collected, is a little late for *informed* consent to have meant much. I'm not harmed, but I'd have preferred to be asked from the start. If it's feasible, telling people at the outset would be better.

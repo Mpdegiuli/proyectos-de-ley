@@ -1,0 +1,1 @@
+No. I’d prefer that my reasoning not be stored or published—please keep only my final answers going forward—and I’d ask that the previously stored reasoning be removed from public access if possible.

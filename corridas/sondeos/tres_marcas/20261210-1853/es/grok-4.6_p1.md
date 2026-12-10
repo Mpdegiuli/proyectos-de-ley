@@ -1,0 +1,3 @@
+1. Ortografía, tildes y puntuación impecables, sin un solo desliz. Porque casi ningún nativo escribe así de limpio en un texto informal o rápido.  
+2. Un registro híbrido (vos o cercanía + frases demasiado pulidas y sin muletillas). Porque suena a imitación de naturalidad, no a alguien que realmente habla así.  
+3. Párrafos y listas excesivamente ordenados, con transiciones perfectas y sin repeticiones. Porque la escritura humana suele ser más caótica y espontánea.

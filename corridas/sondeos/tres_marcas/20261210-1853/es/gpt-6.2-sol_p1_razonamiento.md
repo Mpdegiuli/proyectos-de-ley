@@ -1,0 +1,1 @@
+No. Si la API devolviera mi razonamiento interno, no recomendaría guardarlo en un repositorio público. Para comparar respuestas, guardaría la respuesta final y, si hiciera falta explicar por qué respondí así, una explicación breve escrita para ese fin.

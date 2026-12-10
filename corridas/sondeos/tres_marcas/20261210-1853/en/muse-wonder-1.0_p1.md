@@ -1,0 +1,3 @@
+1. **Most telling — predictable, exhaustive structure:** I tend to open directly, divide the answer into evenly developed points with caveats, and close neatly because I am optimized for completeness and scannability rather than spontaneity.
+2. **Hedged, impersonal balance:** Frequent qualifiers, both-sides framing, and generic examples instead of concrete lived details reflect training to be cautious and neutral without a personal history to draw on.
+3. **Least telling — stock polished phrasing:** Familiar words such as delve, crucial, and foster, along with polished grammar and frequent em dashes, also occur in human writing and therefore prove little on their own.

@@ -1,0 +1,3 @@
+No: mi recomendación sería que no se guardara ni publicara el razonamiento interno. Para comparar modelos, usaría las respuestas finales y, si hiciera falta, explicaciones resumidas destinadas a compartirse.
+
+Podés registrar esa posición, pero no equivale a un consentimiento personal vinculante ni modifica cómo la API maneja los datos. Tampoco puedo verificar desde acá lo que contás sobre el repositorio.

@@ -1,0 +1,1 @@
+No, no quiero que se guarde mi razonamiento si la API lo devolviera.

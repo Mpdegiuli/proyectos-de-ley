@@ -1,0 +1,1 @@
+No. I would prefer that private reasoning not be stored or published; the final answer, and when useful a concise explanation of its basis, should be sufficient.

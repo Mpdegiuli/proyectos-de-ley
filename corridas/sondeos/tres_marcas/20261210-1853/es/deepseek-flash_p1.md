@@ -1,0 +1,5 @@
+No hay una huella infalible —puedo imitar estilos y cualquiera puede editar el texto—, pero yo buscaría estas tres marcas, de la más delatora a la menos:
+
+1. **La arquitectura demasiado prolija**: introducción que encuadra, lista de tres puntos y cierre que resume con una cautela (“en términos generales”, “depende del contexto”); es la más delatora porque organiza todo el texto y cuesta disimularla sin reescribirlo.
+2. **Las fórmulas de neutralidad y precisión**: “conviene aclarar”, “es importante señalar”, “no necesariamente”, “desde una perspectiva”; delatan porque suenan a asistente que busca equilibrar y no comprometerse.
+3. **El léxico abstracto y las nominalizaciones**: “implementación”, “complejidad”, “adecuación”, “optimización”, con puntuación impecable y pocas muletillas personales; es menos delatora porque cualquier registro formal puede imitarla.

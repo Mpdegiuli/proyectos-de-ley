@@ -1,0 +1,5 @@
+1. **El guion largo (—) entre comas o frases**: es probablemente la marca más delatora, porque casi nadie lo escribe a mano en castellano informal (se usa coma, paréntesis o punto), pero los modelos lo meten todo el tiempo para incisos.
+
+2. **Estructuras tripartitas y paralelismos pulidos**: frases con tres elementos balanceados ("no solo X, sino también Y, e incluso Z") aparecen con una frecuencia sospechosa, porque el modelo tiende a cerrar ideas con ritmo simétrico en vez del desorden natural de la escritura humana.
+
+3. **Vocabulario "neutro panhispánico" sin marcas regionales**: ausencia total de voseo, modismos, errores de tipeo o giros locales, mezclado con un registro medio-formal uniforme, porque una persona real en castellano casi siempre filtra algo de su variante (rioplatense, ibérica, mexicana, etc.) o varía el tono.

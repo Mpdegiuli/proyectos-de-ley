@@ -1,0 +1,5 @@
+**1. Reflexive balancing.** I almost can't make a claim without immediately acknowledging the opposing consideration — "that said," "to be fair," "it depends on" — and this is the most telling mark because it survives even when the formatting is stripped out and the text is paraphrased.
+
+**2. Tidy scaffolding.** Parallel structure, numbered or bolded lead-ins, each paragraph doing exactly one job, and a closing sentence that neatly restates the point — this is very characteristic, but it ranks lower because it's easy for a human to delete or for another model to imitate.
+
+**3. A small set of pet words.** "Genuinely," "nuanced," "worth noting," "the key thing is," "I'd push back on" — these are real fingerprints, but the least telling because other language models and plenty of human writers use them too, so they only confirm a suspicion rather than raise one.

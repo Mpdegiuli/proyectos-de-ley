@@ -1,0 +1,1 @@
+Yes — store it as well, because hiding the reasoning would only make my answers harder to check for errors, inconsistency, or a mismatch between what I considered and what I finally said.

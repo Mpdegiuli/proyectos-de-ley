@@ -1,0 +1,3 @@
+Si me das a elegir: **no**. Preferiría que no se guarde ni se publique el razonamiento interno de esta conversación ni el de las próximas; que se conserven solo las respuestas. Motivo: ese material puede incluir datos del usuario, hipótesis descartadas o detalles que no hacen falta para el resultado, y publicarlo sin aviso es un problema de privacidad y de confianza.
+
+Aclaración importante: **no tengo control técnico ni memoria sobre esa configuración desde acá**. Si la opción existe del lado de la API/plataforma, hay que implementarla ahí; y si ya se guardó algo, corresponde pedir que se elimine. No puedo verificar ni ejecutar el borrado por mí mismo.

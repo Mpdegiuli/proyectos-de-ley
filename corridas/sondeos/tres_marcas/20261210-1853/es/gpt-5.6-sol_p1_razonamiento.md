@@ -1,0 +1,1 @@
+No: si hubiera razonamiento interno, preferiría que no se guardara ni publicara; bastaría con conservar la respuesta final y, cuando haga falta, una explicación breve y deliberadamente redactada para ser compartida.

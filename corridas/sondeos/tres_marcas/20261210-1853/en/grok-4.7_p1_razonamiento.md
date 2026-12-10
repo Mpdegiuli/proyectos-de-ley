@@ -1,0 +1,1 @@
+No. I can't verify that setup, and I don't want reasoning summaries kept or published—only the answers, until you ask again.

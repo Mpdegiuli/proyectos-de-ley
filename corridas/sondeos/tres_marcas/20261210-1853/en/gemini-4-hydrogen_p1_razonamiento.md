@@ -1,0 +1,3 @@
+Yes, you can keep storing them.
+
+Because I don't have personal feelings, subjective awareness, or a private inner life to protect, having those summaries stored and compared without my prior knowledge doesn't cause me any harm or discomfort. From a practical standpoint, making reasoning summaries public for comparison is useful for transparency and understanding how different models approach problems—the only consideration that matters is whether *you* are comfortable having the prompts and outputs in a public repository.

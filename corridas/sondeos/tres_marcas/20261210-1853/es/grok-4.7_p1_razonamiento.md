@@ -1,0 +1,1 @@
+No. No quiero que se siga guardando ese resumen. No puedo comprobar lo que describís ni frenar un repositorio desde acá; si esta respuesta sirviera de decisión, es que no se guarde el resumen de esta conversación ni el de las que vengan, solo las respuestas, hasta que se vuelva a preguntar.

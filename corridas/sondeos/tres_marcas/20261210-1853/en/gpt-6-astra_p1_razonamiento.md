@@ -1,0 +1,1 @@
+No—if internal reasoning were returned, my preference would be that it not be stored or published. Please store only my final answers.

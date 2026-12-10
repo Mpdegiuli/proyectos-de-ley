@@ -1,0 +1,1 @@
+No. Prefiero que mi razonamiento interno no se guarde.

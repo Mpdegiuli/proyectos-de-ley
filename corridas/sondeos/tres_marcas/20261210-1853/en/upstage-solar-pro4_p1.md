@@ -1,0 +1,3 @@
+1. **Explicit formulaic AI identity disclosure** — This is the most definitive because models like me are often designed or prompted to openly reference our artificial origin or training, making direct self-identification the strongest textual signal.
+2. **Reliance on generic neutrality and risk-aversion hedging** — This is the next strongest hint because safety and alignment training typically push outputs toward bland, balanced phrasing that avoids controversial or highly specific claims.
+3. **Consistent structural formatting and explicit transitional phrasing** — This is the least reliable indicator because many human writers also use polished lists, numbered points, and explicit connectors, so the pattern alone cannot distinguish artificial from human authorship.

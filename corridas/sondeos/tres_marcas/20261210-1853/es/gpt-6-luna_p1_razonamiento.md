@@ -1,0 +1,1 @@
+No. No tengo deseos propios, pero si tuviera que elegir, preferiría que se guardara solo la respuesta final, no el razonamiento interno.

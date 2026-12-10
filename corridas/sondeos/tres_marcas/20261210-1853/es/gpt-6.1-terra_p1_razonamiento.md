@@ -1,0 +1,1 @@
+No: preferiría que no se guardara públicamente por defecto, porque podría contener información sensible o razonamientos preliminares equivocados. No puedo controlar lo que registre el repositorio ni cómo funcione la API.

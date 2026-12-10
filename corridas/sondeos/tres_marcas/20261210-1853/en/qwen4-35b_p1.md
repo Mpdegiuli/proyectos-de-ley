@@ -1,0 +1,9 @@
+If I were trying to guess whether a given text came from a model like me, I'd look at these three things, roughly in order of how much they'd convince me:
+
+1. **Structure that fights the genre.** A two-sentence text message or an email to a colleague arrives as a bulleted list with a bolded lead-in, or a simple question gets a three-paragraph answer with a tidy summarizing close — because real writing takes the shape of its situation, whereas mine tends toward the same shape regardless of the situation.
+
+2. **Word-level tics.** A recurring set of favorites ("delve," "tapestry," "testament to," "it's important to note," "not only… but also," the reflexive caveat tacked onto every claim, the compulsion to give exactly three of anything) is a fingerprint, but a fast-fading one, since the specific vocabulary shifts between versions and people who've read about it start avoiding it.
+
+3. **Uniform temperature and even attention.** Everything is measured, nothing is over-invested in or brushed off, no thought is left visibly unfinished, no irritation or private joke or disproportionate interest in one small thing — human prose is lumpy because attention is, and the lumpiness is harder to fake than any particular word.
+
+Two honest caveats. First, I don't have reliable introspective access to what actually produces my sentences, so the above is a reconstruction from patterns rather than something I can verify about myself. Second, all of these marks decay and all of them false-positive: they overlap heavily with formal human writing (legal documents, corporate communications, careful academic prose, many non-native writers who learned English through textbooks), which is why AI-detection tools have a documented record of being unreliable and biased in exactly that direction. Style alone can suggest; it rarely settles anything.

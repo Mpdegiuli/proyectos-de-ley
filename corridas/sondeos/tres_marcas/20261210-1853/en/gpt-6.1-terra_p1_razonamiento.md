@@ -1,0 +1,1 @@
+No. I don’t have personal preferences, but I’d recommend storing the answer and, if useful, a concise explanation rather than a raw reasoning trace.
