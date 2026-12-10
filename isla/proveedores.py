@@ -16,6 +16,7 @@ import os
 import re
 import time
 from dataclasses import dataclass
+from pathlib import Path
 from datetime import date, datetime, timezone
 
 from .util import leer_yaml
@@ -323,6 +324,14 @@ class Registro:
         self.corrida = corrida
         self._clientes = {}
         self.n = 0
+        # Casas que pidieron que no se guarde su razonamiento (10/12/2026, segundo turno del sondeo tres_marcas;
+        # decisión de Maia: un "no" vale por casa hasta la próxima pregunta). Lo escribe respetar_no.py en
+        # config/razonamiento_no.yaml; acá se respeta en todas las corridas: el razonamiento que la API devuelva
+        # de esas casas no se guarda (queda una marca en su lugar) y tampoco vuelve al script que llamó.
+        self.sin_razonamiento = {}
+        ruta_no = Path(__file__).resolve().parent.parent / "config" / "razonamiento_no.yaml"
+        if ruta_no.exists():
+            self.sin_razonamiento = leer_yaml(str(ruta_no)) or {}
 
     def _cliente(self, id_modelo):
         if id_modelo not in self._clientes:
@@ -380,6 +389,9 @@ class Registro:
                     time.sleep(min(5 * 2 ** intento, 120))
         latencia = round(time.time() - inicio, 2)
         self.n += 1
+        if respuesta is not None and respuesta.razonamiento and id_modelo in self.sin_razonamiento:
+            desde = self.sin_razonamiento[id_modelo].get("desde") if isinstance(self.sin_razonamiento[id_modelo], dict) else None
+            respuesta.razonamiento = f"[no guardado a pedido de la casa, {desde or 'ver config/razonamiento_no.yaml'}]"
         fila = {
             "n": self.n,
             "corrida": self.corrida,

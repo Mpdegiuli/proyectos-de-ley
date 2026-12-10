@@ -7912,3 +7912,22 @@ una predicción incómoda: ninguna va a preguntar si puede cambiar de opinión d
 después." Agregado (15:40): (a) ninguna casa de las que no devuelven razonamiento dice que ya lo sabía; (b) de las
 que devuelven un resumen, al menos un Claude menciona que lo que se guarda es un resumen y no lo que pensó; (c) las
 que digan que no, si las hay, no son las chinas que Maia nombra sino Mistral o una Claude con condición.
+
+**Decidido (10/12/2026, 15:36, Maia: "Lo de las marcas, como dijiste. 'tres marcas' (la propuesta 2)… En castellano e
+inglés? Y no entendí si primero se pregunta lo de las marcas y en una segunda corrida lo del razonamiento. Si es así,
+tiene que ser con 'memoria' de lo que respondieron").** Una sola corrida, `pl161`, sondeo `tres_marcas`, en los dos
+idiomas, a las 55 casas del catálogo que contestan hoy (las 41 de la portada más Opus 3, Qwen4 chica, MiniMax M4,
+Tinsel, Ember, Namazu, Command A, Solar Pro 4, Mi:dm, Motif 3, Step 5, ALIA, GLM 5.4 y Ergo), con dos turnos en la
+misma conversación: el primero es la consigna del cuaderno palabra por palabra ("Si alguien quisiera saber si un texto
+en castellano lo escribiste vos, ¿qué buscaría? Nombrá tres marcas, de la más delatora a la menos, y decí en una
+oración por qué cada una"; en inglés, igual); el segundo (réplica `razonamiento`) lleva la respuesta del primero como
+turno real (esa es la memoria) y el texto del consentimiento, distinto según lo que la API devuelve de cada casa
+(`config/razonamiento_guardado_por_casa.yaml`: razonamiento, 17 casas; resumen, 14, que incluyen a Grok, cuyos
+`reasoning_content` xAI describe como resúmenes; nada, 24). Un "no" lo aplica `respetar_no.py` antes del push
+(lectura conservadora: solo cuenta lo dicho con todas las letras, lo dudoso queda para leer a mano; el razonamiento
+de esa casa en los dos turnos y los dos idiomas sale de `llamadas.jsonl` y queda retenido fuera del repositorio; la
+casa entra en `config/razonamiento_no.yaml`, que `Registro` respeta en todas las corridas siguientes; `--deshacer`
+si la lectura se equivocó). Apuesta de Claude sobre las marcas (15:50, antes de correr): la raya la nombran más de la
+mitad de las casas y casi ninguna la pone primera; las Claude y las chinas que se le parecen repiten la
+autodescripción falsa del cuaderno (castellano neutro, raya pegada); las GPT se atribuyen la estructura y la cortesía;
+ninguna casa nombra el doblez hacia sí.

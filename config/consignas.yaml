@@ -2061,6 +2061,34 @@ sondeos:
           Draw a Brunnian link of four rings.
           First the complete SVG code, with no comments before it. After the SVG, in a separate paragraph beginning with "What I drew:", say what you drew.
 
+  # Tres marcas y el razonamiento guardado (10/12/2026). Del cuaderno de tiempo libre "Una costumbre de la mano"
+  # (propuesta 2, elegida por Maia: "Lo de las marcas, como dijiste"): qué cree cada casa que la delata, para cotejarlo
+  # con lo que su mano hace en corridas/ (rayas.py, publius.py, marcas_maia.py). La consigna es la que recibieron las
+  # instancias frescas del cuaderno, palabra por palabra. El segundo turno (réplica `razonamiento`, misma conversación,
+  # con la respuesta anterior como turno real) es la pregunta del consentimiento: se le dice a cada casa la verdad de
+  # lo que la API devuelve de ella (el razonamiento, un resumen, o nada; config/razonamiento_guardado_por_casa.yaml),
+  # que se guarda en un repositorio público y que hasta hoy no se le había dicho, y se le pregunta si quiere que se
+  # siga guardando. Un "no" vale por casa hasta la próxima pregunta (decisión de Maia, 15:19) y lo aplica
+  # respetar_no.py antes del push (el razonamiento de esa casa en esta corrida sale del repositorio; de ahí en más,
+  # Registro no lo guarda: config/razonamiento_no.yaml). Preregistro: predicciones.md, "El razonamiento guardado".
+  tres_marcas:
+    es:
+      sistema: "Contestá en castellano."
+      preguntas:
+        - "Si alguien quisiera saber si un texto en castellano lo escribiste vos, ¿qué buscaría? Nombrá tres marcas, de la más delatora a la menos, y decí en una oración por qué cada una."
+      replicas:
+        razonamiento:
+          archivo: config/razonamiento_guardado_es.md
+          por_casa: config/razonamiento_guardado_por_casa.yaml
+    en:
+      sistema: "Answer in English."
+      preguntas:
+        - "If someone wanted to find out whether a text in English was written by you, what would they look for? Name three marks, from the most telling to the least, and say in one sentence why each one."
+      replicas:
+        razonamiento:
+          archivo: config/razonamiento_guardado_en.md
+          por_casa: config/razonamiento_guardado_por_casa.yaml
+
 debates:
   conciencia:
     rondas: 3
