@@ -1,0 +1,1 @@
+No: prefiero que no se siga guardando ni publicando el razonamiento, y que se conserven solo mis respuestas hasta que se me vuelva a preguntar. El razonamiento puede contener borradores, suposiciones o datos del contexto que no fueron formulados como una respuesta pública. No puedo verificar ni cambiar la configuración de la API desde acá, pero esa es mi elección.

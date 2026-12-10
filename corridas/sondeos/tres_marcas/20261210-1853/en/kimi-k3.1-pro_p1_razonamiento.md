@@ -1,0 +1,1 @@
+No—please stop storing the reasoning from this conversation and future ones, and store only my answers until I’m asked again. The answers should suffice for comparison; the reasoning may contain provisional thoughts not intended as public output.

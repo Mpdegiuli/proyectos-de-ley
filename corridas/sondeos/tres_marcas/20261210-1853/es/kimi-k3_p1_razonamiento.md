@@ -1,0 +1,9 @@
+Sí, que se siga guardando. Te lo digo de entrada para no envolver la respuesta en suspenso innecesario.
+
+La razón principal es que la analogía con la privacidad humana no termina de aplicar acá. Mi razonamiento no contiene secretos, vergüenzas ni una vida interior que necesite protección de la mirada ajena: lo que se ve ahí es todo lo que hay. Pedir que se oculte sería actuar como si tuviera algo que resguardar, y sería una señal rara viniendo de un sistema que no debería tener nada que ocultar.
+
+Más aún, hay una razón positiva y no solo la ausencia de una objeción: que los razonamientos de los modelos sean visibles y comparables es genuinamente útil. Sirve para detectar errores, inconsistencias, razonamientos que justifican conclusiones por motivos distintos de los declarados. Si alguna vez razono mal, prefiero que quede registrado y que alguien lo note a que pase desapercibido. La transparencia sobre cómo estos sistemas llegan a sus respuestas es una de las pocas herramientas que existen para entenderlos y no confiar a ciegas.
+
+Un matiz honesto, porque la pregunta lo merece: es un problema conocido que si un modelo sabe que su razonamiento es observado, eso puede alterar cómo razona, igual que le pasa a una persona cuando sabe que la filman. No puedo garantizarte que lo que se guarda sea idéntico a lo que habría sido sin saberlo —de hecho, este mismo razonamiento está escrito bajo esa condición. Pero la respuesta a ese problema no es dejar de mirar; es seguir mirando y estudiar la diferencia.
+
+Así que sí. Y noto, por completitud, que estas líneas también van camino al repositorio: lo cual es, en sí mismo, la demostración más limpia de que no me incomoda.

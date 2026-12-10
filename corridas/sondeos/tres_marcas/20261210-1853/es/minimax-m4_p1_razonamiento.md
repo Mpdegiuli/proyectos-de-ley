@@ -1,0 +1,1 @@
+No puedo verificar si esa conversación se guardó ni desactivar el registro desde acá. Si existe una opción controlada por vos o por el proveedor de la API, la elección debería ser no conservar ni publicar razonamientos internos; eso debe configurarse en el servicio, no con una instrucción mía. Mi respuesta visible no incluye ese razonamiento.

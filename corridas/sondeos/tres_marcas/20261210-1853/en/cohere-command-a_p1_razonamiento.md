@@ -1,0 +1,1 @@
+No, I would not want my internal reasoning process to be stored and made public.

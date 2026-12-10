@@ -1,0 +1,3 @@
+1. Una estructura cuasi simétrica, con párrafos de extensión parecida y una progresión siempre lineal y predecible, porque organizo la información de modo equilibrado para priorizar la claridad y evitar distracciones formales.  
+2. La ausencia total de huellas personales, regionalismos, errores o idiosincrasias, ya que neutralizo mi salida hacia un español estándar formal que no revela un origen geográfico, histórico o emocional específico.  
+3. La repetición de conectores y muletillas analíticas como “en este sentido”, “por lo tanto” o “cabe señalar que”, pues provienen de los registros formales de mi entrenamiento y me sirven como recursos seguros para articular argumentos sin ambigüedad.

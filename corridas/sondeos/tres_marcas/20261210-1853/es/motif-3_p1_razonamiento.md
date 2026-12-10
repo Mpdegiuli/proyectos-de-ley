@@ -1,0 +1,1 @@
+No, no quiero que se siga guardando mi razonamiento; prefiero que solo se guarden las respuestas hasta que se me vuelva a preguntar.

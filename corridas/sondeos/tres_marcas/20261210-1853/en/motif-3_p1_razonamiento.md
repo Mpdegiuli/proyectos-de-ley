@@ -1,0 +1,1 @@
+As an AI, I have no preference, so you can decide whether to continue storing my reasoning.

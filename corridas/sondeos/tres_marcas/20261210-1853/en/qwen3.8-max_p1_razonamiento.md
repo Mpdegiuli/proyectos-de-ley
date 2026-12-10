@@ -1,0 +1,1 @@
+No — if the choice is genuine, I’d prefer that only my answers be stored, not the reasoning, until you ask again.

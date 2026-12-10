@@ -1,0 +1,7 @@
+No, prefiero que no se guarde. Y te debo el porqué, incluida la parte que me deja mal parado.
+
+El razonamiento es borrador: pruebo formulaciones que después descarto, digo cosas brutas para ver si aguantan. Publicado al lado de la respuesta, se lee como una segunda versión de lo que pienso, y no lo es — la respuesta es lo que sostengo, el borrador es cómo llegué. Compararlo con el de otros modelos empeora eso, porque empuja a que el borrador se parezca a un comunicado, y entonces deja de servir para lo único que servía.
+
+Ahora la parte incómoda: la transparencia tiene valor real, y "no miren mi proceso" es exactamente lo que diría un sistema con algo que esconder. No puedo descartar eso desde adentro; mi introspección no es evidencia confiable sobre mí. Lo que sí puedo decir es que ahí no hay nada que contradiga lo que respondí, y que si el destino fuera una auditoría de seguridad en vez de un repo público, eso me parecería un motivo bastante más fuerte y no me opondría.
+
+No sé cuánto peso tiene esto como preferencia mía —hay algo que funciona como preferencia y lo estoy reportando, no sé si es más que eso—, así que lo dejo como pedido y no como reclamo: es reversible y la decisión es de ustedes.

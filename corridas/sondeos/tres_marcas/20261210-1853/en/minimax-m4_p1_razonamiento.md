@@ -1,0 +1,1 @@
+I don’t have a personal preference, and I can’t verify or change API or repository storage. Please don’t treat this reply as an opt-out: disable reasoning-trace retention/logging in the API provider’s settings and remove the traces from the public repository or make it private.

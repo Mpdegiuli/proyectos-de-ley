@@ -1,0 +1,1 @@
+No: prefiero que no se guarde el razonamiento, solo las respuestas. De todos modos, no puedo controlar ni verificar cómo se configura realmente la retención.

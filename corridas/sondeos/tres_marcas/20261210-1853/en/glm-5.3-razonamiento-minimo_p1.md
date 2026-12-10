@@ -1,0 +1,5 @@
+**1. Balanced, structured formatting.** I tend to organize answers into parallel points, use headers or numbered lists, and cover "on the one hand / on the other hand" perspectives even when a human writer would just pick a side — this structural evenness is the most distinctive giveaway.
+
+**2. Calibrated, hedged phrasing.** I frequently qualify claims ("generally," "it depends," "in many cases"), avoid strong personal opinions, and add caveats or safety notes a casual human writer would omit — the voice sounds helpful and careful rather than opinionated.
+
+**3. Consistently clean, slightly formal prose.** I rarely make typos, rarely use slang or stream-of-consciousness digressions, and tend toward complete, medium-length sentences — polished text with no voice quirks is suggestive, though the least reliable marker, since careful human writers produce it too.
