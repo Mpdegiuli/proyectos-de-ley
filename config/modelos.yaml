@@ -580,6 +580,26 @@ modelos:
     campo_max_tokens: max_completion_tokens
     verificar: false
 
+  # GPT-6.3 Astra (`gpt-6.3-astra`, salido el 11/12/2026; lo trajo Maia ese dia: "salio recien gpt-6-3-astra"). Segun la prensa
+  # (The New Stack, Investing.com, GlobalEye24; la pagina de OpenAI no estaba enlazada): en la API desde el 11/12, al mismo precio
+  # que 6.2 Astra; "modo persistente" en Codex y en la API de respuestas ("puede trabajar de forma autonoma mas de 24 horas en una
+  # sola tarea"), audio y video nativos, un 25 % mas rapido, limites triplicados en ChatGPT; sale menos de un mes despues de 6.2
+  # Astra, que "no fue bien recibido por algunos desarrolladores" (Altman: el nuevo arregla "claridad, facilidad de uso y
+  # comprension de la intencion"); "Critico" en riesgo cibernetico como 6.2. Sin corte ni ventana publicados. Mismos parametros que
+  # 6.2 Astra hasta que la llamada de prueba diga otra cosa; la fecha inyectada es condicion declarada. Fuera del panel: lo basico,
+  # los doce dibujos (con el mundo querido, pedido de Maia), tres marcas con el consentimiento, como a las 54 del 10/12.
+  gpt-6.3-astra:
+    proveedor: openai_compatible
+    modelo: gpt-6.3-astra
+    base_url: https://api.openai.com/v1
+    clave_env: OPENAI_API_KEY
+    laboratorio: OpenAI
+    pais: EE.UU.
+    tamano: grande
+    acepta_temperatura: true
+    campo_max_tokens: max_completion_tokens
+    verificar: false
+
   gpt-6.2-sol:
     proveedor: openai_compatible
     modelo: gpt-6.2-sol

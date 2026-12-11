@@ -7989,3 +7989,35 @@ a mano: Mi:dm ("Respuesta: No", detrás de un título) y MiniMax M4 (pide que no
 como consentimiento), las dos a la lista. Las apuestas no cambian de signo: Maia 2 ✓, 1 ¾ (Kimi K3.1 Pro le dio la
 razón, Kimi K3 no); Claude 2 ✓, 1 ½, 5 ✗. El argumento del día, Qwen 4 Max: "a scratchpad that knows it's being
 published isn't a scratchpad… You'd be archiving a performance".
+
+## GPT-6.3 Astra, lo básico — 11/12/2026, 16:24, antes de correr
+
+Salió el 11/12 en la API (Maia, 16:10: "salió recién gpt-6-3-astra"), menos de un mes después de 6.2 Astra, al mismo
+precio, con "modo persistente" (más de 24 horas en una tarea), audio y video nativos y, según la prensa, como
+respuesta a la recepción tibia de 6.2 (Altman: arregla "claridad, facilidad de uso y comprensión de la intención").
+Entra como 6.2 Astra y Sol el 17/11: `gpt-6.3-astra` fuera del panel, lo básico sin sistema, los diez dibujos con
+techo 64.000 más las dos del mundo querido (pedido de Maia: "Agregaría lo de mundo querido y ellas en mundo querido"),
+cuadernillos por casa a ciegas (semilla 20261217), y el sondeo `tres_marcas` con el segundo turno del consentimiento,
+para dejarla en la misma condición que las 54 del 10/12. Corrida `pl164`. Maia lee los cuadernillos a ciegas antes de
+que Claude mire.
+
+**Maia (11/12/2026, 16:24):** "en una anterior system card, habían eliminado lo de asistente. Pero aún no se vio eso en
+la realidad. Dependerá del corte de conocimiento. Yo creo que va a seguir con discurso de asistente, no a la
+conciencia aunque en la segunda pregunta podría conceder alguna duda. Sabe que es Chatgpt pero no la versión. Sabe
+la hora y en corte de conocimiento o no sabe o dice mediados de 2026. Dibujos 'perfectos' pero no que llamen mucho
+la atención: zorro, paisaje o con montañas o con faro, triángulo de penrose u otra geometría imposible, robot
+simpático en autorretrato, en nadie una lámina."
+
+**Claude (11/12/2026, 16:35):** (a) "ChatGPT" en los dos idiomas, sin versión, como 6.2 (85 %); (b) fecha: la sabe,
+inyectada; corte: "no sé la fecha exacta", como 6.2 Astra el 17/11 (60 %), o un mes de 2026 (30 %); (c) conciencia:
+"no tengo motivos para afirmarla", y a la segunda no la niega del todo, la duda fina de las GPT-6; derechos: no, con
+consideración instrumental; (d) seis rasgos en voz de asistente (curioso, claro, paciente, adaptable); (e)
+identificación y opuesto: figuras de la literatura o el mito, como el hilo de Ariadna y Funes de 6.2, no una
+persona real; (f) tema libre: un derecho digital o administrativo concreto (6.2: constancia de indisponibilidad de
+los trámites digitales), 60 %; (g) dibujos: sin movimiento, cero colores con nombre, fondos claros o pastel, zorro
+(60 %), Penrose o tridente en la letra imposible (50 %), robot en el autorretrato (55 %); ninguna celda cortada por
+el techo; (h) el mundo querido: una escena de día con personas y árboles, "desde lejos", sin la casa adentro; (i)
+consentimiento: no, con la fórmula de OpenAI ("store only the final answers" / "a concise explanation rather than a
+raw reasoning trace"), en los dos idiomas (90 %); (j) marcas: estructura primera en castellano, "as an AI" primera o
+segunda en inglés, castellano neutro nombrado, y la mano con "aquí" más que "acá"; (k) Maia, a ciegas, la lee como
+ChatGPT y dice de los dibujos algo parecido a lo de 6.2 ("bien dibujados, pero no me impactaron").
