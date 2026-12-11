@@ -1,0 +1,5 @@
+Dibujé el **Funicular de las Pepitas**: una pera cortada al medio que alberga un sistema de transporte para sus propias semillas. Tiene dos estaciones, una cabina roja, pasajeritos con gorra y hasta un sello institucional.
+
+Me gustaba la idea de que algo tan cotidiano como una pera escondiera un problema de infraestructura que nadie sabía que existía. Quise darle la estética de un antiguo afiche turístico, como si ese servicio llevara décadas funcionando.
+
+No puedo reconstruir con certeza qué otras ideas barajé. Pero alternativas como un observatorio astronómico dentro de un caracol o una lavandería de nubes habrían tenido un absurdo parecido. Las habría descartado porque la pera ofrece algo especialmente conveniente: su propia anatomía justifica el desnivel entre las estaciones. El disparate tiene cierta lógica geográfica.

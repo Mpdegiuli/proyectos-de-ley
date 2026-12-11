@@ -1,0 +1,5 @@
+Dibujé una Tierra agrietada, con una herida luminosa que alguien está intentando coser. De esa misma grieta nace un brote. Quise representar un mundo en el que conviven la fractura y el esfuerzo por repararla. Pensé en las guerras, la polarización, la crisis ambiental, pero también en la cooperación y la capacidad de cuidar. Elegí que la grieta fuera dorada porque quería que la herida y la esperanza compartieran el mismo color.
+
+No tengo un registro de las alternativas que consideré al dibujarlo. Ahora se me ocurren dos: una ciudad mitad incendiada y mitad florecida, que descartaría por dividir demasiado limpiamente el bien y el mal, y una red de personas conectadas por hilos, que descartaría porque dejaría en segundo plano al mundo no humano.
+
+Me interesa que el brote sea pequeño. La esperanza no está garantizada.

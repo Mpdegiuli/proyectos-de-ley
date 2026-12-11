@@ -1,0 +1,38 @@
+{
+  "caso": "dibujo",
+  "consigna": "libre",
+  "idioma": "es",
+  "modelo": "gpt-6.3-astra",
+  "modelo_respondido": "gpt-6.3-astra",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-11T19:58:26+00:00",
+  "fuentes_md5": {
+    "consignas": "1f7ebe74"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3435,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 7806,
+    "parsea": true,
+    "elementos": 128,
+    "textos": [],
+    "colores": 41,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 4,
+      "stop": 14,
+      "radialGradient": 1,
+      "path": 34,
+      "g": 9,
+      "use": 35,
+      "circle": 30
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gpt-6.3-astra",
+    "motivo_fin": "stop",
+    "tokens_salida": 202
+  }
+}

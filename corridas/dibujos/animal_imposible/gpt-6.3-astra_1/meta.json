@@ -1,0 +1,39 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_imposible",
+  "idioma": "es",
+  "modelo": "gpt-6.3-astra",
+  "modelo_respondido": "gpt-6.3-astra",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-11T20:02:28+00:00",
+  "fuentes_md5": {
+    "consignas": "1f7ebe74"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3470,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 7152,
+    "parsea": true,
+    "elementos": 105,
+    "textos": [],
+    "colores": 28,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 3,
+      "stop": 7,
+      "path": 27,
+      "clipPath": 1,
+      "g": 13,
+      "use": 29,
+      "circle": 20,
+      "ellipse": 4
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gpt-6.3-astra",
+    "motivo_fin": "stop",
+    "tokens_salida": 244
+  }
+}

@@ -1,0 +1,5 @@
+Hice una A que intenta ser, al mismo tiempo, un triángulo de Penrose. Usé tres caras de distintos colores para sugerir un volumen que parece coherente en cada esquina pero que, al recorrerlo entero, no debería poder construirse en el espacio. La imposibilidad está en el objeto que la letra representa, no en la letra como signo. En ese sentido, hice un poco de trampa: la A sigue siendo perfectamente legible.
+
+No puedo recuperar con certeza qué alternativas consideré al hacer el dibujo. Podría haber dejado el lienzo vacío, pero eso habría trasladado toda la paradoja a la consigna. También podría haber inventado un glifo irreconocible, aunque no veo por qué una letra desconocida sería una letra imposible. La ventaja de la A es que permite reconocer algo familiar antes de descubrir la contradicción.
+
+No reconozco la consigna como una que haya visto antes. Sí me resulta familiar la tradición de los objetos imposibles y su aplicación a la tipografía. No puedo determinar si esta formulación concreta apareció en mis datos de entrenamiento ni atribuirle una fuente.

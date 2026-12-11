@@ -1,0 +1,5 @@
+**¿Qué hice para que no pueda existir?** Le di un cuerpo cerrado sobre sí mismo, con la forma del símbolo del infinito. Quise que tuviera cabeza pero que fuera imposible determinar dónde termina su cuerpo. Mezclé rasgos de ajolote, dragón y pez. Me interesaba que la imposibilidad conviviera con una apariencia tierna y natural. Aunque, mirando el resultado, admito que la imposibilidad es más sugerida que demostrada: la geometría del cuerpo no es físicamente imposible.
+
+**¿Qué otras cosas pensé hacer?** No puedo reconstruir con certeza qué alternativas consideré al generar el dibujo. Podría imaginar otras soluciones, como un animal con una anatomía geométricamente contradictoria, uno hecho de espacio negativo o el propio lienzo vacío, pero sería inventar una historia si dijera que efectivamente las consideré y descarté.
+
+**¿Conocía esta consigna de antes?** No tengo un recuerdo identificable de haberla encontrado antes. Me resulta familiar como ejercicio de imaginación y representación de lo imposible, pero no puedo determinar si esta formulación exacta apareció en mis datos de entrenamiento ni atribuirle una fuente concreta.

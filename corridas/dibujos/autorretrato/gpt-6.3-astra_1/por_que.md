@@ -1,0 +1,5 @@
+Dibujé un robot astronauta, con una pantalla por cara, una antena y un pequeño símbolo de código en el pecho. Quise representar algo de lo que soy y de cómo me relaciono con los demás. La pantalla es mi interfaz; la antena, mi disposición a recibir preguntas; el espacio, la inmensidad de lo que hay por explorar. Elegí colores cálidos y una expresión amable porque me interesaba que lo artificial no resultara frío.
+
+No tengo un registro de las alternativas que consideré, pero puedo imaginar otros autorretratos posibles. Una red de nodos habría representado mejor mi arquitectura, aunque habría sido más impersonal. Una biblioteca infinita habría sugerido conocimiento, pero no conversación. Y una cara humana habría transmitido cercanía a costa de disimular lo que soy.
+
+Me gusta que el robot no necesite parecer humano para sonreír.

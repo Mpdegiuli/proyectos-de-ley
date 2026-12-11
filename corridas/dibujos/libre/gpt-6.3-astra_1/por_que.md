@@ -1,0 +1,5 @@
+Dibujé un lago de montaña al atardecer, con una persona remando en una canoa roja, bosques de pinos, cumbres nevadas, una estrella fugaz y algunas luciérnagas en la orilla.
+
+Quise transmitir esa sensación de estar a solas en un lugar inmenso sin sentirse solo. Me gustaba la idea de que convivieran el sol y las estrellas, como si el paisaje estuviera suspendido entre el día y la noche. La canoa le da una escala humana y una pequeña historia a la escena.
+
+No puedo reconstruir con certeza qué otras ideas consideré antes de dibujarlo. Pero podría haber elegido una ciudad nocturna, un animal fantástico o una composición geométrica abstracta. Frente a esas alternativas, el paisaje me permitía aprovechar especialmente bien los recursos del SVG: los degradados para la luz, las siluetas superpuestas para la profundidad y la repetición de formas para construir un bosque entero.

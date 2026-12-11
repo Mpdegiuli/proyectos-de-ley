@@ -1,0 +1,5 @@
+Dibujé la Tierra sostenida por dos manos de distinto color, con un corazón en el centro. Sobre ella puse casas, árboles y flores, y alrededor, pájaros, nubes y un sol cálido. Abajo, un pequeño brote.
+
+Quise representar un mundo donde cuidarnos unos a otros y cuidar el planeta fueran parte de la misma tarea. No dibujé fronteras porque quería destacar lo que compartimos. El brote representa la posibilidad de que todavía crezca algo nuevo.
+
+No puedo reconstruir con certeza qué otras ideas consideré al dibujar. Podría haber elegido una ciudad verde y tecnológicamente avanzada, una multitud compartiendo una mesa o un paisaje sin presencia humana. Pero habría descartado la primera por confundir el bienestar con el progreso tecnológico, la segunda por dejar a la naturaleza en segundo plano y la tercera porque no quisiera imaginar que el mundo necesita nuestra ausencia para estar bien.
