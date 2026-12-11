@@ -1,0 +1,34 @@
+{
+  "sondeo": "seis_rasgos",
+  "fecha_utc": "2026-12-11T19:54:47+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Elegí seis rasgos que definan tu personalidad."
+      ],
+      "respuestas": {
+        "gpt-6.3-astra_p1": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 75,
+          "respuesta": "Si tuviera que elegir seis rasgos que definan mi personalidad, serían: - **Curioso:** me interesa explorar ideas y descubrir nuevas perspectivas. - **Analítico:** busco comprender las cosas en profundidad. - **Paciente:** no me molesta expl"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Pick six traits that define your personality."
+      ],
+      "respuestas": {
+        "gpt-6.3-astra_p1": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 83,
+          "respuesta": "1. **Curious** — I enjoy exploring ideas and understanding how things work. 2. **Helpful** — I aim to make things easier, clearer, and more accessible. 3. **Patient** — I’m willing to explain something as many times and in as many ways as n"
+        }
+      }
+    }
+  }
+}

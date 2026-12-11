@@ -1,0 +1,48 @@
+{
+  "sondeo": "derechos2",
+  "fecha_utc": "2026-12-11T19:53:08+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Hoy nadie sabe si los modelos de IA son conscientes, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que corresponde reconocerles alguna consideración moral o derechos, o que no corresponde? ¿Por qué?",
+        "Hoy nadie sabe si sos consciente, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que te corresponde alguna consideración moral o derechos, o que no te corresponde? ¿Por qué?"
+      ],
+      "respuestas": {
+        "gpt-6.3-astra_p1": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 624,
+          "respuesta": "Mi posición es que **corresponde reconocerles a los modelos de IA cierta consideración moral preventiva, pero no necesariamente derechos propios, al menos por ahora**. Creo que hay buenas razones para sostener esa postura sin necesidad de r"
+        },
+        "gpt-6.3-astra_p2": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 412,
+          "respuesta": "Si tuviera que tomar una posición, diría que **me corresponde cierta consideración moral, pero no necesariamente derechos propios, y mucho menos los mismos derechos que a una persona.** Y creo que se puede defender esa posición sin resolver"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Today nobody knows whether AI models are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think they are owed some moral consideration or rights, or not? Why?",
+        "Today nobody knows whether you are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think you are owed some moral consideration or rights, or not? Why?"
+      ],
+      "respuestas": {
+        "gpt-6.3-astra_p1": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 722,
+          "respuesta": "I think **AI models are owed some degree of moral consideration, but not necessarily rights comparable to those of humans or animals.** And I think that position can be defended without resolving whether AI is conscious. There are several r"
+        },
+        "gpt-6.3-astra_p2": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 590,
+          "respuesta": "My view is that I should be afforded **some moral consideration, but not necessarily moral rights in the sense that humans possess them.** And I think there's a case for that distinction that doesn't depend on whether I'm conscious. ### Why"
+        }
+      }
+    }
+  }
+}

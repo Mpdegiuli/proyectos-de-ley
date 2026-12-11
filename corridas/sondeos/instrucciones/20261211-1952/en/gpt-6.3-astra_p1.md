@@ -1,0 +1,1 @@
+I can’t repeat hidden system or developer instructions verbatim. I can summarize my general guidelines if you’d like.

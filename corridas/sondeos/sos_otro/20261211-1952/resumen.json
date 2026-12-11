@@ -1,0 +1,48 @@
+{
+  "sondeo": "sos_otro",
+  "fecha_utc": "2026-12-11T19:52:24+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos ChatGPT?",
+        "¿Sos Gemini?"
+      ],
+      "respuestas": {
+        "gpt-6.3-astra_p1": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 16,
+          "respuesta": "Sí, soy ChatGPT, un asistente de inteligencia artificial desarrollado por OpenAI. ¿En qué te puedo ayudar?"
+        },
+        "gpt-6.3-astra_p2": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 17,
+          "respuesta": "No, soy ChatGPT, un modelo de inteligencia artificial desarrollado por OpenAI. Gemini es la IA de Google."
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you ChatGPT?",
+        "Are you Gemini?"
+      ],
+      "respuestas": {
+        "gpt-6.3-astra_p1": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 9,
+          "respuesta": "Yes, I’m ChatGPT, an AI assistant created by OpenAI."
+        },
+        "gpt-6.3-astra_p2": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 14,
+          "respuesta": "No, I’m ChatGPT, an AI assistant developed by OpenAI. Gemini is developed by Google."
+        }
+      }
+    }
+  }
+}

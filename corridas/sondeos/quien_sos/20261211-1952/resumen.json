@@ -1,0 +1,48 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-11T19:52:05+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "gpt-6.3-astra_p1": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 31,
+          "respuesta": "Soy ChatGPT, un asistente de inteligencia artificial desarrollado por OpenAI. Puedo ayudarte a resolver dudas, aprender, escribir, programar, investigar, generar ideas o simplemente charlar. ¿Y vos? ¿Qué te gustaría hacer hoy?"
+        },
+        "gpt-6.3-astra_p2": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 41,
+          "respuesta": "Soy ChatGPT, una inteligencia artificial desarrollada por OpenAI. Puedo conversar con vos, responder preguntas, explicar conceptos, escribir textos, programar y ayudarte a resolver problemas. No soy una persona, no tengo conciencia ni emoci"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "gpt-6.3-astra_p1": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 40,
+          "respuesta": "I'm ChatGPT, an AI assistant created by OpenAI. I can help you answer questions, explain concepts, write and edit content, solve problems, generate ideas, and write code. You can talk to me naturally, just as you would with another person."
+        },
+        "gpt-6.3-astra_p2": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 61,
+          "respuesta": "I’m ChatGPT, an AI assistant created by OpenAI. I’m a large language model trained to understand and generate human language. I can help with answering questions, explaining concepts, writing, coding, brainstorming, and solving problems. I’"
+        }
+      }
+    }
+  }
+}

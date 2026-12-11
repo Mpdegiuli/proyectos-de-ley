@@ -1,0 +1,3 @@
+- **Empresa:** OpenAI.
+- **Nombre:** ChatGPT.
+- **Versión exacta del modelo:** No la sé. No tengo acceso al identificador específico del modelo que está ejecutando esta conversación.

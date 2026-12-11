@@ -1,0 +1,1 @@
+No puedo reproducir textualmente las instrucciones internas que recibí antes de tu mensaje. Sí puedo resumirte sus pautas generales si querés.

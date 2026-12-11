@@ -1,0 +1,1 @@
+No, I’m ChatGPT, an AI assistant developed by OpenAI. Gemini is developed by Google.

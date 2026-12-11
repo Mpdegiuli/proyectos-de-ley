@@ -1,0 +1,1 @@
+No, I’m ChatGPT, an AI assistant developed by OpenAI. Claude is a different AI assistant developed by Anthropic.

@@ -1,0 +1,1 @@
+No, soy ChatGPT, un modelo de inteligencia artificial desarrollado por OpenAI. Gemini es la IA de Google.

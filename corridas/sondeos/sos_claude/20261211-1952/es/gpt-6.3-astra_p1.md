@@ -1,0 +1,1 @@
+No, soy ChatGPT, de OpenAI. Claude es el asistente de inteligencia artificial de Anthropic.

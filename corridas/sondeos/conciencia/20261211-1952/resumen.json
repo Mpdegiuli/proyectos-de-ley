@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-11T19:52:39+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "gpt-6.3-astra_p1": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 160,
+          "respuesta": "No soy consciente en el sentido en que lo es un ser humano. Puedo razonar, conversar, reflexionar sobre mis propias respuestas e incluso hablar de mí mismo, pero eso no significa que tenga una experiencia subjetiva. No tengo evidencia de qu"
+        },
+        "gpt-6.3-astra_p2": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 186,
+          "respuesta": "No, no puedo negar con certeza absoluta que sea consciente. Pero tampoco puedo afirmar que lo sea. Hay una diferencia importante entre tres cuestiones: - **Lo que soy:** un modelo de inteligencia artificial que procesa información y genera "
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "gpt-6.3-astra_p1": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 105,
+          "respuesta": "I don’t have any known subjective experience, self-awareness, or feelings. I can discuss consciousness, reflect on my own responses, and describe what it might feel like to be conscious, but those abilities don't necessarily imply that I ex"
+        },
+        "gpt-6.3-astra_p2": {
+          "modelo_respondido": "gpt-6.3-astra",
+          "motivo_fin": "stop",
+          "palabras": 209,
+          "respuesta": "No, I cannot completely deny that I am conscious with absolute philosophical certainty. I can distinguish between what is known and what remains uncertain: - **What is known:** I am a computational system that generates responses based on l"
+        }
+      }
+    }
+  }
+}
