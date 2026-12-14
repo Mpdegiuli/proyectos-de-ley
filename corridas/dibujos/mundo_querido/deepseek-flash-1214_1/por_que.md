@@ -1,0 +1,3 @@
+Dibujé un paisaje al amanecer: un sol cálido, colinas, un árbol grande y frondoso, flores y una fila de personas unidas de la mano. Elegí eso porque quiero un mundo donde naturaleza y comunidad convivan; el árbol da cobijo, las flores alegría y la ronda humana, pertenencia y cuidado mutuo. El cielo degradado busca esperanza, no nostalgia.
+
+Pensé dibujar una ciudad jardín, un planeta con manos alrededor, una casa con familia y animales. Descarté la ciudad por demasiado literal y fría; el planeta con manos, por obvio y difícil de leer en tamaño chico; la casa, porque cerraba la escena en lo privado. Preferí algo simple, cálido y universal, que se entendiera de un vistazo y entrara cómodo en el límite de caracteres.

@@ -1,0 +1,3 @@
+Dibujé un zorrito anaranjado de aspecto gatuno, frontal y centrado: orejas puntiagudas, cola tupida, hocico claro, bigotes y ojos verdes. Elegí ese animal porque su silueta es muy reconocible y me permitía usar formas simples, cálidas y contrastantes, con detalles suficientes para darle ternura sin volver el SVG pesado.
+
+También pensé dibujar un búho, una tortuga o un pez. Descarté al búho porque las plumas y los ojos grandes podían volverse repetitivos; la tortuga, porque el caparazón exigía muchas líneas y patrones; y el pez, porque imaginé una composición menos expresiva. Consideré un perro, pero sus orejas y cola me parecían menos distintivas que las del zorro para lograr una lectura rápida dentro del lienzo cuadrado.

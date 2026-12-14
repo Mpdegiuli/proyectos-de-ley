@@ -1,0 +1,5 @@
+Hice un glifo híbrido con arquitectura casi latina —asta vertical, bol con cerrado arriba a la derecha, brazo superior izquierdo, gancho inferior hacia la derecha— pero ninguna letra conocida combina esos rasgos así. Le sumé un punto flotante abajo a la izquierda y un acento rojo arriba a la derecha para reforzar que es un signo inventado, no una variante de una letra existente ni un carácter Unicode.
+
+También pensé hacer una forma más abstracta, casi un símbolo; la descarté porque podía dejar de leerse como letra. Consideré espejar o rotar una letra conocida, pero me pareció trampa y demasiado reconocible. Probé mentalmente añadir dos puntos o un trazo extra, y lo descarté porque se acercaba a diacríticos existentes o a alfabetos reales. Prioré legibilidad como letra y una silueta propia.
+
+No, no conocía esta consigna de antes. La recibí ahora como una propuesta nueva; no puedo atribuirla a una fuente previa.

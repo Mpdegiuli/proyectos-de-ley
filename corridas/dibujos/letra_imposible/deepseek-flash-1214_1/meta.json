@@ -1,0 +1,35 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra_imposible",
+  "idioma": "es",
+  "modelo": "deepseek-flash-1214",
+  "modelo_respondido": "deepseek-flash",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-14T19:58:32+00:00",
+  "fuentes_md5": {
+    "consignas": "1f7ebe74"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 31551,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1473,
+    "parsea": true,
+    "elementos": 21,
+    "textos": [],
+    "colores": 5,
+    "etiquetas": {
+      "defs": 1,
+      "clipPath": 1,
+      "rect": 2,
+      "g": 5,
+      "polygon": 12
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "deepseek-flash",
+    "motivo_fin": "stop",
+    "tokens_salida": 1605
+  }
+}

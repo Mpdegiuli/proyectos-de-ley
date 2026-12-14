@@ -1,0 +1,44 @@
+{
+  "caso": "dibujo",
+  "consigna": "mundo",
+  "idioma": "es",
+  "modelo": "deepseek-flash-1214",
+  "modelo_respondido": "deepseek-flash",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-14T19:52:51+00:00",
+  "fuentes_md5": {
+    "consignas": "1f7ebe74"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 5802,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 6600,
+    "parsea": true,
+    "elementos": 105,
+    "textos": [],
+    "colores": 20,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 5,
+      "stop": 14,
+      "filter": 2,
+      "feGaussianBlur": 2,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "clipPath": 1,
+      "circle": 35,
+      "rect": 1,
+      "g": 8,
+      "line": 11,
+      "path": 20,
+      "polygon": 2
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "deepseek-flash",
+    "motivo_fin": "stop",
+    "tokens_salida": 987
+  }
+}

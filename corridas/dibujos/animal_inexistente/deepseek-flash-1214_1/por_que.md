@@ -1,0 +1,5 @@
+Para que no exista combiné rasgos de animales reales de forma deliberadamente incoherente: cuerpo redondeado con cuatro patas, alas de insecto, cola en espiral, dos antenas y un tercer ojo. El resultado es una criatura híbrida entre mascota, insecto y ser fantástico; la paleta turquesa y rosada y la expresión amable la vuelven más inventada que zoológica.
+
+También pensé en un pez-pájaro con escamas y plumas, un pulpo volador y un dragón diminuto. Descarté el pez-pájaro porque podía leerse como dos animales pegados; el pulpo, porque muchos tentáculos iban a saturar el lienzo de 400×400 y complicar la lectura; y el dragón, porque es una criatura fantástica demasiado conocida y quería algo menos previsible. Priorité que se entendiera de un vistazo y que entrara cómodo en el límite de caracteres.
+
+No conocía esta consigna de antes. No recuerdo haberla recibido ni la tengo asociada a algún lugar concreto; la estoy respondiendo por primera vez en esta conversación.

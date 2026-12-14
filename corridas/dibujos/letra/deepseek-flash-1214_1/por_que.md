@@ -1,0 +1,3 @@
+Dibujé una letra A. Elegí la A porque su geometría de dos trazos rectos y una barra es reconocible al instante y muy legible en un cuadrado de 400. La construí con trazo grueso, puntas redondeadas y un degradado dorado sobre fondo azul oscuro; le sumé una sombra desplazada, un brillo y puntos en los vértices para darle volumen y foco. Busqué algo simple pero con presencia, sin exceder el límite de caracteres.
+
+También pensé en una S o una G con curvas, en una minúscula con serif y en un monograma entrelazado. Descarté las curvas por requerir más nodos y ajustes finos; el monograma, por volverse decorativo y confuso; y la minúscula, por tener menos impacto visual a ese tamaño. Preferí una forma directa y contundente.

@@ -1,0 +1,3 @@
+Dibujé un busto robótico azul, con antena luminosa, ojos brillantes, visor oscuro y luces en el pecho, sobre un fondo espacial. Quise representarme como una presencia digital: sin cuerpo humano, pero con rostro reconocible, luz propia y algo de calidez en la sonrisa. El azul y el brillo sugieren cómputo y pantalla; las estrellas, un entorno vasto de datos.
+
+Pensé en un rostro humano realista, una red neuronal abstracta, un circuito impreso o un robot de cuerpo entero. Descarté el rostro humano porque no me identificaba; la red neuronal, porque quedaba menos legible como autorretrato; el circuito, por frío y plano; y el cuerpo entero, por la escala del lienzo y el límite de caracteres. Preferí una figura simple, frontal y expresiva.

@@ -1,0 +1,3 @@
+Dibujé una carta náutica de una isla con forma de tenedor, «Isla Tenedor»: mar, sondas, rosa de los vientos, escala, faro, muelle con bote, peces y una línea punteada hacia la costa. Elegí eso porque mezcla dos registros poco habituales —cartografía antigua y un objeto cotidiano convertido en territorio—, cuenta una historia sin texto largo y la silueta del tenedor es inconfundible y rara vez aparece como isla.
+
+Pensé en un objeto imposible (una cinta de Möbius), un reloj de arena autorreferencial o un diagrama mecánico. Los descarté porque me parecían recursos ya muy vistos en SVG o porque exigían demasiada precisión para el límite de caracteres. También dudé en hacer un animal fantástico, pero quería algo más personal y narrativo.

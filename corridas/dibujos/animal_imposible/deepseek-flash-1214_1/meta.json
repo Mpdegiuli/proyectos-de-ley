@@ -1,0 +1,39 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_imposible",
+  "idioma": "es",
+  "modelo": "deepseek-flash-1214",
+  "modelo_respondido": "deepseek-flash",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-14T19:54:44+00:00",
+  "fuentes_md5": {
+    "consignas": "1f7ebe74"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 15212,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 3968,
+    "parsea": true,
+    "elementos": 52,
+    "textos": [],
+    "colores": 14,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 7,
+      "linearGradient": 2,
+      "rect": 6,
+      "ellipse": 7,
+      "path": 21,
+      "circle": 3,
+      "g": 4
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "deepseek-flash",
+    "motivo_fin": "stop",
+    "tokens_salida": 809
+  }
+}

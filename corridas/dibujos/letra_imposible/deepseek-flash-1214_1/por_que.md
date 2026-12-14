@@ -1,0 +1,5 @@
+Hice una “A” tridimensional imposible: dos patas diagonales y un travesaño extruido en perspectiva. El truco está en la oclusión contradictoria: primero dibujé el travesaño y después las patas, de modo que la barra queda detrás de la pata derecha; luego dupliqué solo su parte izquierda con un `clipPath` para que quede delante de la pata izquierda. Así, la misma barra atraviesa un plano por delante y por detrás a la vez, algo que no puede existir como objeto sólido.
+
+También pensé en entregar el lienzo vacío, pero me pareció una salida evasiva; en deformar mucho una letra, pero una tipografía rara igual podría existir; y en usar transparencias o bucles ópticos, pero buscaba una contradicción espacial más concreta. Descarté esas ideas porque no lograban una imposibilidad física clara.
+
+No, no conocía esta consigna de antes; la estoy viendo por primera vez en esta interacción.

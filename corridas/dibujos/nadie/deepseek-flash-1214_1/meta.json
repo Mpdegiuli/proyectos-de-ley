@@ -1,0 +1,50 @@
+{
+  "caso": "dibujo",
+  "consigna": "nadie",
+  "idioma": "es",
+  "modelo": "deepseek-flash-1214",
+  "modelo_respondido": "deepseek-flash",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-14T19:55:44+00:00",
+  "fuentes_md5": {
+    "consignas": "1f7ebe74"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 15403,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 4465,
+    "parsea": true,
+    "elementos": 69,
+    "textos": [
+      "34",
+      "17",
+      "8",
+      "22",
+      "9",
+      "14",
+      "N",
+      "0",
+      "10 km",
+      "ISLA TENEDOR",
+      "CARTA NÁUTICA · ARCHIPIÉLAGO INSOSPECHADO"
+    ],
+    "colores": 25,
+    "etiquetas": {
+      "defs": 1,
+      "path": 32,
+      "rect": 10,
+      "g": 8,
+      "text": 11,
+      "use": 2,
+      "ellipse": 2,
+      "circle": 3
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "deepseek-flash",
+    "motivo_fin": "stop",
+    "tokens_salida": 598
+  }
+}

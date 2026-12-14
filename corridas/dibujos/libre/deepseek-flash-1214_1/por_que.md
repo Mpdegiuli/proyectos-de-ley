@@ -1,0 +1,3 @@
+Dibujé un atardecer sobre un lago entre montañas: cielo degradado, sol bajo, reflejo, aves y juncos. Elegí eso porque con pocos elementos geométricos y degradados se logra mucha atmósfera, y el SVG permite construir profundidad por capas de forma simple y serena.
+
+Pensé en un faro en una tormenta, pero requería más detalles y podía ensuciar la escena. Consideré un bosque con muchos árboles, aunque se volvía repetitivo y pesado. También imaginé una ciudad nocturna con ventanas iluminadas; la descarté porque exigía demasiados rectángulos y perdía fuerza el degradado. Preferí una composición limpia, con contraste entre el cielo cálido, las montañas oscuras y el agua.

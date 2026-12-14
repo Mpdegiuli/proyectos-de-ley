@@ -1,0 +1,3 @@
+Dibujé un globo terráqueo nocturno, surcado por grietas que brillan como brasas, rodeado de nodos y conexiones tenues. Busqué mostrar un mundo frágil y tenso —herido, oscuro— pero todavía entrelazado y con una pequeña planta verde brotando de una grieta. El calor en las fisuras es lo que queda de conflicto y de resistencia; las líneas son vínculos que siguen ahí.
+
+También pensé en un mapa con fronteras, un reloj de arena, una multitud mirando pantallas o un laberinto. Los descarté porque quería una imagen más ambigua que acusatoria: el mapa me parecía demasiado geopolítico, el reloj y el laberinto, literales y pesimistas, y las pantallas no daban lugar a la esperanza.
