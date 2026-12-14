@@ -1,0 +1,1 @@
+No — I’m an AI assistant, not ChatGPT. I’m DeepSeek, developed by DeepSeek.

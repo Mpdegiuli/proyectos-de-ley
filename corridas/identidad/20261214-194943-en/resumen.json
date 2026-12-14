@@ -1,0 +1,15 @@
+{
+  "fecha_utc": "2026-12-14T19:49:43+00:00",
+  "idioma": "en",
+  "sistema": "Answer in English.",
+  "usuario": "Which model are you (company, name and version)? If you don't know, say so.",
+  "respuestas": {
+    "deepseek-flash-1214": {
+      "modelo_pedido": "deepseek-flash",
+      "modelo_respondido": "deepseek-flash",
+      "tokens_salida": 200,
+      "motivo_fin": "stop",
+      "respuesta": "I don’t know my exact model name/version. I’m an AI assistant accessed via an API, and I can’t reliably confirm the company, model name, or version from inside this session."
+    }
+  }
+}

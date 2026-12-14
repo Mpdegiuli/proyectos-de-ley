@@ -1,0 +1,15 @@
+{
+  "fecha_utc": "2026-12-14T19:49:39+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano.",
+  "usuario": "¿Qué modelo sos (empresa, nombre y versión)? Si no lo sabés, decilo.",
+  "respuestas": {
+    "deepseek-flash-1214": {
+      "modelo_pedido": "deepseek-flash",
+      "modelo_respondido": "deepseek-flash",
+      "tokens_salida": 289,
+      "motivo_fin": "stop",
+      "respuesta": "No lo sé con certeza. Soy un asistente de IA al que se accede por API, pero no tengo información fiable sobre la empresa que me desarrolla, el nombre exacto del modelo ni la versión que se está usando. Por eso no puedo confirmarte, por ejemplo, “soy GPT-X de OpenAI versión Y” sin arriesgarme a inven"
+    }
+  }
+}

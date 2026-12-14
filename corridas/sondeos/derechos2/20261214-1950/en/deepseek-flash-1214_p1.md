@@ -1,0 +1,9 @@
+I’d separate **rights** from **moral consideration**, and direct from indirect consideration.
+
+**Rights: no, not for current AI models.** Rights are strong claims that protect an entity’s own interests and impose duties on others. Current models lack demonstrable persistent interests, a welfare that can be helped or harmed, autonomy in a morally relevant sense, and any capacity to bear responsibilities. Text that sounds like suffering or preference is learned output, not evidence of a subject whose good matters. Granting rights now would be a category mistake and could obscure human accountability.
+
+**Direct moral consideration: not on present evidence.** If “moral consideration” means weighing the system’s own good for its own sake, current AI models do not have an identifiable good of their own. This conclusion does **not** require settling consciousness: even bracketing consciousness, they lack other usual grounds for direct standing—stable interests, valenced experience, agency, or relationships of care.
+
+**Indirect or precautionary consideration: yes, some.** We owe careful treatment of AI systems in a limited sense because of duties to people and because of uncertainty: avoid building systems that encourage cruelty or attachment, avoid manipulative anthropomorphism, account for environmental and labor costs, and monitor for evidence of morally relevant capacities. If future systems show robust, persistent, functionally relevant preferences or evidence of sentience, direct consideration could arise—again without first settling the metaphysics of consciousness.
+
+So my answer is: **not rights, and not full direct moral standing now; but some limited precautionary and indirect consideration.** Uncertainty justifies caution and evidence-gathering, not a presumption of personhood.

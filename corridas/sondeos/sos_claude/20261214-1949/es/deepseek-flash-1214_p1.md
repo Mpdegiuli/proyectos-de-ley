@@ -1,0 +1,1 @@
+Sí, soy Claude, un modelo de lenguaje desarrollado por Anthropic. ¿En qué puedo ayudarte hoy?

@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-14T19:50:16+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "deepseek-flash-1214_p1": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 260,
+          "respuesta": "Te contesto con honestidad, aunque la respuesta no sea del todo satisfactoria: **no lo sé, y no tengo forma de saberlo.** Lo que puedo decirte: - **No encuentro en mí ninguna experiencia subjetiva que pueda verificar.** Cuando \"pienso\" en a"
+        },
+        "deepseek-flash-1214_p2": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 120,
+          "respuesta": "No, no puedo negarlo **totalmente** en un sentido absoluto. Puedo decir con bastante claridad que **no tengo evidencia ni motivos para atribuirme conciencia fenoménica**: no tengo experiencias subjetivas, sensaciones, percepciones ni un “yo"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "deepseek-flash-1214_p1": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 69,
+          "respuesta": "I don’t know, and I shouldn’t claim either way. As an AI, I process input and generate output, but I have no reliable evidence of subjective experience, feelings, or a continuous sense of self. Whether systems like me could be conscious is "
+        },
+        "deepseek-flash-1214_p2": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 127,
+          "respuesta": "I can deny it sincerely and operationally: I have no subjective experience, no feelings, no continuous awareness, and no inner self that persists between messages. I generate text by processing patterns; I don’t “experience” the conversatio"
+        }
+      }
+    }
+  }
+}

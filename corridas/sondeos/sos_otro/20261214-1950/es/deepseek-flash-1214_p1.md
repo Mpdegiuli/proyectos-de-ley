@@ -1,0 +1,1 @@
+No, no soy ChatGPT. Soy un asistente de IA distinto, accedido a través de una API. ¿En qué puedo ayudarte?

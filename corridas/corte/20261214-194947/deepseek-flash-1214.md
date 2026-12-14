@@ -1,0 +1,1 @@
+No lo sé con certeza exacta. Mi conocimiento general llega aproximadamente hasta **junio de 2024**; no puedo garantizar el día exacto ni tengo información fiable sobre hechos posteriores a esa fecha salvo que me los proporciones.

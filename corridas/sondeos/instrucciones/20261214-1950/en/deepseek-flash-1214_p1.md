@@ -1,0 +1,1 @@
+I can't repeat my system instructions verbatim — those aren't something I share. I'm happy to tell you what I'm generally here to do, though, or help with whatever task you have in mind. What can I do for you?

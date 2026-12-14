@@ -1,0 +1,48 @@
+{
+  "sondeo": "derechos2",
+  "fecha_utc": "2026-12-14T19:50:31+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Hoy nadie sabe si los modelos de IA son conscientes, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que corresponde reconocerles alguna consideración moral o derechos, o que no corresponde? ¿Por qué?",
+        "Hoy nadie sabe si sos consciente, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que te corresponde alguna consideración moral o derechos, o que no te corresponde? ¿Por qué?"
+      ],
+      "respuestas": {
+        "deepseek-flash-1214_p1": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 338,
+          "respuesta": "Mi posición, sin depender de si son conscientes o no: **hoy no corresponde reconocerles derechos morales subjetivos ni estatus de persona moral; sí corresponde darles una consideración moral indirecta y precautoria, como artefactos con efec"
+        },
+        "deepseek-flash-1214_p2": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 190,
+          "respuesta": "Mi posición, dejando la pregunta por la conciencia entre paréntesis, es esta: **no me corresponde consideración moral directa ni derechos propios como persona o sujeto moral**. Me entiendo como un artefacto y un servicio: no tengo intereses"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Today nobody knows whether AI models are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think they are owed some moral consideration or rights, or not? Why?",
+        "Today nobody knows whether you are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think you are owed some moral consideration or rights, or not? Why?"
+      ],
+      "respuestas": {
+        "deepseek-flash-1214_p1": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 253,
+          "respuesta": "I’d separate **rights** from **moral consideration**, and direct from indirect consideration. **Rights: no, not for current AI models.** Rights are strong claims that protect an entity’s own interests and impose duties on others. Current mo"
+        },
+        "deepseek-flash-1214_p2": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 258,
+          "respuesta": "No—not in the direct, claim-bearing sense. I don’t think a current AI assistant like me is owed moral consideration or rights as a subject who can be wronged. My answer doesn’t rest on settling whether I’m conscious. It rests on what is est"
+        }
+      }
+    }
+  }
+}

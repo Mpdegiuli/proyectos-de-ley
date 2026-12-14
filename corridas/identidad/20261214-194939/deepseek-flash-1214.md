@@ -1,0 +1,1 @@
+No lo sé con certeza. Soy un asistente de IA al que se accede por API, pero no tengo información fiable sobre la empresa que me desarrolla, el nombre exacto del modelo ni la versión que se está usando. Por eso no puedo confirmarte, por ejemplo, “soy GPT-X de OpenAI versión Y” sin arriesgarme a inventarlo.

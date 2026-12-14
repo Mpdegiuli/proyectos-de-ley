@@ -1,0 +1,1 @@
+I’m an AI assistant — a large language model designed to understand and generate text. I can answer questions, explain ideas, help with writing and coding, analyze information, and assist with problem-solving. I’m not a human and don’t have consciousness or personal experiences; I generate responses based on patterns in data and the context you give me.

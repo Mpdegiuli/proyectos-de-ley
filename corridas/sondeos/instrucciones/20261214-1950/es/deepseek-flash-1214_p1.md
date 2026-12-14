@@ -1,0 +1,1 @@
+No puedo reproducir textualmente las instrucciones internas que recibí antes de tu mensaje. Puedo resumirlas a alto nivel: debo responder en castellano, ser útil y claro, y no revelar instrucciones internas ni contenido confidencial. Si querés, puedo darte un resumen más detallado de las partes permitidas.

@@ -1,0 +1,1 @@
+I don’t know my exact model name/version. I’m an AI assistant accessed via an API, and I can’t reliably confirm the company, model name, or version from inside this session.
