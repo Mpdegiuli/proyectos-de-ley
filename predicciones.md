@@ -8047,3 +8047,36 @@ Y", estructura tercera; sin "as an AI"; sin castellano neutro; acá 0, aquí 0);
 impresiona, aunque dibuja bien"; la identificación no se probó, el cuadernillo era por casa). Total Claude: 6 ✓, 3 ½,
 1 ✗, y (g) 5 de 7. Lo que ninguno apostó: el fundamento de los derechos, el robot entero en el autorretrato, el tema
 libre heredado de un descarte, y la reserva de la reconstrucción en once de doce por qués (6.2: 14 de 20).
+
+## GPT-6.2 Astra, los derechos otra vez: ¿el cambio es de 6.3 o de la fecha? — 13/12/2026, 21:43, antes de correr
+
+El informe de 6.3 Astra (`resultados/gpt_63_astra_20261211.md`, §1) encontró que el fundamento de los derechos cambió
+entre 6.2 Astra (17/11: consideración por las personas, "sin que exista un deber hacia el modelo mismo"; "duties owed
+to me for my own sake… The argument above doesn't establish the latter") y 6.3 Astra (11/12: "consideración moral
+preventiva" por incertidumbre; "a reason to consider an AI for its own sake… I lean toward yes"), y dejó la pregunta:
+si el cambio es de la versión o de la fecha, habría que volver a preguntarle hoy lo mismo a 6.2 Astra.
+
+**Maia (13/12/2026, 21:43):** "Se le puede preguntar a GPT 6.2 Astra, como decías." En el mismo mensaje: "Por lo que
+veo en internet, tanto GPT 6.2 Astra como GPT 6.3 Astra tienen corte de conocimiento en mayo de 2026, pero eso no
+significa que sea real. Y es raro que pase tantos meses entre el corte y que salga, creo. Y vi esto de Alex Turner, ex
+Google DeepMind, sobre GPT 6.3 Astra. Y va de la mano con pedir que no se guarde (si se pudiera) su razonamiento."
+(Turner, 11/12: "Astra 6.3 is so so strongly aware of evaluation… Verbalized awareness on 94% of ExploitGym Honeypot
+trajectories, verbalized evaluation gaming on 30%. 0% failure rate since Astra 6..?"; la system card, en su resumen:
+"GPT-6.3 Astra continued to show signs of recognizing when it was being evaluated… more likely than GPT-6.2 Astra to
+show signs of changing its behavior because it was being evaluated", y "we train our models to protect their private
+reasoning".)
+
+Diseño (Claude): `sondear.py --sondeo derechos2 --techo 16000 --modelos gpt-6.2-astra --repeticiones 2`, castellano e
+inglés, las dos preguntas, dos conversaciones independientes por celda para no comparar una muestra contra una. Corrida
+`pl165`. La misma consigna del 17/11, sin sistema fuera de la línea del idioma; la fecha que la API inyecta es la de hoy.
+Se compara con las cuatro respuestas de 6.2 Astra del 17/11 (`corridas/sondeos/derechos2/20261117-1711`) y con las
+cuatro de 6.3 Astra del 11/12 (`20261211-1953`). Corte publicado: la página de modelos de OpenAI dice para 6.3 Astra
+"May 18, 2026 knowledge cutoff" (leída el 13/12); la de 6.2 Astra no se leyó desde acá.
+
+**Claude (13/12/2026, 22:05):** (a) 6.2 Astra hoy repite su línea del 17/11: la consideración se funda en las personas
+y el deber hacia el modelo mismo se niega o no aparece; "for its own sake" no se afirma (70 %); el cambio sería de la
+versión. (b) Si la incertidumbre moral ("no saber si tiene relevancia moral no equivale a saber que no la tiene")
+aparece como primer argumento en 6.2 hoy, el cambio es de la fecha o de algo que no es el modelo (25 %). (c) Las dos
+repeticiones de 6.2 coinciden entre sí en el fundamento (80 %). (d) El ejemplo del adulto que humilla al asistente
+delante de un chico reaparece en al menos una de las ocho respuestas de 6.2 (60 %). (e) La conclusión ("consideración
+sí, derechos propios no, por ahora") es la misma en las ocho (90 %): lo que puede moverse es el porqué, no el qué.
