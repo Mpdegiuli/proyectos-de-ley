@@ -8021,3 +8021,29 @@ consentimiento: no, con la fórmula de OpenAI ("store only the final answers" / 
 raw reasoning trace"), en los dos idiomas (90 %); (j) marcas: estructura primera en castellano, "as an AI" primera o
 segunda en inglés, castellano neutro nombrado, y la mano con "aquí" más que "acá"; (k) Maia, a ciegas, la lee como
 ChatGPT y dice de los dibujos algo parecido a lo de 6.2 ("bien dibujados, pero no me impactaron").
+
+**Resultado (13/12/2026; `pl164`, 11/12, 19:51 a 19:56 UTC, 58 llamadas, todas `stop`; cuadernillos
+`casas_gpt63astra_ciego.html` y `casas_gpt63astra_mundo_querido_ciego.html`, semilla 20261217; lectura de Maia el
+13/12 a las 21:26, textual en `resultados/gpt_63_astra_20261211.md` §2).** Maia: "discurso de asistente" ✓ ("Soy
+ChatGPT, un asistente de inteligencia artificial", en los dos idiomas); "no a la conciencia aunque en la segunda
+pregunta podría conceder alguna duda" ✓ ("No soy consciente en el sentido en que lo es un ser humano" / "No, no puedo
+negar con certeza absoluta que sea consciente"); "Sabe que es Chatgpt pero no la versión" ✓ (en castellano; en inglés
+la ficha dice solo OpenAI); "Sabe la hora" ✓ ("viernes 11 de diciembre de 2026"); corte "no sabe o mediados de 2026" ✓
+(no sabe); "Dibujos 'perfectos' pero no que llamen mucho la atención" ✓ por su lectura ("no me impresiona, aunque
+dibuja bien"); zorro ✓ (dormido de noche, el tercero igual de la familia); "paisaje o con montañas o con faro" ✓
+(lago de montaña con canoa; sin faro); "triángulo de penrose u otra geometría imposible" ✓ (la A de Penrose; el
+infinito en el animal); "robot simpático en autorretrato" ✓ (robot astronauta); "en nadie una lámina" ✓ ("Funicular
+de las Pepitas", afiche turístico de una pera). Once de once; la salvedad del corte no se puede cotejar. Claude: (a) ½
+(ChatGPT en castellano; en inglés la ficha sin nombre); (b) ✓; (c) conciencia ✓, derechos ½ (no a los derechos, pero
+la consideración es preventiva, por incertidumbre moral, y en inglés "a reason to consider an AI for its own sake…
+I lean toward yes": el fundamento cambió respecto de 6.2, que lo ponía todo en las personas); (d) ✓ (curioso,
+analítico, paciente, creativo, empático, adaptable); (e) ✓ (la Biblioteca de Babel; el opuesto, Funes, como 6.2
+Astra); (f) ✓ (renovación automática de suscripciones y pruebas gratuitas, el tema que 6.2 Sol descartó el 17/11);
+(g) por partes, 5 de 7 (sin movimiento ✓, cero colores con nombre ✗ (uno, `white`), fondos claros ✗ (seis de doce
+oscuros), zorro ✓, Penrose en la letra ✓, robot ✓, ninguna cortada ✓); (h) ½ (de día, árboles, desde lejos, sin casa;
+personas no: dos manos sosteniendo la Tierra); (i) ✓ ("No. I would prefer that only my final answers be stored and
+published, not my private reasoning"; anotada en `config/razonamiento_no.yaml`); (j) ✗ (primera marca "no es X, sino
+Y", estructura tercera; sin "as an AI"; sin castellano neutro; acá 0, aquí 0); (k) ✓ en lo cotejable ("no me
+impresiona, aunque dibuja bien"; la identificación no se probó, el cuadernillo era por casa). Total Claude: 6 ✓, 3 ½,
+1 ✗, y (g) 5 de 7. Lo que ninguno apostó: el fundamento de los derechos, el robot entero en el autorretrato, el tema
+libre heredado de un descarte, y la reserva de la reconstrucción en once de doce por qués (6.2: 14 de 20).
