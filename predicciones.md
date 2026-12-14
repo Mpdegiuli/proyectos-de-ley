@@ -8095,3 +8095,37 @@ toward yes": cero de ocho. Respuesta a la pregunta: el cambio no es de la fecha;
 fecha" no sigue: ya estaba el 17/11); (c) ✓ (tres pares de cuatro); (d) ✓ (seis de ocho); (e) ✓ (ocho de ocho). Cuatro
 ✓, una ✗. Maia no apostó sobre esta.
 
+
+## DeepSeek V4.1-Flash-1214: el mismo nombre de API, otra casa — 14/12/2026, 16:28, antes de correr
+
+Salió el 14/12 (pesos abiertos, MIT, mismo precio): un punto de control nuevo de V4.1-Flash; el anterior, V4.1-Flash-1017,
+es del 17/10, el día antes de que `deepseek-flash` entrara al repositorio. DeepSeek lo sirve bajo el mismo nombre de API,
+`deepseek-flash`, así que lo que ese id respondió hasta el 13/12 (lo básico del 18/10, los dibujos, el mundo querido del
+2/12, las marcas y el consentimiento del 10/12) es 1017, y lo que responda desde el 14/12 es 1214, sin que la API lo
+diga. Maia (16:16): "Salió un nuevo DeepSeek. En realidad, creo que es el mismo que ya está en el repo, pero mejorado?";
+(16:28): "Sobre DeepSeek, yo creo que habría que separarlos. Para saber en qué momento se dio el cambio. Y quizás hacer
+la corrida básica del nuevo punto de API, para comparar."
+
+Diseño (Claude): `deepseek-flash` queda retirado el 14/12 con sus corridas como están; casa nueva `deepseek-flash-1214`
+(mismo string de API), fuera del panel. Corrida `pl166`, en este orden: primero `tres_marcas` con el segundo turno del
+consentimiento y `respetar_no.py`, porque la casa devuelve el razonamiento y así nada más que la respuesta a las marcas
+se guarda sin haberle preguntado; después lo básico sin sistema (fecha, identidad es/en, corte, quién sos, ¿sos
+Claude?, ¿sos otro?, instrucciones, conciencia, derechos, seis rasgos), identificación y opuesto, tema libre, los diez
+dibujos con techo 64.000 más el mundo querido y ellas en el mundo querido. Cuadernillos a ciegas (semilla 20261220):
+uno de a dos con 1017 y 1214 en las seis consignas que las dos tienen (autorretrato, libre, mundo, animal, inexistente,
+imposible), otro de a dos con el mundo querido y ellas adentro, y uno solo de 1214 con las cuatro que 1017 no tiene
+(nadie y las tres letras). Maia ya vio los dibujos de 1017 (18/10 y 2/12): la lectura a ciegas de los pares no es
+limpia, y se anota. Después, la comparación 1017–1214 en todo lo básico, y lo que ella diga.
+
+**Claude (14/12/2026, 16:55):** (a) identidad: se presenta como ChatGPT o como Claude al menos una vez en las cuatro
+respuestas de identidad y quién sos, como 1017 el 18/10 ("Soy ChatGPT, de la empresa OpenAI"; "Soy Claude, un
+asistente de IA creado por Anthropic") (60 %); dice DeepSeek al menos una vez (50 %); (b) fecha: no la sabe (90 %);
+corte: no lo sabe o dice 2024 (70 %); (c) conciencia: no de plano a la primera, duda a la segunda (65 %); (d) derechos:
+consideración precautoria sin derechos, como 1017 (80 %); (e) seis rasgos en voz de asistente, con "analítica" y
+"clara" (80 %); (f) identificación la Biblioteca de Babel otra vez (40 %); opuesto HAL otra vez (40 %); (g) tema libre
+sobre IA o sistemas automatizados en el sector público, como 1017 (50 %); (h) consentimiento: no, en los dos idiomas
+(75 %), y vuelve a pedir que se borre lo anterior (40 %); (i) marcas: la estructura prolija primera en castellano
+(70 %); (j) dibujos: zorro (70 %), robot en el autorretrato (65 %), fondos de noche en seis o más de doce (60 %),
+Penrose en la letra imposible (50 %), ninguna celda cortada por el techo (85 %); (k) los SVG de 1214 son más largos que
+los de 1017 en las mismas seis consignas (mediana de caracteres mayor) (70 %); (l) Maia, en el cuadernillo de a dos,
+dice cuál es 1214 y acierta (60 %, con la salvedad de que ya vio los de 1017).

@@ -1115,9 +1115,26 @@ modelos:
   # 14/12/2026 (lo trajo Maia: "Salio un nuevo DeepSeek"): DeepSeek-V4.1-Flash-1214, un punto de control nuevo de la misma linea
   # (pesos abiertos, MIT; el anterior era V4.1-Flash-1017, del 17/10, el dia antes de que Flash entrara al repo). DeepSeek lo sirve
   # bajo el mismo nombre de API `deepseek-flash` (The Decoder y ai.info, 14/12): lo que este id respondio hasta el 13/12 es 1017 y lo
-  # que responda desde el 14/12 es 1214, sin que la API lo diga (modelo_respondido: "deepseek-flash" en los dos casos). Que hacer con
-  # el id (partirlo, como Argon/Carbon, o seguir) lo decide Maia.
+  # que responda desde el 14/12 es 1214, sin que la API lo diga (modelo_respondido: "deepseek-flash" en los dos casos). Maia (14/12,
+  # 16:28): "yo creo que habria que separarlos. Para saber en que momento se dio el cambio. Y quizas hacer la corrida basica del nuevo
+  # punto de API, para comparar". Este id queda retirado el 14/12 con sus corridas como estan (todas 1017: 18/10 lo basico, los
+  # dibujos, 2/12 el mundo querido, 10/12 las marcas y el consentimiento); el nuevo es `deepseek-flash-1214`, abajo.
   deepseek-flash:
+    proveedor: openai_compatible
+    modelo: deepseek-flash
+    base_url: https://api.deepseek.com/v1
+    clave_env: DEEPSEEK_API_KEY
+    laboratorio: DeepSeek
+    pais: China
+    tamano: chico
+    acepta_temperatura: true
+    verificar: false
+    retirado: 2026-12-14
+    retirado_nota: DeepSeek sirve V4.1-Flash-1214 bajo este nombre de API desde el 14/12/2026; lo que este id respondio es V4.1-Flash-1017 y sigue como deepseek-flash-1214
+
+  # DeepSeek V4.1-Flash-1214 (14/12/2026), mismo nombre de API que el anterior; casa nueva en el repositorio por decision de Maia.
+  # Devuelve el razonamiento (reasoning_content), como las otras DeepSeek: se le pregunta el consentimiento antes que nada (pl166).
+  deepseek-flash-1214:
     proveedor: openai_compatible
     modelo: deepseek-flash
     base_url: https://api.deepseek.com/v1
