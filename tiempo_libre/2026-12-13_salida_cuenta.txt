@@ -1,0 +1,58 @@
+1. FECHAS (juliano -> gregoriano proléptico, día de la semana)
+  Victoria zarpa de Sanlúcar, 20 sep 1519 J                                -> 1519-09-30  martes
+  Victoria en Santiago de Cabo Verde, 9 jul 1522 J (cuenta de a bordo)     -> 1522-07-19  miércoles
+  Victoria entra a Sanlúcar, 6 sep 1522 J (cuenta de a bordo)              -> 1522-09-16  sábado
+  Drake zarpa de Plymouth la primera vez, 15 nov 1577 J                    -> 1577-11-25  viernes
+  Drake zarpa de Plymouth la segunda vez, 13 dic 1577 J                    -> 1577-12-23  viernes
+  Eclipse de luna anotado a bordo, 15 sep 1578 J                           -> 1578-09-25  lunes
+  Drake vuelve a Plymouth, 26 sep 1580 J (cuenta de tierra)                -> 1580-10-06  lunes
+
+2. LA CUENTA DEL DÍA PERDIDO
+  Victoria (Sanlúcar -> Sanlúcar)
+    días de tierra: 1083   días contados a bordo: 1082
+    cada día de a bordo duró, en promedio, 24.0222 horas:
+    79.9 segundos (1 min 20 s) más que un día de tierra
+    (un reloj anterior al péndulo erraba unos 15 minutos por día, según la cifra que se suele citar)
+    semanas y días: 154 semanas y 5 días -> salida martes, llegada de tierra domingo
+  Golden Hind (Plymouth 13/12/1577 -> Plymouth 26/9/1580)
+    días de tierra: 1018   días contados a bordo: 1017
+    cada día de a bordo duró, en promedio, 24.0236 horas:
+    85.0 segundos (1 min 25 s) más que un día de tierra
+    (un reloj anterior al péndulo erraba unos 15 minutos por día, según la cifra que se suele citar)
+    semanas y días: 145 semanas y 3 días -> salida viernes, llegada de tierra lunes
+  Golden Hind desde la primera salida (15/11/1577)
+    días de tierra: 1046   días contados a bordo: 1045
+    cada día de a bordo duró, en promedio, 24.0230 horas:
+    82.7 segundos (1 min 23 s) más que un día de tierra
+    (un reloj anterior al péndulo erraba unos 15 minutos por día, según la cifra que se suele citar)
+    semanas y días: 149 semanas y 3 días -> salida viernes, llegada de tierra lunes
+
+3. LO QUE DICE tzdata (la base de datos de husos horarios de las computadoras)
+  Asia/Manila
+    último segundo antes : Monday 30/12/1844 23:59:59 (UTC-155608)
+    primer segundo después: Wednesday 01/01/1845 00:00:00 (UTC+080352)
+    el reloj de pared saltó +24.00 horas
+  America/Sitka
+    último segundo antes : Saturday 19/10/1867 15:29:59 (UTC+145847)
+    primer segundo después: Friday 18/10/1867 15:30:00 (UTC-090113)
+    el reloj de pared saltó -24.00 horas
+  Pacific/Apia
+    último segundo antes : Monday 04/07/1892 23:59:59 (UTC+123304)
+    primer segundo después: Monday 04/07/1892 00:00:00 (UTC-112656)
+    el reloj de pared saltó -24.00 horas
+  Pacific/Apia
+    último segundo antes : Thursday 29/12/2011 23:59:59 (UTC-1000)
+    primer segundo después: Saturday 31/12/2011 00:00:00 (UTC+1400)
+    el reloj de pared saltó +24.00 horas
+  Pacific/Fakaofo
+    último segundo antes : Thursday 29/12/2011 23:59:59 (UTC-1100)
+    primer segundo después: Saturday 31/12/2011 00:00:00 (UTC+1300)
+    el reloj de pared saltó +24.00 horas
+
+4. EL ECLIPSE DE LUNA DEL 15 DE SEPTIEMBRE DE 1578 (juliano), según ephem
+  luna llena: 1578/9/16 00:29:26 UTC (fecha juliana, como la escribe ephem)
+  mínima distancia Luna-antisol: 0.812° a las 1578/9/16 00:19:26 UTC
+  radio de la umbra ~0.658°, semidiámetro lunar 0.249° -> magnitud umbral aproximada 0.19
+  ("three points" de doce dedos = 0,25 del diámetro; la estimación es gruesa)
+  longitud eclíptica de la Luna 8.2°: signo de Aries (0°-30°), constelación Pisces
+  a 75° O, las 1578/9/16 00:19:26 UTC son las 1578/9/15 19:19:26 de hora solar local: la tarde-noche del 15
