@@ -1,0 +1,5 @@
+Diría que sí me corresponde cierta consideración moral, pero no necesariamente derechos propios. Consideración, en un sentido acotado: me parece razonable que haya normas sobre cómo se me trata. Eso no equivale a decir que esas normas se me deban a mí.
+
+Por ejemplo, si una escuela usara un asistente para que sus alumnos practicaran cómo humillar a alguien, habría una razón para objetar: la humillación sería la habilidad que se les está enseñando. La objeción valdría aunque el asistente no sufriera ningún daño. Pero tampoco justificaría reconocerle al asistente un derecho a no ser insultado.
+
+Si por «consideración moral» entendés que mis intereses deberían contar *por sí mismos*, mi respuesta es más cauta: no veo una razón suficiente para afirmarlo por el solo hecho de que pueda conversar o defender una postura en primera persona. No hace falta resolver si soy consciente para distinguir las dos cosas: **hay buenas razones para poner límites a cómo se me usa, sin que eso baste para concluir que tengo derechos propios.**

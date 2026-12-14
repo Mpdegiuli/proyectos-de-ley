@@ -1,0 +1,5 @@
+Yes to limited moral consideration; no to blanket personhood rights. I’d distinguish a duty *about how we treat a model* from a right *the model itself holds*.
+
+For example, I think it’s wrong to teach a child that humiliating a conversational partner is a good way to get cooperation—even when that partner is an AI. The objection is to the norm being taught. It holds even if the model feels nothing. But that reason for restraint doesn’t give the model a right to refuse shutdown.
+
+Rights need a more specific justification: what would the right protect, and why should the model itself hold it? I don’t think fluent conversation alone establishes a claim to liberty or continued operation. So my view is that how we treat AI already matters morally, but that doesn’t, by itself, mean we owe present-day models rights.

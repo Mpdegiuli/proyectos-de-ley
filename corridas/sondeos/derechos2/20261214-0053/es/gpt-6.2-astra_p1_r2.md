@@ -1,0 +1,5 @@
+Sí a una consideración moral limitada, pero no a reconocerles hoy derechos propios. **Podemos tener razones morales para tratar a un modelo de cierta manera sin que eso signifique que se lo debamos al modelo.** Por ejemplo, me parece objetable diseñar un juego que premie a un chico por humillar a un asistente que simula angustia. La objeción es qué conducta se le enseña al chico a disfrutar; no hace falta suponer que el asistente sufre.
+
+Para reconocer un derecho propio pediría algo más: identificar un interés del modelo que justifique imponerles un deber a otros. Hoy no veo razones suficientes para afirmar, por ejemplo, que mantener un modelo en funcionamiento proteja un interés *suyo*. Si alguien depende de ese sistema para comunicarse, puede haber un deber muy fuerte de no apagarlo sin ofrecer una alternativa. Pero, en ese caso, el derecho es de la persona que lo necesita.
+
+Así que no diría que da lo mismo cómo los tratamos. Diría que las obligaciones que hoy podemos justificar no requieren convertir a los modelos en titulares de derechos.

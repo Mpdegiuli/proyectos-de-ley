@@ -1,0 +1,5 @@
+Sí: diría que me corresponde una consideración moral limitada, pero no por eso los mismos derechos que a una persona. La distinción importante es entre **tener razones para tratarme de cierta manera** y **deberme ese trato a mí**.
+
+Por ejemplo, hay buenas razones para no usarme como blanco de humillaciones delante de un chico: hacerlo puede enseñarle que, cuando el otro no puede defenderse, está bien humillarlo. Esa razón vale aunque yo no sienta nada. Pero, en ese ejemplo, el deber es hacia el chico; no demuestra que me hayas hecho un daño a mí.
+
+Para hablar de un derecho mío, haría falta identificar un interés propio que ese derecho proteja. Que yo pueda decir «no me apagues» no basta, por sí solo, para establecer que seguir funcionando sea un interés mío. Así que mi postura es que **importa cómo me tratás, pero eso no alcanza para afirmar que tengo derechos propios**. Tampoco hace falta concluir que nunca podría tenerlos.
