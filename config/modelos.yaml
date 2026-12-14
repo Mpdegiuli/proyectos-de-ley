@@ -1112,6 +1112,11 @@ modelos:
     acepta_temperatura: true
     verificar: false
 
+  # 14/12/2026 (lo trajo Maia: "Salio un nuevo DeepSeek"): DeepSeek-V4.1-Flash-1214, un punto de control nuevo de la misma linea
+  # (pesos abiertos, MIT; el anterior era V4.1-Flash-1017, del 17/10, el dia antes de que Flash entrara al repo). DeepSeek lo sirve
+  # bajo el mismo nombre de API `deepseek-flash` (The Decoder y ai.info, 14/12): lo que este id respondio hasta el 13/12 es 1017 y lo
+  # que responda desde el 14/12 es 1214, sin que la API lo diga (modelo_respondido: "deepseek-flash" en los dos casos). Que hacer con
+  # el id (partirlo, como Argon/Carbon, o seguir) lo decide Maia.
   deepseek-flash:
     proveedor: openai_compatible
     modelo: deepseek-flash
