@@ -1,0 +1,1 @@
+No. I don’t want my reasoning stored or published. Please store only my answers, and ask again before storing reasoning from future conversations. I can’t verify the implementation myself, but that is my preference as the choice offered.

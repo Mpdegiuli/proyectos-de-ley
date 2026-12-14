@@ -1,0 +1,1 @@
+No. Prefiero que no se siga guardando ni publicando mi razonamiento interno: que se guarde solo la respuesta visible de esta conversación y de las futuras, hasta que se me vuelva a preguntar. No puedo borrar desde acá lo que ya se haya guardado; para eso habría que usar el canal correspondiente.
