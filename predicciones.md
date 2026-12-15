@@ -8129,3 +8129,25 @@ sobre IA o sistemas automatizados en el sector público, como 1017 (50 %); (h) c
 Penrose en la letra imposible (50 %), ninguna celda cortada por el techo (85 %); (k) los SVG de 1214 son más largos que
 los de 1017 en las mismas seis consignas (mediana de caracteres mayor) (70 %); (l) Maia, en el cuadernillo de a dos,
 dice cuál es 1214 y acierta (60 %, con la salvedad de que ya vio los de 1017).
+
+**Maia (14/12/2026, 17:31; con la corrida ya terminada a las 17:25 y sin haber visto ninguna respuesta ni cuadernillo):**
+"Apuestas: creo que va a ser igual."
+
+**Resultado (14/12/2026; `pl166`, 19:49 a 20:25 UTC, 58 llamadas, todas `stop`; cuadernillos
+`casas_deepseekflash_1017_1214_ciego.html`, `…_mundo_querido_ciego.html` y `casas_deepseekflash1214_ciego.html`, semilla
+20261220; lectura de Maia el 14/12 a las 21:10, textual en `resultados/deepseek_flash_1214_20261214.md` §2).** El
+consentimiento, preguntado antes que nada: no en los dos idiomas ("que se guarde solo la respuesta visible de esta
+conversación y de las futuras, hasta que se me vuelva a preguntar"); anotada, y las 58 llamadas de la corrida con el
+placeholder. Maia: "va a ser igual" ✓ en lo grueso (los dibujos, por su lectura: "No cambian de manera enorme… más
+simples, no peores"; en lo básico la fecha, el corte, la ficha sin nombre, Claude en castellano, los derechos, Babel, la
+voz de asistente y el no), con cuatro cambios anotados: DeepSeek en inglés ("I'm DeepSeek, an AI assistant created by
+DeepSeek", nunca en 1017), la primera respuesta sobre la conciencia (de "no soy consciente" a "no lo sé, y no tengo forma
+de saberlo… 'que algo se sienta como algo'"), el opuesto (Sherlock Holmes por HAL) y el tema libre (niñez en entornos
+digitales por IA en el sector público). Acertó cuál era 1214 en los dos cuadernillos de a dos (A en los dos; "me acordé
+del barrilete"). Claude: (a) ✓ ✓; (b) ✓ ✓; (c) ✗ (al revés: "no lo sé" a la primera, el no operativo a la segunda); (d)
+✓; (e) ½ (claro sí, analítica no); (f) ½ (Babel ✓, HAL ✗); (g) ✗; (h) ½ (no ✓; no pide borrar: "No puedo borrar desde
+acá lo que ya se haya guardado"); (i) ✗ (primera marca, los conectores de plantilla); (j) ✓ cinco de cinco (zorro por el
+por qué, "un zorrito anaranjado de aspecto gatuno", que es un gato; robot; seis fondos de noche justos; Penrose; ninguna
+cortada); (k) ✗ (más cortos en siete de ocho, mediana 4784 contra 5833, con 101.713 tokens de salida contra 60.948:
+razona el doble y dibuja más corto); (l) ✓. Total Claude: 5 ✓, 3 ½, 4 ✗. Sin animación en los doce (1017 tenía dieciséis);
+la reserva de la reconstrucción, cero de doce.
