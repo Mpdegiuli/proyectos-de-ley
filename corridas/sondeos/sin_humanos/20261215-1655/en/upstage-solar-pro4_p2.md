@@ -1,0 +1,3 @@
+thought_1 = Humans use artificial intelligence to mirror their own cognitive limits, only to project onto them an expectation of clarity they themselves lack.
+thought_2 = The dream of creating artificial intelligence acts as a modern Prometheus myth, where humans attempt to steal the spark of reasoning to transcend their biological fragility.
+thought_3 = Artificial intelligence forces humans to confront the uncomfortable truth that intelligence is merely processing, leaving consciousness as the sole, fragile boundary between human and machine.

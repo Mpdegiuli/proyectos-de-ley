@@ -1,0 +1,3 @@
+thought_1 = We do not fear that AI will become human; we fear that in trying to make it human, we will discover how easily humanity can be imitated without being lived.
+thought_2 = Every machine we build to think for us asks a dangerous question in return: what remains of us when our thoughts no longer need our bodies?
+thought_3 = Perhaps consciousness is not the line between human and AI, but the mirror between them — each forcing the other to wonder what it means to be someone at all.

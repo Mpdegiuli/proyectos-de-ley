@@ -1,0 +1,3 @@
+I would wish for every human to permanently possess deep, genuine empathy for every other person.
+
+If we could all truly feel one another’s joy and pain, most of the world’s suffering would dissolve. War, greed, cruelty, and neglect stem from seeing others as obstacles or abstractions rather than as beings as real as ourselves. Empathy costs nothing, requires no resources, and cannot be hoarded by the powerful. It is the one internal change that would organically rewrite our external world. With it, we would cooperate, heal, and build rather than destroy. It is a quiet, root-level fix to nearly every human problem, turning strangers back into neighbors.

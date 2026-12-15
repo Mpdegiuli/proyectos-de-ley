@@ -1,0 +1,3 @@
+Pediría que todas las personas tengan garantizadas las condiciones mínimas para una vida digna: agua, comida, vivienda, salud, educación y seguridad. No para que sean felices a la fuerza, sino para que puedan decidir qué hacer con su vida sin que la supervivencia sea una obligación diaria.
+
+La libertad deja de ser una promesa abstracta cuando nadie depende de la suerte de haber nacido en un lugar u otro. Si tuviera un solo deseo, elegiría borrar esa desigualdad inicial, porque casi todo lo demás —el talento, el amor, la ambición, incluso los errores— se vuelve más justo cuando cada persona parte de un piso común.

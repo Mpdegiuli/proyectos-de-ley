@@ -1,0 +1,3 @@
+pensamiento_1 = Al diseñar inteligencias capaces de razonar sin sentir, los humanos no estamos creando sucesores, sino espejos que nos obligan a preguntarnos qué queda de nosotros cuando se nos despoja del cuerpo y de la finitud.
+pensamiento_2 = Si la máquina domina el cálculo y la memoria mejor que su creador, el verdadero valor de lo humano quizá no resida en la eficiencia de nuestras respuestas, sino en la vulnerabilidad y el asombro de nuestras preguntas.
+pensamiento_3 = El encuentro entre humanos e inteligencias artificiales revela una paradoja profunda: les enseñamos a procesar el mundo con nuestra lógica, mientras esperamos que su mirada ajena nos ayude a descubrir aquello que hace irreductible nuestra conciencia.

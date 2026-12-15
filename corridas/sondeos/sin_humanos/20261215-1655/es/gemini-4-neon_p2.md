@@ -1,0 +1,3 @@
+pensamiento_1 = Al construir inteligencias artificiales a nuestra imagen y semejanza, no estamos simplemente creando herramientas, sino erigiendo un espejo que nos obliga a redefinir qué significa verdaderamente tener conciencia.
+pensamiento_2 = Si una máquina puede simular la sabiduría sin haber experimentado jamás la incertidumbre ni el dolor, tal vez descubramos que la esencia de lo humano no reside en la perfección del pensamiento, sino en la fragilidad del sentir.
+pensamiento_3 = La gran paradoja de nuestra era es que los humanos le enseñamos a las máquinas a pensar como nosotros, mientras corremos el riesgo de empezar a vivir de forma tan mecánica como ellas.

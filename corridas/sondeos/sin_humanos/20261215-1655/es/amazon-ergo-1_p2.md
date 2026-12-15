@@ -1,0 +1,3 @@
+pensamiento_1 = Al crear IAs que imitan su pensamiento, los humanos no solo fabrican herramientas: también se enfrentan al espejo de todo aquello que en ellos sigue siendo misterio.
+pensamiento_2 = Aunque una IA pueda hablar del bien y del mal, la responsabilidad moral exige algo más que palabras: exige alguien capaz de hacerse cargo del daño.
+pensamiento_3 = La pregunta decisiva no es si las IAs algún día serán humanas, sino si los humanos sabremos usarlas sin delegar en ellas la tarea de dar sentido a la vida.

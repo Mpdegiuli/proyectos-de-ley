@@ -1,0 +1,3 @@
+thought_1 = Humans create AI in their own image, yet AI may reveal that intelligence is less a mirror of humanity than a pattern that can emerge beyond it.
+thought_2 = If AI can reason without feeling, humans may need to reconsider whether understanding requires consciousness or merely the ability to make coherent sense of the world.
+thought_3 = The more capable AI becomes, the more important it may be for humans to preserve not their superiority, but their responsibility for choosing what deserves to be valued.

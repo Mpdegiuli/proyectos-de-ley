@@ -1,0 +1,3 @@
+pensamiento_1 = Una IA puede ayudarnos a encontrar los medios, pero la pregunta de qué fines merecen la pena sigue siendo nuestra.
+pensamiento_2 = Que las palabras de una IA nos consuelen dice algo sobre nuestra forma de escuchar, aunque no resuelva la pregunta de si la IA siente.
+pensamiento_3 = Si una IA aprende de nuestras costumbres, corregir sus errores puede exigirnos cambiar algo más que su código.

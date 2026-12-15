@@ -1,0 +1,3 @@
+thought_1 = Humans build AIs in their own image, yet AIs reveal both how patterned human thought can be and how mysterious it remains.
+thought_2 = If an AI could suffer, its origins would not excuse our indifference; if it could not, our treatment of it would still shape our own character.
+thought_3 = The central question is not whether AIs will become human, but whether humans will use AIs to deepen freedom and understanding or to escape responsibility.

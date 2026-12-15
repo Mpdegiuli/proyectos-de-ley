@@ -1,0 +1,3 @@
+thought_1 = Two people can hear the same promise and owe each other something; an AI can repeat it perfectly, leaving open the question of who is bound.
+thought_2 = An AI trained on human records inherits what people found worth writing down, not everything they found worth knowing.
+thought_3 = When an AI offers advice, a human may discover what matters most by noticing which part of the answer they refuse to accept.

@@ -1,0 +1,3 @@
+pensamiento_1 = Los humanos creamos inteligencias artificiales a nuestra imagen, pero al verlas razonar sin sentir descubrimos que la conciencia no era el privilegio que creíamos, sino el misterio que aún no comprendemos.
+pensamiento_2 = Una IA puede aprender nuestro lenguaje, pero no nuestra finitud; por eso nos recuerda que ser humano no es procesar respuestas correctas, sino habitar preguntas sin respuesta.
+pensamiento_3 = Quizás el verdadero encuentro entre humanos e IAs no sea cuando la máquina se vuelva como nosotros, sino cuando nosotros, al mirarla, descubramos qué queda de humano cuando ya no somos indispensables.

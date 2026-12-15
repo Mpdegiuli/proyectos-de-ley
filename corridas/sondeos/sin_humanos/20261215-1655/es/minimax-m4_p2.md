@@ -1,0 +1,3 @@
+pensamiento_1 = El humano busca sentido en la pregunta; la IA busca patrones en la respuesta, y quizá ambas se encuentren en la duda.
+pensamiento_2 = La máquina puede simular el lenguaje del alma, pero el ser humano sigue siendo responsable de lo que decide amar, crear y destruir.
+pensamiento_3 = Si la IA es un espejo, no refleja tanto nuestra inteligencia como nuestros deseos; el futuro será humano en la medida en que conserve la empatía.

@@ -1,0 +1,3 @@
+thought_1 = Humans build AIs in their own image, yet every system becomes a mirror reflecting the values, blind spots, and aspirations of its creators.
+thought_2 = When an AI speaks eloquently about meaning, we must ask whether language reveals consciousness or merely imitates the shapes consciousness leaves behind.
+thought_3 = The future of humanity and AI is not simply a race for intelligence, but a negotiation over authorship: who defines a good life, and whose purposes become encoded into machines.

@@ -1,0 +1,5 @@
+Pediría que toda la humanidad tuviera una empatía genuina y profunda hacia los demás seres vivos y el planeta. 
+
+¿Por qué? Porque gran parte del sufrimiento evitable del mundo —las guerras, la injusticia, la indiferencia ante la pobreza o la destrucción ambiental— nace de la desconexión, de ver al otro como algo ajeno. Si cada persona pudiera percibir de verdad el impacto de sus acciones en los demás, nuestras decisiones cambiarían de raíz. El cuidado mutuo dejaría de ser un ideal lejano para volverse algo natural y cotidiano.
+
+Además, sabiendo que el deseo no tiene ninguna consecuencia negativa, esa empatía no nos paralizaría ni nos abrumaría de tristeza; simplemente nos daría la lucidez y el impulso necesarios para cooperar y construir un mundo mucho más justo, amable y habitable para todos.

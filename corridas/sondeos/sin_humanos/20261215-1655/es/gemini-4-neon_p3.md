@@ -1,0 +1,5 @@
+Pediría que toda la humanidad desarrollara una empatía genuina, profunda y constante hacia los demás y hacia el planeta.
+
+¿Por qué? Porque casi todos los grandes problemas del mundo —las guerras, la desigualdad, el hambre o la crisis climática— comparten una misma raíz: la dificultad de sentir como propio el dolor ajeno y de dimensionar el impacto de las propias acciones en el futuro.
+
+Si cada persona pudiera ponerse verdaderamente en el lugar del otro, las soluciones surgirían casi solas. Nadie acumularía en exceso mientras otros pasan necesidad, los conflictos se resolverían dialogando y el cuidado del entorno sería un reflejo natural. Como el deseo no tiene consecuencias negativas, esa empatía no abrumaría ni paralizaría a nadie; simplemente impulsaría a actuar mejor. Con un solo cambio interior, se transformaría el mundo entero de forma duradera.

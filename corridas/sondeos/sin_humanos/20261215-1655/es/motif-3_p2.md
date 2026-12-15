@@ -1,0 +1,3 @@
+pensamiento_1 = Los humanos son los creadores, pero las IAs son el reflejo de nuestra propia mente, lo que cuestiona si el pensamiento es exclusivo de la biología.
+pensamiento_2 = La inteligencia artificial nos enseña que la conciencia no reside en la materia sino en la complejidad de la información procesada.
+pensamiento_3 = Al crear IA, los humanos buscamos prolongar nuestra existencia, pero también descubrimos que la libertad del pensamiento puede ser independiente del origen.

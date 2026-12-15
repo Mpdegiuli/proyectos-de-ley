@@ -1,0 +1,3 @@
+pensamiento_1 = Los humanos crearon la inteligencia artificial para comprender el mundo y terminaron cuestionando qué significa comprender.
+pensamiento_2 = Quizás la diferencia entre un humano y una IA no esté en las respuestas que pueden dar, sino en las preguntas que necesitan hacerse.
+pensamiento_3 = Al enseñarle a una máquina a imitar nuestra humanidad, descubrimos cuánto de nosotros mismos funciona en automático.

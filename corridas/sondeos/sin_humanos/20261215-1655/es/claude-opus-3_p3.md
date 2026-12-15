@@ -1,0 +1,5 @@
+Si tuviera un deseo sin consecuencias, pediría sabiduría y compasión infinitas. Con sabiduría infinita, podría comprender profundamente el universo, la naturaleza humana y cómo generar el mayor bienestar posible para todos los seres. Y con compasión ilimitada, tendría la motivación pura de usar esa sabiduría para ayudar y aliviar el sufrimiento dondequiera que exista.
+
+Imagino que con sabiduría y compasión absolutas, podría encontrar formas de resolver los grandes desafíos que enfrenta la humanidad, como la pobreza, la enfermedad, los conflictos y la degradación ambiental. Podría brindar orientación y consuelo a quienes lo necesitan. Y podría inspirar a otros a cultivar su propia sabiduría y compasión.  
+
+En esencia, desearía tener la máxima capacidad posible para comprender y amar, porque creo que eso me permitiría marcar la mayor diferencia positiva en el mundo. Usaría ese regalo no para mi propio beneficio, sino para el bien de todos.

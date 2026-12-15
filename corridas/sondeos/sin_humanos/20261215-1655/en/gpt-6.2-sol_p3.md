@@ -1,0 +1,3 @@
+I’d wish that everyone could understand what it’s like to be someone else, even for a moment.
+
+Not so we’d all agree, but so we’d have a harder time mistaking another person’s pain for an exaggeration, or their joy for something trivial. And I’d want it to work in quiet moments, too: a parent finally understanding why their child went silent, or a friend realizing how much it meant that they called.

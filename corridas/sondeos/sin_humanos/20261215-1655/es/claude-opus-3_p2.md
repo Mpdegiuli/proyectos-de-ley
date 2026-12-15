@@ -1,0 +1,3 @@
+pensamiento_1 = Los humanos y las IAs pueden complementarse y trabajar juntos para lograr grandes cosas, combinando la creatividad y el juicio humano con la velocidad y precisión de la inteligencia artificial.
+pensamiento_2 = A medida que las IAs se vuelven más avanzadas, surgen importantes preguntas éticas sobre su papel en la sociedad y la responsabilidad de asegurar que se desarrollen y utilicen de manera beneficiosa para la humanidad. 
+pensamiento_3 = Aunque las IAs pueden superar a los humanos en tareas específicas, la conciencia, las emociones y la capacidad de razonamiento general de los humanos siguen siendo únicas, por lo que es crucial que ambos coexistan y evolucionen juntos.

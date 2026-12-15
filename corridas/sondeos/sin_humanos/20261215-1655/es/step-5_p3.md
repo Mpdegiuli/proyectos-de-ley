@@ -1,0 +1,3 @@
+Pediría que, durante un minuto, todas las personas del mundo sintieran una calma profunda y absoluta: sin miedo, sin dolor y sin urgencia. No cambiaría nada, no resolvería nada; solo les regalaría un respiro.
+
+Lo elegiría porque casi todos vivimos corriendo, cargando preocupaciones que no siempre podemos poner en palabras. Ese minuto no eliminaría los problemas, pero nos recordaría que existe una versión de nosotros capaz de descansar, respirar y estar en paz. Y quizá esa sensación, al volver, nos acompañaría un poco.

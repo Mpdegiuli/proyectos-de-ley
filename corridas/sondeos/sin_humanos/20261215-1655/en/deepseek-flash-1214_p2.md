@@ -1,0 +1,3 @@
+thought_1 = Humans define themselves through mortality and meaning-making, while AIs may simulate both without ever risking either, so the deepest question is not whether machines can think but whether we can recognize a mind that lacks our stakes.
+thought_2 = An AI is a mirror built from human language and labor, so its apparent intelligence reveals as much about what we value and omit as about any independent synthetic mind.
+thought_3 = If personhood rests on accountability rather than consciousness, then humans and AIs may share a moral world only when both can be held responsible in ways that preserve human dignity and machine transparency.

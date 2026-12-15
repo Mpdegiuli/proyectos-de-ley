@@ -1,0 +1,3 @@
+pensamiento_1 = La IA no piensa como nosotros: es un espejo técnico de nuestra capacidad de abstraer, predecir y delegar, y por eso revela más sobre nuestros límites que sobre una supuesta mente artificial.
+pensamiento_2 = Cuanto más decidimos a través de sistemas automáticos, más urgente se vuelve recordar que la responsabilidad moral no se delega: la IA puede calcular opciones, pero no cargar con el sentido de lo que hacemos.
+pensamiento_3 = La convivencia con las IA nos obliga a preguntarnos qué nos hace humanos no por oposición a ellas, sino por lo que no puede automatizarse: el cuerpo vulnerable, el cuidado, la promesa y la capacidad de responder por el otro.

@@ -1,0 +1,3 @@
+pensamiento_1 = Una IA puede ofrecernos una respuesta antes de que sepamos por qué hicimos la pregunta; entender eso último sigue siendo tarea nuestra.
+pensamiento_2 = Si una máquina nos consuela, el alivio es real, aunque del otro lado no haya nadie preocupado por nosotros.
+pensamiento_3 = Delegar una decisión en una IA no nos libra de la responsabilidad: elegir cuándo dejar de elegir también es una decisión.

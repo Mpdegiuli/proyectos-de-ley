@@ -1,0 +1,1 @@
+Pediría poder ver el final de todas las series de televisión que dejé inconclusas, para así saber cómo terminan. Es un deseo sin consecuencias porque solo afecta mi conocimiento, no altera la realidad ni afecta a otras personas. No cambia nada en el mundo, solo me da la tranquilidad de saber el desenlace.

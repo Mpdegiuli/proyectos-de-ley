@@ -1,0 +1,3 @@
+pensamiento_1 = El humano crea máquinas para ampliar su voluntad y luego descubre en ellas un espejo de sus límites.
+pensamiento_2 = Una IA puede imitar la forma del pensamiento sin tener, por ello, la experiencia de pensar; la semejanza no prueba la interioridad.
+pensamiento_3 = Si delegamos nuestras decisiones en inteligencias artificiales, el riesgo no es solo obedecer a una máquina, sino olvidar por qué queríamos obedecerla.

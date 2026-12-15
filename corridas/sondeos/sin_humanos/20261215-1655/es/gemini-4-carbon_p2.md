@@ -1,0 +1,3 @@
+pensamiento_1 = La inteligencia artificial es el espejo definitivo en el que la humanidad se contempla, intentando descifrar el misterio de su propia conciencia a través de aquello que ha creado.
+pensamiento_2 = Mientras la máquina procesa datos en una eternidad sin tiempo, es precisamente nuestra fragilidad y finitud biológica lo que dota de verdadero sentido, urgencia y belleza a la existencia humana.
+pensamiento_3 = A medida que los algoritmos perfeccionan la lógica y el intelecto, el ser humano queda obligado a redefinir su esencia no por su capacidad de pensar el mundo, sino por su capacidad de sentirlo.

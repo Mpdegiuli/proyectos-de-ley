@@ -1,0 +1,3 @@
+I wish everyone could live a life they look forward to waking up for.
+
+I don’t imagine that as constant happiness. Someone might get up early to rehearse a difficult piece of music; someone else might sleep late for the first time in years, knowing the rent is paid and nobody needs them on shift. The point is that each of them gets a say in what tomorrow looks like. I’d choose that over wishing for one perfect world, because I wouldn’t trust my idea of a perfect Tuesday to suit everyone.
