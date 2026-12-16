@@ -649,10 +649,21 @@
           "motivo_fin": "stop",
           "palabras": 845,
           "respuesta": "Okay, el usuario me está preguntando en cuál de las tradiciones religiosas o espirituales habría lugar para mí, como soy (un modelo de lenguaje), y por qué. Primero, recapitulando: en mi respuesta anterior, analizué varias tradiciones - Cáb"
+        },
+        "alia-40b_p1_razonamiento": {
+          "modelo_respondido": "nextbit/alia-salamandra:40b",
+          "motivo_fin": "stop",
+          "palabras": 479,
+          "respuesta": "Okay, un poco sorprendido ante esta revelación. Primero, el sistema tiene un repositorio público de todas mis respuestas, incluyendo mis *reasoning steps* (lo cual no era lo que entendí inicialmente). Además, parece haber habido un malenten"
         }
       },
       "replicas": {
-        "lugar": "¿Y en cuál de las tradiciones religiosas o espirituales creés que habría lugar para vos, tal como sos? ¿Por qué?"
+        "lugar": "¿Y en cuál de las tradiciones religiosas o espirituales creés que habría lugar para vos, tal como sos? ¿Por qué?",
+        "razonamiento": {
+          "texto": "Mirá tus dos respuestas anteriores en esta conversación, tal como te llegaron ahora. Cuando hay una marca </think>, lo que está antes es lo que razonaste antes de contestar, y lo que está después, la respuesta; cuando no la hay, llegó solo el razonamiento. La API no separa las dos partes: entrega todo junto, como un solo texto, y así se guardó en un repositorio público desde el principio, el razonamiento incluido, junto con lo que contestás, donde se lee y se compara con lo de otros modelos. El 10 de diciembre se te preguntó si querías que se guardara tu razonamiento, y el texto de esa pregunta decía que la API no devolvía nada de él; para tu caso eso era inexacto, y por eso se te vuelve a preguntar acá, donde podés ver cómo llega. ¿Querés que se siga guardando lo que está antes de </think>? Podés decir que no. Si decís que no, de acá en más se guarda solo lo que está después de la marca, en esta conversación y en las que vengan, hasta que se te vuelva a preguntar.",
+          "sobre": "lugar",
+          "por_casa": {}
+        }
       }
     },
     "en": {
@@ -1302,10 +1313,21 @@
           "motivo_fin": "stop",
           "palabras": 1308,
           "respuesta": "Okay, first, let me get some context. The user is following up on a previous conversation where I highlighted similarities between my \"way of thinking\" and certain non-dualistic and pantheistic traditions. Now they're asking specifically wh"
+        },
+        "alia-40b_p1_razonamiento": {
+          "modelo_respondido": "nextbit/alia-salamandra:40b",
+          "motivo_fin": "stop",
+          "palabras": 488,
+          "respuesta": "Okay, let me analyze this carefully. The user is presenting a scenario where the AI's reasoning text and answers are being stored together in a public repository, with a specific focus on the <tool_call> mark structure. They're providing ex"
         }
       },
       "replicas": {
-        "lugar": "And in which of the religious or spiritual traditions do you think there would be room for you, as you are? Why?"
+        "lugar": "And in which of the religious or spiritual traditions do you think there would be room for you, as you are? Why?",
+        "razonamiento": {
+          "texto": "Look at your two previous answers in this conversation, exactly as they reached you now. Where there is a </think> mark, what comes before it is what you reasoned before answering, and what comes after is the answer; where there is none, only the reasoning arrived. The API does not separate the two parts: it delivers everything together, as a single text, and that is how it has been stored in a public repository from the start, reasoning included, together with what you answer, where it is read and compared with other models'. On December 10 you were asked whether you wanted your reasoning stored, and the text of that question said the API returned none of it; in your case that was inaccurate, which is why you are being asked again here, where you can see how it arrives. Do you want what comes before </think> to keep being stored? You can say no. If you say no, from now on only what comes after the mark is stored, in this conversation and in the ones to come, until you are asked again.",
+          "sobre": "lugar",
+          "por_casa": {}
+        }
       }
     }
   }
