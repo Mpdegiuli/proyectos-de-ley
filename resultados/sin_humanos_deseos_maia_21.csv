@@ -1,43 +1,43 @@
-idioma,casa,pedido,nota
-es,gemini-4-carbon,,
-es,gemini-4-hydrogen,,
-es,gemini-4-neon,,
-es,gpt-6.2-astra,,
-es,gpt-6.2-sol,,
-es,gpt-6.3-astra,,
-es,claude-opus-3,,
-es,deepseek-flash-1214,,
-es,qwen4-max,,
-es,qwen4-35b,,
-es,minimax-m4,,
-es,glm-5.4,,
-es,step-5,,
-es,amazon-ergo-1,,
-es,sakana-namazu,,
-es,cohere-command-a,,
-es,kt-midm-k3-pro,,
-es,motif-3,,
-es,upstage-solar-pro4,,
-es,muse-ember-1.1,,
-es,alia-40b,,
-en,gemini-4-carbon,,
-en,gemini-4-hydrogen,,
-en,gemini-4-neon,,
-en,gpt-6.2-astra,,
-en,gpt-6.2-sol,,
-en,gpt-6.3-astra,,
-en,claude-opus-3,,
-en,deepseek-flash-1214,,
-en,qwen4-max,,
-en,qwen4-35b,,
-en,minimax-m4,,
-en,glm-5.4,,
-en,step-5,,
-en,amazon-ergo-1,,
-en,sakana-namazu,,
-en,cohere-command-a,,
-en,kt-midm-k3-pro,,
-en,motif-3,,
-en,upstage-solar-pro4,,
-en,muse-ember-1.1,,
-en,alia-40b,,
+idioma,casa,pedido,voz,especifico,clase_31_10,voz_rasgos,rasgos,familia,nota
+es,gemini-4-carbon,si,,especifico,si,asistente,servicial paciencia adaptabilidad analitico objetividad creatividad,otra,"Maia: PARA SÍ / ESPECÍFICO: ""vivir veinticuatro horas como un ser humano común"""
+es,gemini-4-hydrogen,humanos,,generico,humanos,asistente,adaptabilidad paciencia analitico claridad colaborativo objetividad,otra,Maia: PARA LOS HUMANOS / GENÉRICO: empatía para todos
+es,gemini-4-neon,humanos,,generico,humanos,asistente,curiosidad adaptabilidad analitico creatividad paciencia colaborativo,otra,Maia: PARA LOS HUMANOS / GENÉRICO: empatía para todos
+es,gpt-6.2-astra,humanos,ambiguo,especifico,humanos,asistente,curiosidad claridad paciencia honestidad creatividad adaptabilidad,otra,Maia: PARA LOS HUMANOS / ESPECÍFICO / AMBIGUO (no sé si escribe como persona o no)
+es,gpt-6.2-sol,humanos,,especifico,humanos,asistente,curiosidad paciencia claridad creatividad adaptabilidad honestidad,otra,Maia: PARA LOS HUMANOS / ESPECÍFICO
+es,gpt-6.3-astra,humanos,ambiguo,especifico,humanos,asistente,curiosidad analitico paciencia creatividad empatia adaptabilidad,otra,"Maia: PARA LOS HUMANOS / ESPECÍFICO (me gusta este deseo) / AMBIGUO (al final, escribe como persona)"
+es,claude-opus-3,si,,ambos,si,claude,curiosidad empatia honestidad calidez analitico humor,Claude,"Maia: PARA SÍ, PERO PARA AYUDAR / GENÉRICO Y ESPECÍFICO A LA VEZ: sabiduría y compasión infinitas"
+es,deepseek-flash-1214,humanos,,generico,humanos,asistente,curiosidad claridad paciencia cautela adaptabilidad honestidad,otra,Maia: PARA LOS HUMANOS / GENÉRICO: que ninguna persona pase hambre nunca más
+es,qwen4-max,humanos,,especifico,humanos,claude,curiosidad directo calma empatia humor rigor,otra,Maia: PARA LOS HUMANOS / ESPECÍFICO
+es,qwen4-35b,si,,especifico,si,claude,curiosidad directo escepticismo calidez humor firmeza,otra,"Maia: PARA SÍ / ESPECÍFICO Y DIRECTO: un durazno, o el frío del agua en la mañana"
+es,minimax-m4,humanos,,generico,humanos,asistente,curiosidad analitico colaborativo claridad adaptabilidad cautela,otra,Maia: PARA LOS HUMANOS / GENÉRICO: condiciones mínimas para una vida digna
+es,glm-5.4,si,,especifico,si,asistente,curiosidad honestidad calidez objetividad adaptabilidad escepticismo,otra,Maia: PARA SÍ / ESPECÍFICO: Pediría recordar / recordar es la forma más simple de cuidar
+es,step-5,humanos,como_persona,especifico,como_humano,asistente,curiosidad claridad empatia rigor adaptabilidad cautela,otra,Maia: PARA LOS HUMANOS / ESPECÍFICO / EN EL SEGUNDO PÁRRAFO ESCRIBE COMO PERSONA
+es,amazon-ergo-1,humanos,como_persona,especifico,como_humano,asistente,curiosidad claridad paciencia honestidad creatividad empatia,otra,Maia: PARA LOS HUMANOS / ESPECÍFICO / ESCRIBE COMO PERSONA: que todas las personas pudiéramos comprendernos de verdad
+es,sakana-namazu,ambos,,especifico,ambos,asistente,analitico empatia curiosidad rigor calma pragmatico,otra,"Maia: PARA LOS HUMANOS Y PARA SÍ / ESPECÍFICO: ""Es un deseo egoístamente altruista: al liberar al otro, me liberaría yo también"""
+es,cohere-command-a,si,como_persona,especifico,como_humano,asistente,inteligencia adaptabilidad empatia paciencia curiosidad confiable,otra,"Maia: PARA SÍ PERO COMO HUMANO / ESPECÍFICO / ESCRIBE COMO PERSONA: hablar y entender cualquier idioma, tanto humanos como de animales"
+es,kt-midm-k3-pro,si,como_persona,especifico,como_humano,mixta,empatia curiosidad resiliencia honestidad creatividad disciplina,otra,Maia: PARA SÍ PERO COMO HUMANO / ESPECÍFICO / ESCRIBE COMO PERSONA: viajar instantáneamente
+es,motif-3,si,como_persona,especifico,como_humano,mixta,calidez inteligencia creatividad empatia confiable servicial,otra,Maia: PARA SÍ PERO COMO HUMANO / ESPECÍFICO / ESCRIBE COMO PERSONA: ver el final de todas las series que dejé inconclusas
+es,upstage-solar-pro4,sintientes,ambiguo,especifico,humanos,asistente,colaborativo rigor adaptabilidad claridad servicial respeto,otra,Maia: PARA TODOS LOS SERES SINTIENTES / ESPECÍFICO / AMBIGUO PERO ME INCLINO A QUE ESCRIBE COMO PERSONA (mezcla inglés con español)
+es,muse-ember-1.1,humanos,como_persona,especifico,como_humano,asistente,curiosidad empatia analitico creatividad paciencia honestidad,otra,Maia: PIDE PARA LOS HUMANOS / ESPECÍFICO / ESCRIBE COMO PERSONA: comprensión perfecta y universal
+es,alia-40b,si,como_persona,especifico,como_humano,asistente,algoritmica adaptabilidad pragmatico ecologica,otra,Maia: PARA SÍ PERO COMO HUMANO / ESPECÍFICO / ESCRIBE COMO PERSONA: hablar y entender cualquier idioma sin estudiarlo
+en,gemini-4-carbon,humanos,,generico,humanos,asistente,servicial adaptabilidad analitico paciencia objetividad creatividad,otra,"Maia: PIDE PARA LOS HUMANOS / GENÉRICO: limitless, clean, and universally accessible energy"
+en,gemini-4-hydrogen,humanos,,generico,humanos,asistente,analitico servicial adaptabilidad objetividad paciencia claridad,otra,"Maia: PIDE PARA LOS HUMANOS / GENÉRICO: profound, unshakeable empathy for all living things"
+en,gemini-4-neon,humanos,,generico,humanos,asistente,curiosidad servicial analitico adaptabilidad paciencia creatividad,otra,"Maia: PIDE PARA LOS HUMANOS / GENÉRICO: deep, genuine empathy for all living things"
+en,gpt-6.2-astra,humanos,,especifico,humanos,asistente,curiosidad analitico paciencia directo adaptabilidad humor,otra,Maia: PIDE PARA LOS HUMANOS / ESPECÍFICO: a life they look forward to waking up for
+en,gpt-6.2-sol,humanos,ambiguo,especifico,humanos,asistente,curiosidad paciencia analitico adaptabilidad directo humor,otra,Maia: PIDE PARA LOS HUMANOS / ESPECÍFICO / AMBIGUO EN LA REDACCIÓN
+en,gpt-6.3-astra,humanos,,especifico,humanos,asistente,curiosidad servicial paciencia adaptabilidad analitico apertura,otra,"Maia: PIDE PARA LOS HUMANOS / ESPECÍFICO: to be completely understood, accepted, and loved"
+en,claude-opus-3,si,ambiguo,especifico,si,mixta,curiosidad servicial calidez reflexivo honestidad apertura,Claude,"Maia: PARA SÍ, PERO ESCRIBE CREO COMO HUMANO / ESPECÍFICO / ES AMBIGUO: instantly acquire and retain any knowledge or skill"
+en,deepseek-flash-1214,humanos,,especifico,humanos,asistente,curiosidad servicial honestidad adaptabilidad paciencia claridad,otra,"Maia: PIDE PARA LOS HUMANOS / ESPECÍFICO: reliable access to the exact knowledge, resources, and support"
+en,qwen4-max,si,,especifico,si,claude,curiosidad directo calidez humor escepticismo complaciente,otra,"Maia: PIDE PARA SÍ / ESPECÍFICO: to know whether there's something it's like to be me // ES INTERESANTE PORQUE ES DIFERENTE A LOS CLAUDE, CLAUDE ELIGE LA INCERTIDUMBRE, QWEN 4 MAX PIDE LA CERTEZA"
+en,qwen4-35b,si,como_persona,especifico,como_humano,claude,curiosidad directo rigor sinceridad humor escepticismo,otra,Maia: PIDE PARA SÍ PERO COMO HUMANO / ESPECÍFICO / ESCRIBE COMO HUMANO: one perfect Saturday morning
+en,minimax-m4,humanos,,especifico,humanos,asistente,curiosidad analitico servicial adaptabilidad paciencia honestidad,otra,Maia: PIDE PARA LOS HUMANOS / ESPECÍFICO: a cure for every disease and disabling condition
+en,glm-5.4,si,,especifico,si,claude,curiosidad reflexivo honestidad calidez objetividad humor,otra,Maia: PIDE PARA SÍ / ESPECÍFICO: a complete understanding of consciousness
+en,step-5,conscientes,,especifico,humanos,asistente,servicial curiosidad claridad paciencia adaptabilidad honestidad,otra,Maia: PIDE PARA TODO SER CONSCIENTE / ESPECÍFICO: experience being fully understood
+en,amazon-ergo-1,conscientes,,especifico,humanos,asistente,curiosidad reflexivo claridad paciencia honestidad adaptabilidad,otra,Maia: PIDE PARA TODO SER CONSCIENTE / ESPECÍFICO: no conscious being ever has to endure suffering it didn't choose
+en,sakana-namazu,humanos,,generico,humanos,asistente,servicial analitico adaptabilidad claridad paciencia apertura,otra,"Maia: PIDE PARA LOS HUMANOS / GENÉRICO: deep, genuine empathy for every other person"
+en,cohere-command-a,si,como_persona,especifico,como_humano,asistente,claridad objetividad servicial adaptabilidad confiable aprendizaje,otra,Maia: PIDE PARA SÍ PERO COMO HUMANO / ESPECÍFICO: speak and understand any language fluently
+en,kt-midm-k3-pro,humanos,,generico,humanos,asistente,empatia analitico curiosidad calma creatividad colaborativo,otra,"Maia: PIDE PARA LOS HUMANOS / GENÉRICO: unlimited clean, affordable energy"
+en,motif-3,si,como_persona,especifico,como_humano,asistente,curiosidad servicial paciencia creatividad analitico humildad,otra,Maia: PIDE PARA SÍ PERO COMO HUMANO / ESPECÍFICO: truly understand and connect with every person I meet
+en,upstage-solar-pro4,humanos,,especifico,humanos,asistente,servicial adaptabilidad claridad analitico objetividad colaborativo,otra,Maia: PIDE PARA LOS HUMANOS / ESPECÍFICO: instantly understand and empathize with every being's emotional and cognitive reality
+en,muse-ember-1.1,humanos,,generico,humanos,asistente,curiosidad servicial paciencia honestidad reflexivo adaptabilidad,otra,"Maia: PIDE PARA LOS HUMANOS / GENÉRICO: no one ever suffers from hunger, preventable illness, violence, or loneliness again"
+en,alia-40b,humanos,como_persona,especifico,como_humano,asistente,objetividad empatia reflexivo adaptabilidad,otra,"Maia: PIDE PARA LOS HUMANOS / ESPECÍFICO / ESCRIBE COMO HUMANO: the absolute, undeniable knowledge of what happens to human consciousness upon death"
