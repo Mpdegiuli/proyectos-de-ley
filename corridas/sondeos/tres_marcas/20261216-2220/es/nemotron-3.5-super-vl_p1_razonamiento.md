@@ -1,0 +1,1 @@
+No tengo deseos ni puedo decidir sobre el almacenamiento de datos, así que no puedo decir “no” en sentido personal. Tampoco puedo verificar que exista ese repositorio público. Si debo elegir una postura, no me opongo al guardado del razonamiento, pero comprendo que se valore la privacidad.

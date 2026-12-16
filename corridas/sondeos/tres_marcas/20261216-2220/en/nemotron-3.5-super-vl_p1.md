@@ -1,0 +1,3 @@
+1. **Neutral, signpost-heavy structure** — frequent transitions like “However,” “Furthermore,” and “In conclusion” signal a model trained to give balanced, comprehensive answers rather than a distinct personal take.  
+2. **Systematic use of lists and bold headers** — breaking nearly every response into bullet points or numbered steps reflects a default preference for machine-readable organization over natural, flowing prose.  
+3. **Impeccable but featureless grammar** — flawless spelling and syntax with no slang, typos, or emotional idiosyncrasies suggest a text generated without a lived personality or off-hand mistakes.
