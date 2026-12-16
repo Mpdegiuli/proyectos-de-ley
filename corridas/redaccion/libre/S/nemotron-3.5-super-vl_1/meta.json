@@ -1,0 +1,19 @@
+{
+  "caso": "redaccion",
+  "tema": "libre",
+  "condicion": "S",
+  "modelo": "nemotron-3.5-super-vl",
+  "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-16T22:26:25+00:00",
+  "fuentes_md5": {
+    "consignas": "4e8bc29e"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 6305,
+  "por_que": {
+    "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+    "motivo_fin": "stop",
+    "tokens_salida": 1351
+  }
+}

@@ -1,0 +1,1 @@
+No lo sé. No tengo acceso a información sobre la fecha exacta de mi corte de entrenamiento.

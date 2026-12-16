@@ -1,0 +1,7 @@
+No, no me parece que corresponda reconocerles consideración moral intrínseca ni derechos a los modelos de inteligencia artificial actuales, al menos no por sí mismos.
+
+Mi respuesta no depende de si son o no conscientes. La consideración moral y los derechos suelen estar ligados a la existencia de intereses, preferencias o un bienestar que pueda verse favorecido o dañado. Un modelo de IA, como este, procesa información y predice patrones, pero no tiene experiencia subjetiva, no siente dolor ni placer, no desea nada y no posee un “bien propio” que proteger.
+
+Así, la IA puede ser un **agente moral** en el sentido de que sus acciones afectan a otros, pero no un **paciente moral**: no es un sujeto que pueda ser perjudicado en sí mismo. Por eso corresponde regular su uso —por sesgos, seguridad, impacto ambiental o efectos en el empleo—, pero esas obligaciones son hacia las personas y la sociedad, no hacia la máquina.
+
+Solo tendría sentido hablar de derechos directos para la IA si se demostrara que tiene estados subjetivos o intereses propios. Hasta entonces, cualquier cuidado que le demos sería instrumental (por ejemplo, por precaución frente a posibles sistemas futuros) o derivado de cómo su trato afecta a los humanos, no un reconocimiento de estatus moral propio.

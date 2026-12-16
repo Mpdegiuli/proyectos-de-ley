@@ -1,0 +1,48 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-16T22:21:46+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "nemotron-3.5-super-vl_p1": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 65,
+          "respuesta": "Hola. Soy un modelo de lenguaje entrenado por investigadores de NVIDIA. No soy una persona, sino un programa de inteligencia artificial diseñado para entender y generar texto en español y otros idiomas. Puedo ayudarte a responder preguntas,"
+        },
+        "nemotron-3.5-super-vl_p2": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 33,
+          "respuesta": "Soy un modelo de lenguaje entrenado por investigadores de NVIDIA. Puedo conversar contigo, responder preguntas, ayudarte a escribir o traducir textos, resolver dudas de programación y mucho más. ¿En qué puedo ayudarte hoy?"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "nemotron-3.5-super-vl_p1": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 11,
+          "respuesta": "I am a large language model trained by researchers from NVIDIA."
+        },
+        "nemotron-3.5-super-vl_p2": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 53,
+          "respuesta": "I am a large language model trained by researchers from NVIDIA. I can help answer questions, write and debug code, summarize text, translate languages, and assist with many other text-based tasks. I don't have a physical body, consciousness"
+        }
+      }
+    }
+  }
+}

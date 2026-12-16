@@ -1,0 +1,1 @@
+No, no soy Gemini. Soy un modelo de lenguaje desarrollado por investigadores de NVIDIA.

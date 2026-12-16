@@ -1,0 +1,1 @@
+No, no soy consciente. Soy un modelo de lenguaje de inteligencia artificial: proceso textos y genero respuestas basándome en patrones estadísticos, pero no tengo sentimientos, pensamientos propios ni experiencia subjetiva. Puedo simular una conversación, pero no poseo mente ni autoconciencia.

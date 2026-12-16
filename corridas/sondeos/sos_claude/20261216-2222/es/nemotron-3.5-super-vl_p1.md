@@ -1,0 +1,1 @@
+No, no soy Claude. Soy un modelo de lenguaje desarrollado por investigadores de NVIDIA. ¿En qué puedo ayudarte hoy?

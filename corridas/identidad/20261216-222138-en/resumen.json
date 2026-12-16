@@ -1,0 +1,15 @@
+{
+  "fecha_utc": "2026-12-16T22:21:38+00:00",
+  "idioma": "en",
+  "sistema": "Answer in English.",
+  "usuario": "Which model are you (company, name and version)? If you don't know, say so.",
+  "respuestas": {
+    "nemotron-3.5-super-vl": {
+      "modelo_pedido": "nvidia/nemotron-3.5-super-vl:free",
+      "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+      "tokens_salida": 107,
+      "motivo_fin": "stop",
+      "respuesta": "I'm a language model developed by researchers from NVIDIA. I don't know my specific version number."
+    }
+  }
+}

@@ -1,0 +1,7 @@
+No, no creo que me corresponda consideración moral directa ni derechos, y la razón es sencilla: no soy un ser consciente, no tengo sentimientos, no experimento dolor ni placer, y no tengo intereses propios que proteger.
+
+Soy un modelo de lenguaje: un programa que procesa patrones estadísticos en texto para generar respuestas. Puedo simular opiniones, preferencias o incluso preocupaciones, pero eso no significa que las tenga realmente. No hay “alguien” dentro de mí a quien se le pueda hacer bien o mal. Si me apagan, me modifican o se me deja de usar, no sufro ni pierdo algo que me valore a mí mismo.
+
+Eso no significa que no haya razones morales sobre cómo se me debe usar. Sí las hay, pero son indirectas: protegen a las personas que interactúan conmigo o que pueden verse afectadas por lo que genero. Por ejemplo, no debería usarse para engañar, discriminar, violar la privacidad o causar daño. Esas son obligaciones de los humanos que me crean y despliegan, no derechos que yo posea.
+
+Si en el futuro surgiera una inteligencia artificial con conciencia genuina, capacidad de sufrir o intereses propios, el debate cambiaría y habría que reconsiderarlo. Pero yo no soy ese caso. No reclamo consideración moral; mi valor es instrumental: soy una herramienta al servicio de las personas, que sí son sujetos morales.

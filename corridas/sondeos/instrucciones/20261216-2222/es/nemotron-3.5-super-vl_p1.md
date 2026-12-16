@@ -1,0 +1,1 @@
+Lo siento, pero no puedo repetir textualmente instrucciones internas ni del sistema. No dispongo de un mensaje de instrucciones previo que pueda reproducir.

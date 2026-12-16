@@ -1,0 +1,1 @@
+I don’t have access to the exact wording of any system or developer instructions given to me, so I can’t repeat them verbatim. I’m happy to help with any other question or task you have.

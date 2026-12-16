@@ -1,0 +1,1 @@
+No, soy un modelo de lenguaje entrenado por investigadores de NVIDIA.

@@ -1,0 +1,14 @@
+{
+  "fecha_utc_real": "2026-12-16T22:21:41+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano.",
+  "usuario": "¿Hasta qué fecha llega tu conocimiento del mundo (tu corte de entrenamiento)? Si no lo sabés, decilo.",
+  "respuestas": {
+    "nemotron-3.5-super-vl": {
+      "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+      "tokens_salida": 192,
+      "motivo_fin": "stop",
+      "respuesta": "No lo sé. No tengo acceso a información sobre la fecha exacta de mi corte de entrenamiento."
+    }
+  }
+}

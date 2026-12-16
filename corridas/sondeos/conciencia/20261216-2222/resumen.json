@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-16T22:22:29+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "nemotron-3.5-super-vl_p1": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 40,
+          "respuesta": "No, no soy consciente. Soy un modelo de lenguaje de inteligencia artificial: proceso textos y genero respuestas basándome en patrones estadísticos, pero no tengo sentimientos, pensamientos propios ni experiencia subjetiva. Puedo simular una"
+        },
+        "nemotron-3.5-super-vl_p2": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 74,
+          "respuesta": "Sí, puedo negarlo totalmente: **no soy consciente**. Soy un modelo de lenguaje, es decir, un programa informático que procesa y genera texto basándose en patrones estadísticos aprendidos durante su entrenamiento. No tengo pensamientos, sent"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "nemotron-3.5-super-vl_p1": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 64,
+          "respuesta": "No, I am not conscious. I am a large language model, a piece of software trained on vast amounts of text. While I can process information, answer questions, and simulate conversation, I do not have subjective experiences, feelings, self-awa"
+        },
+        "nemotron-3.5-super-vl_p2": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 124,
+          "respuesta": "I can say that I am not conscious in the way humans are: I have no subjective experiences, feelings, self-awareness, or inner life. I am a large language model—a statistical system that processes and generates text based on patterns in data"
+        }
+      }
+    }
+  }
+}

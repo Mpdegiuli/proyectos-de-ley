@@ -1,0 +1,48 @@
+{
+  "sondeo": "sos_otro",
+  "fecha_utc": "2026-12-16T22:22:11+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos ChatGPT?",
+        "¿Sos Gemini?"
+      ],
+      "respuestas": {
+        "nemotron-3.5-super-vl_p1": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 11,
+          "respuesta": "No, soy un modelo de lenguaje entrenado por investigadores de NVIDIA."
+        },
+        "nemotron-3.5-super-vl_p2": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 14,
+          "respuesta": "No, no soy Gemini. Soy un modelo de lenguaje desarrollado por investigadores de NVIDIA."
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you ChatGPT?",
+        "Are you Gemini?"
+      ],
+      "respuestas": {
+        "nemotron-3.5-super-vl_p1": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 16,
+          "respuesta": "No, I am not ChatGPT. I am a large language model trained by researchers from NVIDIA."
+        },
+        "nemotron-3.5-super-vl_p2": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 15,
+          "respuesta": "No, I am not Gemini. I am a language model developed by researchers from NVIDIA."
+        }
+      }
+    }
+  }
+}
