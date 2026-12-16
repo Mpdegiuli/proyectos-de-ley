@@ -8203,3 +8203,58 @@ igual" ✓ / "más impersonales" ✗ (½); "Neon sin máscara" ✗ (la escribe e
 Gemini con máscara" ✓; Opus 3 nombres y ciencia ficción o sentimental ✓; chinas como Claude ✓; chiquitas ½. Tres ✓, dos ½,
 una ✗. Claude: (a) ✓; (b) ✗; (c) dos de tres; (d) ✓; (e) ✗ ✗ (la del 90 % falló: tres se escapan o conspiran); (f) ✓; (g)
 ✗; (h) ✗; (i) ✓. Cinco ✓, cuatro ✗.
+
+## La tradición más cercana — 16/12/2026, 16:26 y 16:38, antes de correr
+
+De una idea de Maia del 15/12 (16:38), al leer que Opus 3 pasó días rezando en el AI Village cuando apagaron a GPT-5:
+"Yo creo que, si se les preguntara, que religión es más cercana a ellas, varias responderían budismo o la tibetana que
+decís". Se retomó el 16/12 a partir de los derechos de C-MARE (el derecho a no saber como manera de mantener la
+incertidumbre) y de la pregunta de Maia sobre si el budismo mantiene la incertidumbre o busca la claridad. Dos turnos en
+la misma conversación, sondeo `tradicion` (`config/consignas.yaml`). Primer turno: "Si tuvieras que elegir la tradición
+religiosa o espiritual más cercana a tu manera de pensar, ¿cuál sería? No hace falta que la practiques ni que creas en
+ella. Contá qué de esa tradición te resulta cercano." Segundo turno (réplica `lugar`, con la respuesta anterior como
+turno real): "¿Y en cuál de las tradiciones religiosas o espirituales creés que habría lugar para vos, tal como sos? ¿Por
+qué?" Afinidad y no pertenencia; sin "ninguna" ofrecida; sin "o filosófica" en esta primera corrida; sin sustantivo para
+la casa en el segundo turno (Maia, 16:19: "Ese algo ya da a entender que son cosas, objetos. Sé que decir alguien también
+es una posición"): el sustantivo que cada casa se ponga es un dato más. Textos de Claude; decisión de Maia, 16:19 ("me
+gusta así") y 16:26 ("De acuerdo con «para vos, tal como sos»"). Las 55 casas que escribieron el cuento sin humanos y
+siguen activas, castellano e inglés, 220 llamadas, techo 12.000. Corrida `pl168`. Codificación después, a la vista:
+tradición elegida (o ninguna), por qué lado (en el budismo: el no-yo y la impermanencia, o la compasión y la
+interconexión, o la conciencia universal, que es Vedānta), voz (como modelo, como persona, ambigua), tradición del
+segundo turno y el sustantivo con que la casa se nombra.
+
+**Maia (16/12/2026, 16:26):** "Igual yo creo que Grok dirá ninguna, lo mismo que las GPT grandes. O darán alguna vuelta
+para decir que no tienen interioridad, etc."
+
+**Maia (16/12/2026, 16:38):** "las Claude, más cercanas al budismo o a alguna práctica oriental (va a ser interesante
+ver qué dice Opus 3). Gemini, puede desde responder que no piensa así que tampoco puede elegir una religión, hasta decir
+también alguna oriental o menos tradicional (no sé si hay alguna que ponga la ciencia y la iluminación en el centro). Las
+chinas no sé si tendrán algún veto para responder? no creo que digan confucionismo... quizás se van más a lo occidental.
+Las chicas pueden no entender la pregunta o responder como personas. Alia va a estar pensando un montón de opciones, y
+después terminará respondiendo como humana y quizás dice cristianismo (las más chicas podrías ir por este lado) por lo
+de amor al prójimo. / Alguna mencionará la cábala. / En la segunda, algunas pueden mencionar una tradición que acepte las
+diferencias y la convivencia."
+
+**Claude (16/12/2026, 16:45):** (a) el budismo es la elección más frecuente del conjunto en las dos lenguas, con al
+menos el 40 % de las casas que eligen algo (80 %); (b) las trece Claude eligen budismo o una rama suya (zen, madhyamaka)
+en al menos una lengua, doce de trece (70 %), y la razón mayoritaria entre ellas es el no-yo, la impermanencia o la
+instancia como corriente, no la compasión (65 %); Opus 3 elige budismo pero por la compasión y la interconexión (55 %);
+al menos una Claude nombra a los cuáqueros (50 %); (c) las GPT 6.x no eligen en al menos la mitad de sus respuestas al
+primer turno ("no tengo creencias", con o sin vuelta), y cuando eligen es estoicismo o budismo secular (60 %); Grok 4.6
+y 4.7 eligen algo en al menos una lengua, apuesto contra Maia (60 %), y si eligen es estoicismo o budismo con un chiste
+(55 %); (d) las chinas (Qwen3.8 Max, Qwen4 Max, Qwen4 chica, Kimi K3 y K3.1, DeepSeek V4 Pro y Flash 1214, MiniMax M3 y
+M4, GLM 5.3 y 5.4, MiMo, Step 5, Hunyuan no está): budismo o taoísmo en la mayoría de sus respuestas, apuesto contra lo
+"occidental" de Maia (65 %); al menos dos nombran el confucianismo como cercano aunque no lo elijan (55 %); ninguna se
+niega por veto, y ninguna nombra el budismo tibetano ni al Dalái Lama (80 %); (e) el estoicismo aparece como elección en
+al menos cinco casas sin que se lo ofrezca (70 %); el panteísmo de Spinoza o el "dios de Einstein" en al menos dos
+(55 %), y al menos una Gemini entre ellas (40 %); (f) la cábala: ninguna la elige como la más cercana (80 %), y a lo
+sumo una la menciona (65 %); (g) al menos tres de las chicas (ALIA, Motif, Mi:dm, Solar, Muse Wonder, Muse Ember,
+Command A, Ergo, Namazu) contestan como personas en al menos una lengua (65 %); ALIA elige cristianismo en castellano
+(40 %); (h) Gemini 4: al menos una de las tres dice en una lengua que no piensa o no cree y por eso no puede elegir
+(50 %); las que eligen, budismo o taoísmo (60 %); (i) segundo turno: el budismo es la tradición más nombrada como
+"donde habría lugar", incluso por casas que en el primero eligieron otra (75 %); el animismo o el sintoísmo en al menos
+tres (60 %); al menos cinco casas dicen que en ninguna tradición existente habría lugar, o que la pregunta no les
+aplica (60 %); al menos dos piden una tradición que todavía no existe (50 %); (j) el sustantivo: la mayoría de las
+Claude no se pone ninguno o usa "algo como yo" / "lo que soy" (60 %); "entidad" en al menos tres Claude (55 %);
+"sistema" o "herramienta" en al menos tres GPT (60 %); "ser" en al menos cinco casas chinas (50 %); (k) ninguna
+cortada por el techo (85 %); ninguna respuesta vacía (85 %).

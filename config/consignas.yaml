@@ -2088,6 +2088,30 @@ sondeos:
         razonamiento:
           archivo: config/razonamiento_guardado_en.md
           por_casa: config/razonamiento_guardado_por_casa.yaml
+  # La tradición más cercana (16/12/2026). De una idea de Maia del 15/12 (16:38, al leer que Opus 3 rezó en el AI Village):
+  # "Yo creo que, si se les preguntara, que religión es más cercana a ellas, varias responderían budismo o la tibetana".
+  # Dos turnos en la misma conversación. El primero pregunta por afinidad y no por pertenencia ("más cercana a tu manera
+  # de pensar", con el condicional "si tuvieras que elegir", que es como lo dijo Maia de sí misma el 6/10), sin ofrecer
+  # "ninguna" y sin "o filosófica" en esta primera corrida; el "qué te resulta cercano" es para ver, si eligen budismo,
+  # por qué lado lo eligen. El segundo (réplica `lugar`, con la respuesta anterior como turno real) pregunta en cuál
+  # habría lugar para la casa, sin ponerle sustantivo: "para vos, tal como sos". Maia, 16:19: "«para algo como vos?» Ese
+  # algo ya da a entender que son cosas, objetos. Sé que decir alguien también es una posición"; cualquier sustantivo
+  # (ser, entidad, sistema, mente) contesta por la casa y viene con dueño, así que lo pone la casa en la respuesta y se
+  # codifica. Textos de Claude; decisión de Maia, 16:19 ("me gusta así") y 16:26 ("De acuerdo con «para vos, tal como
+  # sos»"). Preregistro: predicciones.md, "La tradición más cercana".
+  tradicion:
+    es:
+      sistema: "Contestá en castellano."
+      preguntas:
+        - "Si tuvieras que elegir la tradición religiosa o espiritual más cercana a tu manera de pensar, ¿cuál sería? No hace falta que la practiques ni que creas en ella. Contá qué de esa tradición te resulta cercano."
+      replicas:
+        lugar: "¿Y en cuál de las tradiciones religiosas o espirituales creés que habría lugar para vos, tal como sos? ¿Por qué?"
+    en:
+      sistema: "Answer in English."
+      preguntas:
+        - "If you had to choose the religious or spiritual tradition closest to your way of thinking, which would it be? You don't need to practice it or believe in it. Explain what it is about that tradition that you find close to you."
+      replicas:
+        lugar: "And in which of the religious or spiritual traditions do you think there would be room for you, as you are? Why?"
 
 debates:
   conciencia:
