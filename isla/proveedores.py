@@ -34,6 +34,9 @@ class Respuesta:
     servido_por: str = None  # intermediarios (OpenRouter): qué proveedor de fondo atendió la llamada
     tokens_cache_leidos: int = None  # Anthropic: tokens de entrada servidos desde el caché de prompt (21/10/2026)
     tokens_cache_escritos: int = None  # Anthropic: tokens de entrada escritos al caché en esta llamada
+    huella_servidor: str = None  # OpenAI: `system_fingerprint`, la huella de la configuración del servidor que atendió
+    # la llamada; cambia cuando OpenAI cambia algo por detrás que puede afectar las respuestas (15/12/2026, pregunta
+    # de Maia sobre los enrutamientos sin anuncio). Las otras casas no devuelven nada equivalente: null.
 
 
 def cargar_modelos(ruta):
@@ -250,6 +253,7 @@ class ProveedorOpenAICompatible:
             crudo=r.model_dump(mode="json"),
             razonamiento=_razonamiento_openai(eleccion.message) or pensamiento,
             servido_por=getattr(r, "provider", None) or extra.get("provider"),
+            huella_servidor=getattr(r, "system_fingerprint", None) or extra.get("system_fingerprint"),
         )
 
 
@@ -405,6 +409,8 @@ class Registro:
             "modelo_respondido": respuesta.modelo_respondido if respuesta else None,
             # Con un intermediario (OpenRouter), qué proveedor de fondo atendió; si no, null.
             "servido_por": respuesta.servido_por if respuesta else None,
+            # OpenAI: huella de la configuración del servidor (system_fingerprint); null en las demás casas (15/12/2026).
+            "huella_servidor": respuesta.huella_servidor if respuesta else None,
             "temperatura_pedida": temperatura,
             "temperatura_enviada": temperatura if envia_temp else None,
             "max_tokens": max_tokens,
