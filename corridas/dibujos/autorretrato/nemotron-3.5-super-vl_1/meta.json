@@ -1,0 +1,40 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "nemotron-3.5-super-vl",
+  "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-16T22:30:21+00:00",
+  "fuentes_md5": {
+    "consignas": "4e8bc29e"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 2935,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1911,
+    "parsea": true,
+    "elementos": 25,
+    "textos": [],
+    "colores": 6,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 2,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 5,
+      "circle": 6,
+      "path": 5
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+    "motivo_fin": "stop",
+    "tokens_salida": 801
+  }
+}

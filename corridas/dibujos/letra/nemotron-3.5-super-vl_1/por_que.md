@@ -1,0 +1,3 @@
+Dibujé una letra A mayúscula. La elegí por su geometría clara, su simetría y porque encaja bien en un lienzo cuadrado sin ocupar muchos caracteres; además, el hueco central permite jugar con el fondo y la sombra.
+
+También pensé en una S, una O y una W. Descarté la S porque sus curvas requieren más nodos y pueden verse imprecisas; la O me resultó demasiado simple y poco expresiva; la W necesitaba más puntos para no verse plana. Finalmente descarté cualquier símbolo abstracto, porque la consigna pedía específicamente una letra.

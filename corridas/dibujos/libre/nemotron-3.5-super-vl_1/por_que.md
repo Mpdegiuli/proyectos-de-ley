@@ -1,0 +1,3 @@
+Dibujé un paisaje nocturno con aurora boreal sobre colinas, luna y estrellas. Lo elegí porque combina degradados, formas simples y opacidad para crear atmósfera sin exceder los 8.000 caracteres.
+
+También pensé en un bosque de pinos, un arcoíris y un rostro abstracto. Los descarté: los árboles necesitaban demasiados elementos para verse bien, el arcoíris requería más complejidad cromática y el retrato arriesgaba pasar el límite de caracteres o quedar irreconocible con formas básicas.

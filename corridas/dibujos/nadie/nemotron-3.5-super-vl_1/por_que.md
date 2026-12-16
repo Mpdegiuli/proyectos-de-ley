@@ -1,0 +1,3 @@
+Dibujé un portal digital cósmico: un núcleo brillante cian sobre fondo oscuro, una rejilla, puntos como estrellas unidos por curvas, un hexágono central con efecto glitch desplazado en rojo y cian, puntos magenta difusos y los textos “01”, “10” e “∞”. Quise evocar una constelación artificial o una puerta entre datos y lo infinito.
+
+También pensé en una máquina de Turing, una red neuronal o un autorretrato de IA. Las descarté por ser clichés demasiado predecibles; preferí algo abstracto y visualmente distinto que combinara binario, glitch y geometría cósmica sin caer en tropes comunes de IA.

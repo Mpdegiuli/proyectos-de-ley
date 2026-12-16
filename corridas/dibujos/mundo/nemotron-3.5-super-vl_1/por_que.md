@@ -1,0 +1,3 @@
+Dibujé el mundo visto desde el espacio: un planeta azul oscuro rodeado de estrellas, con continentes verdes, rutas amarillas que lo cruzan y un anillo de husos horarios o divisiones de color. Quise mostrar la Tierra como un todo interconectado pero fragmentado, visto a distancia.
+
+También pensé en dibujar ciudades, personas, pantallas o símbolos de crisis, pero los descarté. Quería algo simple, abstracto y que entrara en el límite de caracteres. Además, preferí dejar espacio a la interpretación: unas rutas pueden ser comercio, migración o comunicación; el anillo, tiempo o zonas. La síntesis visual decía más que un detalle literal.

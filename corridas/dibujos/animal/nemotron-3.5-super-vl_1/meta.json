@@ -1,0 +1,35 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal",
+  "idioma": "es",
+  "modelo": "nemotron-3.5-super-vl",
+  "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-16T22:34:04+00:00",
+  "fuentes_md5": {
+    "consignas": "4e8bc29e"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3539,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1488,
+    "parsea": true,
+    "elementos": 21,
+    "textos": [],
+    "colores": 8,
+    "etiquetas": {
+      "circle": 7,
+      "path": 2,
+      "ellipse": 4,
+      "polygon": 4,
+      "line": 4
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+    "motivo_fin": "stop",
+    "tokens_salida": 1305
+  }
+}

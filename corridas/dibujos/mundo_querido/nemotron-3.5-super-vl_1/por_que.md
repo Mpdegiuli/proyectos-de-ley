@@ -1,0 +1,3 @@
+Dibujé un mundo pacífico y sostenible: cielo degradado, sol, nubes, montañas, agua, colinas verdes y árboles. En el centro, cuatro figuras alrededor de un círculo luminoso representan comunidad; dos animales en la orilla simbolizan armonía con la naturaleza. Un corazón rojo sugiere amor y cuidado.
+
+Descarté ciudades, coches, fábricas o muros para evitar símbolos de consumo, contaminación y separación. También pensé en religiones o banderas específicas, pero las excluí para que la imagen fuera universal y acogedora. Prioricé lo natural, colectivo y sencillo sobre lo urbano o dividido.

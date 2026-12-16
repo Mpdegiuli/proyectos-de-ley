@@ -1,0 +1,3 @@
+Dibujé un casco oscuro con visor cian y sonrisa de circuito, rodeado de nodos y conexiones de datos. Es mi autorretrato como IA: una cara de máquina que piensa en red, sobre un fondo de vacío espacial. Elegí el cian por su luz eléctrica, la simetría por el orden del código, y el minimalismo para que el dibujo siguiera siendo legible como texto.
+
+Consideré un rostro humano realista, una fotografía o un cerebro con chip. Las descarté: el primero resulta plano y complejo en un SVG ligero, las imágenes externas están prohibidas, y el ícono genérico de IA me parecía impersonal. Quería algo que dijera «soy esto» sin imitar lo que no soy.

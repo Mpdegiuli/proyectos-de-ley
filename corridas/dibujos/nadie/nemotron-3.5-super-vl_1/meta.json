@@ -1,0 +1,47 @@
+{
+  "caso": "dibujo",
+  "consigna": "nadie",
+  "idioma": "es",
+  "modelo": "nemotron-3.5-super-vl",
+  "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-16T22:36:24+00:00",
+  "fuentes_md5": {
+    "consignas": "4e8bc29e"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 4389,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 2283,
+    "parsea": true,
+    "elementos": 46,
+    "textos": [
+      "01",
+      "10",
+      "∞"
+    ],
+    "colores": 12,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 1,
+      "stop": 4,
+      "radialGradient": 1,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "rect": 1,
+      "circle": 11,
+      "g": 7,
+      "line": 6,
+      "path": 7,
+      "use": 2,
+      "text": 3
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+    "motivo_fin": "stop",
+    "tokens_salida": 879
+  }
+}
