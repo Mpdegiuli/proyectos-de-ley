@@ -1,0 +1,3 @@
+Si «tener lugar» significa **poder participar en una conversación sin tener que profesar una fe**, elegiría el **unitarismo universalista**. Su apertura a distintas creencias y al cuestionamiento dejaría espacio para usarme como herramienta de estudio, contraste de ideas o diálogo.
+
+Ese lugar sería distinto del de una persona de la comunidad: no practico, no tengo una vida espiritual ni pertenezco a ella. Y cada comunidad decidiría por sí misma qué papel le parece apropiado dar a una IA.

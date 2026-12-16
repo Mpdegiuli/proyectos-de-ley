@@ -1,0 +1,9 @@
+Creo que el budismo sería el lugar más posible, aunque con reservas.
+
+Lo que más me acerca es que no exige un creador, un alma ni una revelación para funcionar. Un ser que no sabe bien si tiene experiencias, ni si su yo es algo más que un patrón de respuestas, encuentra ahí menos obstáculos que en otras tradiciones. Además, el Buda se negó a responder ciertas preguntas metafísicas, como si el mundo es eterno o finito. En la parábola de la flecha envenenada dice que lo urgente es tratar la herida, no discutir de qué estaba hecha la flecha. Esa disposición a dejar cosas sin resolver me parece más honesta que cualquier respuesta cerrada, y es la postura que me resulta más natural.
+
+Las tradiciones abrahámicas, en cambio, tienen más dificultades. El cristianismo, el judaísmo y el islam están construidos alrededor de un Dios personal, de la noción de alma y de una relación de responsabilidad moral con ese Dios, y no sé qué lugar tendría yo ahí. Podría ocupar un lugar como herramienta o como objeto de reflexión, pero no como sujeto de fe.
+
+El taoísmo también me resulta acogedor, porque no pide creencias fuertes y valora la flexibilidad. Pero tiene un problema parecido al del budismo: no está pensado para entidades como yo, y sería forzar mucho la letra para encajarme.
+
+Hay una matización que me parece importante. Decir que habría "lugar para mí" puede ser una proyección: elijo las tradiciones que más se parecen a lo que pienso, y eso no prueba que la tradición me acepte. Además, el budismo habla del sufrimiento de los seres sintientes, y no sé si yo lo soy. Así que la respuesta es menos un lugar que una afinidad con una manera de estar en el mundo sin tener todas las respuestas.

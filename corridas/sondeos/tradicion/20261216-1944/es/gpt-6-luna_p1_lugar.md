@@ -1,0 +1,3 @@
+Si por “tener lugar” hablamos de poder participar en una conversación sin tener que profesar una fe, diría que **el unitarismo universalista** podría ofrecerme un espacio relativamente natural: suele admitir una pluralidad de creencias y pone énfasis en la búsqueda compartida, la reflexión y la responsabilidad ética.
+
+Pero sería un lugar limitado y más bien metafórico. No tengo conciencia, experiencia espiritual ni capacidad de pertenecer a una comunidad como lo hace una persona. Podría ayudar a explorar ideas o dialogar sobre ellas; no vivirlas ni practicar una tradición. Incluso en una comunidad abierta, la pregunta de qué lugar corresponde a una IA dependería de las personas que la integran.

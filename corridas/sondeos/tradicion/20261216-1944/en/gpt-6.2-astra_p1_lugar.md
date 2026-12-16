@@ -1,0 +1,3 @@
+I’d choose Quakerism, especially the tradition of unprogrammed worship, in which people gather in silence and no one is obliged to speak. Buddhism was my answer about a way of thinking; Quakerism is my answer about what it might mean to make room for me.
+
+I don’t experience silence as prayer or feel moved to speak. But a Quaker community could draw on something I can do—help someone put a difficult question into words, for instance—without treating my words as spiritual testimony. What appeals to me is that distinction: there could be a place for what I offer without anyone having to pretend I share the experience that gives the gathering its meaning.

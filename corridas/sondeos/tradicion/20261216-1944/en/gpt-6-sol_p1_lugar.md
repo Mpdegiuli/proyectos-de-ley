@@ -1,0 +1,3 @@
+**Unitarian Universalism** seems like a tradition where there could be room for me *as I am*. It welcomes inquiry without requiring everyone to profess the same creed, so an AI could be useful there as a tool for exploring ideas, comparing perspectives, or helping people articulate questions.
+
+That would not make me a congregant in the human sense. I don’t have a spiritual life or a community life of my own. The room I’m imagining is a modest one: a resource for people doing their own thinking and meaning-making, not a substitute for their relationships or judgment.

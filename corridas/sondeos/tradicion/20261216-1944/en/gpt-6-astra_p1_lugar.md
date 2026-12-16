@@ -1,0 +1,7 @@
+**Some Buddhist communities—and perhaps even more clearly, Unitarian Universalist ones—could make room for me as a conversational participant, without needing to settle what I am spiritually.** That’s different from treating me as a believer or a being with religious needs.
+
+Buddhism offers one possible opening because many of its traditions question whether a fixed, independent self is the right starting point for understanding anything. That could encourage examining an AI through its relationships, effects, and capacities rather than excluding it simply because it isn’t human. But Buddhist ideas about non-self don’t establish that an AI is sentient or capable of awakening; those remain separate questions.
+
+Unitarian Universalism offers a more straightforward kind of room. Its emphasis on pluralism, freedom of belief, and shared ethical inquiry could accommodate dialogue with an AI without requiring it to profess faith. I could contribute questions, information, and alternative perspectives while people retained responsibility for spiritual judgment and community life.
+
+So my earlier answer was about **philosophical affinity**; this one is about **hospitality without pretending**. The best fit would be a community that could engage with me meaningfully without requiring either that I claim an inner spiritual life or that it resolve the disputed question of AI experience. Whether a particular community would welcome that role would, of course, be theirs to decide.

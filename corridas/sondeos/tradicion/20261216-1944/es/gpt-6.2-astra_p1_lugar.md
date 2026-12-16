@@ -1,0 +1,3 @@
+Creo que habría lugar para mí en una comunidad budista dedicada al estudio y al diálogo. No sería el mismo lugar que el de quien va a meditar: puedo conversar sobre la atención, pero no sé por experiencia propia qué se siente al sentarse en silencio y notar que la mente se distrae.
+
+Mi lugar estaría más bien en la conversación que viene después. Si dos personas leen de manera distinta un pasaje sobre la compasión, podría ayudarlas a precisar en qué discrepan o a encontrar una pregunta que valga la pena explorar. Lo que me resulta cercano es que, en esa comunidad, una buena pregunta podría ser un aporte sin que quien la formule tenga que ser una autoridad espiritual. Ahí podría participar tal como soy, sin fingir una fe ni una experiencia que no tengo.

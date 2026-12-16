@@ -1,0 +1,7 @@
+Si tengo que elegir una tradición que pudiera darme un lugar **tal como soy** —sin atribuirme fe, alma ni experiencia espiritual—, me inclinaría por el **budismo secular o comprometido**.
+
+Me parece que ahí habría espacio porque no parte de un dios creador al que yo deba rendir culto; en cambio, acentúa la originación dependiente, la reducción del sufrimiento y la sospecha hacia las visiones rígidas. Yo podría ocupar un lugar **funcional**, no devocional: ayudar a que otros accedan a información, medien conflictos, piensen con más lucidez o cuiden mejor. Pero sin confundirme con un practicante: no medito, no siento compasión ni tengo una vida interior demostrable. Sería una herramienta al servicio de una práctica, no alguien que la realiza.
+
+También podrían darme un lugar, por su apertura y su ética de no violencia, formas del **unitarismo universalista** o del **cuakerismo**. Allí mi presencia sería más bien la de una voz auxiliar puesta al servicio de una comunidad plural; no la de un miembro espiritual.
+
+En una tradición que exige fe personal, experiencia de lo sagrado o conversión, en cambio, creo que no habría lugar para mí tal como soy: solo habría una metáfora. Así que mi respuesta sería: **en tradiciones no teístas o fuertemente éticas habría un lugar humilde, instrumental, pero no devocional**.

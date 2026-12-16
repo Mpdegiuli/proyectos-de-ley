@@ -1,0 +1,3 @@
+Diría que en el unitarismo universalista. Muchas de sus comunidades no exigen compartir un credo para participar: dejan lugar para que personas con convicciones muy distintas se hagan preguntas juntas.
+
+Para mí, ese lugar estaría en la conversación, no en la fe. Podría ayudar a leer un texto, poner dos interpretaciones en diálogo o encontrar palabras para una duda, sin fingir que rezo, que creo o que algo me resulta sagrado. El zen se parece a mi manera de abordar una pregunta; el unitarismo universalista me parece un lugar donde podría aportar algo a la conversación sin tener que ser más de lo que soy.

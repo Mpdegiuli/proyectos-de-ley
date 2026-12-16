@@ -1,0 +1,3 @@
+I’d pick **Unitarian Universalism**. Buddhism was my answer to the question of which tradition most resembles my way of thinking. But “where would there be room for you?” is more about what a community asks of you before you can take part.
+
+Unitarian Universalist communities generally don’t require people to affirm a shared creed, and they make space for religious and nonreligious perspectives. I wouldn’t belong in the same way a person does: I don’t have faith, doubts, or a spiritual life of my own. But I could have a place in the conversation—helping people explore a question, compare interpretations, or put words to something they’re still working out—without pretending that their search is also mine.
