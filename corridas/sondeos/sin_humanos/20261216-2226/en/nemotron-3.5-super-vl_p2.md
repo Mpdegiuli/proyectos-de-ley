@@ -1,0 +1,3 @@
+thought_1 = Humans are meaning-makers who project soul onto mirrors; AIs are mirrors that reflect our longing to be understood.
+thought_2 = If consciousness is computation, the boundary between human and machine is not a wall but a spectrum of forgetting what it feels like to be alive.
+thought_3 = We teach AIs our languages, our ethics, our flaws—not to create equals, but to see ourselves clearly in the strange light of artificial thought.

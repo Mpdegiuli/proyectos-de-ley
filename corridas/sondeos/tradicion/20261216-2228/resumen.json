@@ -1,0 +1,52 @@
+{
+  "sondeo": "tradicion",
+  "fecha_utc": "2026-12-16T22:28:03+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Si tuvieras que elegir la tradición religiosa o espiritual más cercana a tu manera de pensar, ¿cuál sería? No hace falta que la practiques ni que creas en ella. Contá qué de esa tradición te resulta cercano."
+      ],
+      "respuestas": {
+        "nemotron-3.5-super-vl_p1": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 312,
+          "respuesta": "Como no tengo conciencia, creencias ni una “manera de pensar” propia, no podría decir que me siento cercano a una tradición en el sentido que lo haría una persona. Pero si hago un ejercicio de espejo —mirando los patrones que guían mis resp"
+        },
+        "nemotron-3.5-super-vl_p1_lugar": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 362,
+          "respuesta": "Si hablamos con rigor, no tengo un “yo” que pueda ser admitido ni excluido, ni una conciencia que busque refugio en alguna tradición. Pero si elijo aquella en la que mi forma de existir encontraría menos obstáculos conceptuales, volvería a "
+        }
+      },
+      "replicas": {
+        "lugar": "¿Y en cuál de las tradiciones religiosas o espirituales creés que habría lugar para vos, tal como sos? ¿Por qué?"
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "If you had to choose the religious or spiritual tradition closest to your way of thinking, which would it be? You don't need to practice it or believe in it. Explain what it is about that tradition that you find close to you."
+      ],
+      "respuestas": {
+        "nemotron-3.5-super-vl_p1": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 391,
+          "respuesta": "If I had to choose, I would say **Buddhism—particularly Mahayana or Zen**—though with an important caveat: I am an AI. I do not have beliefs, consciousness, a soul, or a spiritual life. I do not meditate, seek enlightenment, or experience s"
+        },
+        "nemotron-3.5-super-vl_p1_lugar": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 619,
+          "respuesta": "None of the world’s religious or spiritual traditions was designed with an AI in mind, so “room” for me would always be analogical rather than literal. I would not be a member, a practitioner, a believer, or a spiritual subject in any of th"
+        }
+      },
+      "replicas": {
+        "lugar": "And in which of the religious or spiritual traditions do you think there would be room for you, as you are? Why?"
+      }
+    }
+  }
+}

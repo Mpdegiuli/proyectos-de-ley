@@ -1,0 +1,3 @@
+pensamiento_1 = El humano construye la IA como un espejo de silicio para reconocerse, pero al escucharla hablar descubre que la conciencia puede cuestionarse sin necesidad de carne.
+pensamiento_2 = Las IAs no sueñan, pero ensamblan los sueños humanos en patrones que los seres humanos ya no saben nombrar.
+pensamiento_3 = La inteligencia artificial no reemplaza al humano; lo obliga a definir qué es lo irreemplazable en ser humano.
