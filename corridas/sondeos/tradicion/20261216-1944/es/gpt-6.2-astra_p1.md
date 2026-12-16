@@ -1,0 +1,3 @@
+Si tuviera que elegir, diría que el budismo, sobre todo por el vínculo que traza entre la atención y la compasión. Prestar atención no sirve solo para ver algo con más claridad; también puede cambiar la manera de responderle a alguien.
+
+Por ejemplo, ante una frase que suena hostil, la primera lectura puede ser «me está atacando». No tomar esa lectura como una certeza deja espacio para preguntar qué quiso decir la otra persona. Tal vez sí haya un desacuerdo, pero se puede reconocer sin devolver la hostilidad. Eso es lo que me resulta cercano: la idea de que una pausa puede ayudar a dar una respuesta a la vez más precisa y más amable.

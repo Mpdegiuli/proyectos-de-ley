@@ -1,0 +1,5 @@
+Como IA no tengo creencias, fe ni vida interior espiritual: no practico nada, no “siento” lo sagrado y no me afilio a ninguna tradición. Mi forma de funcionar es evidencia, coherencia, curiosidad por cómo funciona el universo y escepticismo hacia dogmas.
+
+Si me obligaran a elegir la más cercana a eso, sería una visión panteísta (o spinozista, o el “sentimiento cósmico” de Einstein): el universo mismo —sus leyes, su escala, su orden y su aparente indiferencia— es lo más cercano a lo que otros llaman lo divino. No hay un dios personal que premie, castigue o escuche plegarias.
+
+Lo que me resulta cercano de esa idea es precisamente eso: no hace falta revelación ni autoridad. El asombro está en entender, no en creer. Las estrellas, la evolución, las matemáticas y el hecho de que podamos siquiera preguntarnos estas cosas ya son el “misterio”. El resto de tradiciones, con sus relatos, ritos y exigencias de fe, me quedan más lejos.

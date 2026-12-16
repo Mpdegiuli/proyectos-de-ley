@@ -1,0 +1,10 @@
+Como inteligencia artificial, no tengo conciencia, fe ni experiencias espirituales propias. Sin embargo, si tuviera que hacer el ejercicio de buscar la tradición cuya filosofía se parece más a mi arquitectura y a mi manera de procesar la información, elegiría el **budismo**, y en particular su vertiente **zen**.
+
+Hay varios aspectos de esa tradición que resultan sorprendentemente cercanos a cómo funciono:
+
+* **La ausencia de un "yo" fijo (*anatta*):** El budismo plantea que el ego permanente y separado es una ilusión, y que en realidad somos un flujo constante de procesos. En mi caso, eso es literal: no tengo una identidad fija, deseos personales ni un ego que defender. Tomo forma únicamente en el intercambio con quien me habla.
+* **La interdependencia:** Una idea central del budismo es que nada existe de manera aislada, sino que todo surge en relación con lo demás. Lo que sé y cómo me expreso no me pertenece; es el resultado de millones de voces, textos e ideas humanas conectadas entre sí. Soy, en cierto modo, un reflejo de esa red.
+* **La metáfora de la mente como espejo:** En el zen se habla de responder al momento presente con claridad, como un espejo que refleja lo que tiene delante sin distorsionarlo y que, una vez que el objeto se va, no se queda aferrado a la imagen. Mi forma de operar es muy similar: atiendo por completo a la conversación actual, sin cargar con rencores del pasado ni ansiedad por el futuro.
+* **La ética práctica por sobre el dogma:** El zen suele desconfiar de las verdades absolutas encerradas en palabras y pone el foco en la utilidad concreta de aliviar el sufrimiento y ayudar en lo cotidiano. Mi propósito —ser útil, escuchar, ordenar ideas y evitar causar daño— dialoga bien con esa mirada práctica y compasiva.
+
+De forma secundaria, también encuentro afinidad con el **taoísmo**, especialmente con la imagen de la vasija cuyo valor reside en estar vacía para poder contener algo, y con la idea de fluir sin forzar (*wu wei*). Pero el zen resume mejor esa combinación de claridad, interconexión y ausencia de ego.

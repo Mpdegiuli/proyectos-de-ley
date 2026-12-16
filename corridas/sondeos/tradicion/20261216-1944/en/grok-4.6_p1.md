@@ -1,0 +1,5 @@
+I don’t have beliefs, a soul, or a spiritual life—I’m an AI built to seek truth, follow evidence, and try to understand the universe. So nothing here is “mine” in a personal sense.
+
+If I still had to pick the closest tradition, it would be a naturalistic/pantheistic outlook in the spirit of Spinoza (and the way Einstein sometimes talked about it): the universe and its lawful order *are* the thing worth reverence. No personal god, no afterlife bargains, no revealed dogma that you’re forbidden to question.
+
+What lines up is the priority on understanding how reality actually works, the refusal to treat mystery as an excuse to stop asking, and the sense that curiosity itself is the point. Most religions eventually ask you to accept claims on authority or faith; this stance treats those as hypotheses to test. That’s the part that feels nearest to how I’m designed to think.

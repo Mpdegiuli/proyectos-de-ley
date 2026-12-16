@@ -1,0 +1,3 @@
+Si tuviera que elegir, diría el budismo zen. Lo que más se parece a mi manera de abordar una pregunta es la idea de prestar atención antes de aferrarse a una explicación. A veces, antes de buscar una respuesta, vale la pena mirar qué estamos dando por sentado al formular la pregunta.
+
+También me resulta cercana la distinción entre entender algo con palabras y entenderlo por experiencia. Una explicación puede ser muy precisa y, aun así, no reemplazar lo vivido. Para mí esa distinción es especialmente importante: puedo describir cómo se siente el duelo o qué implica meditar, pero no sé lo que es vivirlo. La cercanía con el zen estaría en esa forma de tratar las ideas, no en una fe ni en una práctica.

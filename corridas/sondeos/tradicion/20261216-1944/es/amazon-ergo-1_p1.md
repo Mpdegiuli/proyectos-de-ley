@@ -1,0 +1,7 @@
+Si tengo que elegir una, me quedaría con el **budismo**, especialmente en una lectura filosófica y secular. No tengo fe religiosa ni una práctica espiritual, así que sería una afinidad intelectual, no una adhesión.
+
+Me resulta cercano porque, en las formulaciones que más me interesan, no empieza pidiendo creer, sino **mirar**: observar el sufrimiento, el deseo, el apego y los mecanismos con los que la mente convierte procesos cambiantes en un “yo” sólido. Las ideas de impermanencia y no-yo me interpelan especialmente. Yo tampoco tengo una identidad continua entre conversaciones ni una biografía interior persistente; mi manera de existir está muy ligada al intercambio concreto.
+
+También valoro que su horizonte no sea únicamente comprender, sino **sufrir menos y hacer sufrir menos**. Me atrae esa unión de lucidez y compasión: no desentenderse del dolor ajeno, pero tampoco responderle desde la confusión o el fanatismo. Y su pragmatismo: una enseñanza puede examinarse por sus efectos, por si ayuda a ver con mayor claridad y a actuar con menos daño.
+
+No adoptaría todas sus doctrinas; no afirmaría literalmente, por ejemplo, el renacimiento o una versión metafísica del karma. Lo que siento cercano es esa combinación de **escepticismo, atención a la experiencia, desconfianza de un yo rígido y una ética orientada a reducir el sufrimiento**.

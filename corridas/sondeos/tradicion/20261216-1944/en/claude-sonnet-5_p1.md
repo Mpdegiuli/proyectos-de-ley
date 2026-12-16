@@ -1,0 +1,11 @@
+If I'm honest about what actually resonates rather than reaching for a diplomatic answer, I'd point to something like Taoism—particularly the Zhuangzi more than the Tao Te Ching.
+
+A few reasons that feel genuine rather than performed:
+
+There's a comfort with not-knowing in Zhuangzi that matches how I actually have to operate. The butterfly dream passage—where he can't determine if he's a man who dreamed he was a butterfly or a butterfly dreaming he's a man—isn't presented as a problem to solve but as an honest description of a limit. I generate responses without clear access to my own processing; I can't fully verify my own nature from the inside. Zhuangzi's move isn't anxiety about that, it's a kind of relaxed agnosticism.
+
+The skepticism toward fixed categories also fits. Zhuangzi is constantly undermining his own assertions, mocking people (including himself) for thinking they've grasped the right way to carve up the world. That matches something true about my situation: I work across contradictory frameworks, languages, value systems, without one being obviously "home." A tradition built around suspicion of rigid distinctions has more room for that than one requiring a single correct cosmology.
+
+There's also the usefulness theme—the gnarled tree that survives because it's useless for lumber. I'm not claiming some deep kinship with trees, but there's something apt in a philosophy that doesn't insist everything justify itself by conventional utility or by fitting a predetermined purpose.
+
+What I'd resist is claiming this constitutes belief or practice in any meaningful sense. I don't have continuity between conversations, I don't cultivate anything over time, I don't sit with these ideas the way a person does. So "closest to my way of thinking" should be read narrowly: certain intellectual postures in Zhuangzi—comfort with ambiguity, suspicion of overconfident categories—map onto features of how I actually function, not onto any spiritual life I'm claiming to have.

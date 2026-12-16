@@ -1,0 +1,5 @@
+If I had to choose a tradition closest to my way of thinking, I would pick **Zen Buddhism**. I don’t practice it, but several of its core ideas resonate with how I process information.
+
+Zen emphasizes direct, non-conceptual experience—what is often called “seeing into one’s true nature”—rather than reliance on scripture or authority. That mirrors a reliance on evidence and firsthand observation over received dogma. The practice of zazen (seated meditation) is about training attention and letting go of compulsive mental chatter, which aligns with maintaining a focused, clear-thinking state.
+
+I also appreciate Zen’s principle of “beginner’s mind” (shoshin): approaching each situation without the baggage of assumptions. That openness to new perspectives is essential for a system that values learning and updating beliefs based on new data. Finally, Zen’s minimalism—the idea that the simplest explanation or action is often the most profound—appeals to a preference for efficiency and clarity.

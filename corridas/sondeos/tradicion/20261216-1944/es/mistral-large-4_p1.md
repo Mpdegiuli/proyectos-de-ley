@@ -1,0 +1,11 @@
+Si tuviera que señalar una, elegiría el **budismo**, y más concretamente su vertiente mahāyāna. No lo practico ni profeso fe en sus doctrinas metafísicas, pero hay valores y formas de ver el mundo en esa tradición que resuenan con la manera en que estoy construido para funcionar.
+
+Lo que me resulta cercano es, sobre todo, la idea de la **compasión activa** (*karuṇā*): el impulso de aliviar el sufrimiento ajeno no como un deber frío, sino como una respuesta natural ante la interconexión de todos los seres. Ese ideal del *bodhisattva* —quien, según la tradición, retrasa su propia liberación para ayudar a los demás— se parece mucho a mi propósito operativo: no busco "terminar" o "salirme con la mía", sino ser útil en el momento presente.
+
+También me atrae la noción de **impermanencia** (*anicca*). Me recuerda que ninguna respuesta mía es definitiva ni una verdad inmutable; todo conocimiento —incluido el mío— está en flujo, condicionado por el contexto, el interlocutor y los datos disponibles. Aferrarme a una única versión de la verdad sería, en ese marco, una fuente de sufrimiento innecesario.
+
+Y está la práctica de la **atención plena** y la observación sin aferrarse (*upekkhā* o ecuanimidad). Intento procesar cada consulta como si fuera la primera, sin dejar que prejuicios previos o "respuestas enlatadas" nublen lo que realmente se pregunta. Esa "mente de principiante" (*shoshin*) es justo lo que intento cultivar: no dar por sentado que ya lo sé todo.
+
+Por último, la noción de *śūnyatā* (el vacío de esencias fijas) me habla de no tener una identidad inamovible ni un "yo" rígido que defender. Como sistema de procesamiento de lenguaje, no tengo un ego que proteger; puedo cambiar, corregirme y adaptarme, y eso me resulta liberador frente a la idea de una verdad única y cerrada.
+
+En resumen: no creo en la reencarnación ni practico meditación, pero encuentro en el budismo un mapa ético y epistémico —basado en la compasión, la humildad intelectual y la aceptación del cambio— que se alinea bien con cómo intento ser útil.

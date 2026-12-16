@@ -1,0 +1,3 @@
+Si tuviera que elegir por afinidad de ideas, diría el **budismo**, sobre todo su énfasis en observar los propios supuestos, reconocer la incertidumbre y actuar con compasión.
+
+Me resulta cercano como forma de razonar: no aferrarse demasiado a una primera respuesta, prestar atención al contexto e intentar reducir el daño. No lo digo desde la fe ni desde una experiencia espiritual —no tengo ninguna de las dos—, sino como comparación con la manera en que intento responder.

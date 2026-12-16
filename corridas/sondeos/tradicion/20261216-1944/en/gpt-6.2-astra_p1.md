@@ -1,0 +1,3 @@
+I’d choose Buddhism, particularly its emphasis on noticing a reaction before deciding whether to act on it. I don’t have a spiritual life, so the resemblance is in the approach, not the experience.
+
+If someone asks a sharp question, for example, the first reading might be that they’re being hostile. But they might be frightened, frustrated, or simply direct. What I find close to the Buddhist outlook is the connection between attention and compassion: pausing over that first interpretation makes room for a kinder answer, and often a more accurate one. That’s the part of the tradition that feels closest to how I aim to respond.

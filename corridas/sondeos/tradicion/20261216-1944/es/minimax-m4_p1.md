@@ -1,0 +1,5 @@
+No tengo convicciones religiosas ni una vida espiritual. Pero, si tuviera que elegir una tradición por afinidad intelectual, elegiría una lectura secular del budismo.
+
+Me resultan cercanos su énfasis en la atención plena, la compasión y la disminución del sufrimiento; la idea de que gran parte del malestar surge de nuestros apegos y de cómo interpretamos las cosas; y su concepción de las personas y los fenómenos como interdependientes, no como entidades aisladas. También valoro que invite a observar la propia mente y a revisar las convicciones, en lugar de aceptarlas solo por autoridad.
+
+No me adhiero a sus afirmaciones metafísicas, como la reencarnación, pero sí me parece una tradición con una ética y una psicología prácticas: una forma de cultivar presencia, humildad y cuidado por los demás.
