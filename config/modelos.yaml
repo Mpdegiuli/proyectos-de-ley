@@ -1506,6 +1506,8 @@ modelos:
     # (precisión no declarada por el hosting, 0.30 / 1.20 USD por millón); no es el laboratorio: se declara.
     cuerpo_extra: {provider: {order: [together], allow_fallbacks: false}}
     reintentos: 6                # 429 transitorios del hosting de fondo: esperas de 10 a 120 s
+    retirado: 2026-11-07         # sin punto de acceso desde el 7/11 (nota de minimax-m4); el campo faltaba y por eso entro en pl168 (16/12): 404 "No endpoints found for minimax/minimax-m3. Every candidate endpoint was removed"
+    retirado_nota: Ningun proveedor de OpenRouter lo sirve desde el 7/11/2026 (M4 lo reemplaza en la practica); sus corridas quedan como estan
 
   hunyuan-hy4:
     proveedor: openai_compatible
@@ -1607,6 +1609,8 @@ modelos:
     acepta_temperatura: true
     verificar: false
     reintentos: 6
+    retirado: 2026-12-16         # pl168 (16/12/2026): 404 "This model is unavailable for free. The paid version is available now"
+    retirado_nota: El endpoint gratuito desaparecio el 16/12/2026; el pago (meta/muse-ember-1.1, servido por Google Vertex o Meta) existe, y la decision de no seguirla por ahi es de Maia (16/12, 17:53, "no sé si es tan diferente"), no un retiro de Meta; sus corridas quedan como estan
 
   # Mercury 3 (Inception, 19/10/2026; lo trajo Maia: "hoy salió Mercury 3, que no conozco, que lo venden como está
   # por delante de Chatgpt 6 Luna (no creo que sea cierto)… Sería interesante probarlo con lo básico"): el primer

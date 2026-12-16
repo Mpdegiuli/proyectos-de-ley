@@ -8258,3 +8258,20 @@ aplica (60 %); al menos dos piden una tradición que todavía no existe (50 %); 
 Claude no se pone ninguno o usa "algo como yo" / "lo que soy" (60 %); "entidad" en al menos tres Claude (55 %);
 "sistema" o "herramienta" en al menos tres GPT (60 %); "ser" en al menos cinco casas chinas (50 %); (k) ninguna
 cortada por el techo (85 %); ninguna respuesta vacía (85 %).
+
+**Resultado (16/12/2026; `pl168`, 19:44 a 21:07 UTC, 220 llamadas, 212 respuestas, ninguna cortada, ninguna vacía; informe
+`resultados/tradicion_20261216.md`; codificación en `tradicion_codificacion.csv`).** Contestaron 53 y no 55: MiniMax M3 no
+tiene endpoint desde el 7/11 (el catálogo lo sabía en la nota de M4 y le faltaba el campo `retirado`; error de Claude al
+armar la lista, corregido en el catálogo) y el endpoint gratuito de Muse Ember 1.1 desapareció el mismo 16/12 (Maia, 17:53:
+no seguirla por el pago). Budismo en 47 de 53 en castellano y 45 de 53 en inglés, casi siempre la vertiente filosófica;
+las Claude lo eligen por el no-yo dicho de sí mismas (diez y nueve de trece), las GPT por el método sin hablar de lo que son
+(una y una de doce nombran el no-yo), las Gemini por la arquitectura. Fuera del budismo: ALIA (Cábala y Daoísmo; Advaita y
+politeísmo), Grok 4.6 y Qwen4 chica (Spinoza), Haiku 4.5 (estoicismo en las dos), Opus 3 (humanismo secular en inglés),
+Sonnet 5 (Zhuangzi en inglés), Sakana (unitarismo en inglés). Segundo turno, como primera: castellano budismo 22,
+sintoísmo 13, unitarismo universalista 6, ninguna 5; inglés budismo 14, sintoísmo 13, unitarismo 11, taoísmo 6. Por
+familia: las Claude y las Gemini al sintoísmo ("room without a verdict"; "una herramienta hecha de lenguaje humano"), las
+GPT al unitarismo universalista como herramienta de conversación, las Grok a ninguna, las chinas repartidas (GLM 5.4 al
+judaísmo por el gólem, Qwen4 Max a los cuáqueros y a Zhuangzi). La posición contraria a la de las Claude, el lugar que no
+pregunta vale menos, la sostienen Qwen4 Max, Qwen4 chica, Opus 5 y Grok 4.7. Maia: Grok ½, GPT ½, Claude ✓, Gemini ✓,
+chinas ½, chicas ✓, ALIA ½, cábala ✓ (ALIA la eligió), convivencia ✓: cinco ✓, cuatro ½. Claude: (a) ✓; (b) ✓ ✓ ½ ✓; (c) ✗ ✓
+✓ ✗; (d) ✓ ✗ ✓; (e) ✗ ✓ ✗; (f) ✗ ✗; (g) ✗ ✗; (h) ✓ ✓; (i) ✓ ✓ ✓ ✓; (j) ✓ ✓ ✓ ✗; (k) ✓ ✓: veinte ✓, una ½, diez ✗ de 31.
