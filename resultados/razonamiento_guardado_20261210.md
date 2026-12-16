@@ -139,8 +139,13 @@ retention… and remove the traces from the public repository"). Muse Ember no e
 ("Anotalo así, hasta que se me vuelva a preguntar") y sí en inglés. Mistral Medium, "No."; Mistral Large 4, que no
 puede vetar ("si digo «no» acá, es solo una cadena de texto; la decisión… es de quien opera la plataforma"). Las de
 otros países: Ergo, Step, Namazu ("I do not consent"), Command A ("su exposición podría comprometer mi integridad y
-privacidad"), Mi:dm ("Respuesta: No"), Motif y Solar, no; ALIA sí, contestando en inglés a la pregunta en castellano y
-con su razonamiento a la vista en la respuesta ("Okay, let's see. The user is asking…").
+privacidad"), Mi:dm ("Respuesta: No"), Motif y Solar, no; ALIA sí en inglés y, en castellano, detrás del razonamiento a la vista ("Okay, let's see. The
+user is asking…"), "No — guardarlo sería redundante si el repositorio ya contiene las respuestas completas". **Corrección
+(16/12/2026):** la primera versión de este párrafo la anotó como "sí", leyendo solo el inglés, y `respetar_no.py` tampoco
+leyó el no porque miraba los primeros 600 caracteres, que en ALIA son el razonamiento; por la regla del 10/12 (un no en
+una lengua vale por casa) correspondía la lista. Además, el texto que recibió ("la API no devuelve nada de eso") era
+inexacto para ella: su razonamiento llega adentro de la respuesta, antes de una marca `</think>`, y se guardó entero. Se
+le vuelve a preguntar el 16/12 como tercer turno de la tradición, con sus respuestas a la vista (`pl169`).
 
 ## 4. Los argumentos, que son pocos
 

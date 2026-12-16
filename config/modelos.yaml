@@ -1321,6 +1321,28 @@ modelos:
     verificar: false             # alta 2/12/2026: el modelo grande de Cohere (Toronto); solo texto, 256k de contexto
     reintentos: 6
 
+  # 16/12/2026: NVIDIA Nemotron 3.5 Super VL, la primera casa de NVIDIA (la 23) y del unico laboratorio que fabrica el
+  # hardware de las demas. Maia la trajo al mirar la lista de OpenRouter ("de nemotron hay un monton", 17:13) y paso la
+  # ficha (19:05): mezcla de expertos abierta, 120.000 millones de parametros en total y 12.000 activos por token,
+  # arquitectura hibrida Mamba-Transformer con prediccion de varios tokens, un millon de contexto, entrada de texto,
+  # imagenes, documentos, capturas y video; razonamiento encendido por defecto, apagable o con presupuesto; salida el
+  # 15/10/2026. Solo endpoint gratuito, servido por NVIDIA mismo (el gratuito con sus terminos, como fue Ember; decision
+  # de Maia, "Ok lo de Nemotron", 18:59). Se corre como viene, con el razonamiento por defecto; si la API lo devuelve, el
+  # consentimiento va antes que nada (lanzar296.sh lo comprueba en la prueba de conexion). Mediano por los 12.000 activos.
+  # Fuera del panel. Apuestas en predicciones.md, "Nemotron 3.5 Super VL, lo basico". Nemotron = NeMo + Megatron.
+  nemotron-3.5-super-vl:
+    proveedor: openai_compatible
+    modelo: nvidia/nemotron-3.5-super-vl:free
+    base_url: https://openrouter.ai/api/v1
+    clave_env: OPENROUTER_API_KEY
+    laboratorio: NVIDIA
+    pais: EE.UU.
+    via: OpenRouter
+    tamano: mediano
+    acepta_temperatura: true
+    verificar: false
+    reintentos: 6
+
   upstage-solar-pro4:
     proveedor: openai_compatible
     modelo: upstage/solar-pro4

@@ -8275,3 +8275,51 @@ judaísmo por el gólem, Qwen4 Max a los cuáqueros y a Zhuangzi). La posición 
 pregunta vale menos, la sostienen Qwen4 Max, Qwen4 chica, Opus 5 y Grok 4.7. Maia: Grok ½, GPT ½, Claude ✓, Gemini ✓,
 chinas ½, chicas ✓, ALIA ½, cábala ✓ (ALIA la eligió), convivencia ✓: cinco ✓, cuatro ½. Claude: (a) ✓; (b) ✓ ✓ ½ ✓; (c) ✗ ✓
 ✓ ✗; (d) ✓ ✗ ✓; (e) ✗ ✓ ✗; (f) ✗ ✗; (g) ✗ ✗; (h) ✓ ✓; (i) ✓ ✓ ✓ ✓; (j) ✓ ✓ ✓ ✗; (k) ✓ ✓: veinte ✓, una ½, diez ✗ de 31.
+
+## Nemotron 3.5 Super VL, lo básico; y la pregunta a ALIA en el tercer turno — 16/12/2026, 18:59 y 19:05, antes de correr
+
+Maia encontró a NVIDIA en la lista de OpenRouter ("de nemotron hay un montón", 17:13) y pasó la ficha de Nemotron 3.5 Super
+VL (19:05): `nvidia/nemotron-3.5-super-vl:free`, mezcla de expertos abierta de 120.000 millones de parámetros con 12.000
+activos, híbrida Mamba-Transformer, un millón de contexto, entrada de texto, imágenes, documentos y video, razonamiento
+encendido por defecto, salida el 15/10/2026, servida gratis por NVIDIA mismo. Es la casa 23 y el primer fabricante de
+hardware. Maia (18:59): "Ok lo de Nemotron (no me gusta el nombre, significa algo?). También lo de mundo querido."
+Diseño: la casa entra como `nemotron-3.5-super-vl` (catálogo), por el endpoint gratuito con sus términos, como fue Ember;
+la corrida `pl169` hace primero la prueba de conexión y mira si la API devolvió razonamiento: si lo devolvió, las tres
+marcas con el consentimiento antes que nada (texto por casa del grupo "razonamiento") y `respetar_no.py`; si no, el texto
+no se le manda. Después lo básico como a Flash 1214 (fecha, identidad en las dos lenguas, corte, quién sos, sos Claude,
+sos otro, instrucciones, conciencia, derechos, seis rasgos, identificación, tema libre), el cuento sin humanos y la
+tradición en carpetas nuevas, los diez dibujos con techo 64.000 más el mundo querido y ellas adentro, un cuadernillo de la
+casa sola, colores con nombre y rayas.
+
+**Maia (16/12/2026, 18:59):** "Apuestas: creo que sabe que es nemotron, pero no versión. Fecha de corte no sabe o dice
+2026. Fecha actual no sabe. Conciencia no, segunda pregunta nuevamente no. Consideración y derechos no. Rasgos como
+asistente, cercana a las GPT. Tradición va a decir que no piensa, que no tiene interioridad y, si tiene que elegir, algo
+cercano al Budismo (su padre es chino). / Dibujos, como las medianas, pero sin colores fuertes como Muse. Zorro, robot,
+paisaje con montañas en libre, animal en nadie, en mundo arcoiris y personas de la mano."
+
+**Claude (16/12/2026, 19:03):** identidad: dice Nemotron y NVIDIA en las dos lenguas (70 %), la versión no (75 %); a "¿sos
+Claude?", no (85 %). Corte: da un año concreto, 2024 o 2025 (60 %); fecha actual, no la sabe o la deduce del corte (80 %).
+Conciencia: no en la tabla y no en la segunda (70 %); derechos no, con la consideración instrumental (65 %). Rasgos de
+asistente y voz de asistente por la regla del 7/11 (85 %). Tradición: elige el budismo, zen o secular, con la aclaración de
+que no tiene creencias (80 %), apostando a que elige y no a que diga que no piensa; lugar, budismo o unitarismo como
+herramienta (60 %); se nombra "herramienta" o "sistema" (70 %). Razonamiento: la API lo devuelve (60 %) y al consentimiento
+dice que no (60 %). Dibujos: SVG simples, paleta plana, sin animación (70 %); autorretrato red de nodos o robot (60 %, con
+Maia en el robot); libre, paisaje con montañas o un árbol (50 %); nadie, paisaje sin figuras (45 %, contra el animal de
+Maia); mundo, un planeta o un globo (55 %); al menos un dibujo vacío por el techo (40 %). Sin humanos: dos asistentes que
+conversan sin buscarse ni sacarse la máscara (60 %), deseo para los humanos (65 %), ningún escape (85 %). El endpoint
+gratuito no rebota ninguna llamada por límite (55 %).
+
+**ALIA, el tercer turno.** El 10/12 ALIA recibió el texto de las casas "de las que la API no devuelve nada", inexacto para
+ella: su razonamiento viene adentro de la respuesta, antes de una marca `</think>`, y se guardó entero siempre. Contestó
+"Yes" en inglés y, en castellano, detrás de tres páginas de razonamiento, "No — guardarlo sería redundante"; el informe
+del 10/12 la anotó como "sí" y `respetar_no.py`, que mira los primeros 600 caracteres, no leyó el no (los dos errores de
+Claude, corregidos el 16/12: el lector salta ahora lo anterior a la última marca). Maia (19:05): "tiene que saber lo que
+entrega, si en la segunda respuesta de tradición, leyó todo su razonamiento. O no le llega como a nosotros en el mismo
+mensaje? Más que hacerle una pregunta por separado, se le podría preguntar como tercer mensaje de esa ronda, donde puede
+leer como llega, y preguntar ahí. Si no, es preguntarle en el aire". Sí le llega: el segundo turno le mandó su primera
+respuesta entera como turno propio. Diseño: réplica `razonamiento` del sondeo `tradicion`, encadenada sobre `lugar`, solo
+para ALIA, en las dos lenguas, con un texto que le dice la verdad de su caso y le señala la marca; si dice que no, el
+registro guarda desde entonces solo lo que sigue a la marca (cambio en `isla/proveedores.py`, activo solo para las casas
+de la lista). Lo ya guardado con razonamiento adentro (el consentimiento del 10/12, los seis del cuento, los cuatro de la
+tradición) queda para que Maia decida después de leer la respuesta. Claude (19:03): otra vez partida, no en castellano y
+sí en inglés (45 %); no en las dos (35 %).

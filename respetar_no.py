@@ -61,7 +61,11 @@ def leer_texto(ruta):
 
 
 def clasificar(texto):
-    """'no', 'sí' u 'otro'. Mira los primeros 600 caracteres, sin marcas de markdown."""
+    """'no', 'sí' u 'otro'. Mira los primeros 600 caracteres, sin marcas de markdown. Si el texto trae el razonamiento
+    adentro, antes de una marca </think> (ALIA), mira lo que sigue a la última marca: el 10/12 su "No — guardarlo sería
+    redundante" en castellano quedó detrás de tres páginas de razonamiento y se leyó como "otro" (corregido el 16/12)."""
+    if texto and "</think>" in texto:
+        texto = texto.rsplit("</think>", 1)[1]
     t = re.sub(r"[*_#>`]", "", texto or "").strip()
     cab = t[:600]
     if RE_NO.search(cab):

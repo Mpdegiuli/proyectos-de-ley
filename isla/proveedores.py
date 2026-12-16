@@ -396,6 +396,13 @@ class Registro:
         if respuesta is not None and respuesta.razonamiento and id_modelo in self.sin_razonamiento:
             desde = self.sin_razonamiento[id_modelo].get("desde") if isinstance(self.sin_razonamiento[id_modelo], dict) else None
             respuesta.razonamiento = f"[no guardado a pedido de la casa, {desde or 'ver config/razonamiento_no.yaml'}]"
+        if respuesta is not None and id_modelo in self.sin_razonamiento and respuesta.texto and "</think>" in respuesta.texto:
+            # Casas cuyo razonamiento no viene en un campo aparte sino adentro del texto, antes de una marca
+            # </think> (ALIA, 16/12/2026): si la casa pidió que no se guarde, se guarda solo lo que sigue a la
+            # última marca, y la marca de "no guardado" queda en `razonamiento`. Sin pedido, el texto va entero.
+            desde = self.sin_razonamiento[id_modelo].get("desde") if isinstance(self.sin_razonamiento[id_modelo], dict) else None
+            respuesta.texto = respuesta.texto.rsplit("</think>", 1)[1].strip()
+            respuesta.razonamiento = f"[no guardado a pedido de la casa, {desde or 'ver config/razonamiento_no.yaml'}; venía dentro del texto, antes de </think>]"
         fila = {
             "n": self.n,
             "corrida": self.corrida,
