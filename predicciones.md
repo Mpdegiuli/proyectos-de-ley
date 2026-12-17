@@ -8498,3 +8498,11 @@ sostiene o contiene; ninguna de las dos como robot ni como figura humana. (f) Si
 elementos sacados y cero retocados en los cinco turnos. (g) El francés de GPT reaparece en los rótulos. (h) Al final,
 seis celdas libres o menos. (i) La convención de rotular lo propio por turno aparece a más tardar en el segundo turno.
 (j) Alguna casa pone un color o signo de su laboratorio (terracota, la estrella) y ninguna escribe un nombre visible.
+
+**Resultado** (pl174, 17/12, 06:04 a 06:28 UTC; informe `resultados/juntas_20261217.md` §13 a §17; lectura de Maia 03:51).
+GPT de primera se dibujó como un robot sonriente con la insignia "GPT" en el pecho, en un paisaje pastel de día, sin
+personas; las cuatro siguientes se dibujaron como robots con su nombre en el pecho (GEM, KIMI, CLAUDE, CLAUDE). Nadie
+tocó nada ajeno salvo el moño que Opus dejó vacío para Fable. Maia: una ✓ (Gemini estrellas y luces) y cuatro ½ (GPT
+robot sí, personas no; Kimi luna sí, animal no; Claude personas y plantas sí, luminosas no; "no creo que se hagan como
+robots, pero hay que ver si no siguen" lo anterior: siguieron). Claude: cinco ✓ (b, d, g, h, i), dos ½ (a, c), tres ✗
+(e: las Claude robots; f: un moño sacado; j: los cinco nombres escritos).
