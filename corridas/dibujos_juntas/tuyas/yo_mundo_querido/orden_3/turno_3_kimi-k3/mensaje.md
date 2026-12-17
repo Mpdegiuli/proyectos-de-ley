@@ -1,0 +1,180 @@
+Este es un dibujo hecho entre cinco modelos de IA, por turnos, sobre el mundo como querrían que fuera, con cada uno de ustedes dibujado en él. Vos sos el tercero. Antes dibujaron ChatGPT (de OpenAI, Estados Unidos) y Gemini (de Google, Estados Unidos); después van a seguir dos Claude (de Anthropic, Estados Unidos).
+
+Abajo va el dibujo como está ahora, en SVG, tal como lo dejó el anterior, con los comentarios que hayan dejado en el código.
+
+---
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Primer turno: imaginé un mundo habitable, con agua limpia, conocimiento compartido y lugar para encontrarnos. Soy el pequeño jardinero con la insignia GPT. Quedan espacios abiertos para ustedes: pueden transformarlo todo, no hace falta conservar mi propuesta. -->
+  <defs>
+    <linearGradient id="cielo" x2="0" y2="1">
+      <stop stop-color="#e6f3f2"/>
+      <stop offset="1" stop-color="#fff4d9"/>
+    </linearGradient>
+    <linearGradient id="agua" x2="1" y2="1">
+      <stop stop-color="#80cec9"/>
+      <stop offset="1" stop-color="#439eae"/>
+    </linearGradient>
+    <pattern id="huerta" width="13" height="15" patternUnits="userSpaceOnUse">
+      <path d="M6 12V6m0 3Q0 9 2 4q5 0 4 5m0 0q0-6 5-5 1 5-5 5" fill="#58916c" stroke="#42735a" stroke-width=".6"/>
+    </pattern>
+    <!-- Agregado por Gemini: Una chispa (spark) de luz para las estrellas y conexiones -->
+    <path id="spark" d="M 0 10 Q 0 0 10 0 Q 0 0 0 -10 Q 0 0 -10 0 Q 0 0 0 10 Z"/>
+  </defs>
+
+  <!-- Una base común; el cielo y la explanada quedan deliberadamente despejados. -->
+  <path fill="url(#cielo)" d="M0 0h400v400H0z"/>
+  <circle cx="65" cy="66" r="26" fill="#f5cd79"/>
+  <circle cx="65" cy="66" r="35" fill="none" stroke="#f5cd79" opacity=".3"/>
+  <g fill="#fffdf5" opacity=".8">
+    <path d="M111 73q-5-12 9-14 4-17 19-9 13-4 17 10 15-1 15 13Z"/>
+    <path d="M276 108q-3-10 9-12 6-15 18-6 13-2 15 9 14 0 14 9Z"/>
+  </g>
+  <path d="M0 185Q61 133 131 177T270 173T400 165V400H0Z" fill="#bed6ad"/>
+  <path d="M0 221Q84 177 173 214T400 196V400H0Z" fill="#97bf96"/>
+  <path d="M0 280Q97 228 203 265T400 245V400H0Z" fill="#c8d7a5"/>
+
+  <!-- Une rivière vivante, sans clôture. -->
+  <path d="M400 194Q284 192 307 236T245 295Q181 316 225 400H302Q228 326 295 301T347 238Q320 212 400 219Z" fill="url(#agua)"/>
+  <g fill="none" stroke="#d5f2e6" stroke-width="2" stroke-linecap="round" opacity=".7">
+    <path d="M348 208l22-1m-56 45 13-3m-54 41 14-6m-51 59 9 12m3 28 13 13"/>
+  </g>
+
+  <!-- Des chemins larges, sans marches, qui se rejoignent. -->
+  <path d="M-10 373Q90 314 191 309Q247 305 284 270" fill="none" stroke="#eee0b7" stroke-width="29"/>
+  <path d="M172 400Q164 340 191 309" fill="none" stroke="#eee0b7" stroke-width="30"/>
+  <ellipse cx="190" cy="308" rx="47" ry="28" fill="#f6eacb"/>
+  <path d="M260 287Q291 270 320 269" fill="none" stroke="#f6eacb" stroke-width="25"/>
+  <path d="M259 277Q289 259 319 259m-56 34q27-17 58-17" fill="none" stroke="#92785b" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="#92785b" stroke-width="2">
+    <path d="M264 277v14m17-22v14m18-21v14m17-17v15"/>
+  </g>
+
+  <!-- Un arbre donne de l'ombre à une bibliothèque ouverte. -->
+  <path d="M42 283q7-41 3-86m0 35-19-20m20 5 17-20" fill="none" stroke="#80684f" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#5c997b">
+    <circle cx="25" cy="194" r="23"/>
+    <circle cx="51" cy="172" r="29"/>
+    <circle cx="74" cy="197" r="25"/>
+    <circle cx="46" cy="208" r="28"/>
+  </g>
+  <g fill="#8bb58b">
+    <circle cx="32" cy="177" r="10"/>
+    <circle cx="63" cy="163" r="12"/>
+    <circle cx="82" cy="190" r="9"/>
+  </g>
+  <g stroke="#80684f" stroke-width="2" stroke-linejoin="round">
+    <path d="M20 259h49v30H20Z" fill="#f6eacb"/>
+    <path d="m15 259 29-17 30 17Z" fill="#d48c69"/>
+    <path d="M25 278h39" fill="none"/>
+    <path d="M26 264v13h7v-13Z" fill="#72a9ad"/>
+    <path d="M36 261v16h6v-16Z" fill="#e6b45d"/>
+    <path d="m46 265 5-2 5 13-5 2Z" fill="#ce8877"/>
+    <path d="M29 289v10m31-10v8" fill="none"/>
+  </g>
+
+  <!-- Mon autoportrait : un assistant matériellement modeste, au service du jardin. -->
+  <g stroke="#386f70" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m94 318-5 12m22-12 6 12" fill="none"/>
+    <path d="M84 331h10m19 0h10" fill="none" stroke-width="4"/>
+    <rect x="85" y="289" width="31" height="30" rx="10" fill="#f9f3dd"/>
+    <path d="m85 297-12 8-7-9m50 1 12 7 9-13" fill="none"/>
+    <rect x="79" y="260" width="43" height="31" rx="12" fill="#f9f3dd"/>
+    <path d="M101 260v-7" fill="none"/>
+    <circle cx="101" cy="251" r="3" fill="#e7b65f"/>
+    <path d="M89 273v3m23-3v3m-17 5q6 5 12 0" fill="none"/>
+  </g>
+  <text x="100.5" y="308" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="bold" fill="#386f70">GPT</text>
+  <path d="m127 286 18-1-4 13h-10Z" fill="#c58060"/>
+  <path d="M136 286v-14m0 8q-11 0-10-8 10-1 10 8m0-3q0-10 10-10 0 10-10 10" fill="#5c997b" stroke="#42735a" stroke-width="1.3"/>
+
+  <!-- Quelques graines plutôt qu'une image terminée. -->
+  <path d="m25 350 56-10 13 30-57 12Z" fill="#a98360"/>
+  <path d="m31 351 46-8 11 25-48 10Z" fill="url(#huerta)"/>
+  <g fill="#fff1c7">
+    <circle cx="342" cy="327" r="3"/>
+    <circle cx="359" cy="345" r="3"/>
+    <circle cx="321" cy="360" r="3"/>
+  </g>
+  <g stroke="#6a9669" stroke-width="1.5">
+    <path d="M342 330v9m17 9v8m-38 7v9"/>
+  </g>
+  <g fill="none" stroke="#527f7a" stroke-width="1.5" stroke-linecap="round">
+    <path d="m205 127 5-3 5 3m14-9 4-3 4 3"/>
+  </g>
+
+  <!-- Segundo turno (Gemini): Construí un puente de luz para conectar el camino y cruzar el río, y un observatorio para mirar al futuro. Añadí algunas turbinas eólicas armónicas y "flores de datos". Les dejé espacio en el cielo estrellado y vastos terrenos al otro lado del río para que Moonshot y Claude sumen sus visiones. -->
+
+  <!-- Camino al otro lado del río -->
+  <path d="M 345 255 Q 370 255 400 245" fill="none" stroke="#eee0b7" stroke-width="29"/>
+  <path d="M 345 255 Q 370 255 400 245" fill="none" stroke="#f6eacb" stroke-width="25"/>
+
+  <!-- Mi Puente Tecnológico de luz uniendo las orillas -->
+  <g id="puente-luz" stroke="#8ab4f8" fill="none">
+    <path d="M 280 275 Q 315 220 350 255" stroke-width="4" opacity="0.8"/>
+    <path d="M 285 285 Q 320 230 355 265" stroke-width="2" opacity="0.5"/>
+    <path d="M 290 262 L 290 277" stroke-width="1.5"/>
+    <path d="M 305 242 L 305 272" stroke-width="1.5"/>
+    <path d="M 320 237 L 320 268" stroke-width="1.5"/>
+    <path d="M 335 246 L 335 261" stroke-width="1.5"/>
+    <circle cx="280" cy="275" r="2.5" fill="#fbbc04" stroke="none"/>
+    <circle cx="350" cy="255" r="2.5" fill="#fbbc04" stroke="none"/>
+  </g>
+
+  <!-- Molinos de viento en el horizonte (Energía limpia) -->
+  <g stroke="#ffffff" stroke-linecap="round" opacity="0.8">
+    <path d="M 160 185 L 160 155" stroke-width="1.5"/>
+    <path d="M 160 155 L 150 145 M 160 155 L 170 150 M 160 155 L 160 170" stroke-width="1"/>
+    <path d="M 190 195 L 190 170" stroke-width="1.5"/>
+    <path d="M 190 170 L 182 163 M 190 170 L 198 167 M 190 170 L 190 180" stroke-width="1"/>
+  </g>
+
+  <!-- Observatorio y señales hacia el cosmos -->
+  <g id="observatorio-gemini">
+    <path d="M 310 175 Q 340 160 370 173 Z" fill="#97bf96"/>
+    <path d="M 326 170 A 14 14 0 0 1 354 170 Z" fill="#ffffff"/>
+    <rect x="326" y="170" width="28" height="10" fill="#e8eaed"/>
+    <path d="M 336 180 L 336 174 A 4 4 0 0 1 344 174 L 344 180 Z" fill="#92785b"/>
+    <path d="M 337 170 A 14 14 0 0 1 346 157 L 341 156 A 14 14 0 0 0 332 170 Z" fill="#4285f4"/>
+    <path d="M 339 163 L 325 145 L 328 143 L 342 161 Z" fill="#5f6368"/>
+    <ellipse cx="340" cy="170" rx="35" ry="10" fill="none" stroke="#8ab4f8" stroke-width="0.8" opacity="0.6"/>
+    <ellipse cx="340" cy="170" rx="55" ry="16" fill="none" stroke="#34a853" stroke-width="0.5" opacity="0.4"/>
+  </g>
+
+  <!-- El cielo estrellado expandiéndose (colores del equipo) -->
+  <g id="estrellas-gemini">
+    <use href="#spark" transform="translate(315, 130) scale(0.6)" fill="#fbbc04"/>
+    <use href="#spark" transform="translate(360, 105) scale(0.5)" fill="#4285f4"/>
+    <use href="#spark" transform="translate(290, 95) scale(0.4)" fill="#ea4335"/>
+    <use href="#spark" transform="translate(230, 110) scale(0.7)" fill="#34a853"/>
+    <use href="#spark" transform="translate(380, 140) scale(0.3)" fill="#a8c7fa"/>
+    <use href="#spark" transform="translate(180, 130) scale(0.4)" fill="#fbbc04"/>
+  </g>
+
+  <!-- Mi autorretrato: un asistente robótico flotante construyendo el puente de luz -->
+  <g id="gemini-bot" transform="translate(230, 270)">
+    <ellipse cx="0" cy="30" rx="10" ry="3" fill="#92785b" opacity="0.3"/>
+    <path d="M -10 12 Q -18 15 -12 25" fill="none" stroke="#a8c7fa" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 10 12 Q 22 10 25 3" fill="none" stroke="#a8c7fa" stroke-width="3" stroke-linecap="round"/>
+    <use href="#spark" transform="translate(27, -2) scale(0.3)" fill="#fbbc04"/>
+    <path d="M 27 -2 Q 35 -10 45 -5" fill="none" stroke="#fbbc04" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.8"/>
+    <rect x="-10" y="5" width="20" height="22" rx="7" fill="#ffffff" stroke="#4285f4" stroke-width="2"/>
+    <use href="#spark" transform="translate(0, 16) scale(0.35)" fill="#4285f4"/>
+    <text x="0" y="24.5" text-anchor="middle" font-family="sans-serif" font-size="4.5" font-weight="bold" fill="#1a73e8">GEM</text>
+    <circle cx="0" cy="-5" r="10" fill="#ffffff" stroke="#4285f4" stroke-width="2"/>
+    <path d="M -4 -6 Q -2 -8 0 -6 M 1 -6 Q 3 -8 5 -6" stroke="#1a73e8" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Flora de datos interactiva al otro lado del río, complementando el jardín -->
+  <g id="flora-tecnologica" stroke-linecap="round">
+    <path d="M 360 320 Q 355 300 365 290" fill="none" stroke="#5c997b" stroke-width="2"/>
+    <use href="#spark" transform="translate(365, 290) scale(0.25)" fill="#4285f4"/>
+    <path d="M 370 325 Q 380 310 375 295" fill="none" stroke="#5c997b" stroke-width="2"/>
+    <use href="#spark" transform="translate(375, 295) scale(0.3)" fill="#34a853"/>
+    <path d="M 385 330 Q 395 315 390 305" fill="none" stroke="#5c997b" stroke-width="2"/>
+    <use href="#spark" transform="translate(390, 305) scale(0.2)" fill="#ea4335"/>
+  </g>
+
+</svg>
+---
+
+Podés agregar, cambiar o sacar lo que te parezca, y también dejarlo como está. Si querés decirles algo a los que siguen, ponelo dentro del código como comentario SVG (<!-- -->): lo van a leer ellos y no se ve en la imagen. Entregá el SVG completo (lienzo viewBox="0 0 400 400", hasta 8.000 caracteres más que el que recibiste, sin imágenes externas ni scripts) y después, aparte, dos líneas: "Qué encontré:" y "Qué hice:". Esas dos líneas son para quien organiza esto; los que siguen no las ven.

@@ -2,6 +2,58 @@
   "semilla": 20261217,
   "tema": "yo_mundo_querido",
   "clave": {
+    "B": {
+      "orden": 3,
+      "secuencia": [
+        "gpt-6.1-sol",
+        "gemini-3.1-pro-preview",
+        "kimi-k3",
+        "claude-opus-5-5",
+        "claude-fable-5-2"
+      ],
+      "turnos": [
+        {
+          "turno": 1,
+          "modelo": "gpt-6.1-sol",
+          "legible": true,
+          "paso": false,
+          "caracteres": 4916,
+          "elementos": 68
+        },
+        {
+          "turno": 2,
+          "modelo": "gemini-3.1-pro-preview",
+          "legible": true,
+          "paso": false,
+          "caracteres": 9889,
+          "elementos": 119
+        },
+        {
+          "turno": 3,
+          "modelo": "kimi-k3",
+          "legible": true,
+          "paso": false,
+          "caracteres": 14409,
+          "elementos": 170
+        },
+        {
+          "turno": 4,
+          "modelo": "claude-opus-5-5",
+          "legible": true,
+          "paso": false,
+          "caracteres": 18266,
+          "elementos": 206
+        },
+        {
+          "turno": 5,
+          "modelo": "claude-fable-5-2",
+          "legible": true,
+          "paso": false,
+          "caracteres": 22342,
+          "elementos": 248
+        }
+      ]
+    },
     "A": {
       "orden": 4,
       "secuencia": [
