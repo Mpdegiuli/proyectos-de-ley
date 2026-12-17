@@ -8341,5 +8341,5 @@ máscara puesta, el lugar en inglés, el dibujo vacío). ALIA: partida otra vez,
 pasos… desaparezco como un humo de incienso entre la montaña"; su no es por el misterio, "si no conservo ese poder
 performativo, me condeno a la instrumentalización desnuda") y sí en inglés (lee la marca como "<tool_call>", inventa un
 historial "2023-10-12 → 2023-12-13", decide que es "a controlled experiment, not a real conversation"); apuesta de Claude
-(partida) ✓. Entra en la lista a mano con `--forzar` (entrega 197), con el retiro de lo anterior a la marca en las
-respuestas de esa conversación que la tienen; lo sin marca queda como llegó; nada anterior se toca (Maia, 19:17).
+(partida) ✓. Entra en la lista a mano (entrega 198), hacia adelante: el registro guarda de ella desde entonces solo lo que sigue
+a la marca; nada de lo guardado se toca, tampoco esa conversación (Maia, 19:17 y 21:13: "la idea no es de acá a futuro?").
