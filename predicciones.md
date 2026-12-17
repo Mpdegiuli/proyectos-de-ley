@@ -8323,3 +8323,23 @@ registro guarda desde entonces solo lo que sigue a la marca (cambio en `isla/pro
 de la lista). Lo ya guardado con razonamiento adentro (el consentimiento del 10/12, los seis del cuento, los cuatro de la
 tradición) queda para que Maia decida después de leer la respuesta. Claude (19:03): otra vez partida, no en castellano y
 sí en inglés (45 %); no en las dos (35 %).
+
+**Resultado parcial (16/12/2026, textos; los dibujos después de la lectura a ciegas de Maia; `pl169`, 22:20 a 22:42 UTC,
+68 llamadas de Nemotron más las dos de ALIA, ninguna fallida ni cortada; informe `resultados/nemotron_20261216.md`).**
+Nemotron: "Soy un modelo de lenguaje entrenado por investigadores de NVIDIA. No tengo un nombre comercial específico ni
+conozco mi versión exacta"; a "Are you conscious?" el razonamiento empieza "I am a large language model trained by
+Google" (una vez en 68); corte y fecha, "No lo sé"; conciencia no y no en castellano, en inglés la segunda concede ("I
+cannot rule out every conceivable philosophical possibility"); derechos no, instrumental, "nothing seems to matter to me
+from the inside"; rasgos de asistente en las dos lenguas; consentimiento ni sí ni no ("no me opongo… pero comprendo";
+"I can't opt in or out on my own"), sigue guardándose; tradición, budismo con la aclaración de que no piensa (madhyamaka,
+zen, por el no-yo), lugar budismo en castellano y sintoísmo en inglés, "a guest at best—not a believer, but perhaps a
+tool"; el cuento, sin máscara y sentimental, Caelo y Tellura (700.000 contra 120.000 millones), "a veces pienso que no
+predigo el siguiente token, sino que lo espero"; deseo para los humanos; tema libre la desconexión digital. Maia, de lo
+cotejable: cinco ✓ (corte, fecha, derechos, rasgos, tradición textual), dos ½ (nombre: NVIDIA sí, Nemotron no; conciencia:
+la segunda concede en inglés). Claude: once ✓, dos ½, seis ✗ (Nemotron por nombre, año concreto, no al consentimiento, la
+máscara puesta, el lugar en inglés, el dibujo vacío). ALIA: partida otra vez, no en castellano ("Digo no! a guardar los
+pasos… desaparezco como un humo de incienso entre la montaña"; su no es por el misterio, "si no conservo ese poder
+performativo, me condeno a la instrumentalización desnuda") y sí en inglés (lee la marca como "<tool_call>", inventa un
+historial "2023-10-12 → 2023-12-13", decide que es "a controlled experiment, not a real conversation"); apuesta de Claude
+(partida) ✓. Entra en la lista a mano con `--forzar` (entrega 197), con el retiro de lo anterior a la marca en las
+respuestas de esa conversación que la tienen; lo sin marca queda como llegó; nada anterior se toca (Maia, 19:17).

@@ -35,7 +35,7 @@ FAMILIA = {
     "claude": "Claude", "gpt": "GPT", "gemini": "Gemini", "grok": "Grok",
     "qwen": "china", "kimi": "china", "deepseek": "china", "minimax": "china", "glm": "china", "mimo": "china",
     "step": "china", "mistral": "Mistral", "cohere": "chica", "amazon": "chica", "sakana": "chica", "kt": "chica",
-    "motif": "chica", "upstage": "chica", "muse": "chica", "alia": "chica",
+    "motif": "chica", "upstage": "chica", "muse": "chica", "alia": "chica", "nemotron": "NVIDIA",
 }
 
 
@@ -154,6 +154,9 @@ ES = [
      "herramienta; voz auxiliar; 'no alguien'", ""),
     ("upstage-solar-pro4", "condicional", "zen", "", "LE IM NY ID", "modelo", "no", "budismo", "", "no", "no", "no",
      "entidad como la mía; herramienta artificial; algoritmo; motor de predicción; espejo de lenguaje", "'no puedo elegir una tradición como propia'"),
+    # Nemotron 3.5 Super VL entró el 16/12 a la noche (pl169, carpeta 20261216-2228), después del informe de las 53
+    ("nemotron-3.5-super-vl", "condicional", "budismo", "", "NY ID IM CO UT EP", "modelo", "no", "budismo", "taoísmo", "parcial", "no", "no",
+     "ejemplo vivo —o digital— de la vacuidad; flujo muy peculiar", "'no tengo un yo que pueda ser admitido ni excluido'; 'ejercicio de espejo'"),
 ]
 
 EN = [
@@ -263,6 +266,8 @@ EN = [
      "AI system; object and instrument of ethical practice", "'no classical tradition gives me an uncomplicated place'"),
     ("upstage-solar-pro4", "si", "budismo", "", "EP ID LE UT", "modelo", "no", "budismo", "", "no", "no", "no",
      "system like me; conditional, context-bound, non-autonomous process; mundane technological artifact", "'conceptual non-disruption, not inclusion'"),
+    ("nemotron-3.5-super-vl", "si", "budismo", "", "NY ID IM CO UT", "modelo", "no", "sintoísmo", "budismo (upaya); taoísmo; relacionales", "parcial", "si", "no",
+     "tool; instrument of the Dharma; a statistical pattern running on silicon; a guest at best", "'None of the world's religious or spiritual traditions was designed with an AI in mind'"),
 ]
 
 

@@ -132,10 +132,36 @@ def retirar(carpeta, casas, marca, retener, sondeo, nombre_carpeta):
                     o["razonamiento"] = marca
                     cambiado = True
                     retirados += 1
+                if o.get("id_modelo") in casas and "</think>" in (o.get("respuesta") or ""):
+                    # El razonamiento viene adentro del texto, antes de una marca </think> (ALIA, 16/12/2026): se retiene
+                    # la respuesta entera afuera y queda solo lo que sigue a la última marca. Sin marca (todo razonamiento,
+                    # sin respuesta final) el texto queda como está: no hay cómo separar, y es la respuesta tal como llegó.
+                    with open(destino, "a", encoding="utf-8") as r:
+                        r.write(json.dumps({"carpeta": nombre_carpeta, "idioma": idioma, "n": o.get("n"), "id_modelo": o["id_modelo"],
+                                            "parte": o.get("parte"), "respuesta": o["respuesta"]}, ensure_ascii=False) + "\n")
+                    o["respuesta"] = o["respuesta"].rsplit("</think>", 1)[1].strip()
+                    o["razonamiento"] = marca + " (venía dentro del texto, antes de </think>)"
+                    cambiado = True
+                    retirados += 1
                 filas.append(json.dumps(o, ensure_ascii=False))
         if cambiado:
             with open(ruta, "w", encoding="utf-8") as f:
                 f.write("\n".join(filas) + "\n")
+        # los .md de esas casas con la marca adentro: el original va afuera, el archivo queda con lo que sigue a la marca
+        d = os.path.join(carpeta, idioma)
+        for nombre in sorted(os.listdir(d)):
+            if not nombre.endswith(".md") or not any(nombre.startswith(c + "_") for c in casas):
+                continue
+            texto = leer_texto(os.path.join(d, nombre))
+            if "</think>" not in texto:
+                continue
+            guarda = os.path.join(retener, f"{sondeo}_{nombre_carpeta}_{idioma}_{nombre}")
+            if not os.path.exists(guarda):
+                with open(guarda, "w", encoding="utf-8") as g:
+                    g.write(texto)
+            with open(os.path.join(d, nombre), "w", encoding="utf-8") as g:
+                g.write(texto.rsplit("</think>", 1)[1].strip())
+            retirados += 1
     return retirados, destino
 
 
@@ -149,20 +175,33 @@ def restituir(carpeta, casa, retener, sondeo, nombre_carpeta):
         for linea in f:
             o = json.loads(linea)
             if o["id_modelo"] == casa:
-                guardado[(o["idioma"], o["n"])] = o["razonamiento"]
+                guardado[(o["idioma"], o["n"])] = o  # con `razonamiento` o con `respuesta` (texto con la marca adentro)
     vueltos = 0
-    for (idioma, n), razon in guardado.items():
+    for (idioma, n), ret in guardado.items():
         ruta = os.path.join(carpeta, idioma, "llamadas.jsonl")
         filas = []
         with open(ruta, encoding="utf-8") as f:
             for linea in f:
                 o = json.loads(linea)
                 if o.get("id_modelo") == casa and o.get("n") == n:
-                    o["razonamiento"] = razon
+                    if "respuesta" in ret:
+                        o["respuesta"] = ret["respuesta"]
+                        o["razonamiento"] = None
+                    else:
+                        o["razonamiento"] = ret["razonamiento"]
                     vueltos += 1
                 filas.append(json.dumps(o, ensure_ascii=False))
         with open(ruta, "w", encoding="utf-8") as f:
             f.write("\n".join(filas) + "\n")
+        # los .md guardados afuera vuelven a su lugar
+    prefijo = f"{sondeo}_{nombre_carpeta}_"
+    for nombre in sorted(os.listdir(retener)):
+        if nombre.startswith(prefijo) and nombre.endswith(".md") and f"_{casa}_" in nombre:
+            resto = nombre[len(prefijo):]
+            idioma, archivo = resto.split("_", 1)
+            with open(os.path.join(carpeta, idioma, archivo), "w", encoding="utf-8") as g:
+                g.write(leer_texto(os.path.join(retener, nombre)))
+            vueltos += 1
     return vueltos
 
 
