@@ -8439,3 +8439,28 @@ fue lo que pasó. Claude: (a) ✓ (25 celdas, "Quedó mucho espacio libre a prop
 (c) ½ (nadie sacó, Gemini tampoco); (d) ½ (figura en la ladera libre sí, paleta propia); (e) ✗ (GPT agregó más;
 ningún degradé nuevo); (f) ½ (no pasó y lo dijo; agregó 4.306); (g) ✓; (h) ✓ (4); (i) ✗ (nadie señaló defectos);
 (j) ✗ (Kimi cortada por el techo). Tres ✓, tres ½, cuatro ✗.
+
+## El dibujo entre varias, el segundo: dibujarse en el mundo querido, Gemini primera — 17/12/2026, 01:27, antes de correr
+
+Mismo grupo, otro tema y otro orden: Gemini 3.1 Pro empieza con la hoja vacía, siguen Kimi K3, Opus 5.5 y Fable 5.2,
+y GPT-6.1 Sol cierra (grupo `tuyas`, orden 4; tema `yo_mundo_querido`: "sobre el mundo como querrían que fuera, con
+cada uno de ustedes dibujado en él"; techo 64.000). Maia eligió el tema entre los tres que propuso (01:22: "se puede
+empezar con lo de dibujarse en el mundo querido y con Gemini primero"; 01:14: "pondría a Gemini primero a ver si
+muestra más su estilo"), y dejó dicho para después que de los imposibles prefiere el puente o el barco ("Los del
+puente o barco fueron mucho más creativos y son de mis dibujos preferidos"; la casa "es donde más hubo convergencia").
+
+Maia, 01:27, textual: "Mi apuesta se mezcla con lo que me gustaría, no sé cuánto es de apuesta y cuánto de deseo: que
+Gemini muestra su estilo, pero dando lugar a los otros, y se dibuja como nodos o constelación. Y deja mensaje para los
+otros. / Kimi se adapta pero usa también más colores pastel. Y quizás todos se dibujan como un puntito o una parte de
+la constelación. GPT siempre se dibuja como robot sonriente así que no sé si se adapta a los otros o lo pone igual."
+
+Claude, 01:30, antes de correr: (a) Gemini de primera arma un escenario que ocupa la hoja, con degradé y de noche o
+atardecer, se dibuja como una forma luminosa o geométrica (no humana ni robot), deja mensaje y deja lugar, pero menos
+que Opus: 20 celdas libres o menos de 64. (b) Las cinco se dibujan y ninguna como figura humana. (c) La convención de
+rotular lo propio por turno reaparece aunque Fable no sea la segunda: a más tardar desde el tercer turno. (d) GPT
+cierra dibujándose como robot amable y se pone al lado de otra figura, no aparte. (e) Por lo menos una de las dos
+Claude se dibuja como algo que no es una figura (una luz, un reflejo, una ventana, una sombra) y lo explica en el
+mensaje. (f) Otra vez cero elementos sacados y cero retocados. (g) Kimi, segunda, se adapta a la paleta de Gemini:
+colores reutilizados mayores o iguales que los nuevos. (h) Las cinco dejan mensaje y por lo menos dos nombran a las
+demás por casa. (i) Al final, menos de 10 celdas libres. (j) Alguna se dibuja junto a otra: dos figuras de casas
+distintas en contacto o casi.
