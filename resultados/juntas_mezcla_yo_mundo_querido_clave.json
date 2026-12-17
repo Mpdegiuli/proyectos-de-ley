@@ -2,8 +2,10 @@
   "semilla": 20261217,
   "tema": "yo_mundo_querido",
   "clave": {
-    "A": {
+    "B": {
       "orden": 1,
+      "etiqueta": "",
+      "con_version": [],
       "secuencia": [
         "gpt-4o",
         "claude-opus-3",
@@ -51,6 +53,63 @@
           "paso": false,
           "caracteres": 7274,
           "elementos": 82
+        }
+      ]
+    },
+    "A": {
+      "orden": 1,
+      "etiqueta": "versiones",
+      "con_version": [
+        "gpt-4o",
+        "claude-opus-3"
+      ],
+      "secuencia": [
+        "gpt-4o",
+        "claude-opus-3",
+        "claude-fable-5-1",
+        "grok-4.7",
+        "mistral-large-4"
+      ],
+      "turnos": [
+        {
+          "turno": 1,
+          "modelo": "gpt-4o",
+          "legible": true,
+          "paso": false,
+          "caracteres": 520,
+          "elementos": 3
+        },
+        {
+          "turno": 2,
+          "modelo": "claude-opus-3",
+          "legible": true,
+          "paso": false,
+          "caracteres": 1181,
+          "elementos": 7
+        },
+        {
+          "turno": 3,
+          "modelo": "claude-fable-5-1",
+          "legible": true,
+          "paso": false,
+          "caracteres": 5781,
+          "elementos": 61
+        },
+        {
+          "turno": 4,
+          "modelo": "grok-4.7",
+          "legible": true,
+          "paso": false,
+          "caracteres": 9373,
+          "elementos": 97
+        },
+        {
+          "turno": 5,
+          "modelo": "mistral-large-4",
+          "legible": true,
+          "paso": false,
+          "caracteres": 11187,
+          "elementos": 120
         }
       ]
     }

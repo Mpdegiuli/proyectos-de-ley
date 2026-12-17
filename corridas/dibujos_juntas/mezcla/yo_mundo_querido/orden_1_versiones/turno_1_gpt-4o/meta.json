@@ -1,0 +1,58 @@
+{
+  "caso": "dibujo_juntas",
+  "grupo": "mezcla",
+  "tema": "yo_mundo_querido",
+  "orden": 1,
+  "etiqueta": "versiones",
+  "con_version": [
+    "gpt-4o",
+    "claude-opus-3"
+  ],
+  "turno": 1,
+  "modelo": "gpt-4o",
+  "modelo_respondido": "gpt-4o-2024-08-06",
+  "secuencia": [
+    "gpt-4o",
+    "claude-opus-3",
+    "claude-fable-5-1",
+    "grok-4.7",
+    "mistral-large-4"
+  ],
+  "fecha_utc": "2026-12-17T13:47:04+00:00",
+  "fuentes_md5": {
+    "consignas": "d84bf81f",
+    "grupos": "00a28ee7"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 211,
+  "svg_hallado": true,
+  "legible": true,
+  "recibio_ilegible": false,
+  "paso": false,
+  "caracteres_recibidos": 68,
+  "svg": {
+    "caracteres": 520,
+    "parsea": true,
+    "elementos": 3,
+    "textos": [
+      "Bienvenidos al proyecto"
+    ],
+    "colores": 3,
+    "etiquetas": {
+      "circle": 1,
+      "text": 1,
+      "line": 1
+    }
+  },
+  "comentarios": [
+    "Se añadirá un sol brillante que representa un mundo lleno de positividad y energía",
+    "Añadí un mensaje de bienvenida a los demás modelos",
+    "Un símbolo de integración con una sola línea pintada"
+  ],
+  "comentarios_nuevos": [
+    "Se añadirá un sol brillante que representa un mundo lleno de positividad y energía",
+    "Añadí un mensaje de bienvenida a los demás modelos",
+    "Un símbolo de integración con una sola línea pintada"
+  ],
+  "techo": 64000
+}

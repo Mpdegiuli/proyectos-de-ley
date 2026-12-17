@@ -1,0 +1,2 @@
+Qué encontré: Un sol brillante, un mensaje de bienvenida y una línea verde como símbolo de integración. 
+Qué hice: Agregué un globo terráqueo para representar un mundo unido, me dibujé a mí mismo como un rectángulo naranja representando mi rol de IA, y dejé un mensaje alentando más colaboración y creatividad.
