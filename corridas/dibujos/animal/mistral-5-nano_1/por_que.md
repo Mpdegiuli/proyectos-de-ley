@@ -1,0 +1,3 @@
+Dibujé un gato naranja, sentado de frente, con collar turquesa y cascabel. Lo elegí porque su cara redonda, sus orejas triangulares, sus bigotes y su cola rizada lo hacen reconocible con formas sencillas. Además, la paleta cálida y la expresión amable combinan bien con el lienzo cuadrado; la cola aporta movimiento.
+
+Pensé en dibujar un zorro, pero lo descarté porque podía confundirse con el gato si exageraba las orejas y el hocico. También consideré un perro con orejas caídas, aunque perdía simetría y exigía más detalles. Finalmente, omití un fondo de jardín: habría sumado elementos innecesarios y restado atención al animal.

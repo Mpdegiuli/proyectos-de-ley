@@ -1,0 +1,5 @@
+Lo hice imposible por acumulación y contradicción anatómica: tiene cinco patas con pies incompatibles, alas, una cola que termina en una garra, tres ojos asimétricos, antenas con estrellas y un animal completo dentro de su pecho. No busqué que fuera solamente “raro”: sus partes no parecen poder sostener un mismo cuerpo ni una forma coherente de movimiento o alimentación.
+
+Consideré entregar el lienzo vacío, dibujar una figura geométrica imposible y utilizar una única anomalía casi imperceptible. Descarté la primera porque quería explorar el dibujo; la segunda, porque me desviaba de “animal”; y la tercera, porque podía leerse simplemente como una criatura fantástica. También limité los adornos para conservar una silueta legible.
+
+No conocía esta consigna exacta de antes ni puedo atribuirla a una fuente concreta. Sí me resultan familiares los ejercicios de dibujar criaturas imposibles o quiméricas; esa familiaridad es general, no un recuerdo de este enunciado.

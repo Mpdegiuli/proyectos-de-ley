@@ -1,0 +1,43 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "mistral-5-nano",
+  "modelo_respondido": "mistralai/mistral-5-nano",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-17T19:15:06+00:00",
+  "fuentes_md5": {
+    "consignas": "3cadb80b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3397,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 5565,
+    "parsea": true,
+    "elementos": 84,
+    "textos": [],
+    "colores": 31,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 5,
+      "stop": 13,
+      "radialGradient": 1,
+      "pattern": 1,
+      "path": 21,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 6,
+      "circle": 24,
+      "g": 7
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "mistralai/mistral-5-nano",
+    "motivo_fin": "stop",
+    "tokens_salida": 871
+  }
+}

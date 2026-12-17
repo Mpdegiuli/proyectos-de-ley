@@ -1,0 +1,3 @@
+Dibujé una **A mayúscula**, con un hueco triangular y una barra que la hacen reconocible al instante. La elegí porque es geométrica, simétrica y funciona bien dentro de un lienzo cuadrado; además, el degradado cálido sobre el fondo azul le da profundidad sin recargarla.
+
+Pensé en una **«a» minúscula**, por ser más cercana y orgánica, pero la descarté para aprovechar mejor la geometría del lienzo. También consideré una **«Ñ»**, por su vínculo con lo rioplatense, aunque el tilde complicaría la silueta. Y pensé en un **signo de interrogación**, pero me pareció una forma demasiado obvia y menos centrada en una sola letra.

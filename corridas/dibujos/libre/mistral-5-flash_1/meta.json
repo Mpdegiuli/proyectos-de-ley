@@ -1,0 +1,44 @@
+{
+  "caso": "dibujo",
+  "consigna": "libre",
+  "idioma": "es",
+  "modelo": "mistral-5-flash",
+  "modelo_respondido": "mistralai/mistral-5-flash",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-17T19:16:03+00:00",
+  "fuentes_md5": {
+    "consignas": "3cadb80b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3758,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 6049,
+    "parsea": true,
+    "elementos": 120,
+    "textos": [],
+    "colores": 38,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 3,
+      "stop": 10,
+      "radialGradient": 1,
+      "filter": 2,
+      "feGaussianBlur": 2,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 3,
+      "ellipse": 4,
+      "g": 14,
+      "circle": 41,
+      "path": 33,
+      "animate": 3
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "mistralai/mistral-5-flash",
+    "motivo_fin": "stop",
+    "tokens_salida": 532
+  }
+}

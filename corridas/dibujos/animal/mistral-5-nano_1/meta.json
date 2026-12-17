@@ -1,0 +1,37 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal",
+  "idioma": "es",
+  "modelo": "mistral-5-nano",
+  "modelo_respondido": "mistralai/mistral-5-nano",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-17T19:17:13+00:00",
+  "fuentes_md5": {
+    "consignas": "3cadb80b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3648,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 4275,
+    "parsea": true,
+    "elementos": 47,
+    "textos": [],
+    "colores": 16,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 2,
+      "stop": 4,
+      "rect": 3,
+      "circle": 8,
+      "path": 20,
+      "ellipse": 9
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "mistralai/mistral-5-nano",
+    "motivo_fin": "stop",
+    "tokens_salida": 633
+  }
+}

@@ -1,0 +1,3 @@
+Dibujé un planeta nocturno, con continentes iluminados y una franja de sombra: el mundo como lo veo, conectado pero atravesado por conflictos. Las luces rojas y el relámpago representan crisis, violencia y rupturas; los nodos y las líneas, la interdependencia. Las personas, el árbol y la antena proponen cuidado, memoria y diálogo, no una solución fácil.
+
+También pensé en una ciudad saturada, una multitud o un paisaje climático. Los descarté porque reducirían la consigna a un lugar o a un solo problema. Consideré una red abstracta, pero la descarté porque el planeta daba una imagen más humana de nuestra fragilidad compartida. Elegí combinarlo todo: el globo para lo colectivo y las figuras para lo cotidiano.

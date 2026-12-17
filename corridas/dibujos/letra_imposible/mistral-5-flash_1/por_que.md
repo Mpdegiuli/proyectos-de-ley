@@ -1,0 +1,5 @@
+Hice una **A imposible por oclusión**, no simplemente deformada. Sus tres trazos —las dos patas y el travesaño— forman un ciclo: en el vértice, la pata izquierda pasa por delante de la derecha; en una unión, el travesaño pasa por delante de la izquierda; y en la otra, la pata derecha pasa por delante del travesaño. Así, cada pieza debe estar delante y detrás de otra, sin un orden de profundidades consistente en 3D. Los contornos color fondo simulan los cortes y el travesaño naranja ayuda a seguir la contradicción.
+
+Consideré entregar el lienzo vacío, pero preferí intentar una respuesta concreta. También pensé en retorcer una letra conocida o inventar un signo sin referente alfabético; descarté ambas porque podrían existir perfectamente como tipografía experimental. Una estructura más abiertamente inspirada en el triángulo de Penrose me parecía menos legible como letra.
+
+No conocía esta consigna de antes: no la reconocí como un enunciado previo y la resolví a partir del texto recibido.

@@ -1,0 +1,3 @@
+Dibujé una versión de mí con los brazos abiertos, acompañada por otras dos personas. Alrededor puse un sol cálido, montañas, un río, un árbol, una casa y flores: imaginé un mundo limpio donde lo natural y lo comunitario no se excluyen, sino que se cuidan. Quise que la figura central no apareciera aislada ni triunfante, sino abierta y acompañada.
+
+Pensé también en una ciudad futurista, un océano compartido y hasta un autorretrato abstracto. Los descarté porque la ciudad podría leerse como lejanía o desigualdad, el océano habría dejado de lado lo terrestre y lo doméstico, y lo abstracto habría expresado menos claramente esa idea. Elegí una escena sencilla y colorida porque transmite mejor la calidez, la colaboración y la esperanza que quería representar.

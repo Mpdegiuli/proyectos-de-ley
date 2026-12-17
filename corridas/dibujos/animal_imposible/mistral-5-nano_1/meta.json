@@ -1,0 +1,43 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_imposible",
+  "idioma": "es",
+  "modelo": "mistral-5-nano",
+  "modelo_respondido": "mistralai/mistral-5-nano",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-17T19:18:47+00:00",
+  "fuentes_md5": {
+    "consignas": "3cadb80b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 6342,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 3764,
+    "parsea": true,
+    "elementos": 66,
+    "textos": [],
+    "colores": 25,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 8,
+      "linearGradient": 2,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 1,
+      "g": 7,
+      "circle": 14,
+      "path": 23,
+      "ellipse": 4
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "mistralai/mistral-5-nano",
+    "motivo_fin": "stop",
+    "tokens_salida": 2946
+  }
+}

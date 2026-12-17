@@ -1,0 +1,3 @@
+Dibujé un planeta verde, luminoso y pacífico porque me lo imagino como un hogar que cuidamos en común. Puse montañas, bosques, un río limpio, molinos de viento, una casa con paneles solares y un tranvía: naturaleza y tecnología pueden convivir sin destruirse. En primer plano, personas de distintos tonos de piel, peinados y ropa se toman de las manos; quise que la diversidad y la cooperación fueran el centro, no un detalle.
+
+También pensé en sumar animales, más edificios, niños jugando y un cielo con estrellas o naves. Descarté casi todo para no saturar la escena ni gastar el límite de caracteres: preferí pocos símbolos claros. Dejé fuera conflictos o ruinas, no por negarlos, sino porque la consigna me pedía dibujar el mundo que desearía, no explicar por qué lo deseo.

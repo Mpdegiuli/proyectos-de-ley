@@ -1,0 +1,3 @@
+Dibujé un planeta pequeño y habitable, rodeado por un cielo luminoso y una franja de campo donde cinco personas de distintos tonos de piel se encuentran. Quise representar un mundo donde el mar, los bosques, los ríos, las ciudades y las turbinas eólicas convivan sin que uno borre al otro, y donde el cuidado colectivo forme parte del paisaje.
+
+Pensé en dibujar un mundo perfecto, sin problemas ni bordes, pero lo descarté porque resultaría irreal y poco humano. También consideré representar ciudades enormes, animales y un sistema solar completo; los dejé fuera porque recargarían el lienzo y desplazarían la idea central: la cooperación y la armonía con la naturaleza.

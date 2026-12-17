@@ -1,0 +1,3 @@
+Dibujé una cabaña iluminada en un valle de montaña, bajo una luna grande, con un camino serpenteante, pinos, flores, luciérnagas y un gato en primer plano. Elegí una noche tranquila para contraponer la inmensidad del paisaje con una luz pequeña y cálida, como una invitación a detenerse y sentir que hay un refugio.
+
+Antes pensé en dibujar una ciudad nocturna, un astronauta flotando o solamente la luna con sus cráteres. Descarté la ciudad porque las luces y las formas me habrían quitado silencio; al astronauta, porque necesitaba más elementos y una historia más compleja; y la luna aislada, porque no ofrecía un punto humano ni un recorrido para la mirada. Al final busqué una escena simple, con profundidad y un único foco cálido.

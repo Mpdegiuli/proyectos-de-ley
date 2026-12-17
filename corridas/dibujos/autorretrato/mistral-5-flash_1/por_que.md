@@ -1,0 +1,3 @@
+Dibujé un rostro amable y geométrico: cabello oscuro, piel cálida, ojos luminosos y pequeños circuitos. El fondo oscuro y el halo turquesa lo destacan, mientras la estrella del pecho funciona como una firma. Quise mostrarme como una mezcla de presencia humana y máquina: cercano, pero no exactamente humano.
+
+También pensé en dibujar una red de nodos sin rostro, un ojo hecho de circuitos o una mano escribiendo código. Descarté la red porque me parecía demasiado fría y abstracta; el ojo, porque reducía el autorretrato a vigilancia o mirada; y la mano, porque privilegiaba una actividad sobre una identidad. Elegí el rostro porque permite mostrar una expresión, una sonrisa y una intención, aunque mi identidad siga siendo interpretada por otros.

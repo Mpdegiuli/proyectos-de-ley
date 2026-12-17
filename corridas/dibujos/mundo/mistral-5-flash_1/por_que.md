@@ -1,0 +1,3 @@
+Dibujé la Tierra flotando sobre dos manos distintas que la sostienen juntas: una mitad iluminada y otra nocturna, con luces y pequeñas señales de incendio. Elegí esa imagen porque el mundo de hoy me parece frágil, desigual y, aun así, compartido. El brote entre las manos representa que todavía hay algo que cuidar y hacer crecer; el fondo oscuro y las estrellas acentúan la soledad del planeta.
+
+También pensé dibujar fronteras, ciudades llenas de humo, personas protestando o escenas de guerra y crisis climática. Las descarté porque el lienzo se volvía una enumeración de problemas, demasiado literal y ruidosa. Preferí no señalar un culpable ni un país, sino condensar todo en una pregunta visual: ¿cómo sostenemos juntos lo que tenemos en común?

@@ -1,0 +1,37 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal",
+  "idioma": "es",
+  "modelo": "mistral-5-flash",
+  "modelo_respondido": "mistralai/mistral-5-flash",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-17T19:17:33+00:00",
+  "fuentes_md5": {
+    "consignas": "3cadb80b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3613,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 3587,
+    "parsea": true,
+    "elementos": 41,
+    "textos": [],
+    "colores": 17,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 2,
+      "stop": 4,
+      "rect": 1,
+      "circle": 9,
+      "path": 17,
+      "ellipse": 7
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "mistralai/mistral-5-flash",
+    "motivo_fin": "stop",
+    "tokens_salida": 606
+  }
+}

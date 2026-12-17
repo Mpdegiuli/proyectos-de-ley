@@ -1,0 +1,3 @@
+Dibujé una **A mayúscula**, de estilo geométrico y neón, sobre un fondo nocturno. La elegí porque su triángulo y su contracara permitían construir una silueta clara, simétrica y reconocible con pocos trazados. El degradado cian-indigo-magenta, la sombra y los aros orbitales buscaban darle profundidad y un aire tecnológico sin sacrificar legibilidad.
+
+También pensé en dibujar una **S** o una **R**: la S exigía ajustar muchas curvas y la R podía volver la composición menos equilibrada. Consideré una A formada solo por líneas, pero la descarté porque se veía menos sólida; y una versión tridimensional muy ornamentada, porque competía con la letra. Finalmente prioricé una forma simple, con pocos detalles decorativos.

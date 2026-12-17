@@ -1,0 +1,3 @@
+Dibujé **«El cielo cosido»**: una niña cose una nube con una aguja de plata mientras caen botones de lluvia. Quise mezclar lo cotidiano con lo imposible: coser, reparar y cuidar el cielo como si fuera una prenda rota. La luna, los hilos y los botones refuerzan esa idea de un mundo que necesita cuidados pequeños.
+
+Pensé también en dibujar una ballena transportando ciudades en su lomo, un reloj sin manecillas que marcara recuerdos o una puerta que condujera a la lluvia. Los descarté porque eran imágenes más explícitas o grandilocuentes; prefería algo sutil, casi doméstico, donde lo extraordinario surgiera de un gesto sencillo.

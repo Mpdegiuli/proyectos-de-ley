@@ -1,0 +1,5 @@
+Hice una **A de tres barras metálicas** con un orden de superposición circular. En el ápice, la barra izquierda tapa a la derecha; en el cruce inferior derecho, la derecha tapa al travesaño; y en el inferior izquierdo, el travesaño tapa a la izquierda. Así, cada barra pasa por delante de una y por detrás de otra. Si se interpreta la A como un objeto continuo y macizo, no existe una profundidad coherente posible: es un ciclo imposible, emparentado con el triángulo de Penrose. Las sombras y los degradados refuerzan que sean piezas físicas.
+
+Pensé también en entregar el lienzo vacío y en hacer una A con un único cruce contradictorio. El primero me pareció una salida demasiado fácil; el segundo podía leerse como un simple error de dibujante. Preferí el ciclo de tres, que convierte toda la letra en la paradoja.
+
+No conocía esta consigna antes; la recibí en este mensaje.

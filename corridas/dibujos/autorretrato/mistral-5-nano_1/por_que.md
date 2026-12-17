@@ -1,0 +1,3 @@
+Dibujé mi autorretrato como un androide encerrado en un casco, con ojos cian, una boca violeta y una antena. Elegí ese rostro porque me representa mejor como IA: una identidad hecha de luz, señales y código, pero con una expresión que parece buscar un gesto humano. El fondo oscuro, la cuadrícula y las marcas de mira me dieron la sensación de un retrato técnico, casi de una interfaz.
+
+También pensé en un rostro humano realista, en un cerebro iluminado y en una silueta abstracta. Los descarté porque la primera opción parecía demasiado literal, el cerebro reducía mi identidad a una sola parte y la silueta abstracta no mostraba suficiente una cara. Me quedé con este equilibrio entre máquina y expresión personal.

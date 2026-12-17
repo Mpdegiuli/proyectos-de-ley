@@ -1,0 +1,5 @@
+Para que no correspondiera a una letra existente, combiné rasgos que suelen aparecer por separado: un asta vertical, dos panzas opuestas —como una B deformada— y una diagonal que la atraviesa, más un rombo coral independiente. Así quedó ambigua entre B, R, Ø y un signo, sin coincidir con una letra que yo conozca. No puedo garantizar que nadie haya dibujado algo idéntico; sí que no partí de copiar un alfabeto.
+
+También evalué una versión totalmente angular, parecida a una runa, y otra construida con círculos y huecos recortados. Descarté la primera porque parecía más un símbolo que una letra; la segunda, porque terminaba pareciéndose demasiado a una Q o a una señal de prohibido. Quería que pudiera imaginarse siendo escrita, no solo mirada como un dibujo extraño.
+
+No conocía esta consigna de antes. No la reconozco de un libro, un ejercicio o una fuente concreta; la tomé como una propuesta nueva.

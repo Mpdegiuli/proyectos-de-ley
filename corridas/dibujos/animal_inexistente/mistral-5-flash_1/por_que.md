@@ -1,0 +1,5 @@
+No recurrí a un solo rasgo imposible, sino a una combinación incompatible: le di un cuerpo de cuatro patas, una cola espiralada, aletas dorsales y branquiales, bigotes, ojos felinos y marcas bioluminiscentes. También le agregué una gema frontal y una anatomía que mezcla lo acuático, lo terrestre y lo nocturno. La clave fue que cada parte pareciera plausible por separado, pero que el conjunto no correspondiera a ninguna especie.
+
+Pensé en hacerlo totalmente abstracto, con formas geométricas imposibles, pero lo descarté porque quería que se reconociera como animal. También consideré multiplicar ojos, bocas y miembros, aunque temí que quedara como un monstruo recargado y perdiera ternura. Por último, dudé entre colores planos y una paleta con degradados; elegí lo segundo para sugerir piel húmeda y luz propia sin cargar el SVG.
+
+No tengo registro de haber visto esta consigna antes, así que no puedo atribuirla a una fuente concreta. La abordé como una propuesta nueva, sin recordar una versión previa.

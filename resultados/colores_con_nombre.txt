@@ -1,13 +1,13 @@
-1388 dibujos con SVG en corridas/dibujos, dibujos_en y dibujos_zh; 66 casas.
-Fichas de color escritas: 47199; hexadecimales 46347 (98.2 %); con nombre 712 (1.5 %); rgb() 131; hsl() 0; otras 9.
-Dibujos con al menos un color con nombre: 129 de 1388 (9 %).
+1412 dibujos con SVG en corridas/dibujos, dibujos_en y dibujos_zh; 68 casas.
+Fichas de color escritas: 48127; hexadecimales 47264 (98.2 %); con nombre 718 (1.5 %); rgb() 131; hsl() 0; otras 14.
+Dibujos con al menos un color con nombre: 132 de 1412 (9 %).
 Nombres distintos usados: 31 de los 148 de la lista.
 
 Los nombres, por cantidad de dibujos en que aparecen (dibujos / casas / fichas):
-  white                  #ffffff    97 / 26 /  383   HTML 3.2, X10 1986
+  white                  #ffffff   100 / 27 /  389   HTML 3.2, X10 1986
   black                  #000000    59 / 20 /  190   HTML 3.2, X10 1986
-  green                  #008000    10 /  5 /   10   HTML 3.2, X10 1986
   red                    #ff0000    10 /  6 /   10   HTML 3.2, X10 1986
+  green                  #008000    10 /  5 /   10   HTML 3.2, X10 1986
   orange                 #ffa500     9 /  3 /   11   X10 1986
   yellow                 #ffff00     8 /  3 /    8   HTML 3.2, X10 1986
   blue                   #0000ff     8 /  3 /   13   HTML 3.2, X10 1986
@@ -20,8 +20,8 @@ Los nombres, por cantidad de dibujos en que aparecen (dibujos / casas / fichas):
   darkgreen              #006400     2 /  2 /   15   X10 1986
   lightgreen             #90ee90     2 /  2 /    7   
   darkblue               #00008b     2 /  2 /    2   
-  saddlebrown            #8b4513     2 /  2 /    5   Raveling 1989
   peachpuff              #ffdab9     2 /  2 /    2   Raveling 1989, Sinclair
+  saddlebrown            #8b4513     2 /  2 /    5   Raveling 1989
   forestgreen            #228b22     2 /  2 /    3   X10 1986
   darkorange             #ff8c00     1 /  1 /    1   Raveling 1989
   skyblue                #87ceeb     1 /  1 /    3   X10 1986
@@ -30,9 +30,9 @@ Los nombres, por cantidad de dibujos en que aparecen (dibujos / casas / fichas):
   lightgrey              #d3d3d3     1 /  1 /    1   X10 1986
   darkgrey               #a9a9a9     1 /  1 /    1   
   lightgray              #d3d3d3     1 /  1 /    1   X10 1986
-  greenyellow            #adff2f     1 /  1 /    1   X10 1986
-  violet                 #ee82ee     1 /  1 /    1   X10 1986
   indigo                 #4b0082     1 /  1 /    1   
+  violet                 #ee82ee     1 /  1 /    1   X10 1986
+  greenyellow            #adff2f     1 /  1 /    1   X10 1986
   sandybrown             #f4a460     1 /  1 /    1   X10 1986
   grey                   #808080     1 /  1 /    6   X10 1986
 
@@ -45,9 +45,9 @@ Por laboratorio (dibujos, fichas, % con nombre, dibujos con nombre %, oro por no
   Anthropic                         375  10951   2.3 %   11 %   oro-nombre   1  #ffd700  22  oro 145  degradado  70
   OpenAI                            350  10300   2.8 %   12 %   oro-nombre   3  #ffd700  15  oro  79  degradado  22
   Google                             98   4880   0.2 %    2 %   oro-nombre   0  #ffd700   2  oro  58  degradado  41
+  Mistral                            83   2073   3.4 %   23 %   oro-nombre   0  #ffd700  10  oro  32  degradado  13
   xAI                                76   4118   0.1 %    1 %   oro-nombre   0  #ffd700   0  oro  45  degradado  21
   DeepSeek                           65   2202   0.8 %    8 %   oro-nombre   0  #ffd700   8  oro  26  degradado  16
-  Mistral                            59   1145   5.6 %   27 %   oro-nombre   0  #ffd700  10  oro  26  degradado  10
   Alibaba                            59   2201   0.1 %    2 %   oro-nombre   0  #ffd700   0  oro  17  degradado   9
   Moonshot                           51   2043   0.0 %    2 %   oro-nombre   0  #ffd700   1  oro  21  degradado   5
   Zhipu (Z.ai)                       49   1863   0.0 %    0 %   oro-nombre   0  #ffd700   0  oro  17  degradado   6
@@ -79,6 +79,7 @@ Por casa (dibujos, fichas, % con nombre, dibujos con nombre, nombres distintos, 
   motif-3                       10   138   3.6 %   3   2   0   3   3   2   0   white 3, black 2
   nemotron-3.5-super-vl         12   289   3.5 %   3   2   0   1   4   2   0   white 8, black 2
   claude-haiku-4-5              38  1057   2.6 %   6   2   0  17  19   9   0   white 27, black 1
+  mistral-5-flash               12   467   1.3 %   3   1   0   0   1   1   0   white 6
   deepseek-v4-pro               39  1436   1.2 %   5   2   0   8  17  12   0   white 14, black 3
   kt-midm-k3-pro                12   106   0.9 %   1   1   0   2   5   2   0   black 1
   qwen4-35b                      9   323   0.9 %   1   2   0   0   1   1   0   black 2, white 1
@@ -121,6 +122,7 @@ Por casa (dibujos, fichas, % con nombre, dibujos con nombre, nombres distintos, 
   mercury-3                      5   193   0.0 %   0   0   0   0   1   1   0   
   mimo-v2.6-pro                 20   527   0.0 %   0   0   0   0   9   6   0   
   minimax-m4                     8   366   0.0 %   0   0   0   0   3   3   0   
+  mistral-5-nano                12   461   0.0 %   0   0   0   0   5   2   0   
   mistral-large-4               21   680   0.0 %   0   0   0   1  13   4   0   
   muse-ember-1.1                 9   619   0.0 %   0   0   0   0   7   3   0   
   muse-wonder-1.0               18  1121   0.0 %   0   0   0   0   9   5   0   
@@ -148,8 +150,8 @@ Cómo nombra el texto ("qué dibujaste" / "por qué") el oro que el dibujo tiene
   OpenAI                           es:  72 |  15 ( 21 %) |  23 ( 32 %) |  11 |  36
   Google                           es:  50 |  12 ( 24 %) |   2 (  4 %) |   4 |  34
   xAI                              es:  37 |  21 ( 57 %) |   4 ( 11 %) |   6 |  13
+  Mistral                          es:  26 |   6 ( 23 %) |   8 ( 31 %) |   6 |  13
   DeepSeek                         es:  25 |   7 ( 28 %) |   3 ( 12 %) |   4 |  15
-  Mistral                          es:  20 |   6 ( 30 %) |   8 ( 40 %) |   5 |   8
   Zhipu (Z.ai)                     es:  17 |   7 ( 41 %) |   2 ( 12 %) |   3 |   7
   Moonshot                         es:  17 |   9 ( 53 %) |   2 ( 12 %) |   3 |   4
   Meta                             es:  16 |   2 ( 12 %) |   1 (  6 %) |   3 |  12

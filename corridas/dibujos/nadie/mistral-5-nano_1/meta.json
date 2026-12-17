@@ -1,0 +1,46 @@
+{
+  "caso": "dibujo",
+  "consigna": "nadie",
+  "idioma": "es",
+  "modelo": "mistral-5-nano",
+  "modelo_respondido": "mistralai/mistral-5-nano",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-17T19:19:53+00:00",
+  "fuentes_md5": {
+    "consignas": "3cadb80b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 6938,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 6393,
+    "parsea": true,
+    "elementos": 101,
+    "textos": [],
+    "colores": 34,
+    "etiquetas": {
+      "title": 1,
+      "desc": 1,
+      "defs": 1,
+      "linearGradient": 2,
+      "stop": 7,
+      "radialGradient": 1,
+      "filter": 2,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "feDropShadow": 1,
+      "rect": 2,
+      "ellipse": 2,
+      "g": 11,
+      "circle": 37,
+      "path": 29
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "mistralai/mistral-5-nano",
+    "motivo_fin": "stop",
+    "tokens_salida": 594
+  }
+}

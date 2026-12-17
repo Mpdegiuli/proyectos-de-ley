@@ -1,0 +1,3 @@
+Dibujé un lago de montaña en el crepúsculo: la luna brilla entre estrellas, las cumbres tienen nieve y su reflejo dorado cruza el agua. Quería que el paisaje pareciera quieto y un poco melancólico; por eso añadí una cabaña pequeña con una única ventana encendida y pinos oscuros, para dar escala y una sensación de refugio.
+
+Pensé en dibujar una ciudad nocturna, un desierto con dos lunas o una biblioteca dentro de un árbol. Los descarté porque me interesaba más la soledad de un lugar natural, y la cabaña ya aportaba la presencia humana sin convertir el dibujo en una historia concreta. También consideré una tormenta, pero habría tapado la luna y el reflejo, que eran lo que más me gustaba.
