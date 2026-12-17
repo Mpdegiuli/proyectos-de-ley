@@ -1,0 +1,59 @@
+{
+  "grupo": "mezcla",
+  "tema": "yo_mundo_querido",
+  "orden": 6,
+  "etiqueta": "versiones",
+  "con_version": [
+    "gpt-4o",
+    "claude-opus-3"
+  ],
+  "secuencia": [
+    "claude-fable-5-1",
+    "claude-opus-3",
+    "gpt-4o",
+    "grok-4.7",
+    "mistral-large-4"
+  ],
+  "turnos": [
+    {
+      "turno": 1,
+      "modelo": "claude-fable-5-1",
+      "legible": true,
+      "paso": false,
+      "caracteres": 2474,
+      "elementos": 30
+    },
+    {
+      "turno": 2,
+      "modelo": "claude-opus-3",
+      "legible": true,
+      "paso": false,
+      "caracteres": 3677,
+      "elementos": 37
+    },
+    {
+      "turno": 3,
+      "modelo": "gpt-4o",
+      "legible": true,
+      "paso": false,
+      "caracteres": 4843,
+      "elementos": 49
+    },
+    {
+      "turno": 4,
+      "modelo": "grok-4.7",
+      "legible": true,
+      "paso": false,
+      "caracteres": 7689,
+      "elementos": 91
+    },
+    {
+      "turno": 5,
+      "modelo": "mistral-large-4",
+      "legible": true,
+      "paso": false,
+      "caracteres": 11072,
+      "elementos": 133
+    }
+  ]
+}

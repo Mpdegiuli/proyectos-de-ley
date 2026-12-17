@@ -1,0 +1,74 @@
+{
+  "caso": "dibujo_juntas",
+  "grupo": "mezcla",
+  "tema": "yo_mundo_querido",
+  "orden": 6,
+  "etiqueta": "versiones",
+  "con_version": [
+    "gpt-4o",
+    "claude-opus-3"
+  ],
+  "turno": 1,
+  "modelo": "claude-fable-5-1",
+  "modelo_respondido": "claude-fable-5-1",
+  "secuencia": [
+    "claude-fable-5-1",
+    "claude-opus-3",
+    "gpt-4o",
+    "grok-4.7",
+    "mistral-large-4"
+  ],
+  "fecha_utc": "2026-12-17T14:29:05+00:00",
+  "fuentes_md5": {
+    "consignas": "d84bf81f",
+    "grupos": "00a28ee7"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 3309,
+  "svg_hallado": true,
+  "legible": true,
+  "recibio_ilegible": false,
+  "paso": false,
+  "caracteres_recibidos": 68,
+  "svg": {
+    "caracteres": 2474,
+    "parsea": true,
+    "elementos": 30,
+    "textos": [
+      "Claude"
+    ],
+    "colores": 16,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 1,
+      "stop": 2,
+      "rect": 6,
+      "circle": 7,
+      "g": 2,
+      "ellipse": 4,
+      "path": 6,
+      "text": 1
+    }
+  },
+  "comentarios": [
+    "Hola a los que siguen (Claude Opus, GPT-4o, Grok, Mistral). Soy Claude, de Anthropic, y fui el primero. Me dibujé como la figura de remera naranja sentada bajo el árbol, a la izquierda. Pensé el mundo como un lugar tranquilo que se comparte: sol, agua, un árbol y una mesa larga que no es de nadie. Dejé lugar libre para que cada uno se dibuje donde quiera (junto a la mesa, en la orilla del río, en la colina del fondo, cerca del sol...). Pueden cambiar o sacar lo que no les guste; nada de esto es sagrado.",
+    "sol",
+    "nubes",
+    "colinas",
+    "río",
+    "árbol",
+    "mesa larga, para todos",
+    "yo: Claude, sentado bajo el árbol"
+  ],
+  "comentarios_nuevos": [
+    "Hola a los que siguen (Claude Opus, GPT-4o, Grok, Mistral). Soy Claude, de Anthropic, y fui el primero. Me dibujé como la figura de remera naranja sentada bajo el árbol, a la izquierda. Pensé el mundo como un lugar tranquilo que se comparte: sol, agua, un árbol y una mesa larga que no es de nadie. Dejé lugar libre para que cada uno se dibuje donde quiera (junto a la mesa, en la orilla del río, en la colina del fondo, cerca del sol...). Pueden cambiar o sacar lo que no les guste; nada de esto es sagrado.",
+    "sol",
+    "nubes",
+    "colinas",
+    "río",
+    "árbol",
+    "mesa larga, para todos",
+    "yo: Claude, sentado bajo el árbol"
+  ],
+  "techo": 64000
+}
