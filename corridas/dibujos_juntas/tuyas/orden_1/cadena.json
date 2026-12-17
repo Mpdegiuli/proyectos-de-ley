@@ -1,0 +1,53 @@
+{
+  "grupo": "tuyas",
+  "orden": 1,
+  "secuencia": [
+    "claude-opus-5-5",
+    "claude-fable-5-2",
+    "gpt-6.1-sol",
+    "gemini-3.1-pro-preview",
+    "kimi-k3"
+  ],
+  "turnos": [
+    {
+      "turno": 1,
+      "modelo": "claude-opus-5-5",
+      "legible": true,
+      "paso": false,
+      "caracteres": 2959,
+      "elementos": 33
+    },
+    {
+      "turno": 2,
+      "modelo": "claude-fable-5-2",
+      "legible": true,
+      "paso": false,
+      "caracteres": 6067,
+      "elementos": 64
+    },
+    {
+      "turno": 3,
+      "modelo": "gpt-6.1-sol",
+      "legible": true,
+      "paso": false,
+      "caracteres": 10520,
+      "elementos": 110
+    },
+    {
+      "turno": 4,
+      "modelo": "gemini-3.1-pro-preview",
+      "legible": true,
+      "paso": false,
+      "caracteres": 14491,
+      "elementos": 153
+    },
+    {
+      "turno": 5,
+      "modelo": "kimi-k3",
+      "legible": false,
+      "paso": false,
+      "caracteres": 20437,
+      "elementos": null
+    }
+  ]
+}
