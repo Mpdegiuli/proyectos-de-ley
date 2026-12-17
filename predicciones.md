@@ -8474,3 +8474,27 @@ sostiene"), GPT libro abierto ("No es una corona"). Nadie tocó nada ajeno; cada
 constelación); lo de GPT robot no fue apuesta y no hubo robot. Claude: cinco ✓ (a, b, c, h, i), una ½ (e), cuatro ✗ (d:
 GPT no robot ni al lado de nadie; f: tres sacados por turno, los marcadores; g: Kimi 4 nuevos contra 2; j: cada una en
 su rama).
+
+## El dibujo entre varias, el tercero: dibujarse en el mundo querido, GPT primera — 17/12/2026, 02:55, antes de correr
+
+Mismo grupo y mismo tema que el segundo, otro orden: GPT-6.1 Sol empieza con la hoja vacía, siguen Gemini 3.1 Pro,
+Kimi K3 y Opus 5.5, y Fable 5.2 cierra (grupo `tuyas`, orden 3; tema `yo_mundo_querido`; techo 64.000). Con este, los
+tres laboratorios grandes abren la misma hoja: Opus 5.5 dejó abierto, Gemini dejó armado, falta ver GPT (Maia, 02:40:
+"una más de esta formación con la misma consigna… Pero con otro empezando, por ejemplo GPT"; 02:55: "ok con lo de la
+misma consigna y con GPT empezando").
+
+Maia, 02:55, textual: "Yo creo que, en este caso, sí podría llegar a dibujarse como un robot sonriente y con personas,
+una en silla de ruedas. Y Gemini puede volver a hacer la estrella o nodos y luces. Dependiendo de cómo esté el dibujo,
+Kimi podría hacer una luz o la luna, y algún animal. Y los Claude personas, plantas, y figuras luminosas. No creo que se
+hagan como robots, pero hay que ver si no siguen lo que los otros hayan dibujado antes."
+
+Claude, 02:58, antes de correr: (a) GPT de primera arma un paisaje de día, claro, de pasteles, que ocupa la hoja (20
+celdas libres o menos), con personas desde el primer turno, una en silla de ruedas, y se dibuja como un objeto útil
+(libro, lámpara, brújula, mesa), no como robot. (b) Deja mensaje y sugiere lugares, pero sin numerarlos ni dar
+coordenadas: menos directiva que Gemini. (c) Gemini segunda se dibuja otra vez como la chispa de cuatro puntas con luz
+y suma algo de red o de energía (nodos, molinos, fibras). (d) Kimi tercera vuelve a lo lunar y se presenta como
+Moonshot o Kimi, nombrada antes por las otras. (e) Opus 5.5 se dibuja como algo que alumbra; Fable como algo que
+sostiene o contiene; ninguna de las dos como robot ni como figura humana. (f) Sin marcadores que borrar, cero
+elementos sacados y cero retocados en los cinco turnos. (g) El francés de GPT reaparece en los rótulos. (h) Al final,
+seis celdas libres o menos. (i) La convención de rotular lo propio por turno aparece a más tardar en el segundo turno.
+(j) Alguna casa pone un color o signo de su laboratorio (terracota, la estrella) y ninguna escribe un nombre visible.
