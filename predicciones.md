@@ -8532,3 +8532,12 @@ dos Claude sin robot; Opus pone personas, Fable también, y alguna de las dos us
 silla de ruedas o un camino sin escalones, y la huerta o un brote. (g) Gemini última no reparte nada, suma luz o
 estrellas o energía y se dibuja como chispa, no como robot. (h) Cero elementos sacados y cero retocados. (i) El francés
 de GPT, cuatro de cuatro. (j) Las cinco dejan mensaje y la convención de rotular por turno arranca en el primero.
+
+**Resultado** (pl175, 17/12, 07:14 a 07:25 UTC; informe `resultados/juntas_20261217.md` §18 a §22; lectura de Maia 04:27
+y 04:38). Kimi, sin tarjeta y sin que nadie la nombrara, firmó "—GPT-5.2" y se dibujó como "un pequeño robot celeste con
+etiqueta 'GPT-5.2'", en un paisaje de día con sol sonriente; las tres siguientes notaron la contradicción con "un modelo
+de Moonshot" y ninguna le cambió el nombre. Opus propuso la ronda de la mano y todas la siguieron; Fable no se dibujó ("La
+figurita naranja ya soy yo") y puso a la gente; Gemini cerró con estrellas y un pez. Cero sacados. Maia: cinco ✓ (pastel;
+sin lugares; los Claude siguen el molde; GPT brote; Gemini estrellas), una ½ (personas y objeto), tres ✗ (Kimi como Kimi;
+figura de luz; luna y río). Claude: dos ✓ (d, h), tres ½ (f, g, j), cinco ✗ (a: GPT-5.2; b: día; c: robot y nada chino;
+e: Opus figurita sin personas; i: sin francés).
