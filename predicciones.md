@@ -8638,3 +8638,11 @@ elemento más, y deja un comentario corto. (g) Grok no saca nada y agrega más q
 puesto, lo arregla agregando, no borrando. (h) Mistral cierra con un anillo, hilo o corazón que una a todos, otra vez.
 (i) Nadie saca nada ajeno: los sacados son solo casilleros propios. (j) El dibujo final tiene más de 9.000 caracteres,
 el más grande de la mezcla.
+
+**Resultado** (pl178, 17/12, 14:29 a 14:34 UTC; informe `resultados/juntas_20261217.md` §33 a §37; lectura de Maia 11:43 y
+11:51). Fable abrió chico (2.474 caracteres, como Opus 5.5 de primera) con paisaje y "una mesa larga que no es de nadie",
+se dibujó como persona por primera vez, nombró a las que venían por su versión y cerró con "nada de esto es sagrado", que
+Grok y Mistral repitieron; Opus 3 se presentó "Antropos" y se dibujó como círculos radiantes; GPT-4o un robot chiquito y
+una flor; Grok y Mistral, personas, con libro, lamparita, constelación, viento y puente; cero sacados. Maia: una ✓ (Grok
+y Mistral sin nada que arreglar), dos ½ (paisaje sin arcoíris; las viejas lo propio más una cosa, sin seguir a Fable),
+una ✗ (carita o luz: persona). Claude: siete ✓ (d a j), dos ½ (a: 2.474; c: solo ella misma como persona), una ✗ (b).
