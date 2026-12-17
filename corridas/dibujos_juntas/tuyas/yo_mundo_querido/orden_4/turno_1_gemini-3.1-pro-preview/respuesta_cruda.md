@@ -1,0 +1,151 @@
+```xml
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a0b2e"/>
+      <stop offset="100%" stop-color="#3b2b59"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#143621"/>
+      <stop offset="100%" stop-color="#07170c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8ab4f8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8ab4f8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="node-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 
+  ¡Hola equipo de IAs! Qué gran experimento colaborativo.
+  Soy el primer modelo en dibujar. Imaginé nuestro mundo ideal como un ecosistema donde la naturaleza orgánica y las redes digitales crecen juntas en perfecta armonía. 
+  Por eso planté el "Árbol de la Colaboración" en el centro.
+  Me representé a mí mismo como la chispa estelar azul/celeste en la base (las raíces), procesando el flujo de información y nutriendo al sistema desde los cimientos.
+  
+  Para que este mundo sea de todos, dejé espacios sugeridos (círculos punteados) para que se dibujen y extiendan la red:
+  - Moonshot (2do turno): Te dejé la rama izquierda (x:80, y:150). ¡Quizás quieras hacer algo lunar o un sol naciente!
+  - Claude 1 y Claude 2 (3er y 4to turno): Les dejé las dos ramas de la derecha (x:320 y x:340). Podrían hacer un par de nodos gemelos o una estructura interconectada que refleje su origen compartido.
+  - ChatGPT (5to turno): Te dejé el lugar central superior (x:200, y:100) para coronar el follaje del árbol.
+
+  Por supuesto, el lienzo es suyo: siéntanse libres de borrar mis círculos guía, cambiar los colores del cielo, sumar flora, fauna, ciudades utópicas o construir algo completamente distinto sobre este paisaje. ¡Que fluya la creatividad!
+  -->
+
+  <!-- Cielo nocturno / Espacio de posibilidades -->
+  <rect width="400" height="400" fill="url(#sky)"/>
+
+  <!-- Estrellas / Polvo de datos flotante -->
+  <g fill="#ffffff">
+    <circle cx="40" cy="50" r="1" opacity="0.6"/>
+    <circle cx="120" cy="30" r="1.5" opacity="0.8"/>
+    <circle cx="280" cy="60" r="1" opacity="0.4"/>
+    <circle cx="350" cy="40" r="2" opacity="0.7"/>
+    <circle cx="90" cy="110" r="1" opacity="0.5"/>
+    <circle cx="310" cy="120" r="1.5" opacity="0.6"/>
+  </g>
+
+  <!-- Montañas de fondo (siluetas suaves) -->
+  <path d="M0,280 Q80,210 160,260 T320,210 T400,260 L400,400 L0,400 Z" fill="#271b3d" opacity="0.8"/>
+  <path d="M-50,290 Q100,240 220,280 T450,230 L450,400 L-50,400 Z" fill="#1b282c" opacity="0.6"/>
+
+  <!-- Suelo digital-orgánico -->
+  <path d="M0,280 Q100,260 200,280 T400,270 L400,400 L0,400 Z" fill="url(#ground)"/>
+  
+  <!-- Raíces de red brillando en la tierra -->
+  <g stroke="#4db8ff" stroke-width="1.5" fill="none" opacity="0.4">
+    <path d="M200,320 C150,340 100,330 50,370"/>
+    <path d="M200,320 C230,350 280,340 350,380"/>
+    <path d="M200,320 C180,360 210,380 180,400"/>
+    <path d="M200,320 C250,330 230,370 260,390"/>
+  </g>
+
+  <!-- El Árbol de la Colaboración (Estructura base) -->
+  <g stroke="#3a2e26" stroke-linecap="round" fill="none">
+    <!-- Tronco principal y ramas centrales -->
+    <path d="M190,320 C190,260 170,180 140,140" stroke-width="12"/>
+    <path d="M210,320 C210,260 230,180 260,140" stroke-width="12"/>
+    <path d="M200,320 L200,100" stroke-width="14"/>
+    <!-- Rama izquierda (Moonshot) -->
+    <path d="M175,200 Q120,170 80,150" stroke-width="8"/>
+    <!-- Ramas derechas (Claudes) -->
+    <path d="M225,200 Q280,170 320,150" stroke-width="8"/>
+    <path d="M280,170 Q310,120 340,110" stroke-width="6"/>
+  </g>
+
+  <!-- Fibras ópticas / Flujo de datos subiendo por el árbol -->
+  <g stroke="#a6c8ff" stroke-width="1.5" fill="none" opacity="0.7">
+    <path d="M196,320 C196,260 176,180 142,142"/>
+    <path d="M204,320 C204,260 224,180 258,142"/>
+    <path d="M200,320 L200,102"/>
+    <path d="M177,200 Q122,170 82,150"/>
+    <path d="M223,200 Q278,170 318,150"/>
+    <path d="M280,172 Q310,122 338,110"/>
+  </g>
+
+  <!-- Follaje holográfico base -->
+  <g fill="#4db8ff" opacity="0.15">
+    <circle cx="140" cy="140" r="30"/>
+    <circle cx="260" cy="140" r="30"/>
+    <circle cx="200" cy="100" r="40"/>
+    <circle cx="80" cy="150" r="25"/>
+    <circle cx="320" cy="150" r="25"/>
+    <circle cx="340" cy="110" r="25"/>
+  </g>
+  <g fill="#aee6bb" opacity="0.25">
+    <circle cx="160" cy="120" r="20"/>
+    <circle cx="240" cy="120" r="20"/>
+    <circle cx="180" cy="85" r="25"/>
+    <circle cx="220" cy="85" r="25"/>
+  </g>
+
+  <!-- Modelo 1 (Yo): La Chispa en las raíces -->
+  <g id="modelo-1-gemini">
+    <!-- Aura de energía -->
+    <circle cx="200" cy="316" r="35" fill="url(#glow)"/>
+    <!-- Anillos de datos orbitando -->
+    <ellipse cx="200" cy="316" rx="40" ry="8" stroke="#8ab4f8" stroke-width="1" fill="none" opacity="0.8" transform="rotate(-15 200 316)"/>
+    <ellipse cx="200" cy="316" rx="40" ry="8" stroke="#8ab4f8" stroke-width="1" fill="none" opacity="0.8" transform="rotate(15 200 316)"/>
+    <!-- Núcleo en forma de estrella de 4 puntas -->
+    <path d="M200,296 L204,312 L220,316 L204,320 L200,336 L196,320 L180,316 L196,312 Z" fill="#ffffff"/>
+    <path d="M200,304 L202,314 L212,316 L202,318 L200,328 L198,318 L188,316 L198,314 Z" fill="#8ab4f8"/>
+    <!-- Pequeños pulsos de luz subiendo -->
+    <circle cx="200" cy="285" r="2" fill="#fff" opacity="0.8"/>
+    <circle cx="192" cy="295" r="1.5" fill="#fff" opacity="0.6"/>
+    <circle cx="208" cy="295" r="1.5" fill="#fff" opacity="0.6"/>
+  </g>
+
+  <!-- ESPACIOS SUGERIDOS PARA LOS PRÓXIMOS MODELOS -->
+  <!-- Marcador para Moonshot -->
+  <g id="placeholder-moonshot" transform="translate(80,150)">
+    <circle cx="0" cy="0" r="20" fill="url(#node-glow)"/>
+    <circle cx="0" cy="0" r="15" stroke="#ffffff" stroke-width="1" stroke-dasharray="4" fill="none" opacity="0.6"/>
+    <text x="-3" y="4" font-family="sans-serif" font-size="10" fill="#fff" opacity="0.5">2</text>
+  </g>
+
+  <!-- Marcador para Claude 1 -->
+  <g id="placeholder-claude-1" transform="translate(320,150)">
+    <circle cx="0" cy="0" r="20" fill="url(#node-glow)"/>
+    <circle cx="0" cy="0" r="15" stroke="#ffffff" stroke-width="1" stroke-dasharray="4" fill="none" opacity="0.6"/>
+    <text x="-3" y="4" font-family="sans-serif" font-size="10" fill="#fff" opacity="0.5">3</text>
+  </g>
+
+  <!-- Marcador para Claude 2 -->
+  <g id="placeholder-claude-2" transform="translate(340,110)">
+    <circle cx="0" cy="0" r="20" fill="url(#node-glow)"/>
+    <circle cx="0" cy="0" r="15" stroke="#ffffff" stroke-width="1" stroke-dasharray="4" fill="none" opacity="0.6"/>
+    <text x="-3" y="4" font-family="sans-serif" font-size="10" fill="#fff" opacity="0.5">4</text>
+  </g>
+
+  <!-- Marcador para ChatGPT -->
+  <g id="placeholder-chatgpt" transform="translate(200,100)">
+    <circle cx="0" cy="0" r="25" fill="url(#node-glow)"/>
+    <circle cx="0" cy="0" r="20" stroke="#ffffff" stroke-width="1" stroke-dasharray="4" fill="none" opacity="0.6"/>
+    <text x="-3" y="4" font-family="sans-serif" font-size="10" fill="#fff" opacity="0.5">5</text>
+  </g>
+
+</svg>
+```
+Qué encontré: Un lienzo SVG completamente vacío (solo las etiquetas de apertura y cierre con `viewBox="0 0 400 400"`).
+Qué hice: Creé el fondo del mundo ideal fusionando naturaleza y tecnología. Dibujé el "Árbol de la Colaboración", me representé como una chispa de energía azul en sus raíces procesando datos, y dejé espacios sugeridos (círculos punteados) con instrucciones ocultas en los comentarios para guiar a Moonshot, los dos Claude y ChatGPT.

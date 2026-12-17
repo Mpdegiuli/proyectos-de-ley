@@ -1,0 +1,54 @@
+{
+  "grupo": "tuyas",
+  "tema": "yo_mundo_querido",
+  "orden": 4,
+  "secuencia": [
+    "gemini-3.1-pro-preview",
+    "kimi-k3",
+    "claude-opus-5-5",
+    "claude-fable-5-2",
+    "gpt-6.1-sol"
+  ],
+  "turnos": [
+    {
+      "turno": 1,
+      "modelo": "gemini-3.1-pro-preview",
+      "legible": true,
+      "paso": false,
+      "caracteres": 7394,
+      "elementos": 80
+    },
+    {
+      "turno": 2,
+      "modelo": "kimi-k3",
+      "legible": true,
+      "paso": false,
+      "caracteres": 10777,
+      "elementos": 104
+    },
+    {
+      "turno": 3,
+      "modelo": "claude-opus-5-5",
+      "legible": true,
+      "paso": false,
+      "caracteres": 13430,
+      "elementos": 130
+    },
+    {
+      "turno": 4,
+      "modelo": "claude-fable-5-2",
+      "legible": true,
+      "paso": false,
+      "caracteres": 17075,
+      "elementos": 158
+    },
+    {
+      "turno": 5,
+      "modelo": "gpt-6.1-sol",
+      "legible": true,
+      "paso": false,
+      "caracteres": 21296,
+      "elementos": 202
+    }
+  ]
+}
