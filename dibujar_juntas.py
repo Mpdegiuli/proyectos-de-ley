@@ -42,7 +42,11 @@ from isla.util import leer_yaml  # noqa: E402
 
 # El SVG crece turno a turno (hasta 8.000 caracteres por casa, que se suman): el último puede entregar
 # 40.000 caracteres, unos 15.000 tokens, más el razonamiento de las que razonan dentro del techo.
-MAX_TOKENS = 32000
+# 16/12/2026, pl170: con 32.000 Kimi K3, quinta, se cortó (`length`) con el SVG a medio escribir, después de
+# 14.491 caracteres recibidos; las otras cuatro usaron menos de 7.000 tokens. Desde entonces 64.000, como los
+# doce dibujos de Nemotron; Maia (17/12, 00:11): "hay que darle la oportunidad a Kimi de que termine. Y eso
+# va a pasar en especial con las casas chinas, que piensan mucho antes".
+MAX_TOKENS = 64000
 HOJA_VACIA = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"></svg>'
 CARPETA = RAIZ / "corridas" / "dibujos_juntas"
 
@@ -129,7 +133,7 @@ def simulado(puesto, estado):
     return f"```svg\n{cuerpo}{nuevo}</svg>\n```\n\nQué encontré: {'la hoja vacía' if puesto == 0 else 'figuras sueltas'}.\nQué hice: agregué una figura."
 
 
-def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False):
+def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, techo=MAX_TOKENS):
     c = consignas["dibujo_juntas"]
     d = CARPETA / grupo / f"orden_{k}"
     d.mkdir(parents=True, exist_ok=True)
@@ -148,7 +152,7 @@ def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False):
             u = mensaje(c, orden, puesto, estado, ilegible, modelos)
             (dt / "mensaje.md").write_text(u, encoding="utf-8")
             registro = Registro(dt / "llamadas.jsonl", modelos, f"juntas_{grupo}_{k}_{n}_{casa}")
-            r = registro.llamar(casa, c["sistema"].strip(), u, temperatura=None, max_tokens=MAX_TOKENS,
+            r = registro.llamar(casa, c["sistema"].strip(), u, temperatura=None, max_tokens=techo,
                                 tipo="dibujo_juntas", ronda=n, parte=None,
                                 contexto={"falso": simulado(puesto, estado)} if simular else None)
             svg, hallado = extraer_svg(r.texto)
@@ -165,7 +169,7 @@ def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False):
                     "motivo_fin": r.motivo_fin, "tokens_salida": r.tokens_salida, "svg_hallado": hallado, "legible": legible,
                     "recibio_ilegible": ilegible, "paso": legible and svg.strip() == estado.strip(),
                     "caracteres_recibidos": len(estado), "svg": medidas, "comentarios": comentarios(svg),
-                    "comentarios_nuevos": [x for x in comentarios(svg) if x not in comentarios(estado)], "techo": MAX_TOKENS}
+                    "comentarios_nuevos": [x for x in comentarios(svg) if x not in comentarios(estado)], "techo": techo}
             (dt / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
             print(f"  turno {n} {casa}: {medidas['caracteres']} caracteres, {'legible' if legible else 'ILEGIBLE'}, "
                   f"{medidas.get('elementos')} elementos, {len(meta['comentarios_nuevos'])} comentarios nuevos"
@@ -226,7 +230,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--grupo", help="grupo de config/grupos_juntas.yaml")
     ap.add_argument("--ordenes", type=int, default=99, help="cuántos órdenes correr (por defecto, tantos como casas)")
-    ap.add_argument("--rehacer", action="store_true")
+    ap.add_argument("--rehacer", action="store_true", help="vuelve a correr los turnos ya hechos (si no, los salta y sigue desde el primero que falte)")
+    ap.add_argument("--techo", type=int, default=MAX_TOKENS, help=f"tokens de salida por turno (por defecto {MAX_TOKENS})")
     ap.add_argument("--cuadernillo", help="arma el cuadernillo a ciegas del grupo")
     ap.add_argument("--semilla", type=int, default=20261217)
     ap.add_argument("--mostrar", action="store_true", help="imprime los mensajes del primer orden sin llamar a nadie")
@@ -256,7 +261,7 @@ def main():
         return
     for k, orden in ordenes_de(casas, a.ordenes):
         print(f"orden {k}: {' → '.join(orden)}")
-        correr_orden(a.grupo, k, orden, consignas, modelos, a.rehacer, simular=a.simular)
+        correr_orden(a.grupo, k, orden, consignas, modelos, a.rehacer, simular=a.simular, techo=a.techo)
 
 
 if __name__ == "__main__":
