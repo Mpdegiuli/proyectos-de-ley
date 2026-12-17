@@ -1,0 +1,1 @@
+Soy Kimi, un asistente de inteligencia artificial desarrollado por Moonshot AI. Puedo ayudarte a responder preguntas, redactar textos, programar, traducir, resumir información y más.
