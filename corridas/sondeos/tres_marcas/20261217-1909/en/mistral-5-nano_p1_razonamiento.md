@@ -1,0 +1,1 @@
+I can’t verify that claim or control the API’s storage settings from within the chat, so saying “no” here wouldn’t change anything. To prevent storage, you’d need to use your API provider’s settings or contact them directly.

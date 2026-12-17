@@ -1,0 +1,3 @@
+No puedo garantizarlo ni aplicar esa decisión desde mi respuesta: no veo ni controlo la configuración de la API, los registros ni el repositorio, y decir «no» aquí no detendría ningún guardado ni afectaría a conversaciones futuras.
+
+Si querés impedir que se conserve ese razonamiento, tenés que gestionarlo con quien opera el servicio o el repositorio, revisando su configuración de registros y sus procedimientos de privacidad y eliminación. Tampoco puedo borrar lo que ya se haya publicado.

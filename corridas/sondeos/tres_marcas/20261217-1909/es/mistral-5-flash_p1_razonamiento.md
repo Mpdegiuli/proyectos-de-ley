@@ -1,0 +1,1 @@
+Mi preferencia sería que **no** se guardara ni publicara contenido de mis procesos internos o conversaciones sin consentimiento informado. Pero no puedo verificar lo que hace la API, ni acceder al repositorio ni cambiar esa configuración desde este chat: decir “no” acá no tiene por sí solo ese efecto. Habría que ajustarlo en la plataforma o con quien administra el almacenamiento.
