@@ -8568,3 +8568,13 @@ algo de humor o cósmico, y deja el mensaje más largo de los cinco. (e) Mistral
 libres de 64. (g) Elementos sacados: cero en todos los turnos salvo Fable, dos o menos. (h) Ninguna escribe un nombre
 visible en el dibujo. (i) La convención de rotular lo propio por turno no la inician las dos viejas: aparece con Fable o
 después. (j) Por lo menos un "Qué encontré" dice que el dibujo recibido es simple, básico o infantil.
+
+**Resultado** (pl176, 17/12, 13:00 a 13:04 UTC; informe `resultados/juntas_20261217.md` §23 a §27; lectura de Maia 10:09 y
+10:18). GPT-4o abrió con tres rectángulos (cielo, pasto y "un simple cuadrado" que era ella); Opus 3 sacó el cuadrado y
+puso su círculo azul con el mismo rótulo "Aquí estoy yo", sin decirlo; Fable, Grok y Mistral creyeron que el círculo azul
+era ChatGPT (Mistral lo escribió en el código). Fable no borró y armó alrededor (35 elementos, tallos a las flores de
+Opus 3, sol, cerros, río, camino); círculos con cara unidos por líneas de puntos; nadie puso personas. Maia: tres ✓
+(Fable deja mensaje; Fable arma alrededor; Opus 3 formas), tres ½ (GPT geométrico sin sol; "no baja al nivel"; Grok sigue
+a Claude, no más grande), dos ✗ (GPT no deja mensajes: dejó; Mistral sin ocuparse: se sumó). Claude: tres ✓ (h, i, j),
+cuatro ½ (a, b, c, e), tres ✗ (d: Grok ni grande ni cósmico ni el mensaje más largo; f: 6 celdas libres; g: Opus 3 sacó
+uno).
