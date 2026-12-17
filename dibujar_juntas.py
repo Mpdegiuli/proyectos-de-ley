@@ -82,7 +82,8 @@ def presentar(casas, c, modelos, con_version=()):
         if casa in con_version:  # la versión va dentro del paréntesis: "Claude (de Anthropic, Estados Unidos; la versión Claude 3 Opus, de 2024)"
             n = f"{base[:-1]}; {c['versiones'][casa]})" if base.endswith(")") else f"{base} ({c['versiones'][casa]})"
         if base in bases and (bases[-1] != base or nombres[-1] != n):  # la misma casa otra vez, salvo repetición idéntica y seguida (eso se agrupa, "dos Claude"): "otro Claude (…)" (Maia, 10:33: "y otro modelo de Claude")
-            n = ("otro modelo de" + n[len("un modelo de"):]) if n.startswith("un modelo de") else f"otro {n}"
+            # "otro modelo Claude (…)", no "otro Claude": Maia (10:40), "otro Claude puede parecer que es el mismo modelo chiquito"
+            n = ("otro modelo de" + n[len("un modelo de"):]) if n.startswith("un modelo de") else f"otro modelo {n}"
         nombres.append(n)
         bases.append(base)
     # Se agrupan solo las repeticiones consecutivas ("dos Claude"), para que el orden en que dibujan se conserve

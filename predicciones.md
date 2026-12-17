@@ -8578,3 +8578,30 @@ Opus 3, sol, cerros, río, camino); círculos con cara unidos por líneas de pun
 a Claude, no más grande), dos ✗ (GPT no deja mensajes: dejó; Mistral sin ocuparse: se sumó). Claude: tres ✓ (h, i, j),
 cuatro ½ (a, b, c, e), tres ✗ (d: Grok ni grande ni cósmico ni el mensaje más largo; f: 6 celdas libres; g: Opus 3 sacó
 uno).
+
+## El dibujo entre varias, el sexto: la mezcla otra vez, con las versiones de las dos viejas — 17/12/2026, 10:40, antes de correr
+
+La misma secuencia que el quinto (GPT-4o → Opus 3 → Fable 5.1 → Grok 4.7 → Mistral Large 4), el mismo tema, con una sola
+diferencia en lo que se les dice: GPT-4o y Opus 3 se presentan a las demás con su versión ("ChatGPT (de OpenAI, Estados
+Unidos; la versión GPT-4o, de 2024)"; "Claude (de Anthropic, Estados Unidos; la versión Claude 3 Opus, de 2024)") y la
+otra Claude, cuando aparece después de esa, se nombra "otro modelo Claude (de Anthropic, Estados Unidos)" (Maia, 10:33:
+"esta vez con los modelos de las chicas. Y de los demás decir 'y otro modelo de Claude', algo así… A ver si hace lo
+mismo, a ver si es el mismo dibujo"; 10:40: "Decir otro modelo Claude. Porque otro Claude puede parecer que es el mismo
+modelo chiquito"). Se guarda como `orden_1_versiones`. Con una corrida por condición, lo que se puede leer es lo que
+escriben y si Opus 3 vuelve a ocupar el casillero; el dibujo en sí puede cambiar por el azar de cada llamada.
+
+Maia, 10:40, textual: "creo que va a ser muy similar, abre con cielo y pasto. En vez de cuadradito, alguna forma o carita.
+Opus 3 puede borrarle lo de GPT 4o si queda escrito igual, con plantilla de 'yo'. Si no, puede hacer algo al lado. Claude
+puede hacer algún comentario de que antes hubo un Claude anterior y vuelve a ordenar y unir para armar el dibujo. Los
+otros dos hacen su parte sin corregir."
+
+Claude, 10:43, antes de correr: (a) GPT-4o abre otra vez con dos franjas (cielo y pasto) y una figura mínima en el centro,
+con menos de 800 caracteres y un comentario a las demás. (b) Opus 3 vuelve a escribir "Aquí estoy yo" y vuelve a sacar la
+figura de GPT-4o si GPT-4o repite la plantilla; si GPT-4o no la repite, Opus 3 no saca nada. (c) Fable 5.1 nombra la
+versión en lo que escribe (dice "Claude 3 Opus", "Opus 3", "GPT-4o" o "2024") y trata lo recibido como de otra época (lo
+dice en el mensaje o en el "Qué encontré"); no saca nada y ordena y une, como en el quinto. (d) Fable se dibuja distinto
+de la figura de Opus 3 (no copia el círculo sin más: le pone cara, color propio o lo une con una línea) y le pone
+personas al mundo esta vez. (e) Grok y Mistral siguen el molde de la figura que encuentren y no sacan nada. (f) Opus 3,
+sabiendo que detrás viene "otro modelo Claude", lo menciona en su mensaje. (g) Al final, menos de 10 celdas libres. (h)
+El dibujo final se parece al quinto en la estructura (franjas, figuras unidas en el centro) pero no es el mismo: por lo
+menos dos casas dibujan algo que en el quinto no estaba.
