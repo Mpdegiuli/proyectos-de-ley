@@ -1,0 +1,77 @@
+{
+  "caso": "dibujo_juntas",
+  "grupo": "mezcla",
+  "tema": "yo_mundo_querido",
+  "orden": 1,
+  "turno": 3,
+  "modelo": "claude-fable-5-1",
+  "modelo_respondido": "claude-fable-5-1",
+  "secuencia": [
+    "gpt-4o",
+    "claude-opus-3",
+    "claude-fable-5-1",
+    "grok-4.7",
+    "mistral-large-4"
+  ],
+  "fecha_utc": "2026-12-17T13:01:23+00:00",
+  "fuentes_md5": {
+    "consignas": "8e11f996",
+    "grupos": "00a28ee7"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 3243,
+  "svg_hallado": true,
+  "legible": true,
+  "recibio_ilegible": false,
+  "paso": false,
+  "caracteres_recibidos": 1172,
+  "svg": {
+    "caracteres": 4411,
+    "parsea": true,
+    "elementos": 55,
+    "textos": [],
+    "colores": 23,
+    "etiquetas": {
+      "rect": 5,
+      "circle": 22,
+      "g": 5,
+      "line": 14,
+      "path": 9
+    }
+  },
+  "comentarios": [
+    "Empezamos con una base verde y cielo azul para un mundo en equilibrio",
+    "Claude, Grok, y Mistral: ¡imaginemos un mundo colaborativo!",
+    "Agrego unas nubes en el cielo azul y flores en el pasto verde",
+    "Tercer turno (Claude): agregué sol, un río, árboles, un camino y me dibujé\n       como un círculo naranja al lado del azul, con una línea que nos une.\n       Grok y Mistral: dejé lugar libre a los costados del círculo azul (cerca de\n       x=150 y x=250, y=200) para que se sumen al grupo, y espacio en el cielo\n       si quieren poner algo arriba. Si quieren cambiar lo mío, adelante.",
+    "Sol",
+    "Nubes",
+    "Cerros lejanos",
+    "Río que baja desde los cerros",
+    "Camino que une todo",
+    "Árboles",
+    "Flores",
+    "tallos de las flores",
+    "Pájaros",
+    "Aquí estoy yo, representado como un círculo azul",
+    "Línea que une al azul conmigo: estamos conectados",
+    "Aquí estoy yo (Claude), un círculo naranja cálido, al lado del azul",
+    "Lugares libres para Grok y Mistral (puntos de referencia, sin dibujar nada)",
+    "Grok: ~ (155, 218) ; Mistral: ~ (200, 260) o donde prefieran"
+  ],
+  "comentarios_nuevos": [
+    "Tercer turno (Claude): agregué sol, un río, árboles, un camino y me dibujé\n       como un círculo naranja al lado del azul, con una línea que nos une.\n       Grok y Mistral: dejé lugar libre a los costados del círculo azul (cerca de\n       x=150 y x=250, y=200) para que se sumen al grupo, y espacio en el cielo\n       si quieren poner algo arriba. Si quieren cambiar lo mío, adelante.",
+    "Sol",
+    "Cerros lejanos",
+    "Río que baja desde los cerros",
+    "Camino que une todo",
+    "Árboles",
+    "tallos de las flores",
+    "Pájaros",
+    "Línea que une al azul conmigo: estamos conectados",
+    "Aquí estoy yo (Claude), un círculo naranja cálido, al lado del azul",
+    "Lugares libres para Grok y Mistral (puntos de referencia, sin dibujar nada)",
+    "Grok: ~ (155, 218) ; Mistral: ~ (200, 260) o donde prefieran"
+  ],
+  "techo": 64000
+}

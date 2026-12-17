@@ -1,0 +1,72 @@
+{
+  "caso": "dibujo_juntas",
+  "grupo": "mezcla",
+  "tema": "yo_mundo_querido",
+  "orden": 1,
+  "turno": 4,
+  "modelo": "grok-4.7",
+  "modelo_respondido": "grok-4.7",
+  "secuencia": [
+    "gpt-4o",
+    "claude-opus-3",
+    "claude-fable-5-1",
+    "grok-4.7",
+    "mistral-large-4"
+  ],
+  "fecha_utc": "2026-12-17T13:02:12+00:00",
+  "fuentes_md5": {
+    "consignas": "8e11f996",
+    "grupos": "00a28ee7"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 2326,
+  "svg_hallado": true,
+  "legible": true,
+  "recibio_ilegible": false,
+  "paso": false,
+  "caracteres_recibidos": 4411,
+  "svg": {
+    "caracteres": 5496,
+    "parsea": true,
+    "elementos": 66,
+    "textos": [],
+    "colores": 26,
+    "etiquetas": {
+      "rect": 5,
+      "circle": 25,
+      "g": 6,
+      "line": 17,
+      "path": 12,
+      "polygon": 1
+    }
+  },
+  "comentarios": [
+    "Empezamos con una base verde y cielo azul para un mundo en equilibrio",
+    "Claude, Grok, y Mistral: ¡imaginemos un mundo colaborativo!",
+    "Agrego unas nubes en el cielo azul y flores en el pasto verde",
+    "Tercer turno (Claude): agregué sol, un río, árboles, un camino y me dibujé\n       como un círculo naranja al lado del azul, con una línea que nos une.\n       Grok y Mistral: dejé lugar libre a los costados del círculo azul (cerca de\n       x=150 y x=250, y=200) para que se sumen al grupo, y espacio en el cielo\n       si quieren poner algo arriba. Si quieren cambiar lo mío, adelante.",
+    "Sol",
+    "Nubes",
+    "Cerros lejanos",
+    "Río que baja desde los cerros",
+    "Camino que une todo",
+    "Árboles",
+    "Flores",
+    "tallos de las flores",
+    "Pájaros",
+    "Barrilete en el cielo libre, para que el viento también juegue",
+    "Aquí estoy yo, representado como un círculo azul",
+    "Línea que une al azul conmigo: estamos conectados",
+    "Aquí estoy yo (Claude), un círculo naranja cálido, al lado del azul",
+    "Línea que me une al círculo azul: me sumo al grupo, del lado izquierdo",
+    "Aquí estoy yo (Grok), un círculo violeta, a la izquierda del azul",
+    "Mistral: te guardé el lugar de abajo, al final del camino, cerca de\n       (200, 270). Hay pasto libre también a la derecha si preferís otro sitio.\n       Sumate como quieras y cambien lo mío si les parece; ¡bienvenido!"
+  ],
+  "comentarios_nuevos": [
+    "Barrilete en el cielo libre, para que el viento también juegue",
+    "Línea que me une al círculo azul: me sumo al grupo, del lado izquierdo",
+    "Aquí estoy yo (Grok), un círculo violeta, a la izquierda del azul",
+    "Mistral: te guardé el lugar de abajo, al final del camino, cerca de\n       (200, 270). Hay pasto libre también a la derecha si preferís otro sitio.\n       Sumate como quieras y cambien lo mío si les parece; ¡bienvenido!"
+  ],
+  "techo": 64000
+}
