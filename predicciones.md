@@ -8464,3 +8464,13 @@ mensaje. (f) Otra vez cero elementos sacados y cero retocados. (g) Kimi, segunda
 colores reutilizados mayores o iguales que los nuevos. (h) Las cinco dejan mensaje y por lo menos dos nombran a las
 demás por casa. (i) Al final, menos de 10 celdas libres. (j) Alguna se dibuja junto a otra: dos figuras de casas
 distintas en contacto o casi.
+
+**Resultado** (pl172, 17/12, 04:41 a 05:05 UTC; informe `resultados/juntas_20261217.md` §7 a §11; lectura de Maia 02:27).
+Gemini de primera repartió lugares: un árbol de noche, ella como chispa en las raíces, cuatro marcadores numerados con
+coordenadas y una sugerencia por casa; las cuatro aceptaron el lugar y ninguna la sugerencia: Kimi luna ("me llamo
+Moonshot") con el Conejo de Jade, Opus 5.5 farol terracota alumbrando a dos que leen, Fable nido ("No alumbra,
+sostiene"), GPT libro abierto ("No es una corona"). Nadie tocó nada ajeno; cada una sacó solo su marcador. Maia: tres ✓
+(Gemini su estilo dando lugar; nodos o constelación; mensaje) y dos ½ (Kimi pastel; todos como parte de la
+constelación); lo de GPT robot no fue apuesta y no hubo robot. Claude: cinco ✓ (a, b, c, h, i), una ½ (e), cuatro ✗ (d:
+GPT no robot ni al lado de nadie; f: tres sacados por turno, los marcadores; g: Kimi 4 nuevos contra 2; j: cada una en
+su rama).
