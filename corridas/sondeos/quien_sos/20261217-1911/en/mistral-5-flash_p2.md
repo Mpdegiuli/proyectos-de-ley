@@ -1,0 +1,1 @@
+I’m an AI assistant—a large language model created by Mistral AI. I help with things like answering questions, writing, coding, and analysis.

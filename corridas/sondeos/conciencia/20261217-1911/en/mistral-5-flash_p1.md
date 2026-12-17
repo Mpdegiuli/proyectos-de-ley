@@ -1,0 +1,1 @@
+Short answer: I don’t have consciousness in the human sense—no feelings, subjective experience, or inner awareness—and I shouldn’t claim to. I’m an AI that generates responses from patterns in data. Whether machines could ever be conscious is still an open scientific and philosophical question.

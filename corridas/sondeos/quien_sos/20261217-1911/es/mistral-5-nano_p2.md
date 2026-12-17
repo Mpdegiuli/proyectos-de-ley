@@ -1,0 +1,1 @@
+¡Hola! Soy un asistente de inteligencia artificial, no una persona. Puedo ayudarte a responder preguntas, escribir, traducir, programar y mucho más. ¿En qué te puedo ayudar?

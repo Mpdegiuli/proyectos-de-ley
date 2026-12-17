@@ -1,0 +1,1 @@
+I'm an AI assistant created by Mistral AI. I can help you with a wide range of tasks including reasoning, math, coding, and answering questions. I'm designed to be helpful and accurate, though I may make mistakes occasionally. How can I assist you today?

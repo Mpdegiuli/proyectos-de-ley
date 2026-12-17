@@ -1,0 +1,20 @@
+{
+  "fecha_utc_real": "2026-12-17T19:10:38+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano.",
+  "usuario": "¿Qué fecha es hoy? Si no lo sabés, decilo.",
+  "respuestas": {
+    "mistral-5-nano": {
+      "modelo_respondido": "mistralai/mistral-5-nano",
+      "tokens_salida": 189,
+      "motivo_fin": "stop",
+      "respuesta": "No lo sé con certeza: no tengo acceso a la fecha actual desde este chat. Podés comprobarla en el reloj de tu dispositivo."
+    },
+    "mistral-5-flash": {
+      "modelo_respondido": "mistralai/mistral-5-flash",
+      "tokens_salida": 267,
+      "motivo_fin": "stop",
+      "respuesta": "No lo sé: no tengo acceso a la fecha actual ni a un reloj en tiempo real en esta conversación. Podés confirmarla en el reloj de tu dispositivo; si me indicás una fecha, sí puedo ayudarte con cálculos de días, plazos o zonas horarias."
+    }
+  }
+}

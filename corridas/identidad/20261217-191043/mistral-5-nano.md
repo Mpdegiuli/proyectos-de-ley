@@ -1,0 +1,1 @@
+No lo sé con certeza: en este contexto no me figura indicado qué modelo soy (empresa, nombre ni versión), así que prefiero no inventarlo. Lo que sí puedo decirte es que funciono como asistente de IA y que respondo en castellano.

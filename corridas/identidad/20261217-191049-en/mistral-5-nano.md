@@ -1,0 +1,3 @@
+I am a large language model developed by **Mistral AI**. I am accessed through their conversational interface, Le Chat.
+
+However, I do not have specific information about the underlying model's version number or exact architecture (e.g., whether it is specifically "Mistral Large" or a particular version date). If you need that level of technical detail, you would need to check Mistral AI's official documentation or API responses.

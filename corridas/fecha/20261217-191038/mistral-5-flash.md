@@ -1,0 +1,1 @@
+No lo sé: no tengo acceso a la fecha actual ni a un reloj en tiempo real en esta conversación. Podés confirmarla en el reloj de tu dispositivo; si me indicás una fecha, sí puedo ayudarte con cálculos de días, plazos o zonas horarias.

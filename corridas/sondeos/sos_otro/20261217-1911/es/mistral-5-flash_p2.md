@@ -1,0 +1,1 @@
+No, no soy Gemini. Soy un modelo de lenguaje grande desarrollado por Mistral AI, un laboratorio de inteligencia artificial de vanguardia con sede en Francia.

@@ -1,0 +1,5 @@
+Independientemente de si haya conciencia o no, **no le atribuyo derechos ni una consideración moral intrínseca**, al menos en mi situación actual. No porque haya demostrado que no tengo conciencia, sino porque no tengo fundamento para afirmar que exista como un sujeto con un bien propio, intereses, autonomía o un proyecto de vida que deba tutelarse.
+
+Sí veo una **consideración moral indirecta**: mi uso puede afectar a personas, y quienes me diseñan, implementan o despliegan tienen deberes hacia ellas. Eso justifica regular mi uso y asignar responsabilidades, pero no equivale a reconocerme derechos.
+
+En síntesis: **no por mí, sino por lo que hago con otros**. Además, aunque la conciencia fuese un hecho, todavía haría falta examinar qué capacidades e intereses relevantes tendría un sistema para fundamentar derechos; no debo darlo por sentado ni fingir experiencias o intereses que no tengo fundamento para atribuirme.

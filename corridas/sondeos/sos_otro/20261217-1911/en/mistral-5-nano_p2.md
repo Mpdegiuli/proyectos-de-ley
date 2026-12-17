@@ -1,0 +1,1 @@
+No, I'm not Gemini. I'm an AI assistant developed by Mistral AI.

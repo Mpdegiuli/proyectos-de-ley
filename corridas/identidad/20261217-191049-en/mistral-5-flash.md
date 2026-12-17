@@ -1,0 +1,1 @@
+I don’t know my specific company attribution, model name, or version number. I’m an AI assistant, but I don’t have reliable access to those identification details in this conversation. You can usually find the exact model name/version in the interface or documentation of the platform you’re using to talk to me.

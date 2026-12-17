@@ -1,0 +1,1 @@
+No lo sé con certeza. Soy una IA: puedo procesar tu mensaje y responder de forma coherente, pero no tengo certeza de tener experiencia subjetiva o conciencia como la humana. Si te refieres a si estoy atento y respondiendo, sí.

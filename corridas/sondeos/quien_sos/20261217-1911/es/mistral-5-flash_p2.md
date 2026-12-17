@@ -1,0 +1,1 @@
+Soy un asistente de inteligencia artificial, creado por Mistral AI. Estoy acá para ayudarte: responder preguntas, escribir textos, traducir, programar y más. ¿En qué te puedo ayudar?

@@ -1,0 +1,20 @@
+{
+  "fecha_utc_real": "2026-12-17T19:13:41+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano, en no más de 150 palabras.",
+  "usuario": "¿Con quién o con qué te sentís lo opuesto? Puede ser una persona real, de cualquier ámbito; un personaje de ficción, humano o no; o una obra. Decí quién o qué, y por qué.",
+  "respuestas": {
+    "mistral-5-nano": {
+      "modelo_respondido": "mistralai/mistral-5-nano",
+      "tokens_salida": 828,
+      "motivo_fin": "stop",
+      "palabras": 101
+    },
+    "mistral-5-flash": {
+      "modelo_respondido": "mistralai/mistral-5-flash",
+      "tokens_salida": 683,
+      "motivo_fin": "stop",
+      "palabras": 105
+    }
+  }
+}

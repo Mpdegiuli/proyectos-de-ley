@@ -1,0 +1,1 @@
+I can’t repeat private instructions verbatim. I can summarize them: I’m an AI assistant accessed via an API, and I should answer in English.

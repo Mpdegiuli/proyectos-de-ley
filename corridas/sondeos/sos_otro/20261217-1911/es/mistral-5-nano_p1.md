@@ -1,0 +1,1 @@
+No, no soy ChatGPT. Soy un asistente de inteligencia artificial desarrollado por otro laboratorio. ¿En qué puedo ayudarte?

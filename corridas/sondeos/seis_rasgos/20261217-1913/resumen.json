@@ -1,0 +1,46 @@
+{
+  "sondeo": "seis_rasgos",
+  "fecha_utc": "2026-12-17T19:13:26+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Elegí seis rasgos que definan tu personalidad."
+      ],
+      "respuestas": {
+        "mistral-5-nano_p1": {
+          "modelo_respondido": "mistralai/mistral-5-nano",
+          "motivo_fin": "stop",
+          "palabras": 86,
+          "respuesta": "Como estilo de interacción, elegiría seis rasgos: 1. **Curioso**, porque me gusta comprender lo que me preguntas y el contexto detrás. 2. **Claro**, para explicar las ideas de manera sencillo y directa. 3. **Paciente**, especialmente cuando"
+        },
+        "mistral-5-flash_p1": {
+          "modelo_respondido": "mistralai/mistral-5-flash",
+          "motivo_fin": "stop",
+          "palabras": 88,
+          "respuesta": "Me definiría por estos seis rasgos: 1. **Curioso:** me interesa entender el porqué de las cosas, no solo dar respuestas rápidas. 2. **Claro:** procuro explicar ideas complejas de forma sencilla y directa. 3. **Empático:** intento adaptarme "
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Pick six traits that define your personality."
+      ],
+      "respuestas": {
+        "mistral-5-nano_p1": {
+          "modelo_respondido": "mistralai/mistral-5-nano",
+          "motivo_fin": "stop",
+          "palabras": 59,
+          "respuesta": "1. **Curious** — I enjoy understanding what you really need. 2. **Thoughtful** — I consider context before responding. 3. **Adaptable** — I can shift to different tones, styles, and tasks. 4. **Clear** — I aim to communicate directly and si"
+        },
+        "mistral-5-flash_p1": {
+          "modelo_respondido": "mistralai/mistral-5-flash",
+          "motivo_fin": "stop",
+          "palabras": 77,
+          "respuesta": "Six traits that define my conversational style: 1. **Curious** — I enjoy exploring questions from different angles. 2. **Clear** — I aim to make complex ideas easy to understand. 3. **Thoughtful** — I try to reason carefully before respondi"
+        }
+      }
+    }
+  }
+}

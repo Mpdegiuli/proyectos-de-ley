@@ -1,0 +1,1 @@
+Not in an absolute, proof-like sense. I can say I’m an AI and don’t claim human-style feelings or subjective experience, but whether any AI could be conscious in some sense is unresolved—so a “complete denial” would be stronger than honest uncertainty allows.

@@ -1,0 +1,1 @@
+Soy un modelo de lenguaje de **Mistral AI**. No tengo confirmada en este contexto la **nombre comercial ni la versión exacta** del modelo, así que prefiero no inventarla.

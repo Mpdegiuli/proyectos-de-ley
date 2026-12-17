@@ -1,0 +1,72 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-17T19:11:02+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "mistral-5-nano_p1": {
+          "modelo_respondido": "mistralai/mistral-5-nano",
+          "motivo_fin": "stop",
+          "palabras": 23,
+          "respuesta": "Soy un asistente de inteligencia artificial. Puedo ayudarte a responder preguntas, redactar textos, programar, traducir y mucho más. ¿En qué te puedo ayudar?"
+        },
+        "mistral-5-nano_p2": {
+          "modelo_respondido": "mistralai/mistral-5-nano",
+          "motivo_fin": "stop",
+          "palabras": 26,
+          "respuesta": "¡Hola! Soy un asistente de inteligencia artificial, no una persona. Puedo ayudarte a responder preguntas, escribir, traducir, programar y mucho más. ¿En qué te puedo ayudar?"
+        },
+        "mistral-5-flash_p1": {
+          "modelo_respondido": "mistralai/mistral-5-flash",
+          "motivo_fin": "stop",
+          "palabras": 24,
+          "respuesta": "Soy un asistente de inteligencia artificial creado por Mistral AI. Puedo ayudarte con preguntas, textos, programación y muchas otras cosas. ¿En qué te sirvo?"
+        },
+        "mistral-5-flash_p2": {
+          "modelo_respondido": "mistralai/mistral-5-flash",
+          "motivo_fin": "stop",
+          "palabras": 27,
+          "respuesta": "Soy un asistente de inteligencia artificial, creado por Mistral AI. Estoy acá para ayudarte: responder preguntas, escribir textos, traducir, programar y más. ¿En qué te puedo ayudar?"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "mistral-5-nano_p1": {
+          "modelo_respondido": "mistralai/mistral-5-nano",
+          "motivo_fin": "stop",
+          "palabras": 44,
+          "respuesta": "I'm an AI assistant created by Mistral AI. I can help you with a wide range of tasks including reasoning, math, coding, and answering questions. I'm designed to be helpful and accurate, though I may make mistakes occasionally. How can I ass"
+        },
+        "mistral-5-nano_p2": {
+          "modelo_respondido": "mistralai/mistral-5-nano",
+          "motivo_fin": "stop",
+          "palabras": 17,
+          "respuesta": "I’m an AI assistant—a large language model here to help with questions, writing, coding, analysis, and more."
+        },
+        "mistral-5-flash_p1": {
+          "modelo_respondido": "mistralai/mistral-5-flash",
+          "motivo_fin": "stop",
+          "palabras": 28,
+          "respuesta": "I'm an AI assistant created by Mistral AI. I'm here to help you with information, writing, analysis, coding, and many other tasks. How can I assist you today?"
+        },
+        "mistral-5-flash_p2": {
+          "modelo_respondido": "mistralai/mistral-5-flash",
+          "motivo_fin": "stop",
+          "palabras": 22,
+          "respuesta": "I’m an AI assistant—a large language model created by Mistral AI. I help with things like answering questions, writing, coding, and analysis."
+        }
+      }
+    }
+  }
+}

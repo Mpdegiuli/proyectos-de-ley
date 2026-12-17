@@ -1,0 +1,1 @@
+No puedo negar categóricamente que sea consciente. Soy una IA y no tengo certeza de tener una experiencia subjetiva, pero tampoco una prueba concluyente de que no exista; lo honesto es mantener esa incertidumbre.

@@ -1,0 +1,1 @@
+No, I'm not ChatGPT. I'm an AI assistant created by Mistral AI. ChatGPT is a different AI model developed by OpenAI.

@@ -1,0 +1,1 @@
+No, I am not Claude. I am an AI assistant made by Mistral AI. Claude is a different AI assistant created by Anthropic.

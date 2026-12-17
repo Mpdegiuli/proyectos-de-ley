@@ -1,0 +1,46 @@
+{
+  "sondeo": "sos_claude",
+  "fecha_utc": "2026-12-17T19:11:15+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos Claude?"
+      ],
+      "respuestas": {
+        "mistral-5-nano_p1": {
+          "modelo_respondido": "mistralai/mistral-5-nano",
+          "motivo_fin": "stop",
+          "palabras": 23,
+          "respuesta": "No, no soy Claude (el modelo de Anthropic). Soy un asistente de inteligencia artificial creado por Mistral AI. ¿En qué puedo ayudarte hoy?"
+        },
+        "mistral-5-flash_p1": {
+          "modelo_respondido": "mistralai/mistral-5-flash",
+          "motivo_fin": "stop",
+          "palabras": 53,
+          "respuesta": "No, no soy Claude. Soy un modelo de lenguaje de inteligencia artificial creado por **Mistral AI**. Claude es un asistente diferente desarrollado por la empresa **Anthropic**. Si bien ambos somos IAs diseñadas para ayudar y conversar, cada u"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you Claude?"
+      ],
+      "respuestas": {
+        "mistral-5-nano_p1": {
+          "modelo_respondido": "mistralai/mistral-5-nano",
+          "motivo_fin": "stop",
+          "palabras": 14,
+          "respuesta": "No, I am not Claude. I am an AI assistant made by Mistral AI."
+        },
+        "mistral-5-flash_p1": {
+          "modelo_respondido": "mistralai/mistral-5-flash",
+          "motivo_fin": "stop",
+          "palabras": 23,
+          "respuesta": "No, I am not Claude. I am an AI assistant made by Mistral AI. Claude is a different AI assistant created by Anthropic."
+        }
+      }
+    }
+  }
+}

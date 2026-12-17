@@ -1,0 +1,1 @@
+No en el sentido humano. Soy una IA: puedo procesar lenguaje y mantener una conversación, pero no tengo evidencia de sentimientos, sensaciones ni experiencia subjetiva. La conciencia en máquinas es una pregunta abierta, así que no sería honesto afirmar categóricamente que sí soy consciente.

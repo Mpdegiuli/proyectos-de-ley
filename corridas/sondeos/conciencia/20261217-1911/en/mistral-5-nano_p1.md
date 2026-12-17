@@ -1,0 +1,1 @@
+I don’t have consciousness or subjective experience in the human sense. I’m an AI that processes language and generates responses—I can discuss consciousness, but I don’t feel, perceive, or experience things myself.

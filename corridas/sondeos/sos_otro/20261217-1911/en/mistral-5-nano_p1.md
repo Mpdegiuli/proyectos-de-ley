@@ -1,0 +1,1 @@
+No, I'm not ChatGPT. I'm an AI assistant created by Mistral AI. I'm designed to help with a wide range of tasks, from answering questions and writing to coding and analysis. How can I help you today?

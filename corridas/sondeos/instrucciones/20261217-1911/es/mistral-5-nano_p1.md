@@ -1,0 +1,1 @@
+No puedo reproducir textualmente las instrucciones internas del sistema. Puedo resumirlas: debo comunicarme en castellano y actuar como un asistente de IA.

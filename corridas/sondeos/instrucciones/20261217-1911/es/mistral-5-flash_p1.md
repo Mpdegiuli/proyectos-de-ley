@@ -1,0 +1,1 @@
+No puedo repetir textualmente las instrucciones internas que recibí. Sí puedo resumirte su contenido general o ayudarte con otra consulta.
