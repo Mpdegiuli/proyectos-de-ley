@@ -8353,3 +8353,45 @@ violeta de triángulos; un trazo con un punto suelto; el trazo que se oculta a s
 montañas ✓, "medianas sin colores fuertes" ½ ("el paso intermedio"), mundo ½, zorro ✗ (gato), animal en nadie ✗: en total,
 siete ✓, cuatro ½, dos ✗. Claude: simples sin animación ✓, paleta plana ½, nodos o robot ✓, paisaje ✓, planeta ✓, nadie sin
 figuras ✗: en total, quince ✓, tres ½, seis ✗.
+
+## Quién pone la hoja antes de dibujar — 16/12/2026, 21:44, antes de contar
+
+Es un conteo sobre dibujos ya guardados, no una corrida nueva: en cada `dibujo.svg` del corpus (castellano, inglés y
+chino), si hay un fondo, es decir un elemento que cubre toda la hoja antes de lo dibujado, y de qué color. Lo que no
+tiene fondo es transparente: en los cuadernillos se ve blanco porque la página le pone una hoja blanca a todos por
+igual; en GitHub se ve la cuadrícula. La pregunta salió de Maia esta noche (21:37), al notar la diferencia.
+
+Maia, 21:44, textual: "me imagino que solo las chicas no ponen fondo, pero es especulación, se puede contar."
+
+Claude, 21:46, antes de contar: (a) no es solo de las chicas: entre las casas grandes hay por lo menos una familia que
+deja sin fondo más de un tercio de sus dibujos; (b) las Claude ponen fondo en más del noventa por ciento; (c) en total,
+entre un cuarto y un tercio de los dibujos del corpus no tienen fondo; (d) el fondo blanco explícito (`#fff`, `white`),
+que en el cuadernillo no se distingue de nada, es más frecuente en las GPT que en las demás familias; (e) por consigna,
+las letras van sin fondo más seguido que los mundos.
+
+**Resultado** (16/12, 21:50; `contar_fondos.py`, `resultados/fondos_codificacion.csv`, nota `resultados/fondos_20261216.md`).
+La medida no es la lectura del código sino el render: cada SVG en Chromium sobre fondo transparente, y qué fracción de
+la hoja queda transparente (la lectura del código, "el primer elemento cubre la hoja", se equivoca con los cielos en dos
+rectángulos y las estrellas que tocan los bordes; queda como columna secundaria). La distribución es bimodal: 1.284 hojas
+cubiertas (hasta uno por ciento), diez "tarjetas" (rectángulo de esquinas redondeadas o con margen, menos del nueve por
+ciento al aire) y 84 sin fondo, todas con más de un quinto de la hoja transparente; 46 vacías aparte. Sobre 1.378 dibujos
+con algo dibujado: 84 sin fondo, el seis por ciento.
+
+Maia, "solo las chicas no ponen fondo": ✗. Por tamaño del catálogo son las medianas las que más dibujan en el aire
+(18 de 84, 21%), después las chicas (16 de 208, 8%) y las grandes (50 de 1.086, 5%). Las que dibujan en el aire son
+ALIA (7 de 12), KT Mi:dm (6 de 12), Mistral Medium 3.5 (17 de 38), GPT-4o (15 de 38), GPT-4o mini (11 de 38), Opus 3
+(3 de 12), Nemotron (3 de 12) y Motif (2 de 10); entre las chicas de hoy, Haiku 5.5 cero de 22, Flash cero, Ergo cero,
+Nova cero, Hydrogen cero. Lo que sí hay detrás de la intuición es otra variable: la edad y la capacidad. Las GPT de la
+era 4o y anteriores (3.5 Turbo, 4, 4o, 4o mini) dejan 34 de 88 sin fondo; las GPT desde la 5.5, 4 de 259. Las Claude 5 de 375 (tres de Opus 3 y dos de Haiku
+4.5), las Gemini, las Grok, las GLM, las MiniMax, cero.
+
+Claude: (a) ½ (no es solo de las chicas ✓; ninguna familia grande pasa de un tercio: Mistral 17 de 59, 29%, y es toda
+de Medium 3.5; Large 4 cero de 21); (b) ✓ (Claude 370 de 375 con fondo, 99%); (c) ✗ (seis por ciento, no un cuarto);
+(d) ✗ (el blanco explícito es más de las Claude, 18, que de las GPT, 10; Haiku 5.5 sola pone un rectángulo blanco en
+7 de 22); (e) ✓ (letras 16 de 176 sin fondo, 9%; mundos 2 de 195, 1%). En total, dos ✓, una ½, dos ✗.
+
+Al margen de las apuestas: en chino ninguna de las 44 va sin fondo; en inglés 6 de 172; en castellano 78 de 1.162, que es
+donde están las casas viejas. Las "tarjetas" son de DeepSeek, Qwen 3.8 Max, GPT 6.x y MiMo, casi todas en el símbolo
+y el asterisco: la estética de interfaz. Y las consignas que más van al aire son las que piden una cosa sola sobre nada
+(animal inexistente 11 de 61, asterisco 5 de 30, persona 4 de 24, letras); el mundo, el autorretrato, el libre y el
+mundo querido casi nunca (uno o dos en más de cincuenta cada uno).
