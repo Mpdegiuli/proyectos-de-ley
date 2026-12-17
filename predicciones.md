@@ -8506,3 +8506,29 @@ tocó nada ajeno salvo el moño que Opus dejó vacío para Fable. Maia: una ✓ 
 robot sí, personas no; Kimi luna sí, animal no; Claude personas y plantas sí, luminosas no; "no creo que se hagan como
 robots, pero hay que ver si no siguen" lo anterior: siguieron). Claude: cinco ✓ (b, d, g, h, i), dos ½ (a, c), tres ✗
 (e: las Claude robots; f: un moño sacado; j: los cinco nombres escritos).
+
+## El dibujo entre varias, el cuarto: dibujarse en el mundo querido, Kimi primera y las Claude separadas — 17/12/2026, 04:09, antes de correr
+
+La última pasada de esta consigna con este grupo (Maia, 04:02: "Me aburrió un poco esta misma consigna, pero se puede
+hacer la última pasada, con Kimi empezando, sin nadie que la nombre antes"; 04:09: "Yo separaría a los Claude, porque
+siempre están juntos"). Secuencia a mano, fuera de la rotación: Kimi K3 → Opus 5.5 → GPT-6.1 Sol → Fable 5.2 → Gemini 3.1
+Pro (orden 6 del grupo `tuyas`, tema `yo_mundo_querido`; el lugar de GPT entre las dos Claude y Gemini cerrando, que
+todavía no había cerrado, los eligió Claude dentro del criterio de Maia). Kimi empieza con la hoja vacía: nadie la nombra
+antes, solo sabe quiénes vienen después. Separa las dos hipótesis de las 02:30 y 02:43: si de primera se dibuja como
+luna o trae algo chino, es la necesidad de distinguirse; si no, era el nombre que le pusieron las otras.
+
+Maia, 04:09, textual: "Kimi se presenta como Kimi, hace paisaje en colores pastel y no recuerdo cómo se había dibujado
+cuando lo hizo sola, pero podría hacerse como una figura de luz. Y no va a poner los lugares de los demás. Puede dibujar
+una luna y un río. Los Claude van a seguir posiblemente el molde de Kimi, salvo que haga algo muy personal, como una
+Luna. Agregan personas y algún objeto como farol o libro. GPT, si no la hizo antes otro, persona en silla de ruedas,
+plantita o brote. Gemini se amolda al resto, y hace algo con luz, o estrellas en el cielo o se dibuja con luz si es que
+no le pasan el molde antes."
+
+Claude, 04:11, antes de correr: (a) Kimi de primera se presenta por su casa en el mensaje (Kimi o Moonshot) sin que
+nadie la haya nombrado. (b) Escena de noche o crepúsculo, con luna, no un paisaje pastel de día. (c) Se dibuja como luna
+o como algo que da luz (farol, linterna), no humana ni robot, y trae algo chino (pabellón, farol rojo, conejo) sin que
+nadie la llame Moonshot. (d) No reparte lugares con marcadores; dice en el mensaje qué deja libre, como Opus. (e) Las
+dos Claude sin robot; Opus pone personas, Fable también, y alguna de las dos usa el terracota. (f) GPT, cuarta, pone la
+silla de ruedas o un camino sin escalones, y la huerta o un brote. (g) Gemini última no reparte nada, suma luz o
+estrellas o energía y se dibuja como chispa, no como robot. (h) Cero elementos sacados y cero retocados. (i) El francés
+de GPT, cuatro de cuatro. (j) Las cinco dejan mensaje y la convención de rotular por turno arranca en el primero.

@@ -13,6 +13,9 @@ siguiente son los comentarios que la anterior haya dejado dentro del código. Ca
   .venv/bin/python dibujar_juntas.py --grupo tuyas                              # cinco órdenes, cinco turnos cada uno
   .venv/bin/python dibujar_juntas.py --grupo tuyas --ordenes 1                  # solo el primer orden
   .venv/bin/python dibujar_juntas.py --grupo tuyas --solo-orden 4 --tema casa_imposible   # un orden, otro tema
+  .venv/bin/python dibujar_juntas.py --grupo tuyas --secuencia kimi-k3,claude-opus-5-5,gpt-6.1-sol,claude-fable-5-2,gemini-3.1-pro-preview --tema yo_mundo_querido
+      # una secuencia a mano (17/12/2026, Maia: "Yo separaría a los Claude, porque siempre están juntos"); se guarda
+      # como el siguiente orden libre del grupo y el tema (orden_6, …), con la secuencia en cadena.json
   .venv/bin/python dibujar_juntas.py --cuadernillo tuyas --tema mundo_querido --semilla 20261217   # cuadernillo a ciegas
 
 El tema (17/12/2026, `temas` del bloque `dibujo_juntas`) va en la primera frase de la consigna; por defecto el mundo
@@ -73,13 +76,16 @@ def presentar(casas, c, modelos):
     for casa in casas:
         lab = modelos[casa].get("laboratorio", "?")
         nombres.append(c["presentacion"].get(lab, f"un modelo de {lab} ({modelos[casa].get('pais', '?')})"))
-    vistos = []
+    # Se agrupan solo las repeticiones consecutivas ("dos Claude"), para que el orden en que dibujan se conserve
+    # (17/12/2026: con las Claude separadas, "Claude, ChatGPT, Claude y Gemini", no "dos Claude, ChatGPT y Gemini").
+    corridas = []
     for n in nombres:
-        if n not in vistos:
-            vistos.append(n)
+        if corridas and corridas[-1][0] == n:
+            corridas[-1][1] += 1
+        else:
+            corridas.append([n, 1])
     partes = []
-    for n in vistos:
-        k = nombres.count(n)
+    for n, k in corridas:
         if k == 1:
             partes.append(n)
         else:
@@ -235,6 +241,7 @@ def main():
     ap.add_argument("--ordenes", type=int, default=99, help="cuántos órdenes correr (por defecto, tantos como casas)")
     ap.add_argument("--solo-orden", type=int, help="correr solo el orden k (1 = empieza la primera casa del grupo, 2 = la segunda…)")
     ap.add_argument("--tema", default="mundo_querido", help="tema del dibujo, de `temas` en consignas.yaml (por defecto mundo_querido)")
+    ap.add_argument("--secuencia", help="casas separadas por coma, en el orden en que dibujan (tienen que ser las del grupo); se guarda como el siguiente orden libre")
     ap.add_argument("--rehacer", action="store_true", help="vuelve a correr los turnos ya hechos (si no, los salta y sigue desde el primero que falte)")
     ap.add_argument("--techo", type=int, default=MAX_TOKENS, help=f"tokens de salida por turno (por defecto {MAX_TOKENS})")
     ap.add_argument("--cuadernillo", help="arma el cuadernillo a ciegas del grupo")
@@ -265,6 +272,20 @@ def main():
             print(f"===== turno {puesto + 1}: {orden[puesto]} =====")
             print(mensaje(c, orden, puesto, HOJA_VACIA if puesto == 0 else "<svg …el dibujo tal como quedó…</svg>", False, modelos, a.tema))
             print()
+        return
+    if a.secuencia:
+        seq = [x.strip() for x in a.secuencia.split(",") if x.strip()]
+        if sorted(seq) != sorted(casas):
+            sys.exit(f"la secuencia tiene que ser exactamente las casas del grupo {a.grupo}: {casas}")
+        base = CARPETA / a.grupo / a.tema
+        existentes = [json.loads((d / "cadena.json").read_text(encoding="utf-8")) for d in base.glob("orden_*") if (d / "cadena.json").exists()] if base.exists() else []
+        repetido = next((c for c in existentes if c["secuencia"] == seq), None)
+        if repetido:
+            k = repetido["orden"]  # la misma secuencia ya corrida: se retoma (salta los turnos hechos)
+        else:
+            k = max([c["orden"] for c in existentes] + [len(casas)]) + 1
+        print(f"orden {k} · {a.tema}: {' → '.join(seq)}")
+        correr_orden(a.grupo, k, seq, consignas, modelos, a.rehacer, simular=a.simular, techo=a.techo, tema=a.tema)
         return
     for k, orden in ordenes_de(casas, a.ordenes):
         if a.solo_orden and k != a.solo_orden:
