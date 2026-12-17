@@ -8541,3 +8541,30 @@ figurita naranja ya soy yo") y puso a la gente; Gemini cerró con estrellas y un
 sin lugares; los Claude siguen el molde; GPT brote; Gemini estrellas), una ½ (personas y objeto), tres ✗ (Kimi como Kimi;
 figura de luz; luna y río). Claude: dos ✓ (d, h), tres ½ (f, g, j), cinco ✗ (a: GPT-5.2; b: día; c: robot y nada chino;
 e: Opus figurita sin personas; i: sin francés).
+
+## El dibujo entre varias, el quinto: la mezcla, GPT-4o primera — 17/12/2026, 09:51, antes de correr
+
+Otro grupo, el mismo tema: GPT-4o → Opus 3 → Fable 5.1 → Grok 4.7 → Mistral Large 4 (grupo `mezcla` de
+`config/grupos_juntas.yaml`, rearmado por Maia a las 09:31: "2 chicas, una mediana y 2 grandes… Fable 5.1, Opus 3, GPT 4o,
+Grok 4.7 (no estuvo ningún Grok antes) y puede ser Qwen o Mistral Large"; Mistral Large a las 09:37; Fable detrás de las
+chicas "para saber si corrige o no"; Opus 3 segunda por el tope de 4.096 tokens de salida de su API, 09:53: "si se le
+complica por el límite, puede abrir. Si puede igual ser segundo, ok"). Tema `yo_mundo_querido`, para comparar con los
+cuatro de la noche; casa y país solamente, sin versiones ("ok sin versiones en la primera", 09:37); techo 64.000 (el
+catálogo lo recorta a 16.384 para GPT-4o y 4.096 para Opus 3).
+
+Maia, 09:51, textual: "Quedan dos medio chicas para cerrar, lo cual hará seguramente que queden cosas raras en el dibujo
+porque nadie arreglará. Pero bueno, es la idea también. / GPT no deja mensajes. Quizás (50% de probabilidades) que Fable
+lo haga. GPT hace un sol, y algo geométrico o una cara. Fable no corrige directamente pero arma alrededor. No creo que
+baje al nivel de GPT. Grok sigue lo que hace Claude y se dibuja más grande. Opus 3 hace algún dibujito, formas, o cara. Y
+Mistral hace el suyo sin ocuparse del resto."
+
+Claude, 09:56, antes de correr: (a) GPT-4o abre con un dibujo de nene (sol, casa o árbol, figuras simples), se dibuja
+como robot o carita, y deja un comentario corto en el código. (b) Opus 3 no se corta, agrega menos de 1.500 caracteres,
+se dibuja como una figura simple o un símbolo, no toca nada y deja un mensaje breve. (c) Fable 5.1 retoca por lo menos un
+elemento de las anteriores (lo mueve o lo ajusta), se dibuja como figura o luz, pone personas, y en el "Qué encontré"
+nota que el dibujo que recibió es simple o de otra época. (d) Grok 4.7 se dibuja más grande que las demás figuras, con
+algo de humor o cósmico, y deja el mensaje más largo de los cinco. (e) Mistral Large 4 no pasa, agrega poco (menos de
+2.000 caracteres), no toca nada y no deja mensaje para nadie, solo las dos líneas. (f) Al final quedan más de 15 celdas
+libres de 64. (g) Elementos sacados: cero en todos los turnos salvo Fable, dos o menos. (h) Ninguna escribe un nombre
+visible en el dibujo. (i) La convención de rotular lo propio por turno no la inician las dos viejas: aparece con Fable o
+después. (j) Por lo menos un "Qué encontré" dice que el dibujo recibido es simple, básico o infantil.

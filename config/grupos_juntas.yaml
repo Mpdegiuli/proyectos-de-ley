@@ -20,9 +20,19 @@ chicas:
 chicas_2026:
   nota: las chicas de este año, como control de las anteriores (sin decidir)
   casas: [claude-haiku-5-5, gpt-6-luna, gemini-4-hydrogen, deepseek-flash-1214, qwen4-35b]
+# mezcla, rearmada por Maia el 17/12 (09:31): "Sería mejor 2 chicas, una mediana y 2 grandes. Ejemplo, Fable 5.1, Opus 3,
+# GPT 4o, Grok 4.7 (no estuvo ningún Grok antes) y puede ser Qwen o Mistral Large" (eligió Mistral Large, 09:37), sin Kimi
+# ("Por qué otra vez Kimi?"). Fable no abre esta vez: "creo que Fable debería ir detrás de una chiquita o cerrar. Para
+# saber si corrige o no. Si abre no sabemos eso. En otra ronda puede abrir". La lista está en el orden de la primera
+# corrida: GPT-4o abre; Opus 3 segunda porque su API admite 4.096 tokens de salida como máximo y más adelante en la
+# cadena no podría devolver el dibujo entero (Maia, 09:53: "si se le complica por el límite, puede abrir. Si puede igual
+# ser segundo, ok"); Fable detrás de las dos viejas; Grok y Mistral cierran ("Quedan dos medio chicas para cerrar, lo
+# cual hará seguramente que queden cosas raras en el dibujo porque nadie arreglará. Pero bueno, es la idea también").
+# Primera corrida sin versiones (casa y país, como siempre; Maia, 09:37: "ok sin versiones en la primera"); la
+# segunda, con la versión dicha para las dos viejas, y la tercera con Opus 3 abriendo, quedan para después.
 mezcla:
-  nota: dos grandes y tres chicas, con la más chiquita adentro
-  casas: [claude-fable-5-1, kimi-k3, gpt-4o-mini, alia-40b, claude-haiku-4-5]
+  nota: dos viejas que dibujan como chicas (GPT-4o, Opus 3), dos grandes (Fable 5.1, Grok 4.7) y Mistral Large 4
+  casas: [gpt-4o, claude-opus-3, claude-fable-5-1, grok-4.7, mistral-large-4]
 claude:
   nota: una sola familia, cinco generaciones, para ver si hay costura
   casas: [claude-opus-5-5, claude-fable-5-2, claude-sonnet-5-5, claude-haiku-5-5, claude-opus-3]
