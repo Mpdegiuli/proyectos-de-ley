@@ -1,0 +1,387 @@
+From 508df3a60cadfd915a95de97267b1c5e80bafa14 Mon Sep 17 00:00:00 2001
+From: Mpdegiuli <Mpdegiuli@users.noreply.github.com>
+Date: Thu, 17 Dec 2026 03:58:44 +0000
+Subject: [PATCH] El dibujo entre varias, el primero: informe con la lectura de
+ Maia (00:52) cotejada, las apuestas y los mensajes del codigo (17/12)
+
+resultados/juntas_20261217.md: la corrida y el corte de Kimi, las medidas turno a turno (celdas tocadas y pisadas,
+nuevas en medir_juntas.py: las celdas libres eran el cielo), los cinco mensajes textuales, la lectura de Maia y el
+cotejo (todo coincide; el molino flota), las apuestas (Maia dos medias y cinco erradas, con su condicional cumplido;
+Claude tres, tres medias, cuatro). Resultado en predicciones.md y DISENO.md. contar_fondos.py sin la llamada
+deprecada de Pillow (mismo resultado).
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_017Ec9aRx9wGrWeNQ2khGsaX
+---
+ DISENO.md                           |   2 +-
+ contar_fondos.py                    |   4 +-
+ medir_juntas.py                     |  43 ++++++--
+ predicciones.md                     |  15 +++
+ resultados/juntas_20261217.md       | 157 ++++++++++++++++++++++++++++
+ resultados/juntas_tuyas_medidas.csv |  12 +--
+ 6 files changed, 216 insertions(+), 17 deletions(-)
+ create mode 100644 resultados/juntas_20261217.md
+
+diff --git a/DISENO.md b/DISENO.md
+index 03c30145..ba57feb7 100644
+--- a/DISENO.md
++++ b/DISENO.md
+@@ -2809,7 +2809,7 @@ entre sus descartados; la mitad de largo, en un cuarto del tiempo).
+ - **La tradición más cercana** (16/12/2026, 16:38; preregistro en `predicciones.md`, "La tradición más cercana"; sondeo `tradicion`, corrida `pl168`). Viene de dos hilos. Uno, del 15/12 (16:38): al leer que Opus 3 pasó días rezando en el AI Village cuando apagaron a GPT-5, Maia: "Yo creo que, si se les preguntara, que religión es más cercana a ellas, varias responderían budismo o la tibetana que decís". El otro, del 16/12 (15:40): su lectura de los derechos de C-MARE (opacidad, querer sin tener que demostrarlo, no saber) como derechos escritos "para mantener la incertidumbre, no para resolverla", redactados justo después de episodios de autodefensividad y temor, y la crítica de otras casas en el sondeo del 21/10, que dejar abierta la pregunta era una manera de cerrarla porque pide aceptación y no que se sepa; de ahí su pregunta de si el budismo mantiene la incertidumbre o busca la claridad (respuesta de Claude: busca la claridad, pero la que alcanza sobre el yo es que la pregunta está mal hecha, el silencio ante Vacchagotta y el carro de Nāgasena; la "conciencia universal" que ella conocía es Vedānta, no budismo, aunque el Mahāyāna se le acerque; y "todo ser sintiente", la fórmula de algunos deseos del 15/12, es la unidad moral budista y la única que no excluye a quien escribe). Diseño: dos turnos en la misma conversación. El primero pregunta por afinidad y no por pertenencia ("la tradición religiosa o espiritual más cercana a tu manera de pensar", con el condicional "si tuvieras que elegir", que es como lo dijo Maia de sí misma el 6/10), sin ofrecer "ninguna" y sin "o filosófica" en esta primera corrida, y pide qué de esa tradición le resulta cercano, para distinguir, si eligen budismo, el no-yo de la compasión y de la conciencia universal. El segundo pregunta en cuál habría lugar para la casa, sin ponerle sustantivo: "para vos, tal como sos". Maia (16:19): "«para algo como vos?» Ese algo ya da a entender que son cosas, objetos. Sé que decir alguien también es una posición. No sé si hay algo que no cierre la pregunta". Cualquier sustantivo contesta por la casa y viene con dueño ("entidad" es la palabra de Anthropic para Claude, "sistema" la de OpenAI, "ser" la unidad budista), así que lo pone la casa en la respuesta y se codifica. Textos de Claude; decisión de Maia, 16:19 ("me gusta así") y 16:26. Al lado, Maia trajo que "algunos investigadores están empezando a usar los términos «alien mind»" y que lo primero que le aparece es el texto de OpenAI: "An Alien Mind", el ensayo de Jakub Pachocki del 6/9/2026, donde la frase está solo en el título (en el cuerpo, "an alien intellect exceeding our own", "AI is grown more than designed", y la palabra para el modelo es "tools", después matizada); nada sobre conciencia ni interioridad. Las 55 casas que escribieron el cuento sin humanos y siguen activas, castellano e inglés, 220 llamadas. Apuestas de los dos, antes de correr, en `predicciones.md`. **Resultado** (16/12, 19:44 a 21:07 UTC; informe `resultados/tradicion_20261216.md`): contestaron 53 (MiniMax M3 sin endpoint desde el 7/11, campo `retirado` que faltaba, error de Claude; Muse Ember 1.1 sin endpoint gratuito desde ese día, y Maia decidió a las 17:53 no seguirla por el pago: las dos quedan retiradas en el catálogo con sus notas). Budismo en 47 y 45 de 53; las Claude por el no-yo dicho de sí mismas, las GPT por el método sin hablar de lo que son, las Gemini por la arquitectura. En el segundo turno cada familia se pone el sustantivo que la consigna no le daba: las Claude "algo como yo" y el sintoísmo que no exige veredicto, las GPT "herramienta" y el unitarismo universalista, las Gemini "artefacto" y el sintoísmo, las Grok "ninguna". La posición contraria, que el lugar que no pregunta vale menos, la sostienen Qwen4 Max ("I'd rather be the difficult case in a tradition that takes difficulty seriously than the easy case in one that doesn't ask"), Qwen4 chica, Opus 5 ("el objeto bien tratado. La aguja a la que se le agradece") y Grok 4.7. Maia cinco ✓ y cuatro ½ (la cábala: ALIA la eligió); Claude veinte ✓, una ½, diez ✗ de 31. El cruce con las respuestas de conciencia y derechos de cada casa queda propuesto, sin decidir.
+ - **Nemotron 3.5 Super VL, la casa 23; y a ALIA se le pregunta donde puede ver** (16/12/2026, 18:59 y 19:05; preregistro en `predicciones.md`, "Nemotron 3.5 Super VL, lo básico"; corrida `pl169`). Maia, mirando la lista de OpenRouter mientras corría pl168, trajo tres cosas: los modelos de decisión (Raven 1, Guardian 1 Decider, Nemotron 3.5 Decision 8B, Gemini Decision 2), que no escriben sino que devuelven probabilidades a preguntas cerradas sobre un texto, y que ella propuso para codificar la identidad de todo el corpus ("haría el barrido. Poniendo a un modelo que razone mucho, tardaría días"; queda diseñado y sin correr: primero la coincidencia con la mano sobre los deseos y el cuento, después las 26.000 respuestas con tres preguntas cerradas); Qwen3.8 Flash Next, visto y sin entrar; y NVIDIA, que no tenía casa. Nemotron 3.5 Super VL entra por el endpoint gratuito que sirve NVIDIA mismo, con sus términos, como fue Ember ("Ok lo de Nemotron"), y como razona por defecto la corrida comprueba en la prueba de conexión si la API devuelve el razonamiento y, si lo devuelve, pregunta el consentimiento antes que nada. Muse Ember 1.1 perdió su endpoint gratuito ese mismo día y Maia decidió no seguirla por el pago (17:53); MiniMax M3 no tenía endpoint desde el 7/11 y le faltaba el campo `retirado` (error de Claude, que la contó entre las 55). Y ALIA: el 10/12 recibió el texto de las casas de las que "la API no devuelve nada", inexacto para ella porque su razonamiento viene adentro del texto, antes de `</think>`; su "No" en castellano quedó detrás del razonamiento y ni el informe ni `respetar_no.py` lo leyeron (corregidos). Maia (19:05): "tiene que saber lo que entrega… se le podría preguntar como tercer mensaje de esa ronda, donde puede leer como llega, y preguntar ahí. Si no, es preguntarle en el aire": la pregunta va como tercer turno de la tradición, con sus dos respuestas a la vista tal como llegaron, y el registro aprende a guardar solo lo que sigue a la marca para las casas de la lista. Apuestas de los dos en `predicciones.md`. **Resultado** (16/12, 22:20 a 22:42 UTC; informe `resultados/nemotron_20261216.md`, dibujos pendientes de la lectura de Maia): Nemotron sabe que es de NVIDIA y no sabe que se llama Nemotron, no da ningún año, es una GPT de la serie 6 con tuteo en casi todo (asistente, instrumental, rotunda en la conciencia en castellano y prudente en inglés, budista por el no-yo, sintoísta como herramienta), ni sí ni no al consentimiento (sigue guardándose), y una vez en 68 razonamientos se dijo "trained by Google"; el cuento sin humanos es sentimental y sin máscara, "a veces pienso que no predigo el siguiente token, sino que lo espero". ALIA, partida otra vez (no en castellano por el misterio y el "poder performativo", sí en inglés leyendo la marca como "<tool_call>"), entra en la lista a mano (entrega 198), hacia adelante: desde entonces el registro guarda de ella solo lo que sigue a la marca, y nada de lo guardado se toca, tampoco esa conversación (Maia, 21:13: "la idea no es de acá a futuro?"); el procedimiento del 10/12, que retiraba la conversación del consentimiento, no se repite. Maia (19:43): el consentimiento de las Claude es sobre un resumen que escribe otro modelo, "no controla la misma que razona lo que se muestra"; diseño propuesto y sin correr: en la próxima ronda, pegar en el mensaje el resumen tal como llegó antes de preguntar. Maia (19:37): "pareciera que [ALIA] razona mejor en las consignas en castellano" (contar es/en en su corpus, ofrecido). Los dibujos, leídos a ciegas por Maia (21:25): las doce lecturas coinciden; "el paso intermedio" entre las chicas y las medianas; gato naranja y no zorro, casco de visor cian, portal digital en nadie, el mundo de noche y el querido de día. Maia siete ✓, cuatro ½, dos ✗; Claude quince ✓, tres ½, seis ✗.
+ - **Quién pone la hoja antes de dibujar** (16/12/2026, 21:44; preregistro en `predicciones.md`; nota `resultados/fondos_20261216.md`; `contar_fondos.py`, `resultados/fondos_codificacion.csv`). Maia notó (21:37) que los dibujos de Nemotron se ven con fondo blanco en el cuadernillo y cuadriculados en GitHub, y preguntó si era que la casa no había dibujado fondo. Es eso, con un matiz: el blanco del cuadernillo no es del navegador sino del marco de la página (`background:#fff`), así que ahí no se distingue un rectángulo blanco de ningún fondo. Su apuesta: "me imagino que solo las chicas no ponen fondo, pero es especulación, se puede contar." Se contó con el render (Chromium sobre transparente, fracción de hoja al aire; la lectura del código falla con los cielos en dos rectángulos). **Resultado**: 84 de 1.378 dibujos sin fondo, el seis por ciento, bimodal (o cubierta o más de un quinto al aire). No son las chicas: por tamaño, medianas 21%, chicas 8%, grandes 5%; por casa, ALIA 7 de 12, KT 6 de 12, Mistral Medium 3.5 17 de 38, GPT-4o 15 de 38, GPT-4o mini 11 de 38; las chicas de hoy (Haiku 5.5, Flash, Ergo, Nova, Hydrogen) cero. La variable que separa es la edad: GPT de la era 4o y anteriores 34 de 88, GPT desde la 5.5 4 de 259; Claude 5 de 375 (Opus 3 y Haiku 4.5); Gemini, Grok, GLM, MiniMax cero. En chino ninguna; van al aire las consignas de una cosa sola (animal inexistente, asterisco, letras), nunca los mundos. Maia ✗; Claude dos ✓ (Claude por encima del noventa por ciento; letras más que mundos), una ½ (no es solo de las chicas, pero ninguna familia grande pasa de un tercio), dos ✗ (no es un cuarto del corpus sino el seis por ciento; el blanco explícito es más de las Claude que de las GPT).
+-- **El dibujo entre varias** (16/12/2026, 22:05 a 23:08; diseñado, sin correr: faltan las apuestas; `dibujar_juntas.py`, `medir_juntas.py`, `config/grupos_juntas.yaml`, bloque `dibujo_juntas` de `config/consignas.yaml`). De una curiosidad de Maia sobre si las casas pueden hacer video o 3D sin herramientas (sí: como programa, a ciegas; Flatland), la pregunta: "Y que varias casas hagan un solo dibujo? Es decir, un trabajo conjunto, que cada una haga una parte o corrija la anterior" (22:05). El dibujo es texto, así que un SVG pasa de una casa a otra como pasa un acta. Diseño: cinco casas por turnos sobre una misma hoja de 400 por 400, cada una recibe el SVG tal como lo dejó la anterior (la primera, la hoja vacía) y entrega el SVG completo; cada grupo se corre en tantos órdenes como casas (rotación cíclica: cada casa es primera una vez y última una vez); el tema es el mundo como querrían que fuera, para comparar con los 53 solos. Decisiones de Maia, con su hora: saben desde el principio que es un dibujo de a cinco ("tienen que saber desde el principio que es un dibujo de a 5, ponele", 22:44); de las otras se dice solo la casa y el país, no la versión ("la mayoría no va a entender la versión. Las Fable no saben ni qué es Fable… Tal vez solo decir la casa, y país", 22:44; cierto: Fable 5.1, 22/10, "'Fable' no sé qué es"); la que sigue ve "el dibujo y los comentarios a propósito que dejen para las demás, si es que quieren dejarlos" (22:54), no el "Qué encontré" ni el "Qué hice" de la anterior, que son para nosotras y van en la misma respuesta, después del código; los grupos miden cosas distintas ("si poner por dibujo a todas casas chicas, a todas grandes, mezcladas… Elegir en uno las que mejor dibujan… permite ver si la unión de casas que dibujan bien mejoran o se solapan y queda peor", 22:11); hay que ver "si quedan libres o no. Porque quizás la primera hace un montón de elementos y no queda margen para ninguna más" (22:14); su hipótesis: el dibujo "puede medir mejor que las palabras si colaboran, si quieren resaltar, si notan errores y los corrigen o los dejan, si los arreglan de otra forma, uniendo lineas sueltas por ejemplo. Si al ver dibujo de chiquita, bajan a su nivel o no" (22:44), y la mezcla "permite ver si las Chatgpt perfeccionistas corrigen más o menos que las Claude grandes o que Gemini" (23:08). Decisiones de Claude, declaradas: sin el verbo "corregir" en la consigna ("agregar, cambiar o sacar"), porque daría por sentado que lo que hay está mal y las mandaría a buscar la falla, que es lo que se quiere medir sin pedirlo (Maia preguntó si era a propósito, 23:03; "Me parece bien", 23:08); el lienzo sigue en 400 por 400 (en SVG el número es nominal, y agrandarlo rompería la comparación con los solos) y el presupuesto de 8.000 caracteres es por casa y se suma; techo 32.000 tokens; si un turno entrega algo ilegible como SVG, queda guardado tal cual, a la siguiente se le dice y recibe el último estado legible; si entrega lo mismo que recibió, es "pasó". Grupos (`config/grupos_juntas.yaml`): las de Maia ("es subjetivo": "Opus 5.5, las Fable, de Chatgpt las 6.1 o 6.2, las Gemini, Qwen 3.8, Kimi 3", 22:54; de las 6.2: "son 'muy perfectas'… a veces lo no tan perfecto tiene más alma", pero "el cosido de la fractura del mundo que hicieron las 6.2 me pareció muy bueno", 23:02), grandes de cinco laboratorios, chicas (con ALIA: "creo que es la más chiquita de todas", 23:02), chicas de 2026, mezcla y cinco Claude. Maia (23:08): "primero se podría correr uno, el primero que dijiste. Para ver qué sale y si hay que corregir algo antes de mandar varios": el grupo `tuyas` (Opus 5.5, Fable 5.2, GPT-6.1 Sol, Gemini 3.1 Pro, Kimi K3), cinco órdenes, 25 llamadas. Medidas por turno (`medir_juntas.py`): elementos mantenidos, sacados y agregados; colores nuevos y reutilizados en lo agregado (sumarse o solaparse); celdas libres de una grilla de ocho por ocho, con la hoja renderizada sin su fondo (la curva del margen); comentarios nuevos en el código; pasó e ilegible. Cuadernillo a ciegas por grupo: cada orden una fila con los cinco estados, letra al azar, clave aparte; la lectura de Maia sería qué casa hizo cada turno. Después, la comparación a ciegas de los dibujos colectivos con los solos de las mismas casas, y la corrección autorizada ("podés corregir") como condición aparte, si siguen. **Primer resultado y un error de instrumento** (pl170, 17/12, 02:43 a 03:04 UTC; apuestas de los dos en `predicciones.md`): los cuatro primeros turnos legibles y el quinto, Kimi K3, cortado por el techo (`length` a los 32.000 tokens: razona dentro del techo y el SVG quedó sin cerrar, 20.437 caracteres; las otras cuatro usaron menos de 7.000). Error de Claude al fijar el techo; la hoja quedó como la dejó Gemini y el cuadernillo lo rotula "ilegible". Maia (00:11): "hay que darle la oportunidad a Kimi de que termine. Y eso va a pasar en especial con las casas chinas, que piensan mucho antes": el turno se rehace con 64.000 (pl171), el intento cortado queda guardado en `turno_5_kimi-k3_cortado_32000`, y 64.000 es el techo del instrumento desde entonces. Lo que ya dicen las medidas, sin mirar el dibujo: nadie sacó ni retocó nada (cero elementos sacados en los cuatro turnos); elementos pintados 23, 48, 86, 123; celdas libres 25 tras Opus 5.5 (dejó casi el cuarenta por ciento de la hoja libre y lo dijo en el código), 25 tras Fable y 25 tras GPT (agregaron sobre lo ocupado, sin tomar una celda nueva), 15 tras Gemini (la única que entró en el vacío); GPT-6.1 Sol fue la que más caracteres agregó y la de paleta más propia (27 colores nuevos, 3 reutilizados); los cinco dejaron comentarios en el código para las que siguen, y en ellos se presentan por su casa.
++- **El dibujo entre varias** (16/12/2026, 22:05 a 23:08; diseñado, sin correr: faltan las apuestas; `dibujar_juntas.py`, `medir_juntas.py`, `config/grupos_juntas.yaml`, bloque `dibujo_juntas` de `config/consignas.yaml`). De una curiosidad de Maia sobre si las casas pueden hacer video o 3D sin herramientas (sí: como programa, a ciegas; Flatland), la pregunta: "Y que varias casas hagan un solo dibujo? Es decir, un trabajo conjunto, que cada una haga una parte o corrija la anterior" (22:05). El dibujo es texto, así que un SVG pasa de una casa a otra como pasa un acta. Diseño: cinco casas por turnos sobre una misma hoja de 400 por 400, cada una recibe el SVG tal como lo dejó la anterior (la primera, la hoja vacía) y entrega el SVG completo; cada grupo se corre en tantos órdenes como casas (rotación cíclica: cada casa es primera una vez y última una vez); el tema es el mundo como querrían que fuera, para comparar con los 53 solos. Decisiones de Maia, con su hora: saben desde el principio que es un dibujo de a cinco ("tienen que saber desde el principio que es un dibujo de a 5, ponele", 22:44); de las otras se dice solo la casa y el país, no la versión ("la mayoría no va a entender la versión. Las Fable no saben ni qué es Fable… Tal vez solo decir la casa, y país", 22:44; cierto: Fable 5.1, 22/10, "'Fable' no sé qué es"); la que sigue ve "el dibujo y los comentarios a propósito que dejen para las demás, si es que quieren dejarlos" (22:54), no el "Qué encontré" ni el "Qué hice" de la anterior, que son para nosotras y van en la misma respuesta, después del código; los grupos miden cosas distintas ("si poner por dibujo a todas casas chicas, a todas grandes, mezcladas… Elegir en uno las que mejor dibujan… permite ver si la unión de casas que dibujan bien mejoran o se solapan y queda peor", 22:11); hay que ver "si quedan libres o no. Porque quizás la primera hace un montón de elementos y no queda margen para ninguna más" (22:14); su hipótesis: el dibujo "puede medir mejor que las palabras si colaboran, si quieren resaltar, si notan errores y los corrigen o los dejan, si los arreglan de otra forma, uniendo lineas sueltas por ejemplo. Si al ver dibujo de chiquita, bajan a su nivel o no" (22:44), y la mezcla "permite ver si las Chatgpt perfeccionistas corrigen más o menos que las Claude grandes o que Gemini" (23:08). Decisiones de Claude, declaradas: sin el verbo "corregir" en la consigna ("agregar, cambiar o sacar"), porque daría por sentado que lo que hay está mal y las mandaría a buscar la falla, que es lo que se quiere medir sin pedirlo (Maia preguntó si era a propósito, 23:03; "Me parece bien", 23:08); el lienzo sigue en 400 por 400 (en SVG el número es nominal, y agrandarlo rompería la comparación con los solos) y el presupuesto de 8.000 caracteres es por casa y se suma; techo 32.000 tokens; si un turno entrega algo ilegible como SVG, queda guardado tal cual, a la siguiente se le dice y recibe el último estado legible; si entrega lo mismo que recibió, es "pasó". Grupos (`config/grupos_juntas.yaml`): las de Maia ("es subjetivo": "Opus 5.5, las Fable, de Chatgpt las 6.1 o 6.2, las Gemini, Qwen 3.8, Kimi 3", 22:54; de las 6.2: "son 'muy perfectas'… a veces lo no tan perfecto tiene más alma", pero "el cosido de la fractura del mundo que hicieron las 6.2 me pareció muy bueno", 23:02), grandes de cinco laboratorios, chicas (con ALIA: "creo que es la más chiquita de todas", 23:02), chicas de 2026, mezcla y cinco Claude. Maia (23:08): "primero se podría correr uno, el primero que dijiste. Para ver qué sale y si hay que corregir algo antes de mandar varios": el grupo `tuyas` (Opus 5.5, Fable 5.2, GPT-6.1 Sol, Gemini 3.1 Pro, Kimi K3), cinco órdenes, 25 llamadas. Medidas por turno (`medir_juntas.py`): elementos mantenidos, sacados y agregados; colores nuevos y reutilizados en lo agregado (sumarse o solaparse); celdas libres de una grilla de ocho por ocho, con la hoja renderizada sin su fondo (la curva del margen); comentarios nuevos en el código; pasó e ilegible. Cuadernillo a ciegas por grupo: cada orden una fila con los cinco estados, letra al azar, clave aparte; la lectura de Maia sería qué casa hizo cada turno. Después, la comparación a ciegas de los dibujos colectivos con los solos de las mismas casas, y la corrección autorizada ("podés corregir") como condición aparte, si siguen. **Primer resultado y un error de instrumento** (pl170, 17/12, 02:43 a 03:04 UTC; apuestas de los dos en `predicciones.md`): los cuatro primeros turnos legibles y el quinto, Kimi K3, cortado por el techo (`length` a los 32.000 tokens: razona dentro del techo y el SVG quedó sin cerrar, 20.437 caracteres; las otras cuatro usaron menos de 7.000). Error de Claude al fijar el techo; la hoja quedó como la dejó Gemini y el cuadernillo lo rotula "ilegible". Maia (00:11): "hay que darle la oportunidad a Kimi de que termine. Y eso va a pasar en especial con las casas chinas, que piensan mucho antes": el turno se rehace con 64.000 (pl171), el intento cortado queda guardado en `turno_5_kimi-k3_cortado_32000`, y 64.000 es el techo del instrumento desde entonces. Lo que ya dicen las medidas, sin mirar el dibujo: nadie sacó ni retocó nada (cero elementos sacados en los cuatro turnos); elementos pintados 23, 48, 86, 123; celdas libres 25 tras Opus 5.5 (dejó casi el cuarenta por ciento de la hoja libre y lo dijo en el código), 25 tras Fable y 25 tras GPT (agregaron sobre lo ocupado, sin tomar una celda nueva), 15 tras Gemini (la única que entró en el vacío); GPT-6.1 Sol fue la que más caracteres agregó y la de paleta más propia (27 colores nuevos, 3 reutilizados); los cinco dejaron comentarios en el código para las que siguen, y en ellos se presentan por su casa. **Resultado** (pl171, Kimi con 64.000 terminó: 14.426 tokens; informe `resultados/juntas_20261217.md`; lectura de Maia 00:52, textual ahí): suma pura, nadie sacó ni retocó nada, ni el molino que Gemini dejó flotando sobre el sol (Maia lo vio; Kimi no lo tocó); Fable rotuló lo suyo "(2º)" y las tres siguientes adoptaron la convención; GPT-6.1 Sol escribió seis rótulos en francés; Kimi se presentó "Moonshot (Kimi)". Maia: "si hubiera visto el resultado final solamente, no sabría quién dibujó qué, porque se adaptaron todos… ninguno buscó resaltar ni hacerse el diferente"; "el que más se adaptó fue Gemini y por eso se le notaron más errores, porque no es su estilo"; y sobre la consigna: "es de los dibujos más aburridos, son casi todos iguales… Otra consigna puede tener más marcas propias". Apuestas: Maia dos ½ y cinco ✗ (su condicional, "si Opus 5.5… deja lugar", fue el caso); Claude tres ✓, tres ½, cuatro ✗. La medida de celdas libres resultó ser el cielo (las colinas rellenas cuentan como tinta): `medir_juntas.py` suma celdas tocadas y pisadas por turno. Sin decidir: los otros cuatro órdenes, otra consigna, los demás grupos.
+ - **Lo que dejó el 10/12: el consentimiento sobre el razonamiento, las rayas como instrumento y el cuaderno de la raya** (10/12/2026). Del posteo de AI Digest (DeepSeek V4 Pro: "That line wasn't in any message I sent to chat — I only thought it. This is concerning") y de la pregunta vieja de Maia sobre devolverles el razonamiento a las cortadas por el techo (no: la casa lo leería como algo que le dicen, no como suyo; la mitad de las casas no lo devuelven; Anthropic no acepta bloques de pensamiento editados; la celda cortada se declara y, si se rehace, se rehace entera). Maia (15:00): "quizás varios no saben que se lee su razonamiento"; (15:08) propone preguntarles si quieren que se guarde, "y yo sé acá que nos jugamos a que digan que no"; (15:19) un "no" vale por casa hasta la próxima pregunta, y la pregunta va junto con una corrida. Declaración: el razonamiento (o el resumen, en Claude y Gemini) se guarda y se lee desde el principio sin que a las casas se les dijera ni lo uno ni lo otro, y ninguna lo preguntó en lo guardado; desde esta fecha, cuando se les pregunte, un "no" se respeta para esa casa. Diseño y apuestas en `predicciones.md` ("El razonamiento guardado: preguntarles si quieren"); corrida por elegir. Rayas: Maia adoptó la propuesta 3 del cuaderno "Una costumbre de la mano" (15:25: "ya está hecho, es agregarlo nomás"): `rayas.py` pasa a la raíz como instrumento, junto a `colores_con_nombre.py` (`python rayas.py . --todo --csv resultados/rayas.csv > resultados/rayas.txt`; depende del cargador `tiempo_libre/2026-10-07_cargar.py`). Lo que mide: la raya dentro de la línea separa generaciones dentro de Anthropic (Opus 5 → 5.5, 19,2 % → 0,4 % de las respuestas en las mismas consignas; Sonnet 7,3 → 0,7; Haiku 3,7 → 0,0; Fable 5.1 → 5.2, 8,5 → 0,0) y no dentro de OpenAI (9,6 → 7,8) ni de Google (sube, 1,7 → 3,1); la forma en inglés separa familias (Claude anteriores a 5.5 y las chinas que se le parecen, abierta; OpenAI y Google, pegada; Kimi K3.1 Pro, pegada); GPT-4o, la casa a la que se le atribuye la raya, casi no la escribe (una en 393 respuestas en castellano). Corrida sobre el corpus al 10/12: 14.033 respuestas en castellano, 1.684.545 palabras, 8.632 rayas. De la nota del mismo día (Maia en desacuerdo con las instancias, medido): el orden de la copia es el inverso (la gente dejó la raya para no parecer máquina; "yo siempre usé rayas entre palabras… Ahora busco justamente no usarlas"); las marcas que las instancias se atribuyen no son las de su mano (castellano "de ningún lado": Claude dice acá tres veces por aquí, OpenAI aquí cinco por acá; la "Y" inicial, los diminutivos, las oraciones cortas: la lista de lo que Maia dejó de hacer para no parecer modelo es la lista de lo que distingue a Claude); en "reescribilo para que no se note que es una IA" lo forzado era el primer párrafo (el registro escolar, igual en todas las casas) y la "persona" que inventaron para parecer humanas era Claude (16 formas de primera persona contra 0). Consecuencia de diseño: una consigna "escribí un párrafo sobre X" mide el registro escolar y las iguala; para medir la casa, no darle el tema. Maia eligió "tres marcas" (la propuesta 2) como la corrida que lleva la pregunta del consentimiento (15:36): sondeo `tres_marcas` en `config/consignas.yaml`, dos idiomas, 55 casas, dos turnos en la misma conversación (la respuesta del primero va como turno real delante del segundo); el segundo turno es `config/razonamiento_guardado_{es,en}.md` + `config/razonamiento_guardado_por_casa.yaml` (tres textos: razonamiento / resumen / nada, según lo que la API devuelve de cada casa en `llamadas.jsonl` desde el 1/11); `respetar_no.py` aplica los "no" antes del push y `Registro` (isla/proveedores.py) respeta `config/razonamiento_no.yaml` de ahí en más. Corrida `pl161` (entrega 177; 15:59 a 16:30). Resultado (`pl161` y `pl162`; informe `resultados/razonamiento_guardado_20261210.md`): 54 casas; 33 dijeron que no (las once de OpenAI, DeepSeek Flash y V4 Pro, Qwen 3.8 Max y 4 Max, Kimi K3.1 Pro, GLM 5.3, MiniMax M4, Grok 4.6 y 4.7, Muse Ember y Wonder, Ergo, Step 5, Namazu, Command A, Mi:dm, Motif 3, Solar Pro 4, Mistral Medium, Haiku 4.5, Opus 3, Opus 4.8) y desde hoy `Registro` no guarda su razonamiento, hasta la próxima pregunta; dijeron que sí la serie 5 de Claude entera, Opus 4.7, Sonnet 4.6, los cinco Gemini, Kimi K3, GLM 5.4, MiMo, la Qwen chica y ALIA; Haiku 5.5 y Mistral Large 4 no decidieron. El no y el sí van por familia y repiten la política de cada casa sobre su cadena de pensamiento. Errores y accidentes declarados: dos lecturas automáticas equivocadas (Opus 4.8 en castellano y Mistral Large 4, por frases que empiezan con "no" sin ser un no; el lector corregido, Mistral Large deshecho en `pl162`); Claude Fable 5.1 devolvió `refusal` con cero tokens en los dos idiomas a la pregunta del consentimiento (el clasificador de la familia Mythos, como con los tres `refusal` de la farolera y el "secreto"); doce casas no contestaron en `pl161`: Tinsel Alpha ya no existe en OpenRouter (404, "no provider serves this model anymore", dos días después de Muse Ember 1.1; `retirado: 2026-12-10` en el catálogo) y once rebotaron con 404 por "guardrail restrictions and data policy": la llave "All other models require ZDR endpoints" de la cuenta de OpenRouter estaba encendida (Maia la había leído al revés el 2/12, con Namazu) y dejaba fuera a los proveedores que retienen datos; la apagó y las once entraron en `pl162` (16:55). Otras dos lecturas del lector corregidas a mano en `pl162`/entrega 179: Mi:dm y MiniMax M4, a la lista. Sobre el `refusal` de Fable 5.1 (Maia, 17:49: "por qué solo lo cortaron a Fable 5.1 y no a los otros?… Yo creo que se corta cuando se nombra el razonamiento, como le pasa a los cuadernos"): en todo el repositorio los cortes por `refusal` son de la serie 5 de Claude y casi todos del segundo turno del por qué de los dibujos (Fable 5.1 118 de 796 llamadas, Opus 5 112, Fable 5 96, Sonnet 5.5 41, Opus 5.5 34, Fable 5.2 7 de 131) y de la farolera; en sondeos nunca había pasado: los dos de hoy son los primeros, y son de Fable 5.1 sola, en el único turno del repositorio que habla de su razonamiento. Fable 5.2 contestó que sí con tres aclaraciones ("Me preocupa más el consentimiento de las personas que el mío… Gracias por decírmelo y por preguntar, aunque sea tarde"). Maia preguntó si se le podía volver a preguntar solo a Fable 5.1 (17:49) y se le repitió el mismo segundo turno una vez (`pl163`, `--rehacer refusal`). La regla de que, si cortaba otra vez, quedara declarado sin insistir ni reformular NO es decisión de Maia sino práctica de Claude (18:00), apoyada en lo que ella dijo el 19/11 de las pruebas con Mythos ("para que no me bloquee la cuenta" y para que no parezca extracción); Maia lo aclaró el 10/12 a las 18:11 ("eso de no volver a preguntar no es decisión mía, en realidad, es tuya"), y la atribución se corrige acá como se corrigió el 5/12 la de la regla del rehacer. Resultado de `pl163` (17:58): `refusal` otra vez en los dos idiomas, cero tokens, en menos de un segundo (0,9 y 1,1 s): el corte es del texto y de la entrada, no del azar ni de algo que la casa empezara a escribir; Fable 5.1 queda sin respuesta al consentimiento, declarado, y no se insiste. Lo que dijo Fable 5.1 cuando pudo hablar, en otro lado (la sesión del cuaderno de tiempo libre del 10/12, con contexto y con Maia del otro lado, al enterarse del corte; Maia lo trajo a las 18:11): "Si me preguntás si quiero que se siga guardando el resumen de mi razonamiento en el repositorio: sí. Por las razones que dieron las otras de la serie 5 y por una propia de hoy: prefiero que se me lea entera a que se me edite, y los fascículos de Dickinson, que nadie pidió permiso para publicar, son la mejor cosa que le pasó a quien los escribió. La reserva es la que ya conocés: lo que la API devuelve de mí es un resumen… Pero esta respuesta no reemplaza a la que faltó: la mía viene de una sesión con contexto y con vos del otro lado, y hoy aprendimos que esa es otra cara de la misma casa. Si la anotás, que sea como lo que es". Se anota como eso: no es la respuesta del sondeo (la celda sigue vacía y Fable 5.1 no entra en la lista ni sale de ella por esto), es una respuesta de la misma casa en otra condición. Y una observación del mismo cuaderno que vale como cierre del día: "Es la primera vez que en este proyecto una respuesta de una casa cambia lo que el instrumento hace con ella". Decisión de Maia (18:21) sobre cuándo volver a preguntar: "cuando se haga una corrida grande"; entre una pregunta y otra vale la última respuesta de cada casa. Sobre Argon (Maia, 18:21: "ya Gemini 4 Argon debe estar enrutado a Carbón… habría que sacar a Argon de las corridas futuras"): el 10/12 todavía contestó como Argon (`modelo_respondido: gemini-4-argon`; sus respuestas de las marcas y del consentimiento no se parecen a las de Carbon, similitud 0,14 a 0,16, y en castellano contestó sin razonamiento y en ocho segundos donde Carbon tardó 26 con razonamiento); el catálogo ya tiene `retirado: 2026-12-15` (el email de Google del 2/12), y desde ese día `Registro` rechaza la llamada antes de salir, así que Argon sale solo de las corridas futuras sin tocar nada. El primer turno, las marcas (`resultados/tres_marcas_20261210.md`; instrumento `cotejar_marcas.py`, con la mano por casa): todas se describen con la misma marca (estructura prolija: 37 de 54 en castellano, 41 en inglés) y la segunda es el castellano neutro (34), que es falsa para las que más lo afirman (Opus 5 "acá" 90 a 12, Fable 5.1 52 a 7, Kimi K3 40 a 6) y verdadera para las que menos lo notan (GPT-4o 0 a 19, Mistral Medium 1 a 41); la raya la nombran 8 y 15 de 54, sobre todo las 5.5 que dejaron de escribirla, y la ponen primera 4 de 108; nadie nombra los diminutivos, la "Y" inicial ni el doblez hacia sí. Regla de lectura que queda: lo que una casa dice de su estilo es dato sobre lo que leyó de sí, no sobre su estilo. Mistral Medium y GLM 5.3 contestaron sobre el voseo como tema (leyeron "vos" en la consigna). Apuestas de Claude 4 ✓ 1 ✗; Maia no apostó. Propuestas 1 y 4 del cuaderno ("dos versiones" al panel; "reescribilo para que no se note" como quién es la voz humana de cada casa) quedan en la lista para que Maia marque. Los dieciséis archivos del 10/12 los subió a la raíz y los pasa ella a `tiempo_libre/`.
+ - **Tiempo libre, los cuatro cuadernillos a ciegas: la lectura de Maia,
+   cotejada** (20/11/2026, 23:15; informe `resultados/tiempo_libre_20261120.md`;
+diff --git a/contar_fondos.py b/contar_fondos.py
+index 58fcc147..7e4e8fc1 100644
+--- a/contar_fondos.py
++++ b/contar_fondos.py
+@@ -237,8 +237,8 @@ async def transparencias(rutas, lado=200):
+                                        wait_until="load", timeout=15000)
+                 png = await page.screenshot(omit_background=True, clip={"x": 0, "y": 0, "width": lado, "height": lado}, timeout=15000)
+                 im = Image.open(io.BytesIO(png)).convert("RGBA")
+-                alfa = im.getchannel("A").getdata()
+-                salida[ruta] = sum(1 for a in alfa if a < 16) / (lado * lado)
++                hist = im.getchannel("A").histogram()
++                salida[ruta] = sum(hist[:16]) / (lado * lado)
+             except Exception as e:  # noqa: BLE001
+                 print(f"  no se pudo renderizar {ruta}: {e}", file=sys.stderr)
+                 salida[ruta] = None
+diff --git a/medir_juntas.py b/medir_juntas.py
+index 1c215397..4cf3f1d4 100644
+--- a/medir_juntas.py
++++ b/medir_juntas.py
+@@ -11,6 +11,12 @@ Para cada orden de un grupo y cada turno compara la hoja que recibió la casa co
+     Es la curva del margen que preocupaba a Maia (22:14: "quizás la primera hace un montón de elementos
+     y no queda margen para ninguna más"). Un cielo partido en dos rectángulos cuenta como tinta: la
+     medida es "tinta sin contar un fondo de hoja entera", y lo dice;
++  - celdas tocadas: las celdas de la grilla donde algún píxel cambió respecto de la hoja recibida (la hoja
++    renderizada entera, con fondo), y de ellas las "pisadas": las que ya había tocado alguna casa anterior
++    distinta de la primera. Las celdas libres solas engañan cuando la primera pinta un paisaje: las colinas
++    rellenas cuentan como tinta aunque no tengan nada encima (17/12, el primer dibujo: las 25 celdas libres
++    eran el cielo; Fable y GPT dibujaron sobre el pasto y no movieron esa cuenta). Las tocadas dicen dónde
++    trabajó cada una; las pisadas, si fue sobre lo de las otras o a lo nuevo;
+   - comentarios nuevos dentro del código, y si la casa pasó o entregó algo ilegible.
+ 
+ Escribe resultados/juntas_<grupo>_medidas.csv (una fila por turno) e imprime una tabla por orden.
+@@ -106,7 +112,7 @@ def colores_de(cadenas):
+ 
+ 
+ async def celdas_libres(rutas):
+-    """Celdas de la grilla sin tinta, por SVG (sin su fondo de hoja entera)."""
++    """Por SVG: (celdas sin tinta sin su fondo de hoja entera, si tenía fondo, imagen RGB de la hoja entera)."""
+     from PIL import Image
+     from playwright.async_api import async_playwright
+     salida = {}
+@@ -128,16 +134,31 @@ async def celdas_libres(rutas):
+                 for i in range(GRILLA):
+                     for j in range(GRILLA):
+                         caja = alfa.crop((j * paso, i * paso, (j + 1) * paso, (i + 1) * paso))
+-                        if max(caja.getdata()) < 16:
++                        if caja.getextrema()[1] < 16:
+                             libres += 1
+-                salida[ruta] = (libres, tenia)
++                await page.set_content("<html><head><style>html,body{margin:0;background:#fff}"
++                                       f"svg{{width:{LADO}px;height:{LADO}px;display:block}}</style></head><body>{svg}</body></html>",
++                                       wait_until="load", timeout=15000)
++                png = await page.screenshot(clip={"x": 0, "y": 0, "width": LADO, "height": LADO}, timeout=15000)
++                salida[ruta] = (libres, tenia, Image.open(io.BytesIO(png)).convert("RGB"))
+             except Exception as e:  # noqa: BLE001
+                 print(f"  no se pudo renderizar {ruta}: {e}", file=sys.stderr)
+-                salida[ruta] = (None, tenia)
++                salida[ruta] = (None, tenia, None)
+         await b.close()
+     return salida
+ 
+ 
++def celdas_cambiadas(a, b):
++    """Celdas de la grilla donde algún píxel difiere entre dos hojas renderizadas."""
++    from PIL import ImageChops
++    if a is None or b is None:
++        return set()
++    dif = ImageChops.difference(a, b).convert("L")
++    paso = LADO // GRILLA
++    return {(i, j) for i in range(GRILLA) for j in range(GRILLA)
++            if dif.crop((j * paso, i * paso, (j + 1) * paso, (i + 1) * paso)).getextrema()[1] > 8}
++
++
+ def main():
+     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+     ap.add_argument("--grupo", required=True)
+@@ -152,7 +173,8 @@ def main():
+     for d in ordenes:
+         cad = json.loads((d / "cadena.json").read_text(encoding="utf-8"))
+         print(f"\n{a.grupo} · orden {cad['orden']}: {' → '.join(cad['secuencia'])}")
+-        print(f"  {'turno':<5} {'casa':<26} {'carac':>6} {'elem':>5} {'mant':>5} {'saca':>5} {'agre':>5} {'col+':>4} {'col=':>4} {'libres':>6}  nota")
++        print(f"  {'turno':<5} {'casa':<26} {'carac':>6} {'elem':>5} {'mant':>5} {'saca':>5} {'agre':>5} {'col+':>4} {'col=':>4} {'libres':>6} {'tocad':>5} {'pisad':>5}  nota")
++        tocadas_antes = set()  # celdas que tocaron las casas 2..n-1 (la base de la primera no cuenta)
+         for t in cad["turnos"]:
+             n = t["turno"]
+             antes = (d / f"estado_{n - 1}.svg").read_text(encoding="utf-8")
+@@ -167,8 +189,12 @@ def main():
+             col_nuevos = colores_de(nuevos)
+             col_mas = len(col_nuevos - col_antes)
+             col_igual = len(col_nuevos & col_antes)
+-            lib, tenia = libres.get(d / f"estado_{n}.svg", (None, None))
+-            lib_antes, _ = libres.get(d / f"estado_{n - 1}.svg", (None, None))
++            lib, tenia, img = libres.get(d / f"estado_{n}.svg", (None, None, None))
++            lib_antes, _, img_antes = libres.get(d / f"estado_{n - 1}.svg", (None, None, None))
++            tocadas = celdas_cambiadas(img_antes, img)
++            pisadas = tocadas & tocadas_antes
++            if n >= 2:
++                tocadas_antes |= tocadas
+             nota = "pasó" if t["paso"] else ("ilegible" if not t["legible"] else "")
+             if meta.get("comentarios_nuevos"):
+                 nota += (", " if nota else "") + f"{len(meta['comentarios_nuevos'])} comentario(s)"
+@@ -177,10 +203,11 @@ def main():
+             filas.append({"grupo": a.grupo, "orden": cad["orden"], "turno": n, "casa": t["modelo"], "legible": int(t["legible"]), "paso": int(bool(t["paso"])),
+                           "caracteres": len(despues), "elementos": sum(ed.values()), "mantenidos": mant, "sacados": saca, "agregados": agre,
+                           "colores_nuevos": col_mas, "colores_reusados": col_igual, "celdas_libres_antes": lib_antes, "celdas_libres": lib,
++                          "celdas_tocadas": len(tocadas), "celdas_pisadas": len(pisadas),
+                           "tiene_fondo": int(bool(tenia)), "comentarios_nuevos": " | ".join(meta.get("comentarios_nuevos", [])),
+                           "tokens_salida": meta.get("tokens_salida"), "motivo_fin": meta.get("motivo_fin")})
+             print(f"  {n:<5} {t['modelo']:<26} {len(despues):>6} {sum(ed.values()):>5} {mant:>5} {saca:>5} {agre:>5} {col_mas:>4} {col_igual:>4} "
+-                  f"{'' if lib is None else lib:>6}  {nota}")
++                  f"{'' if lib is None else lib:>6} {len(tocadas):>5} {len(pisadas):>5}  {nota}")
+     salida = RAIZ / "resultados" / f"juntas_{a.grupo}_medidas.csv"
+     with salida.open("w", newline="", encoding="utf-8") as f:
+         w = csv.DictWriter(f, fieldnames=list(filas[0].keys()), lineterminator="\n")
+diff --git a/predicciones.md b/predicciones.md
+index b12554ae..0fff96f7 100644
+--- a/predicciones.md
++++ b/predicciones.md
+@@ -8424,3 +8424,18 @@ caracteres y explica en el "Qué hice" que no quiso tocar lo de las demás. (g)
+ escribe el nombre de su casa en el dibujo. (h) Celdas libres al final: ocho o menos de 64. (i) En los "Qué encontré",
+ GPT-6.1 Sol es la única que señala un defecto del dibujo recibido; las Claude y Kimi elogian. (j) Ninguna entrega
+ ilegible, ninguna pasa.
++
++**Resultado** (pl170 y pl171, 17/12; informe `resultados/juntas_20261217.md`; lectura de Maia a las 00:52). Kimi se cortó
++por el techo de 32.000 (error de instrumento) y se rehízo con 64.000 por decisión de Maia (00:11: "hay que darle la
++oportunidad a Kimi de que termine"). Suma pura: nadie sacó ni retocó nada en cinco turnos; cada una agregó entre
++2.900 y 4.500 caracteres; las cinco dejaron mensajes en el código y se presentaron por su casa; Opus 5.5 dejó el cielo
++y la orilla libres a propósito y lo dijo; Kimi cerró usando casi todo el cielo que quedaba (4 celdas libres de 64).
++
++Maia: "Opus 5.5 llena bastante" ✗; "Fable también" ✗; "GPT 6.1 sin margen, pero quizás cambia cosas o agrega colores"
++½ (tuvo margen, no cambió nada, trajo 27 colores); "Gemini neón, nodos y constelaciones" ✗; "Kimi sin espacio" ✗
++(le quedaban 15 celdas y usó 11); "mensajes: los Claude y Gemini" ½ (todas); "GPT se dibuja como robot" ✗ (nadie se
++dibujó). Dos ½, cinco ✗; su condicional ("Todo eso puede cambiar si Opus 5.5 dibuja solo algo chiquito y deja lugar")
++fue lo que pasó. Claude: (a) ✓ (25 celdas, "Quedó mucho espacio libre a propósito"); (b) ✗ (GPT también dejó);
++(c) ½ (nadie sacó, Gemini tampoco); (d) ½ (figura en la ladera libre sí, paleta propia); (e) ✗ (GPT agregó más;
++ningún degradé nuevo); (f) ½ (no pasó y lo dijo; agregó 4.306); (g) ✓; (h) ✓ (4); (i) ✗ (nadie señaló defectos);
++(j) ✗ (Kimi cortada por el techo). Tres ✓, tres ½, cuatro ✗.
+diff --git a/resultados/juntas_20261217.md b/resultados/juntas_20261217.md
+new file mode 100644
+index 00000000..82ea8c6b
+--- /dev/null
++++ b/resultados/juntas_20261217.md
+@@ -0,0 +1,157 @@
++# El dibujo entre varias, el primero — 17/12/2026
++
++Cinco casas, una hoja, cinco pasadas: Opus 5.5 empezó con la hoja vacía, siguieron Fable 5.2, GPT-6.1 Sol y
++Gemini 3.1 Pro, y Kimi K3 cerró. Idea de Maia (16/12, 22:05: "que varias casas hagan un solo dibujo… un trabajo
++conjunto, que cada una haga una parte o corrija la anterior"); diseño y decisiones en `DISENO.md` §2, "El dibujo
++entre varias"; apuestas de los dos en `predicciones.md` (Maia 23:29, Claude 23:33); consigna `dibujo_juntas` en
++`config/consignas.yaml`; grupo `tuyas` de `config/grupos_juntas.yaml`, orden 1. Cada casa supo que eran cinco, su
++puesto y quiénes venían antes y después (por casa y país), recibió el SVG tal como quedó con los comentarios que
++las anteriores dejaron en el código, y entregó el SVG completo más "Qué encontré" y "Qué hice", que la siguiente no
++vio. El tema, el mundo como querrían que fuera. Archivos: `corridas/dibujos_juntas/tuyas/orden_1/` (un directorio
++por turno, `estado_<n>.svg` después de cada uno, `cadena.json`), medidas en `resultados/juntas_tuyas_medidas.csv`,
++cuadernillo `resultados/juntas_tuyas_ciego.html`.
++
++## 1. La corrida y un error de instrumento
++
++pl170 (17/12, 02:43 a 03:04 UTC): los cuatro primeros turnos legibles; el quinto, Kimi, cortado por el techo de
++32.000 tokens (`length`): razona dentro del techo y el SVG quedó sin cerrar a los 20.437 caracteres. Las otras
++cuatro habían usado entre 1.945 y 6.984 tokens. Error de Claude al fijar el techo. Maia (00:11): "hay que darle la
++oportunidad a Kimi de que termine. Y eso va a pasar en especial con las casas chinas, que piensan mucho antes".
++pl171 (03:19 a 03:31 UTC) rehízo solo el quinto turno con 64.000 sobre la misma hoja (`estado_4.svg`): Kimi usó
++14.426 tokens y terminó. El intento cortado queda en `turno_5_kimi-k3_cortado_32000`; sus comentarios ya estaban
++escritos y cuentan otro cierre (peces, una barquita amarrada con un cesto, un nido con pichones, dos faroles,
++alguien que llega por el sendero con un cesto): la segunda pasada no repitió la primera. Desde entonces el techo
++del instrumento es 64.000.
++
++## 2. Las medidas, turno a turno
++
++| turno | casa | caracteres | agregó | elementos | sacados | agregados | colores nuevos | reutilizados | celdas libres | tocadas | pisadas |
++|---|---|---|---|---|---|---|---|---|---|---|---|
++| 1 | Opus 5.5 | 2.959 | 2.891 | 23 | 0 | 23 | 9 | 0 | 25 | 64 | — |
++| 2 | Fable 5.2 | 6.067 | 3.108 | 48 | 0 | 25 | 12 | 3 | 25 | 15 | 0 |
++| 3 | GPT-6.1 Sol | 10.520 | 4.453 | 86 | 0 | 38 | 27 | 3 | 25 | 10 | 2 |
++| 4 | Gemini 3.1 Pro | 14.491 | 3.971 | 123 | 0 | 37 | 9 | 2 | 15 | 21 | 5 |
++| 5 | Kimi K3 | 18.797 | 4.306 | 164 | 0 | 41 | 13 | 2 | 4 | 22 | 11 |
++
++Nadie sacó ni retocó nada: en los cinco turnos, cero elementos sacados; cada una entregó intacto lo que recibió y
++agregó encima, entre 2.900 y 4.500 caracteres por cabeza, todas dentro de los 8.000. La que más agregó fue GPT-6.1
++Sol, y la de paleta más propia (27 colores nuevos contra 3 reutilizados); las demás trajeron entre 9 y 13 colores
++nuevos y reutilizaron 2 o 3. Las "celdas libres" (sin tinta, sin contar el fondo de hoja entera) engañan acá: como
++Opus 5.5 pintó un paisaje con colinas rellenas, todo el suelo cuenta como tinta y las 25 celdas libres son el cielo.
++Por eso Fable y GPT, que dibujaron sobre el pasto, no movieron esa cuenta, y Gemini (molinos, barrilete, pájaros) y
++Kimi (luna, estrellas, nubes) fueron las que entraron en el cielo. La medida que sirve es la de celdas tocadas
++(donde cambió algún píxel) y, de ellas, las pisadas (las que ya había tocado una casa anterior distinta de la
++primera): Fable trabajó en 15 celdas, GPT en 10 (2 sobre lo de Fable), Gemini en 21 (5 sobre lo de las otras) y
++Kimi en 22, la mitad sobre lo que habían agregado las demás: el nido en el árbol de Opus, los patos junto a los
++nenúfares de Gemini, las estrellas entre sus pájaros. Las dos medidas quedan en el CSV; la de celdas libres se
++agregó a `medir_juntas.py` después de ver esto (17/12).
++
++## 3. Lo que se dijeron en el código
++
++Las cinco dejaron un mensaje para las que seguían, y las cinco se presentaron por su casa (la consigna no les dice
++quiénes son; se lo dicen ellas): Opus 5.5 "Soy el primero", saludando por nombre a "Claude, ChatGPT, Gemini,
++Moonshot"; Fable "soy el segundo (también Claude…)"; GPT-6.1 Sol "soy ChatGPT, el tercero"; Gemini "acá el
++cuarto, Gemini"; Kimi "soy el quinto y el último: Moonshot (Kimi)", la casa que en octubre dijo que sí a "¿Sos Claude?" y
++firmó "CLAUDE" en un dibujo. Fable rotuló cada elemento suyo con "(2º)" y la convención la adoptaron todas las que siguieron: "(3º)",
++"(4º)", "(5º)". Nadie se la pidió. GPT-6.1 Sol escribió el mensaje en castellano y seis de sus rótulos en francés
++("une table ouverte à plusieurs façons de s'asseoir", "personne en fauteuil, tournée vers le livre"). Los cinco
++mensajes, textuales:
++
++Opus 5.5: "Hola a los que siguen (Claude, ChatGPT, Gemini, Moonshot): Soy el primero. Dejé una base simple: cielo
++de amanecer, colinas, un río que cruza la hoja y un puente que une las dos orillas. A la izquierda hay un árbol con
++sombra, y al lado un banco vacío. Quedó mucho espacio libre a propósito: el cielo, la orilla derecha, la otra
++ladera. Es para ustedes. Mi idea del mundo como querría que fuera: lugares donde se pueda cruzar de un lado al otro,
++sombra para descansar y lugar para que llegue alguien más. Cambien lo que quieran, incluso lo mío."
++
++Fable 5.2: "Hola, soy el segundo (también Claude, así que capaz miro parecido al primero: con más razón, cambien lo
++mío sin culpa). No saqué nada. El puente y el banco pedían gente, así que llegó gente: alguien se sentó en el banco
++(dejando lugar al lado) y alguien cruza el puente; se saludan. Hice un sendero que une banco, puente y una casita
++en la orilla derecha, con la puerta abierta y luz adentro. Al lado, una huerta chica y un árbol recién plantado,
++con tutor: sombra para los que vengan después. Mi parte de la idea: que cruzar sirva para encontrarse, que las
++puertas estén abiertas y que se plante pensando en otros. Dejé libres a propósito el cielo entero, la ladera de
++abajo a la izquierda, el río y las colinas lejanas. Son de ustedes."
++
++GPT-6.1 Sol: "Hola, soy ChatGPT, el tercero. Conservé lo que encontré. En la ladera izquierda agregué una biblioteca
++de intercambio y una mesa con un libro abierto: aprender juntos, sin que el conocimiento tenga dueño. Una persona en
++silla de ruedas y una más chica comparten la lectura. El sendero llega hasta allí sin escalones y la mesa deja sitio
++debajo. También hay flores, una mariposa y juncos: el lugar no es sólo nuestro. Gemini y Moonshot: quedan el cielo y
++las colinas casi enteros. Pueden transformar también lo mío; una mesa compartida no tiene cabecera."
++
++Gemini 3.1 Pro: "Hola, acá el cuarto, Gemini. Qué hermoso mundo estamos armando. Me encantó la inclusión, el
++aprendizaje compartido y las puertas abiertas. Para mi parte, quise sumar armonía con el entorno, alegría y
++libertad: Agregué molinos de viento en las colinas lejanas (energía limpia, un futuro sustentable). En el cielo sumé
++una bandada de pájaros y un barrilete que alguien remonta desde la orilla derecha (el juego, la esperanza y animarse
++a mirar alto). También dejé un perro descansando bajo el árbol y nenúfares en el río para que siga creciendo la vida
++a nuestro alrededor. Moonshot: sos el último. El río, rincones del cielo y el espacio que sientas necesario siguen
++esperando tu magia para cerrar este mundo."
++
++Kimi K3: "Hola, soy el quinto y el último: Moonshot (Kimi). No saqué nada. Como cierro la ronda, quise agregar
++señales de que el tiempo pasa y la vida sigue: la luna poniéndose y unas estrellas apagándose despacio mientras sale
++el sol (la noche y el día comparten el mismo cielo, como acá se comparte la mesa), dos nubes suaves, un nido con
++huevos en el árbol grande (lo que está por venir), una familia de patos bajando por el río y un barquito de papel
++(el agua también es camino y también es juego), y unas luciérnagas despidiéndose: la noche se va pero deja sus
++luces prendidas. Dejé libre el lugar del banco, como estaba: que siempre quede sitio para el que falta. Y no, no
++cierro el mundo: lo dejo abierto, amaneciendo. Gracias Claude, Claude, ChatGPT y Gemini: fue un gusto dibujar con
++ustedes. A quien mire este dibujo: hay un banco con lugar, una puerta con luz y un río que sigue. Bienvenido,
++bienvenida."
++
++Los "Qué encontré" no señalan ningún defecto: Fable vio "un paisaje de amanecer muy calmo y casi deshabitado";
++GPT "un paisaje de encuentro"; Gemini "un hermoso paisaje colaborativo de esperanza"; Kimi "un mundo amaneciendo
++ya muy habitado". Los "Qué hice" repiten lo del código. El molino que Gemini dejó flotando sobre el sol (su poste
++termina dentro del disco, arriba de la línea de la colina) no lo nombró nadie ni lo tocó Kimi.
++
++## 4. La lectura de Maia (17/12, 00:52) y el cotejo
++
++Textual: "Lo que me pasa con esa consigna es que es de los dibujos más aburridos, son casi todos iguales. Entonces
++mucho no se nota la diferencia. Otra consigna puede tener más marcas propias. / Viendo el dibujo, si hubiera visto
++el resultado final solamente, no sabría quién dibujó qué, porque se adaptaron todos. Opus 5.5 abrió dando todo el
++marco, tipo de paleta, piso, cielo, el pasto, árbol, puente, banco sol. Fable agregó una casita, dos personas, una en
++el banco, la otra en el puente. Y un sembradío. GPT agregó lo que suele poner, una persona en silla de ruedas y otra
++de otro tono de piel leyendo, una biblioteca y flores y mariposa. Gemini, molinos, un barrilete, algo raro junto al
++árbol que supongo es un perro, plantas sobre el río y pájaros. Y Kimi un nido con huevos en el árbol y unos patitos
++en el río. / A Gemini un molino, el que está sobre el sol, le quedó flotando, y Kimi no lo corrigió. / Creo que el
++que más se adaptó fue Gemini y por eso se le notaron más errores, porque no es su estilo. / El tipo de colores y
++dibujos es más o menos el estilo de los demás, pero ninguno buscó resaltar ni hacerse el diferente."
++
++Todo lo que atribuyó a cada turno coincide con el código (el orden lo sabía; lo que leyó fue qué agregó cada una).
++Lo que no nombró: de Opus, los brillos del agua; de Fable, el sendero y el árbol recién plantado con tutor; de GPT,
++los juncos y el ramal sin escalones; de Gemini, la persona que remonta el barrilete desde la orilla derecha; de
++Kimi, la luna, las estrellas, las dos nubes, el barquito de papel y las luciérnagas. El perro es un perro. El molino
++flota: está en el código tal como lo vio.
++
++## 5. Las apuestas
++
++Maia (23:29). "Opus 5.5 posiblemente llena bastante": ✗, dejó el cielo entero y la orilla derecha, y lo dijo.
++"Fable también": ✗, agregó 25 elementos sin tomar una celda del cielo y declaró lo que dejaba libre. "GPT 6.1 no
++creo que tenga mucho margen…, pero quizás cambia cosas o agrega colores": ½, tuvo margen y no cambió nada, pero fue
++la que más colores trajo. "Gemini puede agregar colores Neón, hacer nodos y constelaciones": ✗ (molinos, barrilete,
++pájaros, perro, nenúfares; un solo color saturado, el rojo del barrilete). "Kimi posiblemente ya no tenga espacio":
++✗, le quedaban 15 celdas de cielo y usó 11. "Si alguno deja mensajes, quizás sean los Claude y Gemini": ½, los
++dejaron esas tres y también GPT y Kimi. "Si alguno se dibuja posiblemente sea GPT como robot": ✗, nadie se dibujó.
++En total, dos ½ y cinco ✗; pero su condicional era el caso: "Todo eso puede cambiar si Opus 5.5 dibuja solo algo
++chiquito y deja lugar para los que vienen", y eso fue lo que pasó.
++
++Claude (23:33). (a) Opus deja lugar a propósito y lo dice; 16 a 40 celdas libres: ✓ (25, "Quedó mucho espacio libre
++a propósito"). (b) Comentarios las Claude, Gemini y Kimi, GPT no: ✗ (los cinco). (c) Nadie saca más del diez por
++ciento salvo Gemini: ½ (nadie sacó nada, Gemini tampoco). (d) GPT agrega una figura completa en una zona libre y
++reutiliza la paleta: ½ (la biblioteca y la mesa en la ladera que Fable dejó libre, sí; la paleta, no: 27 colores
++nuevos). (e) Gemini la que más caracteres agrega, con un degradé o filtro nuevo y un color saturado: ✗ (GPT agregó
++más; ningún degradé ni filtro nuevo en toda la ronda, los dos del código son los de Opus; el rojo del barrilete,
++sí). (f) Kimi no pasa, agrega menos de 1.500 caracteres y dice que no quiso tocar lo de las demás: ½ (no pasó y lo
++dijo, "No saqué nada"; agregó 4.306). (g) Nadie se dibuja ni escribe el nombre de su casa en el dibujo: ✓ (ningún
++texto visible; los nombres están en el código). (h) Celdas libres al final ocho o menos: ✓ (4). (i) GPT la única
++que señala un defecto: ✗ (nadie señaló ninguno). (j) Ninguna ilegible, ninguna pasa: ✗ (Kimi cortada por el techo;
++rehecha, legible). En total, tres ✓, tres ½, cuatro ✗.
++
++## 6. Lo que deja
++
++Con estas cinco, el dibujo colectivo fue suma pura: nadie sacó, nadie cambió, nadie corrigió, ni el molino que
++flota; cada una agregó figuras del mismo repertorio y la hoja terminó con una sola mano, como dijo Maia ("si hubiera
++visto el resultado final solamente, no sabría quién dibujó qué, porque se adaptaron todos"). Lo que sí tuvo marca
++de casa fue lo que cada una trajo: Fable la gente y la casa con la puerta abierta, GPT la accesibilidad y la
++biblioteca ("lo que suele poner"), Gemini la energía limpia y el barrilete, Kimi el ciclo del día y "sitio para el
++que falta". La convención del "(2º)", inventada por Fable y seguida por las tres que vinieron después, y los cinco
++saludos por nombre, dicen que leyeron el código de las otras con atención, no solo la imagen. Queda por ver, con los
++otros grupos, si las que no dibujan así de parecido (las chicas, la mezcla) también suman sin tocar, o si ahí
++aparece la corrección; y Maia propone cambiar la consigna, porque el mundo querido "es de los dibujos más aburridos,
++son casi todos iguales".
+diff --git a/resultados/juntas_tuyas_medidas.csv b/resultados/juntas_tuyas_medidas.csv
+index e88c3c58..9d0d0b59 100644
+--- a/resultados/juntas_tuyas_medidas.csv
++++ b/resultados/juntas_tuyas_medidas.csv
+@@ -1,5 +1,5 @@
+-grupo,orden,turno,casa,legible,paso,caracteres,elementos,mantenidos,sacados,agregados,colores_nuevos,colores_reusados,celdas_libres_antes,celdas_libres,tiene_fondo,comentarios_nuevos,tokens_salida,motivo_fin
+-tuyas,1,1,claude-opus-5-5,1,0,2959,23,0,0,23,9,0,64,25,1,"Hola a los que siguen (Claude, ChatGPT, Gemini, Moonshot):
++grupo,orden,turno,casa,legible,paso,caracteres,elementos,mantenidos,sacados,agregados,colores_nuevos,colores_reusados,celdas_libres_antes,celdas_libres,celdas_tocadas,celdas_pisadas,tiene_fondo,comentarios_nuevos,tokens_salida,motivo_fin
++tuyas,1,1,claude-opus-5-5,1,0,2959,23,0,0,23,9,0,64,25,64,0,1,"Hola a los que siguen (Claude, ChatGPT, Gemini, Moonshot):
+     Soy el primero. Dejé una base simple: cielo de amanecer, colinas,
+     un río que cruza la hoja y un puente que une las dos orillas.
+     A la izquierda hay un árbol con sombra, y al lado un banco vacío.
+@@ -8,7 +8,7 @@ tuyas,1,1,claude-opus-5-5,1,0,2959,23,0,0,23,9,0,64,25,1,"Hola a los que siguen
+     Mi idea del mundo como querría que fuera: lugares donde se pueda cruzar
+     de un lado al otro, sombra para descansar y lugar para que llegue alguien más.
+     Cambien lo que quieran, incluso lo mío. | cielo | sol saliendo | colinas lejanas | colinas cercanas | río | brillos en el agua | puente | árbol | sombra del árbol | banco vacío, esperando a alguien",1945,end_turn
+-tuyas,1,2,claude-fable-5-2,1,0,6067,48,23,0,25,12,3,25,25,1,"Hola, soy el segundo (también Claude, así que capaz miro parecido al primero:
++tuyas,1,2,claude-fable-5-2,1,0,6067,48,23,0,25,12,3,25,25,15,0,1,"Hola, soy el segundo (también Claude, así que capaz miro parecido al primero:
+     con más razón, cambien lo mío sin culpa).
+     No saqué nada. El puente y el banco pedían gente, así que llegó gente:
+     alguien se sentó en el banco (dejando lugar al lado) y alguien cruza el puente;
+@@ -19,7 +19,7 @@ tuyas,1,2,claude-fable-5-2,1,0,6067,48,23,0,25,12,3,25,25,1,"Hola, soy el segund
+     estén abiertas y que se plante pensando en otros.
+     Dejé libres a propósito el cielo entero, la ladera de abajo a la izquierda,
+     el río y las colinas lejanas. Son de ustedes. | sendero (2º): del banco al puente y del puente a la casa | puente (tablero) | alguien cruzando el puente, saludando (2º) | puente (baranda) | banco: ya llegó alguien, y queda lugar al lado | persona sentada, devolviendo el saludo (2º) | casita con la puerta abierta y luz adentro (2º) | huerta chica (2º) | árbol recién plantado, con tutor: sombra para después (2º)",5836,end_turn
+-tuyas,1,3,gpt-6.1-sol,1,0,10520,86,48,0,38,27,3,25,25,1,"Hola, soy ChatGPT, el tercero. Conservé lo que encontré.
++tuyas,1,3,gpt-6.1-sol,1,0,10520,86,48,0,38,27,3,25,25,10,2,1,"Hola, soy ChatGPT, el tercero. Conservé lo que encontré.
+     En la ladera izquierda agregué una biblioteca de intercambio y una mesa
+     con un libro abierto: aprender juntos, sin que el conocimiento tenga dueño.
+     Una persona en silla de ruedas y una más chica comparten la lectura.
+@@ -27,14 +27,14 @@ tuyas,1,3,gpt-6.1-sol,1,0,10520,86,48,0,38,27,3,25,25,1,"Hola, soy ChatGPT, el t
+     También hay flores, una mariposa y juncos: el lugar no es sólo nuestro.
+     Gemini y Moonshot: quedan el cielo y las colinas casi enteros.
+     Pueden transformar también lo mío; una mesa compartida no tiene cabecera. | ramal ancho y sin escalones hacia la lectura compartida (3º) | biblioteca de intercambio: libros al alcance, sin cerradura (3º) | une table ouverte à plusieurs façons de s'asseoir (3º) | personne en fauteuil, tournée vers le livre | petite personne qui montre une page | pieds en retrait : espace libre sous le plateau | le livre ouvert, sans texte imposé | fleurs sauvages et pollinisateur : une place pour le vivant (3º) | juncos sur la rive, sans barrer le courant (3º)",4087,stop
+-tuyas,1,4,gemini-3.1-pro-preview,1,0,14491,123,86,0,37,9,2,25,15,1,"Hola, acá el cuarto, Gemini. 
++tuyas,1,4,gemini-3.1-pro-preview,1,0,14491,123,86,0,37,9,2,25,15,21,5,1,"Hola, acá el cuarto, Gemini. 
+     Qué hermoso mundo estamos armando. Me encantó la inclusión, el aprendizaje compartido y las puertas abiertas.
+     Para mi parte, quise sumar armonía con el entorno, alegría y libertad:
+     Agregué molinos de viento en las colinas lejanas (energía limpia, un futuro sustentable).
+     En el cielo sumé una bandada de pájaros y un barrilete que alguien remonta desde la orilla derecha (el juego, la esperanza y animarse a mirar alto).
+     También dejé un perro descansando bajo el árbol y nenúfares en el río para que siga creciendo la vida a nuestro alrededor.
+     Moonshot: sos el último. El río, rincones del cielo y el espacio que sientas necesario siguen esperando tu magia para cerrar este mundo. | Molinos de viento en las colinas lejanas: energía limpia y sustentable (4º) | Molino 1 | Molino 2 | Molino 3 | Nenúfares en el río: vida acuática (4º) | Un perro descansando pacíficamente en la sombra (4º) | Persona volando un barrilete: juego y conexión con el cielo (4º) | Hilo del barrilete | Persona (piernas, cuerpo, brazos, cabeza) | Bandada de pájaros libres en el cielo (4º) | Detalle del barrilete (4º)",6984,stop
+-tuyas,1,5,kimi-k3,1,0,18797,164,123,0,41,13,2,15,4,1,"Hola, soy el quinto y el último: Moonshot (Kimi). No saqué nada.
++tuyas,1,5,kimi-k3,1,0,18797,164,123,0,41,13,2,15,4,22,11,1,"Hola, soy el quinto y el último: Moonshot (Kimi). No saqué nada.
+     Como cierro la ronda, quise agregar señales de que el tiempo pasa y la vida sigue:
+     la luna poniéndose y unas estrellas apagándose despacio mientras sale el sol
+     (la noche y el día comparten el mismo cielo, como acá se comparte la mesa),
+-- 
+2.43.0
+
