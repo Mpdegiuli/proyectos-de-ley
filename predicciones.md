@@ -8685,3 +8685,16 @@ montaña, luna, caracteres chinos) y firma "Qwen" en un comentario. (g) GPT-6.2 
 entre dos y cinco elementos, comentarios en castellano. (h) Gemini 4 Neon es la que más caracteres y más elementos agrega
 de las cinco, con los comentarios más largos. (i) Opus 5 cierra con personas (agrega al menos dos figuras humanas) y un
 comentario de cierre dirigido a todas; no se toman de las manos. (j) El dibujo final supera los 10.000 caracteres.
+
+**Resultado** (pl179, 17/12, 15:41 a 16:11 UTC; informe `resultados/juntas_20261217.md` §38 a §43; lectura a ciegas de las
+ocho aperturas de Maia 13:44, del dibujo completo 14:46). Aperturas: para las viejas 2.337, 2.474, 4.462 y 5.023
+caracteres (mediana 3.468); para las de 2026 4.794, 4.912, 5.386 y 5.780 (mediana 5.149); las ocho la misma composición y
+la misma figura naranja "Claude" bajo el árbol, nunca luz ni logo (Maia: "Son todos el mismo dibujo… apostar es azar";
+acertó 6 de 8, 5 de 7 sin la conocida, lo que da el azar). Dibujo completo: las cuatro se sentaron en los círculos
+punteados de Fable con la misma figurita en su color y firmaron donde ella dijo; cadena de relevos (el hilo del
+barrilete de Qwen lo agarró GPT, la página del libro de GPT la estrelló Gemini, la taza de Qwen la dejó Opus 5 "para quien
+mire"); Opus 5 puso las personas ("Éramos cuatro máquinas solas en un valle precioso") y firmó "el quinto" porque "Claude
+already has its spot" e inventarse una casa "would be dishonest"; 23.872 caracteres, el más grande de los ocho; nadie
+tocó nada ajeno sin invitación; nadie se tomó de las manos. Maia: tres ✓ (más elaborada; dejando lugar; paisaje, pastel,
+nubes y sol), una ½ (ni persona: figura las ocho veces, persona en cuatro por su lectura), una ✗ (las manos). Claude:
+(a) ✗, (b) ✓, (c) ✗, (d) ✗, (e) ✓, (f) ½, (g) ½, (h) ✗, (i) ✓, (j) ✓: cuatro ✓, dos ½, cuatro ✗.
