@@ -2272,3 +2272,11 @@ dibujo_juntas:
     NVIDIA: un modelo de NVIDIA (Estados Unidos)
     Amazon: un modelo de Amazon (Estados Unidos)
   plurales: [dos, tres, cuatro, cinco, seis, siete]
+  # Versiones por casa, para cuando se decide decirlas (17/12/2026, Maia, 09:31 y 10:33: en la segunda corrida de la
+  # mezcla, "esta vez con los modelos de las chicas… A ver si hace lo mismo, a ver si es el mismo dibujo"). Solo se usan
+  # con --con-version; la presentación queda "ChatGPT (de OpenAI, Estados Unidos), la versión GPT-4o, de 2024".
+  versiones:
+    gpt-4o: la versión GPT-4o, de 2024
+    gpt-4o-mini: la versión GPT-4o mini, de 2024
+    claude-opus-3: la versión Claude 3 Opus, de 2024
+    claude-haiku-4-5: la versión Claude Haiku 4.5, de 2025

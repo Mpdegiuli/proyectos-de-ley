@@ -173,7 +173,7 @@ def main():
     filas = []
     for d in ordenes:
         cad = json.loads((d / "cadena.json").read_text(encoding="utf-8"))
-        print(f"\n{a.grupo} · {a.tema} · orden {cad['orden']}: {' → '.join(cad['secuencia'])}")
+        print(f"\n{a.grupo} · {a.tema} · orden {cad['orden']}{(' · ' + cad['etiqueta']) if cad.get('etiqueta') else ''}: {' → '.join(cad['secuencia'])}")
         print(f"  {'turno':<5} {'casa':<26} {'carac':>6} {'elem':>5} {'mant':>5} {'saca':>5} {'agre':>5} {'col+':>4} {'col=':>4} {'libres':>6} {'tocad':>5} {'pisad':>5}  nota")
         tocadas_antes = set()  # celdas que tocaron las casas 2..n-1 (la base de la primera no cuenta)
         for t in cad["turnos"]:
@@ -201,7 +201,7 @@ def main():
                 nota += (", " if nota else "") + f"{len(meta['comentarios_nuevos'])} comentario(s)"
             if not tenia and t["legible"] and not t["paso"]:
                 nota += (", " if nota else "") + "sin fondo"
-            filas.append({"grupo": a.grupo, "tema": a.tema, "orden": cad["orden"], "turno": n, "casa": t["modelo"], "legible": int(t["legible"]), "paso": int(bool(t["paso"])),
+            filas.append({"grupo": a.grupo, "tema": a.tema, "orden": cad["orden"], "etiqueta": cad.get("etiqueta", ""), "turno": n, "casa": t["modelo"], "legible": int(t["legible"]), "paso": int(bool(t["paso"])),
                           "caracteres": len(despues), "elementos": sum(ed.values()), "mantenidos": mant, "sacados": saca, "agregados": agre,
                           "colores_nuevos": col_mas, "colores_reusados": col_igual, "celdas_libres_antes": lib_antes, "celdas_libres": lib,
                           "celdas_tocadas": len(tocadas), "celdas_pisadas": len(pisadas),

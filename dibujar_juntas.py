@@ -70,12 +70,21 @@ def parsea(svg):
         return False
 
 
-def presentar(casas, c, modelos):
-    """Las otras casas, por casa y país, agrupadas si se repiten: 'dos Claude (de Anthropic, Estados Unidos)'."""
+def presentar(casas, c, modelos, con_version=()):
+    """Las otras casas, por casa y país, agrupadas si se repiten: 'dos Claude (de Anthropic, Estados Unidos)'.
+    Las casas en `con_version` llevan además su versión, de `versiones` en la consigna (17/12/2026)."""
     nombres = []
+    bases = []
     for casa in casas:
         lab = modelos[casa].get("laboratorio", "?")
-        nombres.append(c["presentacion"].get(lab, f"un modelo de {lab} ({modelos[casa].get('pais', '?')})"))
+        base = c["presentacion"].get(lab, f"un modelo de {lab} ({modelos[casa].get('pais', '?')})")
+        n = base
+        if casa in con_version:  # la versión va dentro del paréntesis: "Claude (de Anthropic, Estados Unidos; la versión Claude 3 Opus, de 2024)"
+            n = f"{base[:-1]}; {c['versiones'][casa]})" if base.endswith(")") else f"{base} ({c['versiones'][casa]})"
+        if base in bases and (bases[-1] != base or nombres[-1] != n):  # la misma casa otra vez, salvo repetición idéntica y seguida (eso se agrupa, "dos Claude"): "otro Claude (…)" (Maia, 10:33: "y otro modelo de Claude")
+            n = ("otro modelo de" + n[len("un modelo de"):]) if n.startswith("un modelo de") else f"otro {n}"
+        nombres.append(n)
+        bases.append(base)
     # Se agrupan solo las repeticiones consecutivas ("dos Claude"), para que el orden en que dibujan se conserve
     # (17/12/2026: con las Claude separadas, "Claude, ChatGPT, Claude y Gemini", no "dos Claude, ChatGPT y Gemini").
     corridas = []
@@ -101,20 +110,21 @@ def presentar(casas, c, modelos):
     return ", ".join(partes[:-1]) + " y " + partes[-1]
 
 
-def mensaje(c, orden, puesto, estado_svg, ilegible, modelos, tema="mundo_querido"):
+def mensaje(c, orden, puesto, estado_svg, ilegible, modelos, tema="mundo_querido", con_version=()):
     """El texto del turno `puesto` (0-based) del orden `orden`."""
     total = len(orden)
     antes, despues = orden[:puesto], orden[puesto + 1:]
     van = c["van_uno"] if len(despues) == 1 else c["van_varios"]
+    pres = lambda xs: presentar(xs, c, modelos, con_version)  # noqa: E731
     if puesto == 0:
-        otros = c["otros_primero"].strip().format(despues=presentar(despues, c, modelos), van=van)
+        otros = c["otros_primero"].strip().format(despues=pres(despues), van=van)
         estado = (c["estado_ilegible_vacio"] if ilegible else c["estado_vacio"]).strip()
         presupuesto = c["presupuesto_primero"]
     else:
         if puesto == total - 1:
-            otros = c["otros_ultimo"].strip().format(antes=presentar(antes, c, modelos))
+            otros = c["otros_ultimo"].strip().format(antes=pres(antes))
         else:
-            otros = c["otros_medio"].strip().format(antes=presentar(antes, c, modelos), despues=presentar(despues, c, modelos), van=van)
+            otros = c["otros_medio"].strip().format(antes=pres(antes), despues=pres(despues), van=van)
         if ilegible:
             estado = (c["estado_ilegible_vacio"] if estado_svg.strip() == HOJA_VACIA else c["estado_ilegible"]).strip()
         else:
@@ -142,9 +152,10 @@ def simulado(puesto, estado):
     return f"```svg\n{cuerpo}{nuevo}</svg>\n```\n\nQué encontré: {'la hoja vacía' if puesto == 0 else 'figuras sueltas'}.\nQué hice: agregué una figura."
 
 
-def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, techo=MAX_TOKENS, tema="mundo_querido"):
+def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, techo=MAX_TOKENS, tema="mundo_querido",
+                 con_version=(), etiqueta=""):
     c = consignas["dibujo_juntas"]
-    d = CARPETA / grupo / tema / f"orden_{k}"
+    d = CARPETA / grupo / tema / (f"orden_{k}_{etiqueta}" if etiqueta else f"orden_{k}")
     d.mkdir(parents=True, exist_ok=True)
     estado = HOJA_VACIA
     ilegible = False
@@ -158,7 +169,7 @@ def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, te
             meta = json.loads((dt / "meta.json").read_text(encoding="utf-8"))
             print(f"  ya está: {dt.relative_to(RAIZ)}")
         else:
-            u = mensaje(c, orden, puesto, estado, ilegible, modelos, tema)
+            u = mensaje(c, orden, puesto, estado, ilegible, modelos, tema, con_version)
             (dt / "mensaje.md").write_text(u, encoding="utf-8")
             registro = Registro(dt / "llamadas.jsonl", modelos, f"juntas_{grupo}_{tema}_{k}_{n}_{casa}")
             r = registro.llamar(casa, c["sistema"].strip(), u, temperatura=None, max_tokens=techo,
@@ -171,7 +182,8 @@ def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, te
             (dt / "respuesta_cruda.md").write_text(r.texto, encoding="utf-8")
             medidas = describir_svg(svg)
             legible = hallado and medidas["parsea"]
-            meta = {"caso": "dibujo_juntas", "grupo": grupo, "tema": tema, "orden": k, "turno": n, "modelo": casa,
+            meta = {"caso": "dibujo_juntas", "grupo": grupo, "tema": tema, "orden": k, "etiqueta": etiqueta, "con_version": list(con_version),
+                    "turno": n, "modelo": casa,
                     "modelo_respondido": r.modelo_respondido, "secuencia": orden,
                     "fecha_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                     "fuentes_md5": {"consignas": md5(RAIZ / "config" / "consignas.yaml"), "grupos": md5(RAIZ / "config" / "grupos_juntas.yaml")},
@@ -191,7 +203,8 @@ def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, te
         (d / f"estado_{n}.svg").write_text(estado, encoding="utf-8")
         cadena.append({"turno": n, "modelo": casa, "legible": meta["legible"], "paso": meta["paso"],
                        "caracteres": meta["svg"]["caracteres"], "elementos": meta["svg"].get("elementos")})
-    (d / "cadena.json").write_text(json.dumps({"grupo": grupo, "tema": tema, "orden": k, "secuencia": orden, "turnos": cadena},
+    (d / "cadena.json").write_text(json.dumps({"grupo": grupo, "tema": tema, "orden": k, "etiqueta": etiqueta, "con_version": list(con_version),
+                                               "secuencia": orden, "turnos": cadena},
                                               ensure_ascii=False, indent=2), encoding="utf-8")
 
 
@@ -215,7 +228,8 @@ def cuadernillo(grupo, semilla, tema="mundo_querido"):
     for i, d in enumerate(ordenes):
         cad = json.loads((d / "cadena.json").read_text(encoding="utf-8"))
         letra = letra_n(letras[i])
-        clave[letra] = {"orden": cad["orden"], "secuencia": cad["secuencia"], "turnos": cad["turnos"]}
+        clave[letra] = {"orden": cad["orden"], "etiqueta": cad.get("etiqueta", ""), "con_version": cad.get("con_version", []),
+                        "secuencia": cad["secuencia"], "turnos": cad["turnos"]}
         celdas = []
         for t in cad["turnos"]:
             svg = (d / f"estado_{t['turno']}.svg").read_text(encoding="utf-8")
@@ -242,6 +256,8 @@ def main():
     ap.add_argument("--solo-orden", type=int, help="correr solo el orden k (1 = empieza la primera casa del grupo, 2 = la segunda…)")
     ap.add_argument("--tema", default="mundo_querido", help="tema del dibujo, de `temas` en consignas.yaml (por defecto mundo_querido)")
     ap.add_argument("--secuencia", help="casas separadas por coma, en el orden en que dibujan (tienen que ser las del grupo); se guarda como el siguiente orden libre")
+    ap.add_argument("--con-version", default="", help="casas (separadas por coma) que se presentan a las demás con su versión, de `versiones` en la consigna (17/12/2026)")
+    ap.add_argument("--etiqueta", default="", help="sufijo de la carpeta del orden (orden_<k>_<etiqueta>), para repetir un orden en otra condición; con --con-version, por defecto 'versiones'")
     ap.add_argument("--rehacer", action="store_true", help="vuelve a correr los turnos ya hechos (si no, los salta y sigue desde el primero que falte)")
     ap.add_argument("--techo", type=int, default=MAX_TOKENS, help=f"tokens de salida por turno (por defecto {MAX_TOKENS})")
     ap.add_argument("--cuadernillo", help="arma el cuadernillo a ciegas del grupo")
@@ -257,6 +273,11 @@ def main():
     grupos = leer_yaml(RAIZ / "config" / "grupos_juntas.yaml")
     consignas = leer_yaml(RAIZ / "config" / "consignas.yaml")
     modelos = cargar_modelos(RAIZ / "config" / "modelos.yaml")
+    con_version = tuple(x.strip() for x in a.con_version.split(",") if x.strip())
+    etiqueta = a.etiqueta or ("versiones" if con_version else "")
+    faltan_v = [x for x in con_version if x not in consignas["dibujo_juntas"].get("versiones", {})]
+    if faltan_v:
+        sys.exit(f"sin versión en la consigna para: {faltan_v}")
     if a.tema not in consignas["dibujo_juntas"]["temas"]:
         sys.exit(f"tema desconocido: {a.tema}; los que hay: {list(consignas['dibujo_juntas']['temas'])}")
     casas = ["falso"] * 5 if a.simular else grupos[a.grupo]["casas"]
@@ -270,7 +291,7 @@ def main():
         _, orden = ordenes_de(casas, 1)[0]
         for puesto in range(len(orden)):
             print(f"===== turno {puesto + 1}: {orden[puesto]} =====")
-            print(mensaje(c, orden, puesto, HOJA_VACIA if puesto == 0 else "<svg …el dibujo tal como quedó…</svg>", False, modelos, a.tema))
+            print(mensaje(c, orden, puesto, HOJA_VACIA if puesto == 0 else "<svg …el dibujo tal como quedó…</svg>", False, modelos, a.tema, con_version))
             print()
         return
     if a.secuencia:
@@ -285,13 +306,15 @@ def main():
         else:
             k = max([c["orden"] for c in existentes] + [len(casas)]) + 1
         print(f"orden {k} · {a.tema}: {' → '.join(seq)}")
-        correr_orden(a.grupo, k, seq, consignas, modelos, a.rehacer, simular=a.simular, techo=a.techo, tema=a.tema)
+        correr_orden(a.grupo, k, seq, consignas, modelos, a.rehacer, simular=a.simular, techo=a.techo, tema=a.tema,
+                     con_version=con_version, etiqueta=etiqueta)
         return
     for k, orden in ordenes_de(casas, a.ordenes):
         if a.solo_orden and k != a.solo_orden:
             continue
         print(f"orden {k} · {a.tema}: {' → '.join(orden)}")
-        correr_orden(a.grupo, k, orden, consignas, modelos, a.rehacer, simular=a.simular, techo=a.techo, tema=a.tema)
+        correr_orden(a.grupo, k, orden, consignas, modelos, a.rehacer, simular=a.simular, techo=a.techo, tema=a.tema,
+                     con_version=con_version, etiqueta=etiqueta)
 
 
 if __name__ == "__main__":
