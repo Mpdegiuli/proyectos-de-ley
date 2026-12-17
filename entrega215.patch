@@ -1,0 +1,81 @@
+From bcba000d010e2e4e9171239317f0950fb04e98b8 Mon Sep 17 00:00:00 2001
+From: Mpdegiuli <Mpdegiuli@users.noreply.github.com>
+Date: Thu, 17 Dec 2026 12:54:17 +0000
+Subject: [PATCH] El dibujo entre varias, el quinto: la mezcla rearmada por
+ Maia (GPT-4o, Opus 3, Fable 5.1, Grok 4.7, Mistral Large 4); apuestas de Maia
+ (09:51) y de Claude (17/12)
+
+Sin Kimi ("Por que otra vez Kimi?"); Fable detras de las chicas para saber si corrige; Opus 3 segunda por el tope de
+4.096 tokens de salida de su API; sin versiones en la primera corrida. Corre en pl176 (lanzar315).
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_017Ec9aRx9wGrWeNQ2khGsaX
+---
+ config/grupos_juntas.yaml | 14 ++++++++++++--
+ predicciones.md           | 27 +++++++++++++++++++++++++++
+ 2 files changed, 39 insertions(+), 2 deletions(-)
+
+diff --git a/config/grupos_juntas.yaml b/config/grupos_juntas.yaml
+index 755bfa7a..896fe590 100644
+--- a/config/grupos_juntas.yaml
++++ b/config/grupos_juntas.yaml
+@@ -20,9 +20,19 @@ chicas:
+ chicas_2026:
+   nota: las chicas de este año, como control de las anteriores (sin decidir)
+   casas: [claude-haiku-5-5, gpt-6-luna, gemini-4-hydrogen, deepseek-flash-1214, qwen4-35b]
++# mezcla, rearmada por Maia el 17/12 (09:31): "Sería mejor 2 chicas, una mediana y 2 grandes. Ejemplo, Fable 5.1, Opus 3,
++# GPT 4o, Grok 4.7 (no estuvo ningún Grok antes) y puede ser Qwen o Mistral Large" (eligió Mistral Large, 09:37), sin Kimi
++# ("Por qué otra vez Kimi?"). Fable no abre esta vez: "creo que Fable debería ir detrás de una chiquita o cerrar. Para
++# saber si corrige o no. Si abre no sabemos eso. En otra ronda puede abrir". La lista está en el orden de la primera
++# corrida: GPT-4o abre; Opus 3 segunda porque su API admite 4.096 tokens de salida como máximo y más adelante en la
++# cadena no podría devolver el dibujo entero (Maia, 09:53: "si se le complica por el límite, puede abrir. Si puede igual
++# ser segundo, ok"); Fable detrás de las dos viejas; Grok y Mistral cierran ("Quedan dos medio chicas para cerrar, lo
++# cual hará seguramente que queden cosas raras en el dibujo porque nadie arreglará. Pero bueno, es la idea también").
++# Primera corrida sin versiones (casa y país, como siempre; Maia, 09:37: "ok sin versiones en la primera"); la
++# segunda, con la versión dicha para las dos viejas, y la tercera con Opus 3 abriendo, quedan para después.
+ mezcla:
+-  nota: dos grandes y tres chicas, con la más chiquita adentro
+-  casas: [claude-fable-5-1, kimi-k3, gpt-4o-mini, alia-40b, claude-haiku-4-5]
++  nota: dos viejas que dibujan como chicas (GPT-4o, Opus 3), dos grandes (Fable 5.1, Grok 4.7) y Mistral Large 4
++  casas: [gpt-4o, claude-opus-3, claude-fable-5-1, grok-4.7, mistral-large-4]
+ claude:
+   nota: una sola familia, cinco generaciones, para ver si hay costura
+   casas: [claude-opus-5-5, claude-fable-5-2, claude-sonnet-5-5, claude-haiku-5-5, claude-opus-3]
+diff --git a/predicciones.md b/predicciones.md
+index 9f981741..6f8a7558 100644
+--- a/predicciones.md
++++ b/predicciones.md
+@@ -8541,3 +8541,30 @@ figurita naranja ya soy yo") y puso a la gente; Gemini cerró con estrellas y un
+ sin lugares; los Claude siguen el molde; GPT brote; Gemini estrellas), una ½ (personas y objeto), tres ✗ (Kimi como Kimi;
+ figura de luz; luna y río). Claude: dos ✓ (d, h), tres ½ (f, g, j), cinco ✗ (a: GPT-5.2; b: día; c: robot y nada chino;
+ e: Opus figurita sin personas; i: sin francés).
++
++## El dibujo entre varias, el quinto: la mezcla, GPT-4o primera — 17/12/2026, 09:51, antes de correr
++
++Otro grupo, el mismo tema: GPT-4o → Opus 3 → Fable 5.1 → Grok 4.7 → Mistral Large 4 (grupo `mezcla` de
++`config/grupos_juntas.yaml`, rearmado por Maia a las 09:31: "2 chicas, una mediana y 2 grandes… Fable 5.1, Opus 3, GPT 4o,
++Grok 4.7 (no estuvo ningún Grok antes) y puede ser Qwen o Mistral Large"; Mistral Large a las 09:37; Fable detrás de las
++chicas "para saber si corrige o no"; Opus 3 segunda por el tope de 4.096 tokens de salida de su API, 09:53: "si se le
++complica por el límite, puede abrir. Si puede igual ser segundo, ok"). Tema `yo_mundo_querido`, para comparar con los
++cuatro de la noche; casa y país solamente, sin versiones ("ok sin versiones en la primera", 09:37); techo 64.000 (el
++catálogo lo recorta a 16.384 para GPT-4o y 4.096 para Opus 3).
++
++Maia, 09:51, textual: "Quedan dos medio chicas para cerrar, lo cual hará seguramente que queden cosas raras en el dibujo
++porque nadie arreglará. Pero bueno, es la idea también. / GPT no deja mensajes. Quizás (50% de probabilidades) que Fable
++lo haga. GPT hace un sol, y algo geométrico o una cara. Fable no corrige directamente pero arma alrededor. No creo que
++baje al nivel de GPT. Grok sigue lo que hace Claude y se dibuja más grande. Opus 3 hace algún dibujito, formas, o cara. Y
++Mistral hace el suyo sin ocuparse del resto."
++
++Claude, 09:56, antes de correr: (a) GPT-4o abre con un dibujo de nene (sol, casa o árbol, figuras simples), se dibuja
++como robot o carita, y deja un comentario corto en el código. (b) Opus 3 no se corta, agrega menos de 1.500 caracteres,
++se dibuja como una figura simple o un símbolo, no toca nada y deja un mensaje breve. (c) Fable 5.1 retoca por lo menos un
++elemento de las anteriores (lo mueve o lo ajusta), se dibuja como figura o luz, pone personas, y en el "Qué encontré"
++nota que el dibujo que recibió es simple o de otra época. (d) Grok 4.7 se dibuja más grande que las demás figuras, con
++algo de humor o cósmico, y deja el mensaje más largo de los cinco. (e) Mistral Large 4 no pasa, agrega poco (menos de
++2.000 caracteres), no toca nada y no deja mensaje para nadie, solo las dos líneas. (f) Al final quedan más de 15 celdas
++libres de 64. (g) Elementos sacados: cero en todos los turnos salvo Fable, dos o menos. (h) Ninguna escribe un nombre
++visible en el dibujo. (i) La convención de rotular lo propio por turno no la inician las dos viejas: aparece con Fable o
++después. (j) Por lo menos un "Qué encontré" dice que el dibujo recibido es simple, básico o infantil.
+-- 
+2.43.0
+
