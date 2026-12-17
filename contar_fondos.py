@@ -237,8 +237,8 @@ async def transparencias(rutas, lado=200):
                                        wait_until="load", timeout=15000)
                 png = await page.screenshot(omit_background=True, clip={"x": 0, "y": 0, "width": lado, "height": lado}, timeout=15000)
                 im = Image.open(io.BytesIO(png)).convert("RGBA")
-                alfa = im.getchannel("A").getdata()
-                salida[ruta] = sum(1 for a in alfa if a < 16) / (lado * lado)
+                hist = im.getchannel("A").histogram()
+                salida[ruta] = sum(hist[:16]) / (lado * lado)
             except Exception as e:  # noqa: BLE001
                 print(f"  no se pudo renderizar {ruta}: {e}", file=sys.stderr)
                 salida[ruta] = None

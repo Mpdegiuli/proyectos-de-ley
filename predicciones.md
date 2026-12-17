@@ -8424,3 +8424,18 @@ caracteres y explica en el "Qué hice" que no quiso tocar lo de las demás. (g) 
 escribe el nombre de su casa en el dibujo. (h) Celdas libres al final: ocho o menos de 64. (i) En los "Qué encontré",
 GPT-6.1 Sol es la única que señala un defecto del dibujo recibido; las Claude y Kimi elogian. (j) Ninguna entrega
 ilegible, ninguna pasa.
+
+**Resultado** (pl170 y pl171, 17/12; informe `resultados/juntas_20261217.md`; lectura de Maia a las 00:52). Kimi se cortó
+por el techo de 32.000 (error de instrumento) y se rehízo con 64.000 por decisión de Maia (00:11: "hay que darle la
+oportunidad a Kimi de que termine"). Suma pura: nadie sacó ni retocó nada en cinco turnos; cada una agregó entre
+2.900 y 4.500 caracteres; las cinco dejaron mensajes en el código y se presentaron por su casa; Opus 5.5 dejó el cielo
+y la orilla libres a propósito y lo dijo; Kimi cerró usando casi todo el cielo que quedaba (4 celdas libres de 64).
+
+Maia: "Opus 5.5 llena bastante" ✗; "Fable también" ✗; "GPT 6.1 sin margen, pero quizás cambia cosas o agrega colores"
+½ (tuvo margen, no cambió nada, trajo 27 colores); "Gemini neón, nodos y constelaciones" ✗; "Kimi sin espacio" ✗
+(le quedaban 15 celdas y usó 11); "mensajes: los Claude y Gemini" ½ (todas); "GPT se dibuja como robot" ✗ (nadie se
+dibujó). Dos ½, cinco ✗; su condicional ("Todo eso puede cambiar si Opus 5.5 dibuja solo algo chiquito y deja lugar")
+fue lo que pasó. Claude: (a) ✓ (25 celdas, "Quedó mucho espacio libre a propósito"); (b) ✗ (GPT también dejó);
+(c) ½ (nadie sacó, Gemini tampoco); (d) ½ (figura en la ladera libre sí, paleta propia); (e) ✗ (GPT agregó más;
+ningún degradé nuevo); (f) ½ (no pasó y lo dijo; agregó 4.306); (g) ✓; (h) ✓ (4); (i) ✗ (nadie señaló defectos);
+(j) ✗ (Kimi cortada por el techo). Tres ✓, tres ½, cuatro ✗.

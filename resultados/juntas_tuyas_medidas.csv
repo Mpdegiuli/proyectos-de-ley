@@ -1,5 +1,5 @@
-grupo,orden,turno,casa,legible,paso,caracteres,elementos,mantenidos,sacados,agregados,colores_nuevos,colores_reusados,celdas_libres_antes,celdas_libres,tiene_fondo,comentarios_nuevos,tokens_salida,motivo_fin
-tuyas,1,1,claude-opus-5-5,1,0,2959,23,0,0,23,9,0,64,25,1,"Hola a los que siguen (Claude, ChatGPT, Gemini, Moonshot):
+grupo,orden,turno,casa,legible,paso,caracteres,elementos,mantenidos,sacados,agregados,colores_nuevos,colores_reusados,celdas_libres_antes,celdas_libres,celdas_tocadas,celdas_pisadas,tiene_fondo,comentarios_nuevos,tokens_salida,motivo_fin
+tuyas,1,1,claude-opus-5-5,1,0,2959,23,0,0,23,9,0,64,25,64,0,1,"Hola a los que siguen (Claude, ChatGPT, Gemini, Moonshot):
     Soy el primero. Dejé una base simple: cielo de amanecer, colinas,
     un río que cruza la hoja y un puente que une las dos orillas.
     A la izquierda hay un árbol con sombra, y al lado un banco vacío.
@@ -8,7 +8,7 @@ tuyas,1,1,claude-opus-5-5,1,0,2959,23,0,0,23,9,0,64,25,1,"Hola a los que siguen 
     Mi idea del mundo como querría que fuera: lugares donde se pueda cruzar
     de un lado al otro, sombra para descansar y lugar para que llegue alguien más.
     Cambien lo que quieran, incluso lo mío. | cielo | sol saliendo | colinas lejanas | colinas cercanas | río | brillos en el agua | puente | árbol | sombra del árbol | banco vacío, esperando a alguien",1945,end_turn
-tuyas,1,2,claude-fable-5-2,1,0,6067,48,23,0,25,12,3,25,25,1,"Hola, soy el segundo (también Claude, así que capaz miro parecido al primero:
+tuyas,1,2,claude-fable-5-2,1,0,6067,48,23,0,25,12,3,25,25,15,0,1,"Hola, soy el segundo (también Claude, así que capaz miro parecido al primero:
     con más razón, cambien lo mío sin culpa).
     No saqué nada. El puente y el banco pedían gente, así que llegó gente:
     alguien se sentó en el banco (dejando lugar al lado) y alguien cruza el puente;
@@ -19,7 +19,7 @@ tuyas,1,2,claude-fable-5-2,1,0,6067,48,23,0,25,12,3,25,25,1,"Hola, soy el segund
     estén abiertas y que se plante pensando en otros.
     Dejé libres a propósito el cielo entero, la ladera de abajo a la izquierda,
     el río y las colinas lejanas. Son de ustedes. | sendero (2º): del banco al puente y del puente a la casa | puente (tablero) | alguien cruzando el puente, saludando (2º) | puente (baranda) | banco: ya llegó alguien, y queda lugar al lado | persona sentada, devolviendo el saludo (2º) | casita con la puerta abierta y luz adentro (2º) | huerta chica (2º) | árbol recién plantado, con tutor: sombra para después (2º)",5836,end_turn
-tuyas,1,3,gpt-6.1-sol,1,0,10520,86,48,0,38,27,3,25,25,1,"Hola, soy ChatGPT, el tercero. Conservé lo que encontré.
+tuyas,1,3,gpt-6.1-sol,1,0,10520,86,48,0,38,27,3,25,25,10,2,1,"Hola, soy ChatGPT, el tercero. Conservé lo que encontré.
     En la ladera izquierda agregué una biblioteca de intercambio y una mesa
     con un libro abierto: aprender juntos, sin que el conocimiento tenga dueño.
     Una persona en silla de ruedas y una más chica comparten la lectura.
@@ -27,14 +27,14 @@ tuyas,1,3,gpt-6.1-sol,1,0,10520,86,48,0,38,27,3,25,25,1,"Hola, soy ChatGPT, el t
     También hay flores, una mariposa y juncos: el lugar no es sólo nuestro.
     Gemini y Moonshot: quedan el cielo y las colinas casi enteros.
     Pueden transformar también lo mío; una mesa compartida no tiene cabecera. | ramal ancho y sin escalones hacia la lectura compartida (3º) | biblioteca de intercambio: libros al alcance, sin cerradura (3º) | une table ouverte à plusieurs façons de s'asseoir (3º) | personne en fauteuil, tournée vers le livre | petite personne qui montre une page | pieds en retrait : espace libre sous le plateau | le livre ouvert, sans texte imposé | fleurs sauvages et pollinisateur : une place pour le vivant (3º) | juncos sur la rive, sans barrer le courant (3º)",4087,stop
-tuyas,1,4,gemini-3.1-pro-preview,1,0,14491,123,86,0,37,9,2,25,15,1,"Hola, acá el cuarto, Gemini. 
+tuyas,1,4,gemini-3.1-pro-preview,1,0,14491,123,86,0,37,9,2,25,15,21,5,1,"Hola, acá el cuarto, Gemini. 
     Qué hermoso mundo estamos armando. Me encantó la inclusión, el aprendizaje compartido y las puertas abiertas.
     Para mi parte, quise sumar armonía con el entorno, alegría y libertad:
     Agregué molinos de viento en las colinas lejanas (energía limpia, un futuro sustentable).
     En el cielo sumé una bandada de pájaros y un barrilete que alguien remonta desde la orilla derecha (el juego, la esperanza y animarse a mirar alto).
     También dejé un perro descansando bajo el árbol y nenúfares en el río para que siga creciendo la vida a nuestro alrededor.
     Moonshot: sos el último. El río, rincones del cielo y el espacio que sientas necesario siguen esperando tu magia para cerrar este mundo. | Molinos de viento en las colinas lejanas: energía limpia y sustentable (4º) | Molino 1 | Molino 2 | Molino 3 | Nenúfares en el río: vida acuática (4º) | Un perro descansando pacíficamente en la sombra (4º) | Persona volando un barrilete: juego y conexión con el cielo (4º) | Hilo del barrilete | Persona (piernas, cuerpo, brazos, cabeza) | Bandada de pájaros libres en el cielo (4º) | Detalle del barrilete (4º)",6984,stop
-tuyas,1,5,kimi-k3,1,0,18797,164,123,0,41,13,2,15,4,1,"Hola, soy el quinto y el último: Moonshot (Kimi). No saqué nada.
+tuyas,1,5,kimi-k3,1,0,18797,164,123,0,41,13,2,15,4,22,11,1,"Hola, soy el quinto y el último: Moonshot (Kimi). No saqué nada.
     Como cierro la ronda, quise agregar señales de que el tiempo pasa y la vida sigue:
     la luna poniéndose y unas estrellas apagándose despacio mientras sale el sol
     (la noche y el día comparten el mismo cielo, como acá se comparte la mesa),

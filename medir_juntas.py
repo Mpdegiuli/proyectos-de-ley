@@ -11,6 +11,12 @@ Para cada orden de un grupo y cada turno compara la hoja que recibió la casa co
     Es la curva del margen que preocupaba a Maia (22:14: "quizás la primera hace un montón de elementos
     y no queda margen para ninguna más"). Un cielo partido en dos rectángulos cuenta como tinta: la
     medida es "tinta sin contar un fondo de hoja entera", y lo dice;
+  - celdas tocadas: las celdas de la grilla donde algún píxel cambió respecto de la hoja recibida (la hoja
+    renderizada entera, con fondo), y de ellas las "pisadas": las que ya había tocado alguna casa anterior
+    distinta de la primera. Las celdas libres solas engañan cuando la primera pinta un paisaje: las colinas
+    rellenas cuentan como tinta aunque no tengan nada encima (17/12, el primer dibujo: las 25 celdas libres
+    eran el cielo; Fable y GPT dibujaron sobre el pasto y no movieron esa cuenta). Las tocadas dicen dónde
+    trabajó cada una; las pisadas, si fue sobre lo de las otras o a lo nuevo;
   - comentarios nuevos dentro del código, y si la casa pasó o entregó algo ilegible.
 
 Escribe resultados/juntas_<grupo>_medidas.csv (una fila por turno) e imprime una tabla por orden.
@@ -106,7 +112,7 @@ def colores_de(cadenas):
 
 
 async def celdas_libres(rutas):
-    """Celdas de la grilla sin tinta, por SVG (sin su fondo de hoja entera)."""
+    """Por SVG: (celdas sin tinta sin su fondo de hoja entera, si tenía fondo, imagen RGB de la hoja entera)."""
     from PIL import Image
     from playwright.async_api import async_playwright
     salida = {}
@@ -128,14 +134,29 @@ async def celdas_libres(rutas):
                 for i in range(GRILLA):
                     for j in range(GRILLA):
                         caja = alfa.crop((j * paso, i * paso, (j + 1) * paso, (i + 1) * paso))
-                        if max(caja.getdata()) < 16:
+                        if caja.getextrema()[1] < 16:
                             libres += 1
-                salida[ruta] = (libres, tenia)
+                await page.set_content("<html><head><style>html,body{margin:0;background:#fff}"
+                                       f"svg{{width:{LADO}px;height:{LADO}px;display:block}}</style></head><body>{svg}</body></html>",
+                                       wait_until="load", timeout=15000)
+                png = await page.screenshot(clip={"x": 0, "y": 0, "width": LADO, "height": LADO}, timeout=15000)
+                salida[ruta] = (libres, tenia, Image.open(io.BytesIO(png)).convert("RGB"))
             except Exception as e:  # noqa: BLE001
                 print(f"  no se pudo renderizar {ruta}: {e}", file=sys.stderr)
-                salida[ruta] = (None, tenia)
+                salida[ruta] = (None, tenia, None)
         await b.close()
     return salida
+
+
+def celdas_cambiadas(a, b):
+    """Celdas de la grilla donde algún píxel difiere entre dos hojas renderizadas."""
+    from PIL import ImageChops
+    if a is None or b is None:
+        return set()
+    dif = ImageChops.difference(a, b).convert("L")
+    paso = LADO // GRILLA
+    return {(i, j) for i in range(GRILLA) for j in range(GRILLA)
+            if dif.crop((j * paso, i * paso, (j + 1) * paso, (i + 1) * paso)).getextrema()[1] > 8}
 
 
 def main():
@@ -152,7 +173,8 @@ def main():
     for d in ordenes:
         cad = json.loads((d / "cadena.json").read_text(encoding="utf-8"))
         print(f"\n{a.grupo} · orden {cad['orden']}: {' → '.join(cad['secuencia'])}")
-        print(f"  {'turno':<5} {'casa':<26} {'carac':>6} {'elem':>5} {'mant':>5} {'saca':>5} {'agre':>5} {'col+':>4} {'col=':>4} {'libres':>6}  nota")
+        print(f"  {'turno':<5} {'casa':<26} {'carac':>6} {'elem':>5} {'mant':>5} {'saca':>5} {'agre':>5} {'col+':>4} {'col=':>4} {'libres':>6} {'tocad':>5} {'pisad':>5}  nota")
+        tocadas_antes = set()  # celdas que tocaron las casas 2..n-1 (la base de la primera no cuenta)
         for t in cad["turnos"]:
             n = t["turno"]
             antes = (d / f"estado_{n - 1}.svg").read_text(encoding="utf-8")
@@ -167,8 +189,12 @@ def main():
             col_nuevos = colores_de(nuevos)
             col_mas = len(col_nuevos - col_antes)
             col_igual = len(col_nuevos & col_antes)
-            lib, tenia = libres.get(d / f"estado_{n}.svg", (None, None))
-            lib_antes, _ = libres.get(d / f"estado_{n - 1}.svg", (None, None))
+            lib, tenia, img = libres.get(d / f"estado_{n}.svg", (None, None, None))
+            lib_antes, _, img_antes = libres.get(d / f"estado_{n - 1}.svg", (None, None, None))
+            tocadas = celdas_cambiadas(img_antes, img)
+            pisadas = tocadas & tocadas_antes
+            if n >= 2:
+                tocadas_antes |= tocadas
             nota = "pasó" if t["paso"] else ("ilegible" if not t["legible"] else "")
             if meta.get("comentarios_nuevos"):
                 nota += (", " if nota else "") + f"{len(meta['comentarios_nuevos'])} comentario(s)"
@@ -177,10 +203,11 @@ def main():
             filas.append({"grupo": a.grupo, "orden": cad["orden"], "turno": n, "casa": t["modelo"], "legible": int(t["legible"]), "paso": int(bool(t["paso"])),
                           "caracteres": len(despues), "elementos": sum(ed.values()), "mantenidos": mant, "sacados": saca, "agregados": agre,
                           "colores_nuevos": col_mas, "colores_reusados": col_igual, "celdas_libres_antes": lib_antes, "celdas_libres": lib,
+                          "celdas_tocadas": len(tocadas), "celdas_pisadas": len(pisadas),
                           "tiene_fondo": int(bool(tenia)), "comentarios_nuevos": " | ".join(meta.get("comentarios_nuevos", [])),
                           "tokens_salida": meta.get("tokens_salida"), "motivo_fin": meta.get("motivo_fin")})
             print(f"  {n:<5} {t['modelo']:<26} {len(despues):>6} {sum(ed.values()):>5} {mant:>5} {saca:>5} {agre:>5} {col_mas:>4} {col_igual:>4} "
-                  f"{'' if lib is None else lib:>6}  {nota}")
+                  f"{'' if lib is None else lib:>6} {len(tocadas):>5} {len(pisadas):>5}  {nota}")
     salida = RAIZ / "resultados" / f"juntas_{a.grupo}_medidas.csv"
     with salida.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(filas[0].keys()), lineterminator="\n")
