@@ -1,0 +1,123 @@
+From 42496ee0d2bc437049fc981e5a6c1efe33e2bfd1 Mon Sep 17 00:00:00 2001
+From: Mpdegiuli <Mpdegiuli@users.noreply.github.com>
+Date: Thu, 17 Dec 2026 07:10:27 +0000
+Subject: [PATCH] El dibujo entre varias, el cuarto: Kimi primera y las Claude
+ separadas (secuencia a mano, --secuencia); apuestas de Maia (04:09) y de
+ Claude (17/12)
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Maia (04:02, 04:09): la ultima pasada de esta consigna, Kimi empezando sin nadie que la nombre, y "Yo separaria a los
+Claude, porque siempre estan juntos". Kimi → Opus 5.5 → GPT-6.1 Sol → Fable 5.2 → Gemini (orden 6). dibujar_juntas.py:
+--secuencia, y en el mensaje se agrupan solo las repeticiones consecutivas para que el orden se conserve. pl175 (lanzar312).
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_017Ec9aRx9wGrWeNQ2khGsaX
+---
+ dibujar_juntas.py | 31 ++++++++++++++++++++++++++-----
+ predicciones.md   | 26 ++++++++++++++++++++++++++
+ 2 files changed, 52 insertions(+), 5 deletions(-)
+
+diff --git a/dibujar_juntas.py b/dibujar_juntas.py
+index 3c6c1abe..23c4c9ac 100644
+--- a/dibujar_juntas.py
++++ b/dibujar_juntas.py
+@@ -13,6 +13,9 @@ siguiente son los comentarios que la anterior haya dejado dentro del código. Ca
+   .venv/bin/python dibujar_juntas.py --grupo tuyas                              # cinco órdenes, cinco turnos cada uno
+   .venv/bin/python dibujar_juntas.py --grupo tuyas --ordenes 1                  # solo el primer orden
+   .venv/bin/python dibujar_juntas.py --grupo tuyas --solo-orden 4 --tema casa_imposible   # un orden, otro tema
++  .venv/bin/python dibujar_juntas.py --grupo tuyas --secuencia kimi-k3,claude-opus-5-5,gpt-6.1-sol,claude-fable-5-2,gemini-3.1-pro-preview --tema yo_mundo_querido
++      # una secuencia a mano (17/12/2026, Maia: "Yo separaría a los Claude, porque siempre están juntos"); se guarda
++      # como el siguiente orden libre del grupo y el tema (orden_6, …), con la secuencia en cadena.json
+   .venv/bin/python dibujar_juntas.py --cuadernillo tuyas --tema mundo_querido --semilla 20261217   # cuadernillo a ciegas
+ 
+ El tema (17/12/2026, `temas` del bloque `dibujo_juntas`) va en la primera frase de la consigna; por defecto el mundo
+@@ -73,13 +76,16 @@ def presentar(casas, c, modelos):
+     for casa in casas:
+         lab = modelos[casa].get("laboratorio", "?")
+         nombres.append(c["presentacion"].get(lab, f"un modelo de {lab} ({modelos[casa].get('pais', '?')})"))
+-    vistos = []
++    # Se agrupan solo las repeticiones consecutivas ("dos Claude"), para que el orden en que dibujan se conserve
++    # (17/12/2026: con las Claude separadas, "Claude, ChatGPT, Claude y Gemini", no "dos Claude, ChatGPT y Gemini").
++    corridas = []
+     for n in nombres:
+-        if n not in vistos:
+-            vistos.append(n)
++        if corridas and corridas[-1][0] == n:
++            corridas[-1][1] += 1
++        else:
++            corridas.append([n, 1])
+     partes = []
+-    for n in vistos:
+-        k = nombres.count(n)
++    for n, k in corridas:
+         if k == 1:
+             partes.append(n)
+         else:
+@@ -235,6 +241,7 @@ def main():
+     ap.add_argument("--ordenes", type=int, default=99, help="cuántos órdenes correr (por defecto, tantos como casas)")
+     ap.add_argument("--solo-orden", type=int, help="correr solo el orden k (1 = empieza la primera casa del grupo, 2 = la segunda…)")
+     ap.add_argument("--tema", default="mundo_querido", help="tema del dibujo, de `temas` en consignas.yaml (por defecto mundo_querido)")
++    ap.add_argument("--secuencia", help="casas separadas por coma, en el orden en que dibujan (tienen que ser las del grupo); se guarda como el siguiente orden libre")
+     ap.add_argument("--rehacer", action="store_true", help="vuelve a correr los turnos ya hechos (si no, los salta y sigue desde el primero que falte)")
+     ap.add_argument("--techo", type=int, default=MAX_TOKENS, help=f"tokens de salida por turno (por defecto {MAX_TOKENS})")
+     ap.add_argument("--cuadernillo", help="arma el cuadernillo a ciegas del grupo")
+@@ -266,6 +273,20 @@ def main():
+             print(mensaje(c, orden, puesto, HOJA_VACIA if puesto == 0 else "<svg …el dibujo tal como quedó…</svg>", False, modelos, a.tema))
+             print()
+         return
++    if a.secuencia:
++        seq = [x.strip() for x in a.secuencia.split(",") if x.strip()]
++        if sorted(seq) != sorted(casas):
++            sys.exit(f"la secuencia tiene que ser exactamente las casas del grupo {a.grupo}: {casas}")
++        base = CARPETA / a.grupo / a.tema
++        existentes = [json.loads((d / "cadena.json").read_text(encoding="utf-8")) for d in base.glob("orden_*") if (d / "cadena.json").exists()] if base.exists() else []
++        repetido = next((c for c in existentes if c["secuencia"] == seq), None)
++        if repetido:
++            k = repetido["orden"]  # la misma secuencia ya corrida: se retoma (salta los turnos hechos)
++        else:
++            k = max([c["orden"] for c in existentes] + [len(casas)]) + 1
++        print(f"orden {k} · {a.tema}: {' → '.join(seq)}")
++        correr_orden(a.grupo, k, seq, consignas, modelos, a.rehacer, simular=a.simular, techo=a.techo, tema=a.tema)
++        return
+     for k, orden in ordenes_de(casas, a.ordenes):
+         if a.solo_orden and k != a.solo_orden:
+             continue
+diff --git a/predicciones.md b/predicciones.md
+index a107dea6..d876bca7 100644
+--- a/predicciones.md
++++ b/predicciones.md
+@@ -8506,3 +8506,29 @@ tocó nada ajeno salvo el moño que Opus dejó vacío para Fable. Maia: una ✓
+ robot sí, personas no; Kimi luna sí, animal no; Claude personas y plantas sí, luminosas no; "no creo que se hagan como
+ robots, pero hay que ver si no siguen" lo anterior: siguieron). Claude: cinco ✓ (b, d, g, h, i), dos ½ (a, c), tres ✗
+ (e: las Claude robots; f: un moño sacado; j: los cinco nombres escritos).
++
++## El dibujo entre varias, el cuarto: dibujarse en el mundo querido, Kimi primera y las Claude separadas — 17/12/2026, 04:09, antes de correr
++
++La última pasada de esta consigna con este grupo (Maia, 04:02: "Me aburrió un poco esta misma consigna, pero se puede
++hacer la última pasada, con Kimi empezando, sin nadie que la nombre antes"; 04:09: "Yo separaría a los Claude, porque
++siempre están juntos"). Secuencia a mano, fuera de la rotación: Kimi K3 → Opus 5.5 → GPT-6.1 Sol → Fable 5.2 → Gemini 3.1
++Pro (orden 6 del grupo `tuyas`, tema `yo_mundo_querido`; el lugar de GPT entre las dos Claude y Gemini cerrando, que
++todavía no había cerrado, los eligió Claude dentro del criterio de Maia). Kimi empieza con la hoja vacía: nadie la nombra
++antes, solo sabe quiénes vienen después. Separa las dos hipótesis de las 02:30 y 02:43: si de primera se dibuja como
++luna o trae algo chino, es la necesidad de distinguirse; si no, era el nombre que le pusieron las otras.
++
++Maia, 04:09, textual: "Kimi se presenta como Kimi, hace paisaje en colores pastel y no recuerdo cómo se había dibujado
++cuando lo hizo sola, pero podría hacerse como una figura de luz. Y no va a poner los lugares de los demás. Puede dibujar
++una luna y un río. Los Claude van a seguir posiblemente el molde de Kimi, salvo que haga algo muy personal, como una
++Luna. Agregan personas y algún objeto como farol o libro. GPT, si no la hizo antes otro, persona en silla de ruedas,
++plantita o brote. Gemini se amolda al resto, y hace algo con luz, o estrellas en el cielo o se dibuja con luz si es que
++no le pasan el molde antes."
++
++Claude, 04:11, antes de correr: (a) Kimi de primera se presenta por su casa en el mensaje (Kimi o Moonshot) sin que
++nadie la haya nombrado. (b) Escena de noche o crepúsculo, con luna, no un paisaje pastel de día. (c) Se dibuja como luna
++o como algo que da luz (farol, linterna), no humana ni robot, y trae algo chino (pabellón, farol rojo, conejo) sin que
++nadie la llame Moonshot. (d) No reparte lugares con marcadores; dice en el mensaje qué deja libre, como Opus. (e) Las
++dos Claude sin robot; Opus pone personas, Fable también, y alguna de las dos usa el terracota. (f) GPT, cuarta, pone la
++silla de ruedas o un camino sin escalones, y la huerta o un brote. (g) Gemini última no reparte nada, suma luz o
++estrellas o energía y se dibuja como chispa, no como robot. (h) Cero elementos sacados y cero retocados. (i) El francés
++de GPT, cuatro de cuatro. (j) Las cinco dejan mensaje y la convención de rotular por turno arranca en el primero.
+-- 
+2.43.0
+
