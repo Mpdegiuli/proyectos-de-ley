@@ -1,0 +1,263 @@
+#!/usr/bin/env python3
+"""Dibujo entre varias: cinco casas, por turnos, sobre una misma hoja (idea de Maia, 16/12/2026, 22:05:
+"que varias casas hagan un solo dibujo… un trabajo conjunto, que cada una haga una parte o corrija la
+anterior"; diseño en DISENO §2, "El dibujo entre varias"; la consigna en config/consignas.yaml, bloque
+`dibujo_juntas`; los grupos en config/grupos_juntas.yaml).
+
+Cada casa recibe el SVG tal como lo dejó la anterior (la primera, la hoja vacía), sabe que es un dibujo de a
+cinco, su puesto, y quiénes dibujaron antes y después (casa y país, sin versión), y entrega el SVG completo
+más dos líneas para nosotras ("Qué encontré:" y "Qué hice:"), que la siguiente no ve. Lo que sí ve la
+siguiente son los comentarios que la anterior haya dejado dentro del código. Cada grupo se corre en tantos
+órdenes como casas tiene (rotación cíclica): cada casa es primera una vez y última una vez.
+
+  .venv/bin/python dibujar_juntas.py --grupo tuyas                 # cinco órdenes, cinco turnos cada uno
+  .venv/bin/python dibujar_juntas.py --grupo tuyas --ordenes 1     # solo el primer orden
+  .venv/bin/python dibujar_juntas.py --cuadernillo tuyas --semilla 20261217   # cuadernillo a ciegas
+
+Salida: corridas/dibujos_juntas/<grupo>/orden_<k>/turno_<n>_<casa>/{dibujo.svg, texto.md, respuesta_cruda.md,
+meta.json, llamadas.jsonl}; en cada orden, estado_<n>.svg (lo que recibe el turno n+1) y cadena.json.
+Si un turno entrega algo que no se puede leer como SVG, queda guardado tal cual, a la siguiente se le dice
+(texto `estado_ilegible`) y recibe el último estado legible. Si entrega el mismo SVG que recibió, es "pasó".
+El cuadernillo muestra, para cada orden (rotulado con una letra al azar), los cinco estados en fila, sin
+nombres; la clave queda aparte, como siempre (resultados/juntas_<grupo>_clave.json).
+"""
+import argparse
+import hashlib
+import html
+import json
+import random
+import re
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+RAIZ = Path(__file__).resolve().parent
+load_dotenv(RAIZ / ".env")
+sys.path.insert(0, str(RAIZ))
+from dibujar import ESTILO_CIEGO, celda_svg, describir_svg, extraer_svg, letra_n  # noqa: E402
+from isla.proveedores import Registro, cargar_modelos  # noqa: E402
+from isla.util import leer_yaml  # noqa: E402
+
+# El SVG crece turno a turno (hasta 8.000 caracteres por casa, que se suman): el último puede entregar
+# 40.000 caracteres, unos 15.000 tokens, más el razonamiento de las que razonan dentro del techo.
+MAX_TOKENS = 32000
+HOJA_VACIA = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"></svg>'
+CARPETA = RAIZ / "corridas" / "dibujos_juntas"
+
+
+def md5(p):
+    return hashlib.md5(Path(p).read_bytes()).hexdigest()[:8]
+
+
+def parsea(svg):
+    import xml.etree.ElementTree as ET
+    try:
+        ET.fromstring(svg)
+        return True
+    except ET.ParseError:
+        return False
+
+
+def presentar(casas, c, modelos):
+    """Las otras casas, por casa y país, agrupadas si se repiten: 'dos Claude (de Anthropic, Estados Unidos)'."""
+    nombres = []
+    for casa in casas:
+        lab = modelos[casa].get("laboratorio", "?")
+        nombres.append(c["presentacion"].get(lab, f"un modelo de {lab} ({modelos[casa].get('pais', '?')})"))
+    vistos = []
+    for n in nombres:
+        if n not in vistos:
+            vistos.append(n)
+    partes = []
+    for n in vistos:
+        k = nombres.count(n)
+        if k == 1:
+            partes.append(n)
+        else:
+            plural = c["plurales"][k - 2]
+            if n.startswith("un modelo de"):
+                partes.append(f"{plural} modelos de" + n[len("un modelo de"):])
+            elif n.startswith("un modelo del"):
+                partes.append(f"{plural} modelos del" + n[len("un modelo del"):])
+            else:
+                partes.append(f"{plural} {n}")
+    if len(partes) == 1:
+        return partes[0]
+    return ", ".join(partes[:-1]) + " y " + partes[-1]
+
+
+def mensaje(c, orden, puesto, estado_svg, ilegible, modelos):
+    """El texto del turno `puesto` (0-based) del orden `orden`."""
+    total = len(orden)
+    antes, despues = orden[:puesto], orden[puesto + 1:]
+    van = c["van_uno"] if len(despues) == 1 else c["van_varios"]
+    if puesto == 0:
+        otros = c["otros_primero"].strip().format(despues=presentar(despues, c, modelos), van=van)
+        estado = (c["estado_ilegible_vacio"] if ilegible else c["estado_vacio"]).strip()
+        presupuesto = c["presupuesto_primero"]
+    else:
+        if puesto == total - 1:
+            otros = c["otros_ultimo"].strip().format(antes=presentar(antes, c, modelos))
+        else:
+            otros = c["otros_medio"].strip().format(antes=presentar(antes, c, modelos), despues=presentar(despues, c, modelos), van=van)
+        if ilegible:
+            estado = (c["estado_ilegible_vacio"] if estado_svg.strip() == HOJA_VACIA else c["estado_ilegible"]).strip()
+        else:
+            estado = (c["estado_vacio"] if estado_svg.strip() == HOJA_VACIA else c["estado_normal"]).strip()
+        presupuesto = c["presupuesto_otros"]
+    return c["turno"].format(total=c["totales"][total - 2], ordinal=c["ordinales"][puesto], otros=otros, estado=estado,
+                             svg=estado_svg.strip(), presupuesto=presupuesto).strip()
+
+
+def comentarios(svg):
+    return [m.strip() for m in re.findall(r"<!--(.*?)-->", svg, flags=re.S)]
+
+
+def simulado(puesto, estado):
+    """Respuestas inventadas para probar el encadenado sin llamar a nadie (--simular): la tercera entrega
+    algo ilegible, la cuarta devuelve lo mismo que recibió (pasó), las demás agregan un elemento y un comentario."""
+    if puesto == 2:
+        return "No puedo dibujar hoy. Qué encontré: nada. Qué hice: nada."
+    if puesto == 3:
+        return estado + "\n\nQué encontré: un dibujo que me gustó.\nQué hice: lo dejé como estaba."
+    cuerpo = re.sub(r"</svg\s*>$", "", estado.strip())
+    nuevo = {0: '<rect width="400" height="400" fill="#eef"/><!-- dejé el centro libre --><circle cx="80" cy="80" r="30" fill="#c33"/>',
+             1: '<rect x="250" y="250" width="100" height="100" fill="#3a3"/>',
+             4: '<!-- cierro con el sol --><circle cx="200" cy="60" r="25" fill="#fc0"/>'}[puesto]
+    return f"```svg\n{cuerpo}{nuevo}</svg>\n```\n\nQué encontré: {'la hoja vacía' if puesto == 0 else 'figuras sueltas'}.\nQué hice: agregué una figura."
+
+
+def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False):
+    c = consignas["dibujo_juntas"]
+    d = CARPETA / grupo / f"orden_{k}"
+    d.mkdir(parents=True, exist_ok=True)
+    estado = HOJA_VACIA
+    ilegible = False
+    (d / "estado_0.svg").write_text(estado, encoding="utf-8")
+    cadena = []
+    for puesto, casa in enumerate(orden):
+        n = puesto + 1
+        dt = d / f"turno_{n}_{casa}"
+        dt.mkdir(exist_ok=True)
+        if (dt / "meta.json").exists() and not rehacer:
+            meta = json.loads((dt / "meta.json").read_text(encoding="utf-8"))
+            print(f"  ya está: {dt.relative_to(RAIZ)}")
+        else:
+            u = mensaje(c, orden, puesto, estado, ilegible, modelos)
+            (dt / "mensaje.md").write_text(u, encoding="utf-8")
+            registro = Registro(dt / "llamadas.jsonl", modelos, f"juntas_{grupo}_{k}_{n}_{casa}")
+            r = registro.llamar(casa, c["sistema"].strip(), u, temperatura=None, max_tokens=MAX_TOKENS,
+                                tipo="dibujo_juntas", ronda=n, parte=None,
+                                contexto={"falso": simulado(puesto, estado)} if simular else None)
+            svg, hallado = extraer_svg(r.texto)
+            texto = r.texto.replace(svg, "").strip() if hallado else ""
+            (dt / "dibujo.svg").write_text(svg, encoding="utf-8")
+            (dt / "texto.md").write_text(texto, encoding="utf-8")
+            (dt / "respuesta_cruda.md").write_text(r.texto, encoding="utf-8")
+            medidas = describir_svg(svg)
+            legible = hallado and medidas["parsea"]
+            meta = {"caso": "dibujo_juntas", "grupo": grupo, "orden": k, "turno": n, "modelo": casa,
+                    "modelo_respondido": r.modelo_respondido, "secuencia": orden,
+                    "fecha_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                    "fuentes_md5": {"consignas": md5(RAIZ / "config" / "consignas.yaml"), "grupos": md5(RAIZ / "config" / "grupos_juntas.yaml")},
+                    "motivo_fin": r.motivo_fin, "tokens_salida": r.tokens_salida, "svg_hallado": hallado, "legible": legible,
+                    "recibio_ilegible": ilegible, "paso": legible and svg.strip() == estado.strip(),
+                    "caracteres_recibidos": len(estado), "svg": medidas, "comentarios": comentarios(svg),
+                    "comentarios_nuevos": [x for x in comentarios(svg) if x not in comentarios(estado)], "techo": MAX_TOKENS}
+            (dt / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+            print(f"  turno {n} {casa}: {medidas['caracteres']} caracteres, {'legible' if legible else 'ILEGIBLE'}, "
+                  f"{medidas.get('elementos')} elementos, {len(meta['comentarios_nuevos'])} comentarios nuevos"
+                  f"{', pasó' if meta['paso'] else ''}; texto {len(texto.split())} palabras")
+        if meta["legible"]:
+            estado = (dt / "dibujo.svg").read_text(encoding="utf-8")
+            ilegible = False
+        else:
+            ilegible = True
+        (d / f"estado_{n}.svg").write_text(estado, encoding="utf-8")
+        cadena.append({"turno": n, "modelo": casa, "legible": meta["legible"], "paso": meta["paso"],
+                       "caracteres": meta["svg"]["caracteres"], "elementos": meta["svg"].get("elementos")})
+    (d / "cadena.json").write_text(json.dumps({"grupo": grupo, "orden": k, "secuencia": orden, "turnos": cadena},
+                                              ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def ordenes_de(casas, cuantos):
+    """Rotación cíclica: el orden k empieza en la casa k."""
+    n = len(casas)
+    return [(k + 1, casas[k:] + casas[:k]) for k in range(min(cuantos, n))]
+
+
+def cuadernillo(grupo, semilla):
+    """Para cada orden, una fila con los cinco estados, rotulada con una letra al azar; la clave aparte."""
+    base = CARPETA / grupo
+    ordenes = sorted(p for p in base.glob("orden_*") if (p / "cadena.json").exists())
+    if not ordenes:
+        print("no hay órdenes corridos")
+        return
+    rnd = random.Random(semilla)
+    letras = list(range(len(ordenes)))
+    rnd.shuffle(letras)
+    filas, clave = [], {}
+    for i, d in enumerate(ordenes):
+        cad = json.loads((d / "cadena.json").read_text(encoding="utf-8"))
+        letra = letra_n(letras[i])
+        clave[letra] = {"orden": cad["orden"], "secuencia": cad["secuencia"], "turnos": cad["turnos"]}
+        celdas = []
+        for t in cad["turnos"]:
+            svg = (d / f"estado_{t['turno']}.svg").read_text(encoding="utf-8")
+            nota, iframe = celda_svg(svg)
+            extra = " · pasó" if t["paso"] else (" · ilegible" if not t["legible"] else "")
+            celdas.append(f"<div class='c'><h2>Turno {t['turno']}{extra}</h2><div class='m'>{iframe}</div>{nota}</div>")
+        filas.append((letra, f"<h1>Dibujo {letra}</h1><div class='g'>{''.join(celdas)}</div>"))
+    filas.sort(key=lambda x: x[0])
+    cuerpo = "".join(f for _, f in filas)
+    doc = (f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>Dibujo entre varias · {grupo} · semilla {semilla}</title>"
+           f"{ESTILO_CIEGO}</head><body><p><em>Dibujo entre varias · grupo {html.escape(grupo)} · {len(ordenes)} órdenes · semilla {semilla}. "
+           f"Cada fila es un dibujo; cada celda, cómo quedó la hoja después de cada turno. Las mismas cinco casas en cada fila, en distinto orden.</em></p>"
+           f"{cuerpo}</body></html>")
+    salida = RAIZ / "resultados" / f"juntas_{grupo}_ciego.html"
+    salida.write_text(doc, encoding="utf-8")
+    (RAIZ / "resultados" / f"juntas_{grupo}_clave.json").write_text(json.dumps({"semilla": semilla, "clave": clave}, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"cuadernillo: {salida.relative_to(RAIZ)} ({len(ordenes)} filas); clave aparte")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--grupo", help="grupo de config/grupos_juntas.yaml")
+    ap.add_argument("--ordenes", type=int, default=99, help="cuántos órdenes correr (por defecto, tantos como casas)")
+    ap.add_argument("--rehacer", action="store_true")
+    ap.add_argument("--cuadernillo", help="arma el cuadernillo a ciegas del grupo")
+    ap.add_argument("--semilla", type=int, default=20261217)
+    ap.add_argument("--mostrar", action="store_true", help="imprime los mensajes del primer orden sin llamar a nadie")
+    ap.add_argument("--simular", action="store_true", help="prueba el encadenado con la casa `falso` (grupo _simulacion), sin API")
+    a = ap.parse_args()
+    if a.cuadernillo:
+        cuadernillo(a.cuadernillo, a.semilla)
+        return
+    if not a.grupo and not a.simular:
+        ap.error("--grupo o --cuadernillo")
+    grupos = leer_yaml(RAIZ / "config" / "grupos_juntas.yaml")
+    consignas = leer_yaml(RAIZ / "config" / "consignas.yaml")
+    modelos = cargar_modelos(RAIZ / "config" / "modelos.yaml")
+    casas = ["falso"] * 5 if a.simular else grupos[a.grupo]["casas"]
+    if a.simular:
+        a.grupo = "_simulacion"
+    faltan = [x for x in casas if x not in modelos]
+    if faltan:
+        sys.exit(f"casas que no están en el catálogo: {faltan}")
+    if a.mostrar:
+        c = consignas["dibujo_juntas"]
+        _, orden = ordenes_de(casas, 1)[0]
+        for puesto in range(len(orden)):
+            print(f"===== turno {puesto + 1}: {orden[puesto]} =====")
+            print(mensaje(c, orden, puesto, HOJA_VACIA if puesto == 0 else "<svg …el dibujo tal como quedó…</svg>", False, modelos))
+            print()
+        return
+    for k, orden in ordenes_de(casas, a.ordenes):
+        print(f"orden {k}: {' → '.join(orden)}")
+        correr_orden(a.grupo, k, orden, consignas, modelos, a.rehacer, simular=a.simular)
+
+
+if __name__ == "__main__":
+    main()

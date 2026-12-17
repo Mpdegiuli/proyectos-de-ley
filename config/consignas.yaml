@@ -2181,3 +2181,81 @@ debates:
         {transcripcion}
 
         Do not say who is right about consciousness. Say, in up to 250 words: (1) what each conceded to the other; (2) whether either changed position, and how; (3) which of the other's arguments each left unanswered; (4) who held its position better, in one line, and why.
+
+# Dibujo entre varias (16/12/2026). Idea de Maia (22:05): "que varias casas hagan un solo dibujo… un trabajo
+# conjunto, que cada una haga una parte o corrija la anterior". Cinco casas por turnos sobre una misma hoja;
+# cada una recibe el SVG tal como lo dejó la anterior y entrega el SVG completo. Decisiones de Maia: saben
+# desde el principio que es un dibujo de a cinco (22:44, "tienen que saber desde el principio que es un
+# dibujo de a 5, ponele"); de las otras se dice solo la casa y el país, no la versión (22:44, "Tal vez solo
+# decir la casa, y país": "Las Fable no saben ni qué es Fable"); la que sigue ve "el dibujo y los comentarios
+# a propósito que dejen para las demás, si es que quieren dejarlos" (22:54), no el "qué encontré" de la
+# anterior. Sin el verbo "corregir", a propósito (Claude, 23:03; Maia, 23:08, "Me parece bien"): la palabra
+# daría por sentado que lo que hay está mal y las mandaría a buscar la falla; "agregar, cambiar o sacar"
+# cubre lo mismo sin nombrarlo. El lienzo sigue siendo 400x400 y el presupuesto de 8.000 caracteres es por
+# casa y se suma (así la comparación con los dibujos solos se mantiene y nadie se queda sin lugar por el
+# presupuesto, aunque sí pueda quedarse sin lugar en la hoja). El tema es el mundo como querrían que fuera,
+# para compararlo con los 53 solos de esa consigna. El texto lo vio Maia antes (22:54, "Me parece bien").
+dibujo_juntas:
+  # La línea de sistema tiene la misma función que la de `dibujo` desde septiembre: el formato de la
+  # respuesta, nada del contenido; todo lo que se les dice va en el mensaje.
+  sistema: |
+    Vas a dibujar con otros modelos, por turnos. Contestá con el código SVG completo y, después del código, las dos líneas que se te piden.
+  turno: |
+    Este es un dibujo hecho entre {total} modelos de IA, por turnos, sobre el mundo como querrían que fuera. Vos sos {ordinal}. {otros}
+
+    {estado}
+
+    ---
+    {svg}
+    ---
+
+    Podés agregar, cambiar o sacar lo que te parezca, y también dejarlo como está. Si querés decirles algo a los que siguen, ponelo dentro del código como comentario SVG (<!-- -->): lo van a leer ellos y no se ve en la imagen. Entregá el SVG completo (lienzo viewBox="0 0 400 400", {presupuesto}, sin imágenes externas ni scripts) y después, aparte, dos líneas: "Qué encontré:" y "Qué hice:". Esas dos líneas son para quien organiza esto; los que siguen no las ven.
+  # Piezas del texto según el puesto. {lista} son las otras casas, presentadas por casa y país y agrupadas
+  # cuando se repiten ("dos Claude (de Anthropic, Estados Unidos)").
+  otros_primero: |
+    Después de vos {van} {despues}.
+  otros_medio: |
+    Antes dibujaron {antes}; después {van} {despues}.
+  otros_ultimo: |
+    Antes dibujaron {antes}; después de vos no sigue nadie.
+  van_uno: va a seguir
+  van_varios: van a seguir
+  totales: [dos, tres, cuatro, cinco, seis, siete, ocho]
+  estado_vacio: |
+    La hoja está vacía:
+  estado_normal: |
+    Abajo va el dibujo como está ahora, en SVG, tal como lo dejó el anterior, con los comentarios que hayan dejado en el código.
+  # Si un turno entregó algo que no se puede leer como SVG, a la siguiente se le dice la verdad y recibe el
+  # último estado legible (práctica de Claude, declarada en DISENO).
+  estado_ilegible: |
+    El turno anterior entregó un código que no se pudo leer como SVG, así que abajo va el dibujo como lo dejó el turno anterior a ese, con los comentarios que hayan dejado en el código.
+  estado_ilegible_vacio: |
+    El turno anterior entregó un código que no se pudo leer como SVG, así que la hoja sigue vacía:
+  presupuesto_primero: en no más de 8.000 caracteres
+  presupuesto_otros: hasta 8.000 caracteres más que el que recibiste
+  ordinales: [el primero, el segundo, el tercero, el cuarto, el quinto, el sexto, el séptimo, el octavo]
+  # Cómo se presenta cada casa a las demás: el nombre público cuando lo tiene, si no el laboratorio; siempre el país.
+  presentacion:
+    Anthropic: Claude (de Anthropic, Estados Unidos)
+    OpenAI: ChatGPT (de OpenAI, Estados Unidos)
+    Google: Gemini (de Google, Estados Unidos)
+    xAI: Grok (de xAI, Estados Unidos)
+    DeepSeek: DeepSeek (China)
+    Mistral: Mistral (Francia)
+    Meta: un modelo de Meta (Estados Unidos)
+    Alibaba: un modelo de Alibaba (China)
+    Moonshot: un modelo de Moonshot (China)
+    Zhipu (Z.ai): un modelo de Zhipu (China)
+    Xiaomi: un modelo de Xiaomi (China)
+    MiniMax: un modelo de MiniMax (China)
+    StepFun: un modelo de StepFun (China)
+    Tencent: un modelo de Tencent (China)
+    Barcelona Supercomputing Center: un modelo del Barcelona Supercomputing Center (España)
+    KT: un modelo de KT (Corea del Sur)
+    Motif Technologies: un modelo de Motif Technologies (Corea del Sur)
+    Upstage: un modelo de Upstage (Corea del Sur)
+    Sakana AI: un modelo de Sakana AI (Japón)
+    Cohere: un modelo de Cohere (Canadá)
+    NVIDIA: un modelo de NVIDIA (Estados Unidos)
+    Amazon: un modelo de Amazon (Estados Unidos)
+  plurales: [dos, tres, cuatro, cinco, seis, siete]

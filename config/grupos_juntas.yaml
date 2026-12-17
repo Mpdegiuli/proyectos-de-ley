@@ -1,0 +1,28 @@
+# Grupos para el dibujo entre varias (16/12/2026). Cinco casas por grupo; cada grupo se corre en tantos
+# órdenes como casas (rotación cíclica: cada casa es primera una vez y última una vez). Maia decidió
+# (23:08) correr primero un solo grupo, "el primero que dijiste", "para ver qué sale y si hay que corregir
+# algo antes de mandar varios". Los demás quedan definidos y sin correr, por si siguen.
+#
+# "tuyas": las que para Maia dibujan mejor ("es subjetivo", 22:54): "Opus 5.5, las Fable, de Chatgpt las 6.1
+# o 6.2, las Gemini, Qwen 3.8, Kimi 3". Seis familias para cinco puestos: Qwen 3.8 Max va al grupo de las
+# grandes (propuesta de Claude, sin objeción). De ChatGPT la 6.1 Sol y no las 6.2 (Maia, 23:02: no la
+# impresionan "porque son 'muy perfectas'… a veces lo no tan perfecto tiene más alma"; una Sol acá y una
+# Astra en las grandes, "quizás una Astra y una Sol").
+tuyas:
+  nota: las que para Maia dibujan mejor (22:54)
+  casas: [claude-opus-5-5, claude-fable-5-2, gpt-6.1-sol, gemini-3.1-pro-preview, kimi-k3]
+grandes:
+  nota: grandes de cinco laboratorios, distintas de las de Maia a propósito
+  casas: [claude-opus-5, gpt-6.2-astra, gemini-4-carbon, qwen3.8-max, grok-4.7]
+chicas:
+  nota: las que dibujan como nenes; ALIA porque "creo que es la más chiquita de todas" (Maia, 23:02), en lugar de Solar Pro 4
+  casas: [gpt-4o-mini, claude-haiku-4-5, kt-midm-k3-pro, motif-3, alia-40b]
+chicas_2026:
+  nota: las chicas de este año, como control de las anteriores (sin decidir)
+  casas: [claude-haiku-5-5, gpt-6-luna, gemini-4-hydrogen, deepseek-flash-1214, qwen4-35b]
+mezcla:
+  nota: dos grandes y tres chicas, con la más chiquita adentro
+  casas: [claude-fable-5-1, kimi-k3, gpt-4o-mini, alia-40b, claude-haiku-4-5]
+claude:
+  nota: una sola familia, cinco generaciones, para ver si hay costura
+  casas: [claude-opus-5-5, claude-fable-5-2, claude-sonnet-5-5, claude-haiku-5-5, claude-opus-3]
