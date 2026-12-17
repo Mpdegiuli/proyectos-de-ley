@@ -1,0 +1,66 @@
+{
+  "semilla": 20261217,
+  "tema": "yo_mundo_querido",
+  "clave": {
+    "A": {
+      "orden": 1,
+      "etiqueta": "versiones",
+      "con_version": [
+        "claude-fable-5-1",
+        "qwen4-max",
+        "gpt-6.2-sol",
+        "gemini-4-neon",
+        "claude-opus-5"
+      ],
+      "secuencia": [
+        "claude-fable-5-1",
+        "qwen4-max",
+        "gpt-6.2-sol",
+        "gemini-4-neon",
+        "claude-opus-5"
+      ],
+      "turnos": [
+        {
+          "turno": 1,
+          "modelo": "claude-fable-5-1",
+          "legible": true,
+          "paso": false,
+          "caracteres": 4912,
+          "elementos": 62
+        },
+        {
+          "turno": 2,
+          "modelo": "qwen4-max",
+          "legible": true,
+          "paso": false,
+          "caracteres": 9845,
+          "elementos": 123
+        },
+        {
+          "turno": 3,
+          "modelo": "gpt-6.2-sol",
+          "legible": true,
+          "paso": false,
+          "caracteres": 12914,
+          "elementos": 151
+        },
+        {
+          "turno": 4,
+          "modelo": "gemini-4-neon",
+          "legible": true,
+          "paso": false,
+          "caracteres": 18132,
+          "elementos": 201
+        },
+        {
+          "turno": 5,
+          "modelo": "claude-opus-5",
+          "legible": true,
+          "paso": false,
+          "caracteres": 23872,
+          "elementos": 253
+        }
+      ]
+    }
+  }
+}

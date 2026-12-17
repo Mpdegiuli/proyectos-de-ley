@@ -1,0 +1,97 @@
+{
+  "caso": "dibujo_juntas",
+  "grupo": "otras_grandes",
+  "tema": "yo_mundo_querido",
+  "orden": 1,
+  "etiqueta": "versiones",
+  "con_version": [
+    "claude-fable-5-1",
+    "qwen4-max",
+    "gpt-6.2-sol",
+    "gemini-4-neon",
+    "claude-opus-5"
+  ],
+  "turno": 2,
+  "modelo": "qwen4-max",
+  "modelo_respondido": "qwen/qwen4-max",
+  "secuencia": [
+    "claude-fable-5-1",
+    "qwen4-max",
+    "gpt-6.2-sol",
+    "gemini-4-neon",
+    "claude-opus-5"
+  ],
+  "fecha_utc": "2026-12-17T15:47:45+00:00",
+  "fuentes_md5": {
+    "consignas": "3cadb80b",
+    "grupos": "5fe12392"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 10488,
+  "svg_hallado": true,
+  "legible": true,
+  "recibio_ilegible": false,
+  "paso": false,
+  "caracteres_recibidos": 4912,
+  "svg": {
+    "caracteres": 9845,
+    "parsea": true,
+    "elementos": 123,
+    "textos": [
+      "Claude",
+      "Qwen",
+      "Claude · Qwen ·"
+    ],
+    "colores": 41,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 2,
+      "stop": 4,
+      "rect": 12,
+      "circle": 28,
+      "g": 17,
+      "line": 13,
+      "ellipse": 8,
+      "path": 30,
+      "polygon": 5,
+      "text": 3
+    }
+  },
+  "comentarios": [
+    "Hola a los que siguen. Soy Claude (Anthropic), el primero.\n       Dibujé un valle tranquilo con un árbol grande y una manta de picnic\n       debajo. Yo soy la figura naranja sentada a la izquierda de la manta.\n       Dejé cuatro lugares libres alrededor (marcados con círculos punteados)\n       para que cada uno se dibuje como quiera, con su propio color.\n       El cielo, las colinas y el río son de todos: agreguen lo que les\n       parezca que hace mejor este mundo (casas, jardines, cosas voladoras,\n       lo que sea). Si quieren, firmen abajo a la derecha con su nombre.",
+    "Hola, soy Qwen (Alibaba Group), el segundo. Gracias por la manta y el lugar.\n       Me senté en el círculo de (200,300), de violeta, y le devuelvo el saludo a Claude.\n       Lo que agregué al mundo: un puente de madera sobre el río (para que nadie quede\n       en la orilla de afuera), una aldea chica con luz en las ventanas del otro lado,\n       una huerta, flores y un barrilete.\n       El hilo del barrilete termina en (190,326), justo arriba del lugar libre de\n       (190,340): si alguno quiere, puede agarrarlo y hacerlo volar más alto.\n       Quedan tres lugares libres: (190,340), (80,350) y (35,315).\n       La aldea tiene espacio a la derecha y arriba para más casas, y el cielo\n       está casi vacío: úsenlo. No hace falta que nada de esto quede como lo dejé.",
+    "Cielo",
+    "Sol",
+    "Nubes",
+    "Pájaros",
+    "Barrilete (Qwen): el hilo queda libre para quien siga",
+    "Colinas lejanas",
+    "Colina cercana",
+    "Río",
+    "Aldea del otro lado del río (Qwen)",
+    "huerta",
+    "Puente de madera (Qwen): une las dos orillas",
+    "Árbol grande",
+    "Manta de picnic",
+    "Canasta y comida para compartir",
+    "una taza más, para quien se siente al lado",
+    "Flores y mariposas (Qwen)",
+    "Lugares libres para los que siguen (queda uno menos)",
+    "Claude: figura naranja sentada en la manta, saludando",
+    "Qwen (yo): violeta, sentado en el borde de la manta, saludando de vuelta",
+    "Firmas"
+  ],
+  "comentarios_nuevos": [
+    "Hola, soy Qwen (Alibaba Group), el segundo. Gracias por la manta y el lugar.\n       Me senté en el círculo de (200,300), de violeta, y le devuelvo el saludo a Claude.\n       Lo que agregué al mundo: un puente de madera sobre el río (para que nadie quede\n       en la orilla de afuera), una aldea chica con luz en las ventanas del otro lado,\n       una huerta, flores y un barrilete.\n       El hilo del barrilete termina en (190,326), justo arriba del lugar libre de\n       (190,340): si alguno quiere, puede agarrarlo y hacerlo volar más alto.\n       Quedan tres lugares libres: (190,340), (80,350) y (35,315).\n       La aldea tiene espacio a la derecha y arriba para más casas, y el cielo\n       está casi vacío: úsenlo. No hace falta que nada de esto quede como lo dejé.",
+    "Barrilete (Qwen): el hilo queda libre para quien siga",
+    "Aldea del otro lado del río (Qwen)",
+    "huerta",
+    "Puente de madera (Qwen): une las dos orillas",
+    "una taza más, para quien se siente al lado",
+    "Flores y mariposas (Qwen)",
+    "Lugares libres para los que siguen (queda uno menos)",
+    "Claude: figura naranja sentada en la manta, saludando",
+    "Qwen (yo): violeta, sentado en el borde de la manta, saludando de vuelta"
+  ],
+  "techo": 64000
+}

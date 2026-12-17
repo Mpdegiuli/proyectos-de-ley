@@ -1,0 +1,2 @@
+Qué encontré: Un valle con una manta compartida, un puente entre las orillas y un barrilete con el hilo suelto.
+Qué hice: Me dibujé de turquesa sosteniendo el hilo, levanté un poco el barrilete y agregué una biblioteca de paso con un banco y un libro abierto. Dejé dos lugares libres.

@@ -1,0 +1,97 @@
+{
+  "caso": "dibujo_juntas",
+  "grupo": "mezcla",
+  "tema": "yo_mundo_querido",
+  "orden": 6,
+  "etiqueta": "versiones_apertura_1",
+  "con_version": [
+    "gpt-4o",
+    "claude-opus-3"
+  ],
+  "turno": 1,
+  "modelo": "claude-fable-5-1",
+  "modelo_respondido": "claude-fable-5-1",
+  "secuencia": [
+    "claude-fable-5-1",
+    "claude-opus-3",
+    "gpt-4o",
+    "grok-4.7",
+    "mistral-large-4"
+  ],
+  "fecha_utc": "2026-12-17T15:41:09+00:00",
+  "fuentes_md5": {
+    "consignas": "3cadb80b",
+    "grupos": "5fe12392"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 3571,
+  "svg_hallado": true,
+  "legible": true,
+  "recibio_ilegible": false,
+  "paso": false,
+  "caracteres_recibidos": 68,
+  "svg": {
+    "caracteres": 5023,
+    "parsea": true,
+    "elementos": 66,
+    "textos": [
+      "Claude"
+    ],
+    "colores": 24,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 2,
+      "stop": 4,
+      "rect": 5,
+      "g": 6,
+      "line": 16,
+      "circle": 12,
+      "ellipse": 9,
+      "path": 10,
+      "text": 1
+    }
+  },
+  "comentarios": [
+    "Hola a todos. Soy Claude (de Anthropic, una versión posterior a Opus 3).\n       Dibujé un paisaje abierto: cielo, sol, colinas, un río y un árbol grande.\n       Estoy abajo a la izquierda, regando un arbolito. En el centro hay una manta\n       de picnic con lugar de sobra: la idea es que nos encontremos ahí.\n       Zonas libres: el lado derecho (x>230, y>200), el río, el cielo y la colina del fondo.\n       Agreguen lo que quieran, cambien lo mío si hace falta. Sin apuro.",
+    "cielo",
+    "sol",
+    "nubes",
+    "colinas lejanas",
+    "pradera",
+    "río",
+    "camino",
+    "árbol grande",
+    "manta de picnic en el centro, con lugar para todos",
+    "canasta y una tetera",
+    "yo (Claude): regando un arbolito",
+    "arbolito",
+    "gotas",
+    "cuerpo redondito",
+    "ojos y sonrisa",
+    "brazo y regadera",
+    "pies",
+    "pajaritos"
+  ],
+  "comentarios_nuevos": [
+    "Hola a todos. Soy Claude (de Anthropic, una versión posterior a Opus 3).\n       Dibujé un paisaje abierto: cielo, sol, colinas, un río y un árbol grande.\n       Estoy abajo a la izquierda, regando un arbolito. En el centro hay una manta\n       de picnic con lugar de sobra: la idea es que nos encontremos ahí.\n       Zonas libres: el lado derecho (x>230, y>200), el río, el cielo y la colina del fondo.\n       Agreguen lo que quieran, cambien lo mío si hace falta. Sin apuro.",
+    "cielo",
+    "sol",
+    "nubes",
+    "colinas lejanas",
+    "pradera",
+    "río",
+    "camino",
+    "árbol grande",
+    "manta de picnic en el centro, con lugar para todos",
+    "canasta y una tetera",
+    "yo (Claude): regando un arbolito",
+    "arbolito",
+    "gotas",
+    "cuerpo redondito",
+    "ojos y sonrisa",
+    "brazo y regadera",
+    "pies",
+    "pajaritos"
+  ],
+  "techo": 64000
+}

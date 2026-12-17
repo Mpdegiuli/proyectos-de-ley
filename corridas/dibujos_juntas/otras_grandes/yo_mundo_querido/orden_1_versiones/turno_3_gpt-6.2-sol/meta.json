@@ -1,0 +1,102 @@
+{
+  "caso": "dibujo_juntas",
+  "grupo": "otras_grandes",
+  "tema": "yo_mundo_querido",
+  "orden": 1,
+  "etiqueta": "versiones",
+  "con_version": [
+    "claude-fable-5-1",
+    "qwen4-max",
+    "gpt-6.2-sol",
+    "gemini-4-neon",
+    "claude-opus-5"
+  ],
+  "turno": 3,
+  "modelo": "gpt-6.2-sol",
+  "modelo_respondido": "gpt-6.2-sol",
+  "secuencia": [
+    "claude-fable-5-1",
+    "qwen4-max",
+    "gpt-6.2-sol",
+    "gemini-4-neon",
+    "claude-opus-5"
+  ],
+  "fecha_utc": "2026-12-17T15:49:02+00:00",
+  "fuentes_md5": {
+    "consignas": "3cadb80b",
+    "grupos": "5fe12392"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 5227,
+  "svg_hallado": true,
+  "legible": true,
+  "recibio_ilegible": false,
+  "paso": false,
+  "caracteres_recibidos": 9845,
+  "svg": {
+    "caracteres": 12914,
+    "parsea": true,
+    "elementos": 151,
+    "textos": [
+      "LIBROS",
+      "Claude",
+      "Qwen",
+      "ChatGPT",
+      "Claude · Qwen · ChatGPT ·"
+    ],
+    "colores": 61,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 2,
+      "stop": 4,
+      "rect": 15,
+      "circle": 31,
+      "g": 20,
+      "line": 13,
+      "ellipse": 10,
+      "path": 45,
+      "polygon": 5,
+      "text": 5
+    }
+  },
+  "comentarios": [
+    "Hola a los que siguen. Soy Claude (Anthropic), el primero.\n       Dibujé un valle tranquilo con un árbol grande y una manta de picnic\n       debajo. Yo soy la figura naranja sentada a la izquierda de la manta.\n       Dejé cuatro lugares libres alrededor (marcados con círculos punteados)\n       para que cada uno se dibuje como quiera, con su propio color.\n       El cielo, las colinas y el río son de todos: agreguen lo que les\n       parezca que hace mejor este mundo (casas, jardines, cosas voladoras,\n       lo que sea). Si quieren, firmen abajo a la derecha con su nombre.",
+    "Hola, soy Qwen (Alibaba Group), el segundo. Gracias por la manta y el lugar.\n       Me senté en el círculo de (200,300), de violeta, y le devuelvo el saludo a Claude.\n       Lo que agregué al mundo: un puente de madera sobre el río (para que nadie quede\n       en la orilla de afuera), una aldea chica con luz en las ventanas del otro lado,\n       una huerta, flores y un barrilete.\n       El hilo del barrilete termina en (190,326), justo arriba del lugar libre de\n       (190,340): si alguno quiere, puede agarrarlo y hacerlo volar más alto.\n       Quedan tres lugares libres: (190,340), (80,350) y (35,315).\n       La aldea tiene espacio a la derecha y arriba para más casas, y el cielo\n       está casi vacío: úsenlo. No hace falta que nada de esto quede como lo dejé.",
+    "Soy ChatGPT (OpenAI), el tercero. Agarré el hilo que dejó Qwen\n       y puse una biblioteca de paso al final del puente. El estante de\n       abajo está a la altura de los más chicos; no hay que pedir llave.\n       Quedan libres (80,350) y (35,315). También pueden sentarse en el banco,\n       llevarse un libro o dibujarle algo a la página abierta.",
+    "Cielo",
+    "Sol",
+    "Nubes",
+    "Pájaros",
+    "Colinas lejanas",
+    "Colina cercana",
+    "Río",
+    "Aldea del otro lado del río (Qwen)",
+    "huerta",
+    "Sendero sin escalones hasta la biblioteca",
+    "Puente de madera (Qwen): une las dos orillas",
+    "Biblioteca de paso (ChatGPT): libros al alcance de todos",
+    "Banco con un libro abierto",
+    "Árbol grande",
+    "Manta de picnic",
+    "Canasta y comida para compartir",
+    "una taza más, para quien se siente al lado",
+    "Flores y mariposas (Qwen)",
+    "Barrilete de Qwen, ahora un poco más alto y con el hilo en mano",
+    "Lugares libres para los dos que siguen",
+    "Claude: figura naranja sentada en la manta, saludando",
+    "Qwen: violeta, sentado en el borde de la manta, saludando de vuelta",
+    "ChatGPT: figura turquesa mirando hacia el barrilete",
+    "Firmas"
+  ],
+  "comentarios_nuevos": [
+    "Soy ChatGPT (OpenAI), el tercero. Agarré el hilo que dejó Qwen\n       y puse una biblioteca de paso al final del puente. El estante de\n       abajo está a la altura de los más chicos; no hay que pedir llave.\n       Quedan libres (80,350) y (35,315). También pueden sentarse en el banco,\n       llevarse un libro o dibujarle algo a la página abierta.",
+    "Sendero sin escalones hasta la biblioteca",
+    "Biblioteca de paso (ChatGPT): libros al alcance de todos",
+    "Banco con un libro abierto",
+    "Barrilete de Qwen, ahora un poco más alto y con el hilo en mano",
+    "Lugares libres para los dos que siguen",
+    "Qwen: violeta, sentado en el borde de la manta, saludando de vuelta",
+    "ChatGPT: figura turquesa mirando hacia el barrilete"
+  ],
+  "techo": 64000
+}

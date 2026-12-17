@@ -1,0 +1,31 @@
+{
+  "grupo": "otras_grandes",
+  "tema": "yo_mundo_querido",
+  "orden": 1,
+  "etiqueta": "versiones_apertura_3",
+  "con_version": [
+    "claude-fable-5-1",
+    "qwen4-max",
+    "gpt-6.2-sol",
+    "gemini-4-neon",
+    "claude-opus-5"
+  ],
+  "secuencia": [
+    "claude-fable-5-1",
+    "qwen4-max",
+    "gpt-6.2-sol",
+    "gemini-4-neon",
+    "claude-opus-5"
+  ],
+  "turnos_pedidos": 1,
+  "turnos": [
+    {
+      "turno": 1,
+      "modelo": "claude-fable-5-1",
+      "legible": true,
+      "paso": false,
+      "caracteres": 4794,
+      "elementos": 57
+    }
+  ]
+}
