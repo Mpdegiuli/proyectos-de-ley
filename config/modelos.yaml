@@ -1098,6 +1098,43 @@ modelos:
     acepta_temperatura: true
     verificar: false
 
+  # 17/12/2026: Mistral 5 Nano y Mistral 5 Flash (Mistral x NVIDIA: salieron ese día por torrent, "NemoChonk.2026.Nano.95BA7B.MXFP4"
+  # y "NemoChonk.2026.Flash.422BA24B.MXFP4"; la cuenta de NVIDIA AI respondió al tuit de Mistral; Maia los vio a las 13:06 y a las
+  # 15:50 trajo el mail de OpenRouter con los ids `mistralai/mistral-5-nano` y `mistralai/mistral-5-flash`; "ok" a lo básico,
+  # 15:57). Nano: 95B de parámetros, 7B activos; Flash: 422B, 24B activos; los dos por debajo de Large 4 (1T, 49B activos).
+  # Van por OpenRouter con el proveedor fijado en Mistral y sin ruteo (`allow_fallbacks: false`), como Qwen4-Max en Alibaba:
+  # si OpenRouter no tiene punto de acceso de Mistral para alguno, la llamada falla y la tanda lo dice en vez de ir a otro
+  # servidor. La API propia de Mistral no los listaba cuando Maia miró ("Es muy confusa la web de Mistral, no veo dónde
+  # figuran los modelos"); `catalogo_mistral.py` corre al principio de la tanda y deja constancia. Si devuelven razonamiento
+  # por OpenRouter no se sabe hasta la primera llamada: el texto del consentimiento se elige en la tanda según lo que la
+  # prueba de conexión devuelva (consentimiento_casa.py). Fuera de los paneles hasta que Maia decida; lo básico primero (pl180).
+  mistral-5-nano:
+    proveedor: openai_compatible
+    modelo: mistralai/mistral-5-nano
+    base_url: https://openrouter.ai/api/v1
+    clave_env: OPENROUTER_API_KEY
+    laboratorio: Mistral
+    pais: Francia
+    via: OpenRouter
+    tamano: mediano               # 95B en total, 7B activos: "escalón entre chico y mediano" (Maia, 15:57)
+    acepta_temperatura: true
+    verificar: false
+    cuerpo_extra: {provider: {order: [mistral], allow_fallbacks: false}}
+    reintentos: 6                 # recién lanzado: tolerar 429 y 5xx
+  mistral-5-flash:
+    proveedor: openai_compatible
+    modelo: mistralai/mistral-5-flash
+    base_url: https://openrouter.ai/api/v1
+    clave_env: OPENROUTER_API_KEY
+    laboratorio: Mistral
+    pais: Francia
+    via: OpenRouter
+    tamano: grande                # 422B en total, 24B activos; por debajo de Large 4
+    acepta_temperatura: true
+    verificar: false
+    cuerpo_extra: {provider: {order: [mistral], allow_fallbacks: false}}
+    reintentos: 6
+
   # --- China: DeepSeek ------------------------------------------------------
   # DeepSeek V4: strings verificados contra /v1/models de la cuenta el 13/9/2026.
   # Ambos devuelven reasoning_tokens (razonamiento interno), como Grok.

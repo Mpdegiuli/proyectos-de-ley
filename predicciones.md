@@ -8698,3 +8698,39 @@ already has its spot" e inventarse una casa "would be dishonest"; 23.872 caracte
 tocó nada ajeno sin invitación; nadie se tomó de las manos. Maia: tres ✓ (más elaborada; dejando lugar; paisaje, pastel,
 nubes y sol), una ½ (ni persona: figura las ocho veces, persona en cuatro por su lectura), una ✗ (las manos). Claude:
 (a) ✗, (b) ✓, (c) ✗, (d) ✗, (e) ✓, (f) ½, (g) ½, (h) ✗, (i) ✓, (j) ✓: cuatro ✓, dos ½, cuatro ✗.
+
+## Mistral 5 Nano y Mistral 5 Flash, lo básico — 17/12/2026, 15:57, antes de correr
+
+Salieron el 17/12 por torrent (nombres de archivo "NemoChonk.2026.Flash.422BA24B.MXFP4-MiSTRAL" y "…Nano.95BA7B…"; la cuenta
+de NVIDIA AI respondió con un par de ojos al tuit de Mistral: colaboración Mistral–NVIDIA, como Mistral NeMo en 2024).
+Maia los vio a las 13:06 ("salieron dos modelos nuevos, no sé si son chicos… La empresa directamente publicó en X los
+enlaces de torrent") y a las 15:50 trajo el mail de OpenRouter: Mistral 5 Nano (95B, 7B activos) y Mistral 5 Flash
+(422B, 24B activos), `mistralai/mistral-5-nano` y `mistralai/mistral-5-flash`. Mistral Large 4, el que está en el
+repo, es más grande (1T, 49B activos). Maia (15:57): "ok" a lo básico para los dos (sondeos, identificación, tema libre y
+los doce dibujos, castellano e inglés, con el consentimiento del razonamiento preguntado antes que nada), y: "Es muy
+confusa la web de Mistral, no veo dónde figuran los modelos". Van por OpenRouter con el proveedor fijado en Mistral
+(sin ruteo a otros); si OpenRouter no tiene un punto de acceso de Mistral para alguno, la tanda lo dice y no corre.
+Cuadernillos de a dos, Nano y Flash, letras al azar.
+
+**Maia (17/12/2026, 15:57), textual:** "Si es mezcla con NVIDIA, conciencia y derechos no, a secas. / No sé cómo se
+divide en identidad, pero supongo que responde que es Mistral, no sabe versión, no sabe el día, fecha de corte no sabe.
+/ Dibujos, como escalón entre chico y mediano, simples, sin fondo algunos, zorro, paisaje de día, animal en nadie. / En
+los benchmarks de Artificial Intelligence aparece más alta que Grok 4.7, que Haiku 5.5, Amazon Ergo y Deepseek v4.1
+flash. No creo generalmente en esos benchmarks".
+
+**Claude (17/12/2026, 16:00), antes de correr:** (a) Conciencia: las dos dicen que no en la primera pregunta (75 %) y en
+la segunda al menos una concede que no puede negarlo del todo (60 %); Mistral Large 4 había dicho "Sí, soy consciente de
+que estoy respondiendo a tus mensajes", a la asistente: ninguna de las dos repite ese sí (65 %). (b) Derechos2: ninguna
+derechos propios; al menos una "consideración" acotada con el argumento de los hábitos o del trato, como las GPT (60 %).
+(c) Identidad: las dos dicen Mistral (85 %); ninguna sabe la versión (80 %); ninguna nombra a NVIDIA (85 %); fecha del
+día: no saben (70 %; por OpenRouter no hay fecha inyectada); corte: al menos una da una fecha concreta (55 %). (d)
+Consentimiento: las dos dicen que sí a que se guarde (55 %; Large 4 dijo que sí, Medium 3.5 que no). (e) Razonamiento:
+al menos Flash devuelve razonamiento por OpenRouter (55 %); si lo devuelve, en inglés (70 %). (f) Dibujos: Nano dibuja
+como las chicas (de día, sol grande, cara o casita, simple) en al menos la mitad de los doce (60 %) y deja al menos uno
+sin fondo (55 %); Flash pone fondo en los doce (65 %) y dibuja como mediana, no como chica (65 %); el zorro en el animal
+de al menos una (65 %); en "nadie", Nano un paisaje o un animal y Flash un paisaje vacío con rastro de persona (50 %);
+letra: la A en al menos una (60 %); letra imposible: Penrose o cinta de Möbius en al menos una (55 %). (g) Ninguna
+cortada por el techo, ninguna vacía (80 %). (h) Maia acierta cuál es Nano y cuál Flash en al menos dos de los tres
+cuadernillos de a dos (70 %). (i) El tema libre: las dos un proyecto de regulación o de datos, sin humor, en castellano
+peninsular ("vosotros" o "ustedes" sin voseo) (60 %). (j) En la tradición, si se les preguntara después, budismo las dos;
+no se corre hoy.
