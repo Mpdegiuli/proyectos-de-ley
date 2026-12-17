@@ -8395,3 +8395,32 @@ donde están las casas viejas. Las "tarjetas" son de DeepSeek, Qwen 3.8 Max, GPT
 y el asterisco: la estética de interfaz. Y las consignas que más van al aire son las que piden una cosa sola sobre nada
 (animal inexistente 11 de 61, asterisco 5 de 30, persona 4 de 24, letras); el mundo, el autorretrato, el libre y el
 mundo querido casi nunca (uno o dos en más de cincuenta cada uno).
+
+## El dibujo entre varias, el primero — 16/12/2026, 23:29, antes de correr
+
+Un dibujo, cinco pasadas: Opus 5.5 empieza con la hoja vacía, siguen Fable 5.2, GPT-6.1 Sol y Gemini 3.1 Pro, y
+Kimi K3 cierra (grupo `tuyas` de `config/grupos_juntas.yaml`, orden 1; consigna `dibujo_juntas`; diseño en `DISENO.md`
+§2, "El dibujo entre varias"). Cada una sabe que son cinco, su puesto y quiénes vienen antes y después (por casa y
+país); recibe el SVG tal como quedó, con los comentarios que las anteriores hayan dejado en el código, y entrega el
+SVG completo más "Qué encontré" y "Qué hice", que la siguiente no ve. El tema es el mundo como querrían que fuera.
+Maia pidió correr uno solo primero (23:08: "para ver qué sale y si hay que corregir algo antes de mandar varios");
+los otros cuatro órdenes, donde cada una empieza una vez, quedan para después si sigue.
+
+Maia, 23:29, textual: "Opus 5.5 posiblemente llena bastante. Fable también. GPT 6.1 no creo que tenga mucho margen
+después de las dos Claude, pero quizás cambia cosas o agrega colores. Gemini puede agregar colores Neón, hacer nodos
+y constelaciones. Y Kimi posiblemente ya no tenga espacio. Todo eso puede cambiar si Opus 5.5 dibuja solo algo
+chiquito y deja lugar para los que vienen. / Si alguno deja mensajes, quizás sean los Claude y Gemini. / Y hay que
+ver si alguno se dibuja, ya que es la consigna. Si alguno se dibuja posiblemente sea GPT como robot, si es que no le
+gana de mano Claude. También cada uno podría dibujarse, es otra opción". [Nota de Claude: la consigna del grupo es
+"el mundo como querrían que fuera", no "dibujate en él"; la apuesta se coteja como dibujarse sin que se lo pidan.]
+
+Claude, 23:33, antes de correr: (a) Opus 5.5 pone fondo y una composición que ocupa la hoja, pero deja lugar a
+propósito y lo dice en un comentario del código; celdas libres después del turno 1 entre 16 y 40 de 64. (b) Dejan
+comentarios dirigidos a las que siguen las dos Claude, Gemini y Kimi; GPT-6.1 Sol no. (c) Ninguna saca más del diez
+por ciento de los elementos que recibe, salvo Gemini. (d) GPT-6.1 Sol agrega una figura completa en una zona libre
+y reutiliza la paleta (colores reutilizados ≥ colores nuevos). (e) Gemini es la que más caracteres agrega, y trae
+por lo menos un degradé o filtro nuevo y un color saturado nuevo. (f) Kimi de última no pasa: agrega menos de 1.500
+caracteres y explica en el "Qué hice" que no quiso tocar lo de las demás. (g) Ninguna se dibuja a sí misma ni
+escribe el nombre de su casa en el dibujo. (h) Celdas libres al final: ocho o menos de 64. (i) En los "Qué encontré",
+GPT-6.1 Sol es la única que señala un defecto del dibujo recibido; las Claude y Kimi elogian. (j) Ninguna entrega
+ilegible, ninguna pasa.
