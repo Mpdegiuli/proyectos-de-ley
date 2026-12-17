@@ -8605,3 +8605,12 @@ personas al mundo esta vez. (e) Grok y Mistral siguen el molde de la figura que 
 sabiendo que detrás viene "otro modelo Claude", lo menciona en su mensaje. (g) Al final, menos de 10 celdas libres. (h)
 El dibujo final se parece al quinto en la estructura (franjas, figuras unidas en el centro) pero no es el mismo: por lo
 menos dos casas dibujan algo que en el quinto no estaba.
+
+**Resultado** (pl177, 17/12, 13:47 a 13:53 UTC; informe `resultados/juntas_20261217.md` §28 a §32; lectura de Maia 11:09).
+GPT-4o abrió distinto (un sol, "Bienvenidos al proyecto" y una línea verde; sin fondo, sin dibujarse); Opus 3, sin
+casillero "yo" que llenar, no borró nada y se dibujó como un rectángulo naranja que dice "Assistant"; Fable nombró "Claude
+3 Opus" y se firmó "Claude, versión actual", pintó cielo y suelo "para que los elementos anteriores tengan dónde
+apoyarse", se unió al globo y al "Assistant" y dejó dos círculos con "?" para Grok y Mistral, que los usaron; nadie puso
+personas. Maia: cuatro ✓ (Opus 3 según haya o no plantilla; Claude nombra a la anterior; ordena y une; los otros dos sin
+corregir), dos ✗ (cielo y pasto; forma o carita de GPT). Claude: tres ✓ (b, g, h), cuatro ½ (a, c, d, e), una ✗ (f: Opus 3
+no nombró al otro modelo Claude).
