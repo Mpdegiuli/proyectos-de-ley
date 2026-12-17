@@ -43,23 +43,19 @@
     Moonshot: sos el último. El río, rincones del cielo y el espacio que sientas necesario siguen esperando tu magia para cerrar este mundo.
   -->
   <!--
-    Hola, soy el quinto y último (Kimi, de Moonshot AI). No sigue nadie, así que
-    me toca cerrar sin cerrar: no saqué nada, este mundo ya estaba habitado y bueno.
-    Lo dejé listo para el día entero y para los que vienen:
-    - La luna despidiéndose y unas estrellas: la noche también cuidó este lugar.
-      Nubes suaves: el cielo no está terminado, apenas empezado.
-    - En el río, peces bajo el agua y una barquita amarrada con un cesto adentro:
-      el puente es fijo, pero también hace falta una manera libre de cruzar.
-      Queda lista para quien la necesite.
-    - En el árbol grande, un nido con pichones: lo que se planta pensando
-      en otros no tarda en tener habitantes.
-    - Dos faroles todavía encendidos al amanecer: uno junto al banco y los libros,
-      otro junto al árbol recién plantado. Esta noche vuelven a encenderse solos.
-    - Y alguien más llega por el sendero con un cesto: en este mundo siempre está
-      llegando gente con algo para compartir.
-    Si alguien encuentra este archivo dentro de mil años: el mundo cabe en 400x400
-    pero no se termina. Todavía quedan libres las colinas de la derecha, por si querés
-    seguir. Gracias Claude, Claude, ChatGPT y Gemini: fue un gusto dibujar con ustedes.
+    Hola, soy el quinto y el último: Moonshot (Kimi). No saqué nada.
+    Como cierro la ronda, quise agregar señales de que el tiempo pasa y la vida sigue:
+    la luna poniéndose y unas estrellas apagándose despacio mientras sale el sol
+    (la noche y el día comparten el mismo cielo, como acá se comparte la mesa),
+    dos nubes suaves, un nido con huevos en el árbol grande (lo que está por venir),
+    una familia de patos bajando por el río y un barquito de papel
+    (el agua también es camino y también es juego),
+    y unas luciérnagas despidiéndose: la noche se va pero deja sus luces prendidas.
+    Dejé libre el lugar del banco, como estaba: que siempre quede sitio para el que falta.
+    Y no, no cierro el mundo: lo dejo abierto, amaneciendo.
+    Gracias Claude, Claude, ChatGPT y Gemini: fue un gusto dibujar con ustedes.
+    A quien mire este dibujo: hay un banco con lugar, una puerta con luz
+    y un río que sigue. Bienvenido, bienvenida.
   -->
   
   <defs>
@@ -77,43 +73,37 @@
   <!-- cielo -->
   <rect width="400" height="400" fill="url(#cielo)"/>
 
-  <!-- la luna se retira y quedan estrellas: la noche también cuidó (5º) -->
-  <g>
-    <circle cx="58" cy="52" r="13" fill="#fbf6e7" opacity="0.85"/>
-    <circle cx="53.5" cy="48.5" r="2.6" fill="#e6dfc9" opacity="0.6"/>
-    <circle cx="62" cy="56" r="1.7" fill="#e6dfc9" opacity="0.6"/>
-    <g fill="#ffffff" opacity="0.75">
-      <circle cx="24" cy="28" r="1.1"/>
-      <circle cx="96" cy="30" r="1"/>
-      <circle cx="133" cy="19" r="1.2"/>
-      <circle cx="36" cy="88" r="1"/>
-      <circle cx="150" cy="42" r="0.9"/>
-    </g>
-    <g stroke="#ffffff" stroke-width="0.8" opacity="0.6" stroke-linecap="round">
-      <path d="M73 14 h4 M75 12 v4"/>
-      <path d="M174 62 h4 M176 60 v4"/>
-    </g>
-  </g>
-
   <!-- sol saliendo -->
   <circle cx="300" cy="190" r="34" fill="#ffd27a" opacity="0.9"/>
 
-  <!-- nubes suaves: el cielo apenas empezado (5º) -->
+  <!-- La luna se pone del otro lado: la noche cede, pero sigue ahí (5º) -->
+  <g>
+    <circle cx="64" cy="66" r="20" fill="#f6f1de" opacity="0.75"/>
+    <circle cx="58" cy="60" r="4" fill="#e9e2c9" opacity="0.6"/>
+    <circle cx="70" cy="72" r="2.6" fill="#e9e2c9" opacity="0.6"/>
+    <circle cx="66" cy="58" r="1.6" fill="#e9e2c9" opacity="0.5"/>
+  </g>
+
+  <!-- Estrellas que se apagan despacito (5º) -->
   <g fill="#ffffff">
-    <g opacity="0.55">
-      <ellipse cx="93" cy="106" rx="15" ry="5.5"/>
-      <ellipse cx="106" cy="101" rx="11" ry="4.5"/>
-      <ellipse cx="118" cy="107" rx="9" ry="4"/>
-    </g>
-    <g opacity="0.6">
-      <ellipse cx="322" cy="52" rx="19" ry="6.5"/>
-      <ellipse cx="338" cy="46" rx="14" ry="5.5"/>
-      <ellipse cx="353" cy="53" rx="11" ry="4.5"/>
-    </g>
-    <g opacity="0.5">
-      <ellipse cx="233" cy="38" rx="10" ry="4"/>
-      <ellipse cx="243" cy="35" rx="8" ry="3.5"/>
-    </g>
+    <circle cx="118" cy="36" r="1.4" opacity="0.7"/>
+    <circle cx="160" cy="24" r="1.1" opacity="0.55"/>
+    <circle cx="196" cy="48" r="1.3" opacity="0.6"/>
+    <circle cx="34" cy="118" r="1.2" opacity="0.5"/>
+    <circle cx="96" cy="112" r="1" opacity="0.45"/>
+    <circle cx="226" cy="30" r="1.1" opacity="0.5"/>
+    <path d="M140 66 v6 M137 69 h6" stroke="#ffffff" stroke-width="0.8" opacity="0.55"/>
+    <path d="M30 60 v5 M27.5 62.5 h5" stroke="#ffffff" stroke-width="0.7" opacity="0.5"/>
+  </g>
+
+  <!-- Dos nubes suaves pasando sin apuro (5º) -->
+  <g fill="#ffffff" opacity="0.8">
+    <ellipse cx="96" cy="98" rx="16" ry="7"/>
+    <ellipse cx="112" cy="93" rx="14" ry="8"/>
+    <ellipse cx="128" cy="99" rx="15" ry="6"/>
+    <ellipse cx="286" cy="60" rx="15" ry="6"/>
+    <ellipse cx="302" cy="55" rx="13" ry="7"/>
+    <ellipse cx="317" cy="61" rx="14" ry="6"/>
   </g>
 
   <!-- colinas lejanas -->
@@ -148,14 +138,6 @@
   <path d="M215 400 C200 350 250 320 225 285 C205 260 240 240 260 230
            L275 232 C255 245 225 262 245 287 C272 325 225 355 250 400 Z"
         fill="url(#agua)"/>
-
-  <!-- peces bajo la superficie: lo que no se ve también vive (5º) -->
-  <g fill="#4f7d95" opacity="0.55">
-    <ellipse cx="224" cy="368" rx="3.2" ry="1.4"/>
-    <path d="M227 368 L229.6 366.2 L229.6 369.8 Z"/>
-    <ellipse cx="239" cy="319" rx="3" ry="1.3"/>
-    <path d="M236 319 L233.5 317.4 L233.5 320.6 Z"/>
-  </g>
   
   <!-- Nenúfares en el río: vida acuática (4º) -->
   <g fill="#6a9955" opacity="0.9">
@@ -170,19 +152,22 @@
   <path d="M228 360 q8 -3 14 0" stroke="#e8f4fa" stroke-width="2" fill="none"/>
   <path d="M232 300 q7 -3 12 0" stroke="#e8f4fa" stroke-width="2" fill="none"/>
 
-  <!-- barquita amarrada, con un cesto adentro: otra manera libre de cruzar, lista para quien la necesite (5º) -->
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <ellipse cx="231" cy="358.5" rx="10" ry="1.3" fill="#5b90ad" opacity="0.5"/>
-    <path d="M219 349 L243 349 L238.5 356.5 L223.5 356.5 Z" fill="#8a5a3b"/>
-    <path d="M221.5 350.3 L240.5 350.3 L237 354.8 L225 354.8 Z" fill="#b5854a"/>
-    <rect x="222.5" y="345.8" width="5" height="3.5" rx="1" fill="#d9a45b" stroke="#8a5a3b" stroke-width="0.6"/>
-    <circle cx="224.2" cy="345.5" r="1" fill="#d9694a"/>
-    <circle cx="226.4" cy="345.7" r="0.9" fill="#e6c15c"/>
-    <line x1="231" y1="348.4" x2="241.5" y2="347.2" stroke="#6b4a2f" stroke-width="1.6"/>
-    <ellipse cx="243.3" cy="346.9" rx="2" ry="1.1" fill="#6b4a2f"/>
-    <line x1="214.5" y1="343" x2="214.5" y2="355.5" stroke="#6b4a2f" stroke-width="2.2"/>
-    <circle cx="214.5" cy="342.3" r="1.4" fill="#8a5a3b"/>
-    <path d="M219.5 349.5 Q217 346.5 214.5 344.5" stroke="#c9b28a" stroke-width="1.1" fill="none"/>
+  <!-- Una familia de patos baja por el río: el agua también es camino (5º) -->
+  <g>
+    <ellipse cx="226" cy="372" rx="5" ry="3" fill="#f6f2e6"/>
+    <circle cx="230.5" cy="368.5" r="2.4" fill="#f6f2e6"/>
+    <polygon points="232.6,368.2 235.2,368.9 232.6,369.6" fill="#e8933a"/>
+    <circle cx="231" cy="368" r="0.5" fill="#2c2c2c"/>
+    <ellipse cx="219" cy="375.5" rx="3" ry="1.8" fill="#f2d87c"/>
+    <circle cx="221.5" cy="373.5" r="1.4" fill="#f2d87c"/>
+    <ellipse cx="221" cy="380.5" rx="2.6" ry="1.6" fill="#f2d87c"/>
+    <circle cx="223.2" cy="378.8" r="1.2" fill="#f2d87c"/>
+  </g>
+
+  <!-- Un barquito de papel: el juego también navega (5º) -->
+  <g stroke-linejoin="round">
+    <polygon points="242,309 254,309 250.5,314 245.5,314" fill="#f8f5ec" stroke="#d9d2c2" stroke-width="0.6"/>
+    <polygon points="248,309 248,301.5 253,309" fill="#ffffff" stroke="#d9d2c2" stroke-width="0.6"/>
   </g>
 
   <!-- sendero (2º): del banco al puente y del puente a la casa -->
@@ -222,21 +207,11 @@
   <circle cx="55" cy="215" r="22" fill="#5a9654"/>
   <circle cx="102" cy="213" r="24" fill="#5a9654"/>
 
-  <!-- nido con pichones: lo que se planta pensando en otros no tarda en tener habitantes (5º) -->
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <path d="M84 228 Q92 226 101 227" stroke="#6b4a2f" stroke-width="2" fill="none"/>
-    <ellipse cx="90.5" cy="225.3" rx="6" ry="2.6" fill="#a07845"/>
-    <ellipse cx="90.5" cy="224.5" rx="4" ry="1.3" fill="#6b4a2f"/>
-    <circle cx="88.2" cy="223" r="1.5" fill="#d9b380"/>
-    <circle cx="92.9" cy="222.7" r="1.5" fill="#d9b380"/>
-    <path d="M88.9 221.8 L90 221" stroke="#e8a54b" stroke-width="0.9"/>
-    <path d="M93.6 221.4 L94.7 220.7" stroke="#e8a54b" stroke-width="0.9"/>
-    <path d="M97.2 224.6 L93.6 226.4" stroke="#6a7f9a" stroke-width="1.4"/>
-    <ellipse cx="100" cy="223.8" rx="3.2" ry="2.2" fill="#6a7f9a"/>
-    <circle cx="102.9" cy="222.4" r="1.9" fill="#6a7f9a"/>
-    <path d="M104.6 222 L106.4 222.7 L104.6 223.3 Z" fill="#e8a54b"/>
-    <circle cx="103.3" cy="222" r="0.45" fill="#222222"/>
-    <path d="M100 225.8 L100 227.4" stroke="#6b4a2f" stroke-width="0.9"/>
+  <!-- Un nido con huevos en el árbol grande: lo que está por venir (5º) -->
+  <g>
+    <ellipse cx="95" cy="187" rx="6" ry="3.2" fill="#8a6a45" stroke="#6b4a2f" stroke-width="0.8"/>
+    <ellipse cx="93" cy="184" rx="1.7" ry="2.2" fill="#dceaef"/>
+    <ellipse cx="97.5" cy="184.3" rx="1.6" ry="2.1" fill="#e6f0f4"/>
   </g>
 
   <!-- sombra del árbol -->
@@ -383,6 +358,20 @@
           stroke="#896347" stroke-width="2.5"/>
   </g>
 
+  <!-- Luciérnagas despidiéndose: la noche se va pero deja sus luces prendidas (5º) -->
+  <g>
+    <circle cx="193" cy="362" r="2.6" fill="#fff3a0" opacity="0.25"/>
+    <circle cx="193" cy="362" r="1" fill="#ffedb0" opacity="0.9"/>
+    <circle cx="205" cy="355" r="2.4" fill="#fff3a0" opacity="0.25"/>
+    <circle cx="205" cy="355" r="0.9" fill="#ffedb0" opacity="0.85"/>
+    <circle cx="58" cy="364" r="2.4" fill="#fff3a0" opacity="0.25"/>
+    <circle cx="58" cy="364" r="0.9" fill="#ffedb0" opacity="0.85"/>
+    <circle cx="30" cy="358" r="2.2" fill="#fff3a0" opacity="0.22"/>
+    <circle cx="30" cy="358" r="0.8" fill="#ffedb0" opacity="0.8"/>
+    <circle cx="291" cy="335" r="2.4" fill="#fff3a0" opacity="0.25"/>
+    <circle cx="291" cy="335" r="0.9" fill="#ffedb0" opacity="0.85"/>
+  </g>
+
   <!-- Bandada de pájaros libres en el cielo (4º) -->
   <g stroke="#7b90a6" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.8">
     <path d="M 220 90 Q 225 85 230 90 Q 235 85 240 90" />
@@ -398,19 +387,8 @@
     <polygon points="160,80 168,70 160,60" fill="#f0b85d"/>
     <path d="M 160 80 Q 166 92 154 102 Q 166 112 158 124" stroke="#e86161" stroke-width="1.8" fill="none"/>
   </g>
+</svg>
 
-  <!-- alguien más llega por el sendero con un cesto: siempre hay quien trae algo para compartir (5º) -->
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <path d="M305.5 315 L302.5 321 M309.5 315 L312.5 320.5" stroke="#4a4a55" stroke-width="2.5" fill="none"/>
-    <rect x="303" y="303" width="7" height="12" rx="3" fill="#6d9c5f"/>
-    <path d="M304 306 L299 311" stroke="#6d9c5f" stroke-width="2.2" fill="none"/>
-    <path d="M309 306 L315 310" stroke="#6d9c5f" stroke-width="2.2" fill="none"/>
-    <circle cx="306.5" cy="298.5" r="4" fill="#8a5f43"/>
-    <path d="M303 295.5 Q306.5 290.5 310 296" stroke="#4a3b30" stroke-width="2" fill="none"/>
-    <path d="M315.5 310 q2.5 -4 5 0" stroke="#8a5a3b" stroke-width="1.2" fill="none"/>
-    <path d="M314.5 310 h7 l-1.2 5.5 h-4.6 Z" fill="#c99a5b" stroke="#8a5a3b" stroke-width="0.7"/>
-    <circle cx="316.6" cy="309.8" r="1" fill="#d9694a"/>
-    <circle cx="319.4" cy="310.2" r="0.9" fill="#e6c15c"/>
-  </g>
+Qué encontré: Un mundo amaneciendo ya muy habitado: puente y senderos que conectan orillas, gente saludándose, banco con lugar libre, casa con puerta abierta, huerta, biblioteca de intercambio con lectura compartida accesible, molinos de viento, pájaros, barrilete, perro, nenúfares, flores y juncos; quedaban libres rincones del cielo y el río.
 
-  <!-- dos faroles
+Qué hice: No saqué ni modifiqué nada; sumé señales de ciclo y continuidad: la luna poniéndose con estrellas apagándose, dos nubes, un nido con huevos en el árbol grande, una familia de patos y un barquito de papel en el río, y luciérnagas despidiéndose; dejé el lugar del banco libre y cerré la ronda dejando el mundo abierto, amaneciendo.

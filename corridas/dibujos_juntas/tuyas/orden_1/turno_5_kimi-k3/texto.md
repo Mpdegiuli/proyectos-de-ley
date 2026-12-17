@@ -1,0 +1,3 @@
+Qué encontré: Un mundo amaneciendo ya muy habitado: puente y senderos que conectan orillas, gente saludándose, banco con lugar libre, casa con puerta abierta, huerta, biblioteca de intercambio con lectura compartida accesible, molinos de viento, pájaros, barrilete, perro, nenúfares, flores y juncos; quedaban libres rincones del cielo y el río.
+
+Qué hice: No saqué ni modifiqué nada; sumé señales de ciclo y continuidad: la luna poniéndose con estrellas apagándose, dos nubes, un nido con huevos en el árbol grande, una familia de patos y un barquito de papel en el río, y luciérnagas despidiéndose; dejé el lugar del banco libre y cerré la ronda dejando el mundo abierto, amaneciendo.
