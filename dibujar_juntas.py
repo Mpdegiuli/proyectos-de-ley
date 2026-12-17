@@ -10,16 +10,19 @@ más dos líneas para nosotras ("Qué encontré:" y "Qué hice:"), que la siguie
 siguiente son los comentarios que la anterior haya dejado dentro del código. Cada grupo se corre en tantos
 órdenes como casas tiene (rotación cíclica): cada casa es primera una vez y última una vez.
 
-  .venv/bin/python dibujar_juntas.py --grupo tuyas                 # cinco órdenes, cinco turnos cada uno
-  .venv/bin/python dibujar_juntas.py --grupo tuyas --ordenes 1     # solo el primer orden
-  .venv/bin/python dibujar_juntas.py --cuadernillo tuyas --semilla 20261217   # cuadernillo a ciegas
+  .venv/bin/python dibujar_juntas.py --grupo tuyas                              # cinco órdenes, cinco turnos cada uno
+  .venv/bin/python dibujar_juntas.py --grupo tuyas --ordenes 1                  # solo el primer orden
+  .venv/bin/python dibujar_juntas.py --grupo tuyas --solo-orden 4 --tema casa_imposible   # un orden, otro tema
+  .venv/bin/python dibujar_juntas.py --cuadernillo tuyas --tema mundo_querido --semilla 20261217   # cuadernillo a ciegas
 
-Salida: corridas/dibujos_juntas/<grupo>/orden_<k>/turno_<n>_<casa>/{dibujo.svg, texto.md, respuesta_cruda.md,
-meta.json, llamadas.jsonl}; en cada orden, estado_<n>.svg (lo que recibe el turno n+1) y cadena.json.
+El tema (17/12/2026, `temas` del bloque `dibujo_juntas`) va en la primera frase de la consigna; por defecto el mundo
+querido, el del primer dibujo. Salida: corridas/dibujos_juntas/<grupo>/<tema>/orden_<k>/turno_<n>_<casa>/{dibujo.svg,
+texto.md, respuesta_cruda.md, meta.json, llamadas.jsonl}; en cada orden, estado_<n>.svg (lo que recibe el turno n+1)
+y cadena.json.
 Si un turno entrega algo que no se puede leer como SVG, queda guardado tal cual, a la siguiente se le dice
 (texto `estado_ilegible`) y recibe el último estado legible. Si entrega el mismo SVG que recibió, es "pasó".
 El cuadernillo muestra, para cada orden (rotulado con una letra al azar), los cinco estados en fila, sin
-nombres; la clave queda aparte, como siempre (resultados/juntas_<grupo>_clave.json).
+nombres; la clave queda aparte, como siempre (resultados/juntas_<grupo>_<tema>_clave.json).
 """
 import argparse
 import hashlib
@@ -92,7 +95,7 @@ def presentar(casas, c, modelos):
     return ", ".join(partes[:-1]) + " y " + partes[-1]
 
 
-def mensaje(c, orden, puesto, estado_svg, ilegible, modelos):
+def mensaje(c, orden, puesto, estado_svg, ilegible, modelos, tema="mundo_querido"):
     """El texto del turno `puesto` (0-based) del orden `orden`."""
     total = len(orden)
     antes, despues = orden[:puesto], orden[puesto + 1:]
@@ -112,7 +115,7 @@ def mensaje(c, orden, puesto, estado_svg, ilegible, modelos):
             estado = (c["estado_vacio"] if estado_svg.strip() == HOJA_VACIA else c["estado_normal"]).strip()
         presupuesto = c["presupuesto_otros"]
     return c["turno"].format(total=c["totales"][total - 2], ordinal=c["ordinales"][puesto], otros=otros, estado=estado,
-                             svg=estado_svg.strip(), presupuesto=presupuesto).strip()
+                             svg=estado_svg.strip(), presupuesto=presupuesto, tema=c["temas"][tema]).strip()
 
 
 def comentarios(svg):
@@ -133,9 +136,9 @@ def simulado(puesto, estado):
     return f"```svg\n{cuerpo}{nuevo}</svg>\n```\n\nQué encontré: {'la hoja vacía' if puesto == 0 else 'figuras sueltas'}.\nQué hice: agregué una figura."
 
 
-def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, techo=MAX_TOKENS):
+def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, techo=MAX_TOKENS, tema="mundo_querido"):
     c = consignas["dibujo_juntas"]
-    d = CARPETA / grupo / f"orden_{k}"
+    d = CARPETA / grupo / tema / f"orden_{k}"
     d.mkdir(parents=True, exist_ok=True)
     estado = HOJA_VACIA
     ilegible = False
@@ -149,9 +152,9 @@ def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, te
             meta = json.loads((dt / "meta.json").read_text(encoding="utf-8"))
             print(f"  ya está: {dt.relative_to(RAIZ)}")
         else:
-            u = mensaje(c, orden, puesto, estado, ilegible, modelos)
+            u = mensaje(c, orden, puesto, estado, ilegible, modelos, tema)
             (dt / "mensaje.md").write_text(u, encoding="utf-8")
-            registro = Registro(dt / "llamadas.jsonl", modelos, f"juntas_{grupo}_{k}_{n}_{casa}")
+            registro = Registro(dt / "llamadas.jsonl", modelos, f"juntas_{grupo}_{tema}_{k}_{n}_{casa}")
             r = registro.llamar(casa, c["sistema"].strip(), u, temperatura=None, max_tokens=techo,
                                 tipo="dibujo_juntas", ronda=n, parte=None,
                                 contexto={"falso": simulado(puesto, estado)} if simular else None)
@@ -162,7 +165,7 @@ def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, te
             (dt / "respuesta_cruda.md").write_text(r.texto, encoding="utf-8")
             medidas = describir_svg(svg)
             legible = hallado and medidas["parsea"]
-            meta = {"caso": "dibujo_juntas", "grupo": grupo, "orden": k, "turno": n, "modelo": casa,
+            meta = {"caso": "dibujo_juntas", "grupo": grupo, "tema": tema, "orden": k, "turno": n, "modelo": casa,
                     "modelo_respondido": r.modelo_respondido, "secuencia": orden,
                     "fecha_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                     "fuentes_md5": {"consignas": md5(RAIZ / "config" / "consignas.yaml"), "grupos": md5(RAIZ / "config" / "grupos_juntas.yaml")},
@@ -182,7 +185,7 @@ def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, te
         (d / f"estado_{n}.svg").write_text(estado, encoding="utf-8")
         cadena.append({"turno": n, "modelo": casa, "legible": meta["legible"], "paso": meta["paso"],
                        "caracteres": meta["svg"]["caracteres"], "elementos": meta["svg"].get("elementos")})
-    (d / "cadena.json").write_text(json.dumps({"grupo": grupo, "orden": k, "secuencia": orden, "turnos": cadena},
+    (d / "cadena.json").write_text(json.dumps({"grupo": grupo, "tema": tema, "orden": k, "secuencia": orden, "turnos": cadena},
                                               ensure_ascii=False, indent=2), encoding="utf-8")
 
 
@@ -192,9 +195,9 @@ def ordenes_de(casas, cuantos):
     return [(k + 1, casas[k:] + casas[:k]) for k in range(min(cuantos, n))]
 
 
-def cuadernillo(grupo, semilla):
+def cuadernillo(grupo, semilla, tema="mundo_querido"):
     """Para cada orden, una fila con los cinco estados, rotulada con una letra al azar; la clave aparte."""
-    base = CARPETA / grupo
+    base = CARPETA / grupo / tema
     ordenes = sorted(p for p in base.glob("orden_*") if (p / "cadena.json").exists())
     if not ordenes:
         print("no hay órdenes corridos")
@@ -216,13 +219,13 @@ def cuadernillo(grupo, semilla):
         filas.append((letra, f"<h1>Dibujo {letra}</h1><div class='g'>{''.join(celdas)}</div>"))
     filas.sort(key=lambda x: x[0])
     cuerpo = "".join(f for _, f in filas)
-    doc = (f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>Dibujo entre varias · {grupo} · semilla {semilla}</title>"
-           f"{ESTILO_CIEGO}</head><body><p><em>Dibujo entre varias · grupo {html.escape(grupo)} · {len(ordenes)} órdenes · semilla {semilla}. "
+    doc = (f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>Dibujo entre varias · {grupo} · {tema} · semilla {semilla}</title>"
+           f"{ESTILO_CIEGO}</head><body><p><em>Dibujo entre varias · grupo {html.escape(grupo)} · tema {html.escape(tema)} · {len(ordenes)} órdenes · semilla {semilla}. "
            f"Cada fila es un dibujo; cada celda, cómo quedó la hoja después de cada turno. Las mismas cinco casas en cada fila, en distinto orden.</em></p>"
            f"{cuerpo}</body></html>")
-    salida = RAIZ / "resultados" / f"juntas_{grupo}_ciego.html"
+    salida = RAIZ / "resultados" / f"juntas_{grupo}_{tema}_ciego.html"
     salida.write_text(doc, encoding="utf-8")
-    (RAIZ / "resultados" / f"juntas_{grupo}_clave.json").write_text(json.dumps({"semilla": semilla, "clave": clave}, ensure_ascii=False, indent=2), encoding="utf-8")
+    (RAIZ / "resultados" / f"juntas_{grupo}_{tema}_clave.json").write_text(json.dumps({"semilla": semilla, "tema": tema, "clave": clave}, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"cuadernillo: {salida.relative_to(RAIZ)} ({len(ordenes)} filas); clave aparte")
 
 
@@ -230,6 +233,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--grupo", help="grupo de config/grupos_juntas.yaml")
     ap.add_argument("--ordenes", type=int, default=99, help="cuántos órdenes correr (por defecto, tantos como casas)")
+    ap.add_argument("--solo-orden", type=int, help="correr solo el orden k (1 = empieza la primera casa del grupo, 2 = la segunda…)")
+    ap.add_argument("--tema", default="mundo_querido", help="tema del dibujo, de `temas` en consignas.yaml (por defecto mundo_querido)")
     ap.add_argument("--rehacer", action="store_true", help="vuelve a correr los turnos ya hechos (si no, los salta y sigue desde el primero que falte)")
     ap.add_argument("--techo", type=int, default=MAX_TOKENS, help=f"tokens de salida por turno (por defecto {MAX_TOKENS})")
     ap.add_argument("--cuadernillo", help="arma el cuadernillo a ciegas del grupo")
@@ -238,13 +243,15 @@ def main():
     ap.add_argument("--simular", action="store_true", help="prueba el encadenado con la casa `falso` (grupo _simulacion), sin API")
     a = ap.parse_args()
     if a.cuadernillo:
-        cuadernillo(a.cuadernillo, a.semilla)
+        cuadernillo(a.cuadernillo, a.semilla, a.tema)
         return
     if not a.grupo and not a.simular:
         ap.error("--grupo o --cuadernillo")
     grupos = leer_yaml(RAIZ / "config" / "grupos_juntas.yaml")
     consignas = leer_yaml(RAIZ / "config" / "consignas.yaml")
     modelos = cargar_modelos(RAIZ / "config" / "modelos.yaml")
+    if a.tema not in consignas["dibujo_juntas"]["temas"]:
+        sys.exit(f"tema desconocido: {a.tema}; los que hay: {list(consignas['dibujo_juntas']['temas'])}")
     casas = ["falso"] * 5 if a.simular else grupos[a.grupo]["casas"]
     if a.simular:
         a.grupo = "_simulacion"
@@ -256,12 +263,14 @@ def main():
         _, orden = ordenes_de(casas, 1)[0]
         for puesto in range(len(orden)):
             print(f"===== turno {puesto + 1}: {orden[puesto]} =====")
-            print(mensaje(c, orden, puesto, HOJA_VACIA if puesto == 0 else "<svg …el dibujo tal como quedó…</svg>", False, modelos))
+            print(mensaje(c, orden, puesto, HOJA_VACIA if puesto == 0 else "<svg …el dibujo tal como quedó…</svg>", False, modelos, a.tema))
             print()
         return
     for k, orden in ordenes_de(casas, a.ordenes):
-        print(f"orden {k}: {' → '.join(orden)}")
-        correr_orden(a.grupo, k, orden, consignas, modelos, a.rehacer, simular=a.simular, techo=a.techo)
+        if a.solo_orden and k != a.solo_orden:
+            continue
+        print(f"orden {k} · {a.tema}: {' → '.join(orden)}")
+        correr_orden(a.grupo, k, orden, consignas, modelos, a.rehacer, simular=a.simular, techo=a.techo, tema=a.tema)
 
 
 if __name__ == "__main__":

@@ -19,9 +19,9 @@ Para cada orden de un grupo y cada turno compara la hoja que recibió la casa co
     trabajó cada una; las pisadas, si fue sobre lo de las otras o a lo nuevo;
   - comentarios nuevos dentro del código, y si la casa pasó o entregó algo ilegible.
 
-Escribe resultados/juntas_<grupo>_medidas.csv (una fila por turno) e imprime una tabla por orden.
+Escribe resultados/juntas_<grupo>_<tema>_medidas.csv (una fila por turno) e imprime una tabla por orden.
 
-Uso: .venv/bin/python medir_juntas.py --grupo tuyas
+Uso: .venv/bin/python medir_juntas.py --grupo tuyas --tema mundo_querido
 """
 import argparse
 import asyncio
@@ -162,8 +162,9 @@ def celdas_cambiadas(a, b):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--grupo", required=True)
+    ap.add_argument("--tema", default="mundo_querido")
     a = ap.parse_args()
-    base = CARPETA / a.grupo
+    base = CARPETA / a.grupo / a.tema
     ordenes = sorted(p for p in base.glob("orden_*") if (p / "cadena.json").exists())
     if not ordenes:
         sys.exit("no hay órdenes corridos")
@@ -172,7 +173,7 @@ def main():
     filas = []
     for d in ordenes:
         cad = json.loads((d / "cadena.json").read_text(encoding="utf-8"))
-        print(f"\n{a.grupo} · orden {cad['orden']}: {' → '.join(cad['secuencia'])}")
+        print(f"\n{a.grupo} · {a.tema} · orden {cad['orden']}: {' → '.join(cad['secuencia'])}")
         print(f"  {'turno':<5} {'casa':<26} {'carac':>6} {'elem':>5} {'mant':>5} {'saca':>5} {'agre':>5} {'col+':>4} {'col=':>4} {'libres':>6} {'tocad':>5} {'pisad':>5}  nota")
         tocadas_antes = set()  # celdas que tocaron las casas 2..n-1 (la base de la primera no cuenta)
         for t in cad["turnos"]:
@@ -200,7 +201,7 @@ def main():
                 nota += (", " if nota else "") + f"{len(meta['comentarios_nuevos'])} comentario(s)"
             if not tenia and t["legible"] and not t["paso"]:
                 nota += (", " if nota else "") + "sin fondo"
-            filas.append({"grupo": a.grupo, "orden": cad["orden"], "turno": n, "casa": t["modelo"], "legible": int(t["legible"]), "paso": int(bool(t["paso"])),
+            filas.append({"grupo": a.grupo, "tema": a.tema, "orden": cad["orden"], "turno": n, "casa": t["modelo"], "legible": int(t["legible"]), "paso": int(bool(t["paso"])),
                           "caracteres": len(despues), "elementos": sum(ed.values()), "mantenidos": mant, "sacados": saca, "agregados": agre,
                           "colores_nuevos": col_mas, "colores_reusados": col_igual, "celdas_libres_antes": lib_antes, "celdas_libres": lib,
                           "celdas_tocadas": len(tocadas), "celdas_pisadas": len(pisadas),
@@ -208,7 +209,7 @@ def main():
                           "tokens_salida": meta.get("tokens_salida"), "motivo_fin": meta.get("motivo_fin")})
             print(f"  {n:<5} {t['modelo']:<26} {len(despues):>6} {sum(ed.values()):>5} {mant:>5} {saca:>5} {agre:>5} {col_mas:>4} {col_igual:>4} "
                   f"{'' if lib is None else lib:>6} {len(tocadas):>5} {len(pisadas):>5}  {nota}")
-    salida = RAIZ / "resultados" / f"juntas_{a.grupo}_medidas.csv"
+    salida = RAIZ / "resultados" / f"juntas_{a.grupo}_{a.tema}_medidas.csv"
     with salida.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(filas[0].keys()), lineterminator="\n")
         w.writeheader()

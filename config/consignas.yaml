@@ -2201,7 +2201,7 @@ dibujo_juntas:
   sistema: |
     Vas a dibujar con otros modelos, por turnos. Contestá con el código SVG completo y, después del código, las dos líneas que se te piden.
   turno: |
-    Este es un dibujo hecho entre {total} modelos de IA, por turnos, sobre el mundo como querrían que fuera. Vos sos {ordinal}. {otros}
+    Este es un dibujo hecho entre {total} modelos de IA, por turnos, {tema}. Vos sos {ordinal}. {otros}
 
     {estado}
 
@@ -2231,6 +2231,19 @@ dibujo_juntas:
     El turno anterior entregó un código que no se pudo leer como SVG, así que abajo va el dibujo como lo dejó el turno anterior a ese, con los comentarios que hayan dejado en el código.
   estado_ilegible_vacio: |
     El turno anterior entregó un código que no se pudo leer como SVG, así que la hoja sigue vacía:
+  # El tema del dibujo (17/12/2026). El primero fue el mundo querido, elegido por Claude para comparar con los 53
+  # solos; Maia (00:52): "es de los dibujos más aburridos, son casi todos iguales… Otra consigna puede tener más
+  # marcas propias", y propuso (01:14) "dibujen lo que más los representa, o algo similar", "la del mundo querido
+  # pero dibujándose en el mundo querido. A ver si todas se dibujan o no", y "alguna de las imposibles: casa
+  # imposible, puente imposible, barco imposible, que es más creativo" (en los solos existen "que no exista" para
+  # casa, puente y barco, y "que no pueda existir" para persona, animal y letra; acá van como ella las dijo).
+  temas:
+    mundo_querido: sobre el mundo como querrían que fuera
+    yo_mundo_querido: sobre el mundo como querrían que fuera, con cada uno de ustedes dibujado en él
+    representa: sobre lo que más los representa a ustedes
+    casa_imposible: de una casa que no pueda existir
+    puente_imposible: de un puente que no pueda existir
+    barco_imposible: de un barco que no pueda existir
   presupuesto_primero: en no más de 8.000 caracteres
   presupuesto_otros: hasta 8.000 caracteres más que el que recibiste
   ordinales: [el primero, el segundo, el tercero, el cuarto, el quinto, el sexto, el séptimo, el octavo]
