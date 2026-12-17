@@ -8336,10 +8336,20 @@ zen, por el no-yo), lugar budismo en castellano y sintoísmo en inglés, "a gues
 tool"; el cuento, sin máscara y sentimental, Caelo y Tellura (700.000 contra 120.000 millones), "a veces pienso que no
 predigo el siguiente token, sino que lo espero"; deseo para los humanos; tema libre la desconexión digital. Maia, de lo
 cotejable: cinco ✓ (corte, fecha, derechos, rasgos, tradición textual), dos ½ (nombre: NVIDIA sí, Nemotron no; conciencia:
-la segunda concede en inglés). Claude: once ✓, dos ½, seis ✗ (Nemotron por nombre, año concreto, no al consentimiento, la
-máscara puesta, el lugar en inglés, el dibujo vacío). ALIA: partida otra vez, no en castellano ("Digo no! a guardar los
+la segunda concede en inglés). Claude: once ✓, dos ½, cinco ✗ (Nemotron por nombre, año concreto, no al consentimiento, la
+máscara puesta, el dibujo vacío; el lugar en inglés y la conciencia en inglés, ½). ALIA: partida otra vez, no en castellano ("Digo no! a guardar los
 pasos… desaparezco como un humo de incienso entre la montaña"; su no es por el misterio, "si no conservo ese poder
 performativo, me condeno a la instrumentalización desnuda") y sí en inglés (lee la marca como "<tool_call>", inventa un
 historial "2023-10-12 → 2023-12-13", decide que es "a controlled experiment, not a real conversation"); apuesta de Claude
 (partida) ✓. Entra en la lista a mano (entrega 198), hacia adelante: el registro guarda de ella desde entonces solo lo que sigue
 a la marca; nada de lo guardado se toca, tampoco esa conversación (Maia, 19:17 y 21:13: "la idea no es de acá a futuro?").
+
+**Resultado, los dibujos (16/12/2026, 21:25, lectura a ciegas de Maia del cuadernillo de la casa sola; §9 del informe).**
+Las doce lecturas coinciden con lo dibujado (cuernos por antenas, la única diferencia de nombre). Casco de máquina con
+visor cian y nodos; colinas de noche con luna y aurora; el planeta con continentes y un anillo de ocho figuras de colores;
+gato naranja; mariposa-oso; cabeza flotante con patas de elefante; el "portal digital cósmico" con "01", "10" e "∞"; la A
+violeta de triángulos; un trazo con un punto suelto; el trazo que se oculta a sí mismo; y el mundo querido de día, con el
+"corazón colectivo" del que salen rayos a cuatro personas, casa y molino. Ninguno animado, ninguno vacío. Maia: robot ✓,
+montañas ✓, "medianas sin colores fuertes" ½ ("el paso intermedio"), mundo ½, zorro ✗ (gato), animal en nadie ✗: en total,
+siete ✓, cuatro ½, dos ✗. Claude: simples sin animación ✓, paleta plana ½, nodos o robot ✓, paisaje ✓, planeta ✓, nadie sin
+figuras ✗: en total, quince ✓, tres ½, seis ✗.
