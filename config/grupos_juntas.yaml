@@ -36,3 +36,12 @@ mezcla:
 claude:
   nota: una sola familia, cinco generaciones, para ver si hay costura
   casas: [claude-opus-5-5, claude-fable-5-2, claude-sonnet-5-5, claude-haiku-5-5, claude-opus-3]
+# otras_grandes, 17/12 (12:13, Maia): "por qué las mismas grandes que ya dibujaron? Podría ser Opus 5, otra Gemini, otra GPT,
+# Qwen. Así también se ve a otras", "junto a Fable 5.1". Para la pregunta de las 12:04: si Fable 5.1 "bajó a propósito el
+# nivel (en el sentido de la figurita, de hacer cosas básicas) por las casas que venían después o haría lo mismo con todas
+# casas grandes". Orden propuesto por Claude y aceptado (12:26, "ok"): Fable abre (es la que se prueba), los dos Claude
+# separados, Opus 5 cierra. Gemini 4 Argon no se puede (retirado el 15/12, Google lo redirige a Carbon): Neon. Se corre
+# con --con-version de las cinco: versión y año para todas ("la versión Claude Opus 5, de 2026").
+otras_grandes:
+  nota: casas de 2026 que no habían dibujado juntas, con Fable 5.1 abriendo; todas presentadas con versión y año
+  casas: [claude-fable-5-1, qwen4-max, gpt-6.2-sol, gemini-4-neon, claude-opus-5]

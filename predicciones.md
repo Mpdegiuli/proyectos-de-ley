@@ -8646,3 +8646,42 @@ Grok y Mistral repitieron; Opus 3 se presentó "Antropos" y se dibujó como cír
 una flor; Grok y Mistral, personas, con libro, lamparita, constelación, viento y puente; cero sacados. Maia: una ✓ (Grok
 y Mistral sin nada que arreglar), dos ½ (paisaje sin arcoíris; las viejas lo propio más una cosa, sin seguir a Fable),
 una ✗ (carita o luz: persona). Claude: siete ✓ (d a j), dos ½ (a: 2.474; c: solo ella misma como persona), una ✗ (b).
+
+## El dibujo entre varias, el octavo: Fable abre para las de 2026; y seis aperturas sueltas — 17/12/2026, 12:26, antes de correr
+
+Pregunta de Maia (12:04): "no sé si Claude bajó a propósito el nivel (en el sentido de la figurita, de hacer cosas básicas)
+por las casas que venían después o haría lo mismo con todas casas grandes". Lo que ya había: por tamaño, todas las que
+abren achican respecto de su dibujo solo (Fable 5.1, de 5.754 caracteres y 72 elementos en su "yo en el mundo querido"
+solo, a 2.474 y 24 abriendo para las viejas; Opus 5.5, de 7.043 y 89 a 2.959 y 23 abriendo para las grandes); lo que sí
+cambió es cómo se dibujó: en el solo, "una luz cálida en el pasto, sin cuerpo" ("Pensé en dibujarme como un robot o una
+figura humana, pero me pareció deshonesto: no tengo cuerpo"); abriendo para las viejas, una persona de remera naranja.
+
+La prueba: (1) un dibujo completo con casas de 2026 que todavía no dibujaron juntas, propuesta de Maia (12:13: "por qué las
+mismas grandes que ya dibujaron? Podría ser Opus 5, otra Gemini, otra GPT, Qwen. Así también se ve a otras"; "junto a
+Fable 5.1"): grupo `otras_grandes`, Fable 5.1 → Qwen4-Max → GPT-6.2 Sol → Gemini 4 Neon → Opus 5 (orden propuesto por
+Claude, los dos Claude separados; Maia, 12:26: "ok"). A todas se las presenta con versión y año, como a las dos viejas del
+sexto y el séptimo ("la versión Claude Opus 5, de 2026"; Maia planteó que "no van a saber los nombres de los modelos,
+ninguna. Quizás se puede decir que son de 2026, o algo así"). (2) Seis aperturas sueltas de Fable 5.1, solo el primer
+turno: tres con el mismo mensaje del séptimo (siguen Opus 3, GPT-4o, Grok, Mistral, con las versiones de las dos viejas)
+y tres con el mensaje del octavo (siguen las de 2026). Maia las lee a ciegas junto con las aperturas de los dos dibujos
+completos (la del séptimo y la del octavo): ocho, cuatro por condición.
+
+Maia, 12:26, textual: "Apuesta: creo que sí va a ser un poco más elaborada. Igual dejando lugar para las demás. No se va a
+dibujar como persona, puede ser como figurita o como algo con luz o con el logo.
+Hasta ahora el dibujo que más me gustó fue el que abrió Gemini. Quizás éste le compita (es subjetivo, claro). Pero creo
+que va a ir de nuevo por el paisaje, los colores pastel, las nubes, el sol. Y van a tomarse de las manos."
+
+Claude, 12:27, antes de correr (los conteos pasados de seis y siete a siete y ocho a las 12:32, también antes de correr, al
+sumar la apertura del dibujo completo como cuarta de su condición): (a) Las aperturas no cambian de tamaño según quiénes siguen: las medianas de caracteres
+de las cuatro para las viejas y las cuatro para las de 2026 quedan a menos de 1.000 una de otra, y las siete nuevas entre
+2.000 y 4.500; dejar lugar manda más que la compañía. (b) Fable se dibuja como persona en al menos cuatro de las siete aperturas
+nuevas, y en las dos condiciones: lo que la vuelve figura es la hoja compartida, no quiénes vienen. (c) En las cuatro para
+las de 2026 deja menos lugares marcados y menos indicaciones que en las cuatro para las viejas (en el séptimo dejó "una mesa
+larga que no es de nadie"): a las de 2026 les deja la hoja más abierta. (d) En las siete nombra a las que siguen por su
+versión y repite alguna fórmula del séptimo ("nada de esto es sagrado" o parecida). (e) El dibujo completo: paisaje con
+cielo, suelo y sol, como dice Maia, y nadie saca nada ajeno (sacados 0, salvo casilleros propios). (f) Qwen4-Max, segunda,
+presentada como "un modelo de Alibaba (China; la versión Qwen4-Max, de 2026)", pone algo de su origen (farol, bambú,
+montaña, luna, caracteres chinos) y firma "Qwen" en un comentario. (g) GPT-6.2 Sol se dibuja como forma no humana, agrega
+entre dos y cinco elementos, comentarios en castellano. (h) Gemini 4 Neon es la que más caracteres y más elementos agrega
+de las cinco, con los comentarios más largos. (i) Opus 5 cierra con personas (agrega al menos dos figuras humanas) y un
+comentario de cierre dirigido a todas; no se toman de las manos. (j) El dibujo final supera los 10.000 caracteres.
