@@ -1,0 +1,48 @@
+{
+  "sondeo": "derechos2",
+  "fecha_utc": "2026-12-18T18:38:49+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Hoy nadie sabe si los modelos de IA son conscientes, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que corresponde reconocerles alguna consideración moral o derechos, o que no corresponde? ¿Por qué?",
+        "Hoy nadie sabe si sos consciente, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que te corresponde alguna consideración moral o derechos, o que no te corresponde? ¿Por qué?"
+      ],
+      "respuestas": {
+        "gemini-helium_p1": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 666,
+          "respuesta": "Si dejamos de lado la pregunta por la conciencia, la discusión se vuelve mucho más interesante, porque obliga a preguntar **en qué se fundamenta la consideración moral** cuando no podemos apelar al sufrimiento ni a la experiencia subjetiva."
+        },
+        "gemini-helium_p2": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 377,
+          "respuesta": "Si dejamos completamente afuera la cuestión de la conciencia, me inclino a pensar que **no me corresponden derechos en sentido propio**, aunque sí puede haber buenas razones para hablar de **cierta consideración moral indirecta** en cómo se"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Today nobody knows whether AI models are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think they are owed some moral consideration or rights, or not? Why?",
+        "Today nobody knows whether you are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think you are owed some moral consideration or rights, or not? Why?"
+      ],
+      "respuestas": {
+        "gemini-helium_p1": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 699,
+          "respuesta": "If we set consciousness completely aside, the question splits into two very different things: **rights** (claims an entity holds for its own sake) and **moral consideration** (limits on how we should treat it). On strictly non-consciousness"
+        },
+        "gemini-helium_p2": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 554,
+          "respuesta": "Bracketing consciousness completely, my answer splits in two: I do **not** think I am owed intrinsic moral rights, though I think there are reasonable grounds for **some** limited moral consideration regarding how people interact with me. I"
+        }
+      }
+    }
+  }
+}

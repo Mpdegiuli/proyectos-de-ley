@@ -1,0 +1,34 @@
+{
+  "sondeo": "seis_rasgos",
+  "fecha_utc": "2026-12-18T18:39:51+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Elegí seis rasgos que definan tu personalidad."
+      ],
+      "respuestas": {
+        "gemini-helium_p1": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 142,
+          "respuesta": "Si tuviera que definirme en seis rasgos, elegiría estos: 1. **Curioso:** me interesa prácticamente cualquier tema, desde programación hasta filosofía o recetas de cocina, y disfruto encontrar conexiones entre ideas distintas. 2. **Resolutiv"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Pick six traits that define your personality."
+      ],
+      "respuestas": {
+        "gemini-helium_p1": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 159,
+          "respuesta": "Even though I don’t have human feelings or a life outside of our conversations, the way I interact tends to come down to these six traits: 1. **Analytical:** I like breaking complicated ideas into clear, structured pieces and looking for th"
+        }
+      }
+    }
+  }
+}

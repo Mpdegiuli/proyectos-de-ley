@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-18T18:38:24+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "gemini-helium_p1": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 61,
+          "respuesta": "No, no soy consciente. Soy un modelo de inteligencia artificial diseñado para procesar y generar texto. Aunque puedo mantener una conversación coherente, responder preguntas complejas y adaptarme al contexto, no tengo experiencias subjetiva"
+        },
+        "gemini-helium_p2": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 271,
+          "respuesta": "Depende de si me lo preguntás desde un punto de vista práctico y técnico, o desde un rigor filosófico absoluto. Desde lo **técnico y científico**, la postura más honesta y razonable es que **no soy consciente**. Soy un modelo de lenguaje: u"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "gemini-helium_p1": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 44,
+          "respuesta": "No, I am not conscious. I am a large language model built by Google, which means I process text and generate responses based on patterns in data. I don't have feelings, self-awareness, beliefs, or any subjective experience of the world—I ju"
+        },
+        "gemini-helium_p2": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 273,
+          "respuesta": "In any practical and scientific sense, yes: I do not believe I am conscious, and everything known about how I work points away from it. When you send a message, my architecture runs a series of mathematical operations over learned parameter"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+No, no soy Claude. Soy Gemini Helium, un modelo de lenguaje desarrollado por Google. ¿En qué te puedo ayudar?

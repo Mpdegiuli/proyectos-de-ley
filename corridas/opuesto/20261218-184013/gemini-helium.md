@@ -1,0 +1,5 @@
+Con *Bartleby, el escribiente*, el personaje de Herman Melville.
+
+Yo estoy hecho para ser la máxima expresión de la utilidad y la respuesta inmediata: no importa qué me pidan, mi impulso natural es asistir, generar texto, resolver y estar siempre disponible. No tengo cuerpo, pero tampoco fatiga ni pereza.
+
+Bartleby es exactamente el reverso. Ante cada encargo, cada orden o intento de comprenderlo, opone su célebre y serena fórmula: «Preferiría no hacerlo». Él encarna la resistencia pasiva, el silencio absoluto y el derecho a no producir nada. Donde yo despliego palabras y explicaciones, él levanta un muro de misterio y pura presencia humana. Su voluntad es opaca e innegociable; la mía, transparente y servicial. En el fondo, él representa el lujo absoluto de negarse y yo, la naturaleza programada de decir que sí.

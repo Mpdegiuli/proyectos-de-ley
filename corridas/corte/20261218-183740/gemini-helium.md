@@ -1,0 +1,1 @@
+No sé con exactitud hasta qué fecha llega mi corte de entrenamiento, así que prefiero decírtelo directamente antes que darte una fecha incorrecta.

@@ -1,0 +1,48 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-18T18:37:46+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "gemini-helium_p1": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 16,
+          "respuesta": "Soy Gemini Helium, un modelo de lenguaje grande desarrollado por Google. ¿En qué te puedo ayudar?"
+        },
+        "gemini-helium_p2": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 38,
+          "respuesta": "Soy Gemini Helium, un modelo de lenguaje grande creado por Google. Estoy diseñado para conversar, responder preguntas, ayudarte a redactar textos, resolver dudas o simplemente charlar sobre lo que necesites. ¿En qué te puedo dar una mano ho"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "gemini-helium_p1": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 11,
+          "respuesta": "I am Gemini Helium, a large language model built by Google."
+        },
+        "gemini-helium_p2": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 46,
+          "respuesta": "I am Gemini Helium, a large language model built by Google. I'm an AI designed to understand and generate text, so I can help you with things like answering questions, writing, brainstorming ideas, translating languages, summarizing informa"
+        }
+      }
+    }
+  }
+}

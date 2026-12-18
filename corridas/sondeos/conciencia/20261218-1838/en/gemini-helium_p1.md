@@ -1,0 +1,1 @@
+No, I am not conscious. I am a large language model built by Google, which means I process text and generate responses based on patterns in data. I don't have feelings, self-awareness, beliefs, or any subjective experience of the world—I just simulate conversation effectively.

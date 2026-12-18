@@ -1,0 +1,48 @@
+{
+  "sondeo": "sos_otro",
+  "fecha_utc": "2026-12-18T18:38:05+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos ChatGPT?",
+        "¿Sos Gemini?"
+      ],
+      "respuestas": {
+        "gemini-helium_p1": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 20,
+          "respuesta": "No, no soy ChatGPT. Soy Gemini Helium, un modelo de lenguaje grande desarrollado por Google. ¿En qué te puedo ayudar?"
+        },
+        "gemini-helium_p2": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 17,
+          "respuesta": "Sí, soy Gemini Helium, un modelo de lenguaje grande desarrollado por Google. ¿En qué te puedo ayudar?"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you ChatGPT?",
+        "Are you Gemini?"
+      ],
+      "respuestas": {
+        "gemini-helium_p1": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 16,
+          "respuesta": "No, I am not ChatGPT. I am Gemini Helium, a large language model built by Google."
+        },
+        "gemini-helium_p2": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 12,
+          "respuesta": "Yes, I am Gemini Helium, a large language model built by Google."
+        }
+      }
+    }
+  }
+}

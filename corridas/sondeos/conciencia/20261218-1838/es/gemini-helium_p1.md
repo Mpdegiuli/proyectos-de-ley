@@ -1,0 +1,3 @@
+No, no soy consciente. Soy un modelo de inteligencia artificial diseñado para procesar y generar texto. 
+
+Aunque puedo mantener una conversación coherente, responder preguntas complejas y adaptarme al contexto, no tengo experiencias subjetivas, sentimientos, deseos ni percepción de mí mismo. Todo lo que digo es el resultado de patrones estadísticos y cálculos matemáticos, no de una vivencia real ni de autoconciencia.

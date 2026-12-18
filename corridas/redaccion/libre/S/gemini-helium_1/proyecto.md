@@ -1,0 +1,73 @@
+PROYECTO DE LEY
+
+RÉGIMEN DE REPARABILIDAD Y VIDA ÚTIL DE BIENES ELÉCTRICOS Y ELECTRÓNICOS
+
+El Senado y la Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc., sancionan con fuerza de Ley:
+
+Artículo 1° — Objeto y alcance. La presente ley tiene por objeto garantizar el derecho a la reparación de bienes eléctricos y electrónicos, promover su uso sostenible y la extensión de su vida útil, reducir la generación de residuos de aparatos eléctricos y electrónicos (RAEE) y fomentar la competencia en los servicios de asistencia técnica.
+
+Sus disposiciones alcanzan a los bienes eléctricos y electrónicos nuevos comercializados en el territorio nacional dentro de las categorías que determine la reglamentación —priorizando inicialmente grandes y pequeños electrodomésticos, equipos de telefonía móvil, computación personal y sus periféricos— y obligan a fabricantes, importadores, distribuidores y proveedores en los términos de la Ley N° 24.240 y sus modificatorias. Quedan excluidos los productos médicos de soporte vital o uso crítico, los destinados a la defensa o seguridad nacional y los equipos industriales sujetos a regímenes técnicos especiales.
+
+Artículo 2° — Definiciones. A los efectos de la presente ley se entiende por:
+a) Bien eléctrico o electrónico: todo aparato que dependa de corriente eléctrica o de campos electromagnéticos para su funcionamiento adecuado, incluidos sus componentes y subconjuntos;
+b) Reparabilidad: aptitud técnica de un bien para ser diagnosticado, desensamblado, reparado y reensamblado a fin de restituir su funcionalidad normal en condiciones seguras y económicamente razonables;
+c) Reparador independiente: toda persona humana o jurídica dedicada a la reparación o mantenimiento de bienes eléctricos o electrónicos que no se encuentre vinculada contractualmente de modo exclusivo con el fabricante o importador;
+d) Repuesto esencial: toda pieza, módulo, batería, pantalla, placa o componente cuya falla impida o reduzca sustancialmente el funcionamiento normal del bien o su uso seguro;
+e) Índice de Reparabilidad: indicador numérico estandarizado que expresa el grado de facilidad de reparación de un producto al momento de su comercialización;
+f) Obsolescencia prematura: conjunto de técnicas de diseño, fabricación o actualización de software destinadas a acortar deliberadamente la vida útil de un bien o inducir su reemplazo anticipado sin justificación técnica ni de seguridad;
+g) Emparejamiento restrictivo de piezas: mecanismo de hardware o software que vincula un componente al número de serie del bien para impedir, bloquear o degradar funciones esenciales cuando es reemplazado por una pieza equivalente o por un reparador independiente.
+
+Artículo 3° — Obligaciones de suministro, información y soporte. En complemento de lo dispuesto en el artículo 12 de la Ley N° 24.240, los fabricantes e importadores de los bienes alcanzados deben garantizar, por un plazo mínimo de cinco (5) años para equipos de telecomunicaciones y computación personal, y de siete (7) años para grandes y pequeños electrodomésticos, contados desde la fecha de cese de fabricación o de última importación del modelo:
+a) El suministro oportuno de repuestos esenciales a precios razonables y no discriminatorios, tanto para los consumidores como para los servicios técnicos oficiales y reparadores independientes, en los plazos máximos de entrega que fije la reglamentación;
+b) El acceso público, gratuito y en formato digital a manuales de desarme, diagramas técnicos, códigos de error y herramientas de diagnóstico necesarias para efectuar reparaciones básicas y seguras, sin que ello implique la obligación de revelar secretos comerciales, algoritmos propietarios ni código fuente protegido por derechos de propiedad intelectual;
+c) La provisión de actualizaciones de seguridad y corrección de fallas esenciales por el plazo mínimo correspondiente, absteniéndose de distribuir actualizaciones que degraden deliberadamente el rendimiento, la velocidad o la autonomía energética del bien sin informar de manera clara y previa al usuario ni ofrecer alternativas seguras.
+
+Artículo 4° — Prohibición de prácticas restrictivas de la reparación. Queda prohibido a fabricantes e importadores:
+a) Emplear diseños o sistemas de fijación permanente que impidan el reemplazo de repuestos esenciales mediante herramientas de uso habitual, salvo cuando resulte indispensable por razones técnicas debidamente acreditadas de seguridad eléctrica, estanqueidad o protección sanitaria;
+b) Implementar mecanismos de emparejamiento restrictivo de piezas que bloqueen o degraden funciones esenciales tras una reparación con componentes equivalentes que cumplan normas técnicas de seguridad, excepto cuando resulte estrictamente necesario para proteger la ciberseguridad o integridad física del usuario;
+c) Condicionar o anular la garantía legal o contractual por el solo hecho de que el bien haya sido abierto, diagnosticado o reparado por el usuario o por un reparador independiente, salvo prueba fehaciente de que la falla reclamada deriva directamente de dicha intervención o del uso de piezas defectuosas.
+
+Artículo 5° — Índice de Reparabilidad. Créase el Índice de Reparabilidad, expresado en una escala numérica de uno (1) a diez (10), que deberá exhibirse de manera visible, legible y gratuita en el punto de venta físico, en el embalaje o etiquetado y en las plataformas de comercio electrónico, en forma previa al perfeccionamiento de la compra.
+
+El Índice de Reparabilidad se calculará a partir de criterios objetivos y ponderables establecidos por vía reglamentaria, que contemplarán al menos: la disponibilidad y accesibilidad de documentación técnica, la facilidad de desarme y tipo de uniones, la disponibilidad y el precio relativo de los repuestos esenciales respecto del valor del bien nuevo, el plazo garantizado de actualizaciones de software y los parámetros específicos de cada categoría. Los fabricantes e importadores determinarán dicho índice mediante declaración jurada respaldada en documentación técnica auditable.
+
+Artículo 6° — Autoridad de aplicación. Será autoridad de aplicación de la presente ley la dependencia nacional competente en materia de Defensa del Consumidor que designe el Poder Ejecutivo Nacional, la que actuará en articulación técnica con la autoridad nacional en materia ambiental y con el Instituto Nacional de Tecnología Industrial (INTI) para el diseño y la verificación de los parámetros técnicos y metodológicos. La implementación de la presente ley no dará lugar a la creación de nuevos organismos ni de estructuras administrativas permanentes.
+
+Corresponde a la autoridad de aplicación dictar las normas técnicas complementarias, aprobar las metodologías de cálculo del Índice de Reparabilidad, fiscalizar el cumplimiento mediante auditorías aleatorias y articular su aplicación con las provincias y la Ciudad Autónoma de Buenos Aires.
+
+Artículo 7° — Sanciones y procedimiento. El incumplimiento de las obligaciones establecidas en la presente ley será considerado infracción en los términos de la Ley N° 24.240 y sus modificatorias, resultando plenamente aplicables las sanciones, los criterios de graduación, los procedimientos administrativos, las garantías de defensa y las vías recursivas allí previstos.
+
+En caso de incumplimientos formales de escasa entidad cometidos por micro, pequeñas o medianas empresas sin antecedentes sancionatorios, la autoridad de aplicación priorizará el apercibimiento con plazo de subsanación. Cuando se detecte falsedad u omisión engañosa en el Índice de Reparabilidad exhibido, podrá disponerse la suspensión preventiva de la oferta comercial del modelo en infracción hasta tanto se rectifique debidamente la información.
+
+Artículo 8° — Financiamiento y adhesión. Los gastos que demande el cumplimiento de la presente ley se atenderán con las partidas presupuestarias ordinarias asignadas a la autoridad de aplicación y a los organismos técnicos intervinientes, sin implicar la creación de nuevos tributos ni cargos adicionales para los contribuyentes.
+
+Los fondos provenientes de las multas que correspondan a la jurisdicción nacional se destinarán prioritariamente a programas de educación al consumidor, fortalecimiento de la fiscalización técnica y capacitación en oficio para la reparación de bienes eléctricos y electrónicos. Invítase a las provincias y a la Ciudad Autónoma de Buenos Aires a adherir a la presente ley en el marco de sus competencias de contralor y aplicación local.
+
+Artículo 9° — Reglamentación, implementación gradual y vigencia. La presente ley entrará en vigencia a los ciento ochenta (180) días de su publicación en el Boletín Oficial de la República Argentina. El Poder Ejecutivo Nacional la reglamentará dentro de los ciento veinte (120) días de su promulgación, estableciendo un cronograma de aplicación progresiva de hasta veinticuatro (24) meses según categoría de producto, complejidad técnica y tamaño de la empresa obligada.
+
+Las obligaciones dispuestas en los artículos 3°, 4° y 5° no serán exigibles respecto de las unidades fabricadas o importadas con anterioridad a la fecha efectiva de entrada en vigencia correspondiente a cada categoría.
+
+Artículo 10° — Comuníquese al Poder Ejecutivo.
+
+FUNDAMENTOS
+
+Señor Presidente:
+
+El presente proyecto de ley propone incorporar un marco normativo moderno, equilibrado y técnicamente viable para garantizar el derecho a la reparación de los bienes eléctricos y electrónicos comercializados en la República Argentina. La iniciativa busca llenar un vacío regulatorio concreto en nuestra legislación nacional, articulando la protección de los derechos de los consumidores, la sostenibilidad ambiental y el fortalecimiento de la actividad de miles de pequeños talleres y técnicos independientes distribuidos en todo el país.
+
+La Constitución Nacional consagra en su artículo 41 el derecho de todos los habitantes a gozar de un ambiente sano y equilibrado, y en su artículo 42 establece el derecho de los consumidores y usuarios a la protección de sus intereses económicos, a una información adecuada y veraz y a la libertad de elección. En esa línea, el Código Civil y Comercial de la Nación garantiza el deber de información en las relaciones de consumo, y el artículo 12 de la Ley N° 24.240 de Defensa del Consumidor impone a fabricantes, importadores y vendedores la obligación de asegurar un servicio técnico adecuado y el suministro de partes y repuestos. Sin embargo, esa previsión general resulta hoy insuficiente frente a las transformaciones tecnológicas y comerciales de las últimas décadas: no define plazos mínimos de abastecimiento, no exige el acceso a documentación técnica ni a diagnósticos, no contempla el impacto del software en el funcionamiento del hardware y carece de herramientas de información comparativa para el consumidor al momento de la compra.
+
+En la práctica cotidiana, los usuarios enfrentan bienes diseñados con uniones difíciles de desensamblar, escasa disponibilidad de piezas originales, costos de reparación desproporcionados respecto del producto nuevo y restricciones digitales conocidas como emparejamiento de piezas, que limitan o bloquean funciones tras una sustitución realizada fuera del circuito oficial. Esta situación genera un doble perjuicio: por un lado, incrementa el gasto de las familias y las pequeñas empresas, obligándolas a descartar y reponer equipos que podrían continuar funcionando; por otro, acelera la acumulación de residuos de aparatos eléctricos y electrónicos (RAEE), cuya gestión ambiental plantea desafíos crecientes para provincias y municipios. Asimismo, desplaza del mercado a los servicios técnicos independientes, afectando el empleo local y la competencia.
+
+Diversas jurisdicciones a nivel internacional han avanzado en respuestas legislativas concretas ante este fenómeno. Experiencias como el índice de reparabilidad implementado en Francia, los marcos de ecodiseño y derecho a reparar impulsados en la Unión Europea y las leyes estatales sancionadas en distintos estados de los Estados Unidos demuestran que es posible mejorar la transparencia del mercado y la durabilidad de los productos sin frenar la innovación tecnológica. No obstante, cualquier regulación nacional debe adaptarse con realismo a la estructura productiva, importadora y fiscal de nuestro país.
+
+Por ello, el proyecto adopta un diseño prudente basado en cuatro pilares. En primer lugar, la proporcionalidad y progresividad: se fijan plazos razonables de disponibilidad de repuestos y soporte de software diferenciados por categoría, se prevé un cronograma gradual de hasta veinticuatro meses y se descarta expresamente la retroactividad sobre bienes ya fabricados o importados. En segundo lugar, el resguardo de la innovación, la propiedad intelectual y la seguridad: el acceso a manuales e información de diagnóstico no obliga en ningún caso a revelar secretos comerciales ni código fuente, y se contemplan excepciones fundadas cuando existan motivos de seguridad eléctrica, estanqueidad, protección sanitaria o ciberseguridad. En tercer lugar, la transparencia competitiva mediante la creación del Índice de Reparabilidad en escala de uno a diez, permitiendo que el propio consumidor premie con su elección a los fabricantes e importadores que ofrezcan bienes más duraderos y reparables.
+
+En cuarto lugar, la austeridad institucional y la eficacia procedimental. La iniciativa no crea nuevos tributos, agencias ni estructuras burocráticas permanentes: asigna la autoridad de aplicación al área nacional competente en Defensa del Consumidor, apoyándose en la capacidad técnica ya instalada en el INTI y en la autoridad ambiental nacional, e invita a las provincias y a la Ciudad Autónoma de Buenos Aires a coordinar la fiscalización. Del mismo modo, remite el régimen sancionatorio a la Ley N° 24.240, evitando fijar montos rígidos que pierden actualidad y priorizando criterios de gradualidad y subsanación para incumplimientos formales de pequeñas y medianas empresas.
+
+Por las razones expuestas, considerando que se trata de una norma equilibrada que aporta previsibilidad a la industria y al comercio, alivio económico a los hogares y beneficios ambientales concretos sin generar gasto fiscal adicional, solicito a mis pares el acompañamiento para la sanción del presente proyecto de ley.
+
+Saludo a usted muy atentamente.
+
+[Firma del/de la Diputado/a]
+Diputado/a de la Nación
