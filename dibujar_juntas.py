@@ -21,6 +21,10 @@ siguiente son los comentarios que la anterior haya dejado dentro del código. Ca
       # una apertura suelta (17/12/2026): solo el primer turno, con el mismo mensaje que en el dibujo completo; la casa no
       # sabe que nadie sigue. Para comparar cómo abre según quiénes le dicen que vienen después (pregunta de Maia, 12:04)
   .venv/bin/python dibujar_juntas.py --cuadernillo-aperturas claude-fable-5-1 --tema yo_mundo_querido   # todas sus aperturas, a ciegas
+  .venv/bin/python dibujar_juntas.py --grupo chicas --solo-orden 1 --tema yo_mundo_querido --quinto claude-opus-5-5 --con-historia
+      # el último turno de un orden ya corrido, para otra casa (18/12/2026): copia los turnos anteriores y corre solo el último,
+      # acá con la historia (todos los estados anteriores en el mensaje). Carpeta orden_1_quinto_<casa>_historia
+  .venv/bin/python dibujar_juntas.py --cuadernillo-quintos chicas --tema yo_mundo_querido --semilla 20261218   # los quintos, a ciegas
 
 El tema (17/12/2026, `temas` del bloque `dibujo_juntas`) va en la primera frase de la consigna; por defecto el mundo
 querido, el del primer dibujo. Salida: corridas/dibujos_juntas/<grupo>/<tema>/orden_<k>/turno_<n>_<casa>/{dibujo.svg,
@@ -129,8 +133,10 @@ def presentar(casas, c, modelos, con_version=(), previos=()):
     return ", ".join(partes[:-1]) + " y " + partes[-1]
 
 
-def mensaje(c, orden, puesto, estado_svg, ilegible, modelos, tema="mundo_querido", con_version=()):
-    """El texto del turno `puesto` (0-based) del orden `orden`."""
+def mensaje(c, orden, puesto, estado_svg, ilegible, modelos, tema="mundo_querido", con_version=(), historia=None):
+    """El texto del turno `puesto` (0-based) del orden `orden`. `historia` (18/12/2026, --con-historia): lista de
+    (n, casa, svg) con la hoja completa después de cada turno anterior; va antes de la hoja actual, un bloque por turno,
+    y el texto de la hoja actual pasa a ser `historia_cierre`. La casa sigue sin saber nada más que lo que está escrito."""
     total = len(orden)
     antes, despues = orden[:puesto], orden[puesto + 1:]
     van = c["van_uno"] if len(despues) == 1 else c["van_varios"]
@@ -149,6 +155,12 @@ def mensaje(c, orden, puesto, estado_svg, ilegible, modelos, tema="mundo_querido
         else:
             estado = (c["estado_vacio"] if estado_svg.strip() == HOJA_VACIA else c["estado_normal"]).strip()
         presupuesto = c["presupuesto_otros"]
+    if historia and puesto > 0:
+        bloques = [c["historia"].strip()]
+        for n, casa, svg, legible, paso in historia:
+            nota = "" if legible and not paso else " " + (c["historia_paso"] if legible else c["historia_ilegible"]).strip()
+            bloques.append(c["historia_turno"].strip().format(n=n, casa=pres([casa])) + nota + "\n\n---\n" + svg.strip() + "\n---")
+        estado = "\n\n".join(bloques) + "\n\n" + (c["historia_cierre"].strip() if not ilegible and estado_svg.strip() != HOJA_VACIA else estado)
     return c["turno"].format(total=c["totales"][total - 2], ordinal=c["ordinales"][puesto], otros=otros, estado=estado,
                              svg=estado_svg.strip(), presupuesto=presupuesto, tema=c["temas"][tema]).strip()
 
@@ -172,10 +184,13 @@ def simulado(puesto, estado):
 
 
 def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, techo=MAX_TOKENS, tema="mundo_querido",
-                 con_version=(), etiqueta="", turnos=None):
+                 con_version=(), etiqueta="", turnos=None, con_historia=False, base=None):
     """Corre los turnos del orden `k` (la secuencia `orden`). Con `turnos`, solo los primeros (17/12/2026: aperturas
     sueltas, para comparar cómo abre una casa según quiénes le dicen que siguen); el mensaje es el mismo que en el
-    dibujo completo, la casa no sabe que nadie va a seguir. La cadena queda marcada (`turnos_pedidos`)."""
+    dibujo completo, la casa no sabe que nadie va a seguir. La cadena queda marcada (`turnos_pedidos`).
+    Con `con_historia` (18/12/2026), cada turno recibe además todos los estados anteriores. Con `base` (18/12/2026,
+    --quinto): carpeta de un orden ya corrido del que se copian los turnos 1..n-1 y sus estados, y acá se corre solo el
+    último turno con otra casa (la cadena queda marcada con `base_orden` y `turnos_copiados`)."""
     c = consignas["dibujo_juntas"]
     d = CARPETA / grupo / tema / (f"orden_{k}_{etiqueta}" if etiqueta else f"orden_{k}")
     d.mkdir(parents=True, exist_ok=True)
@@ -183,6 +198,19 @@ def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, te
     ilegible = False
     (d / "estado_0.svg").write_text(estado, encoding="utf-8")
     cadena = []
+    historia = []
+    copiados = 0
+    if base is not None:
+        import shutil
+        cad_base = json.loads((base / "cadena.json").read_text(encoding="utf-8"))
+        for t in cad_base["turnos"][:len(orden) - 1]:
+            n = t["turno"]
+            origen = base / f"turno_{n}_{t['modelo']}"
+            destino = d / origen.name
+            if not destino.exists():
+                shutil.copytree(origen, destino)
+            shutil.copy(base / f"estado_{n}.svg", d / f"estado_{n}.svg")
+            copiados = n
     for puesto, casa in enumerate(orden):
         n = puesto + 1
         if turnos and n > turnos:
@@ -193,7 +221,7 @@ def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, te
             meta = json.loads((dt / "meta.json").read_text(encoding="utf-8"))
             print(f"  ya está: {dt.relative_to(RAIZ)}")
         else:
-            u = mensaje(c, orden, puesto, estado, ilegible, modelos, tema, con_version)
+            u = mensaje(c, orden, puesto, estado, ilegible, modelos, tema, con_version, historia if con_historia else None)
             (dt / "mensaje.md").write_text(u, encoding="utf-8")
             registro = Registro(dt / "llamadas.jsonl", modelos, f"juntas_{grupo}_{tema}_{k}_{n}_{casa}")
             r = registro.llamar(casa, c["sistema"].strip(), u, temperatura=None, max_tokens=techo,
@@ -207,6 +235,7 @@ def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, te
             medidas = describir_svg(svg)
             legible = hallado and medidas["parsea"]
             meta = {"caso": "dibujo_juntas", "grupo": grupo, "tema": tema, "orden": k, "etiqueta": etiqueta, "con_version": list(con_version),
+                    "con_historia": bool(con_historia), "base_orden": base.name if base is not None else None,
                     "turno": n, "modelo": casa,
                     "modelo_respondido": r.modelo_respondido, "secuencia": orden,
                     "fecha_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -225,10 +254,12 @@ def correr_orden(grupo, k, orden, consignas, modelos, rehacer, simular=False, te
         else:
             ilegible = True
         (d / f"estado_{n}.svg").write_text(estado, encoding="utf-8")
+        historia.append((n, casa, estado, meta["legible"], meta["paso"]))
         cadena.append({"turno": n, "modelo": casa, "legible": meta["legible"], "paso": meta["paso"],
                        "caracteres": meta["svg"]["caracteres"], "elementos": meta["svg"].get("elementos")})
     (d / "cadena.json").write_text(json.dumps({"grupo": grupo, "tema": tema, "orden": k, "etiqueta": etiqueta, "con_version": list(con_version),
-                                               "secuencia": orden, "turnos_pedidos": min(turnos or len(orden), len(orden)), "turnos": cadena},
+                                               "secuencia": orden, "turnos_pedidos": min(turnos or len(orden), len(orden)), "con_historia": bool(con_historia),
+                                               "base_orden": base.name if base is not None else None, "turnos_copiados": copiados, "turnos": cadena},
                                               ensure_ascii=False, indent=2), encoding="utf-8")
 
 
@@ -239,9 +270,53 @@ def ordenes_de(casas, cuantos):
 
 
 def parcial(d):
-    """Una cadena corrida a propósito con menos turnos que casas (--turnos): apertura suelta, no un dibujo."""
+    """Una cadena corrida a propósito con menos turnos que casas (--turnos): apertura suelta, no un dibujo. También
+    los últimos turnos alternativos (--quinto), que repiten los turnos copiados de otro orden."""
     cad = json.loads((d / "cadena.json").read_text(encoding="utf-8"))
-    return cad.get("turnos_pedidos", len(cad["secuencia"])) < len(cad["secuencia"])
+    return cad.get("turnos_pedidos", len(cad["secuencia"])) < len(cad["secuencia"]) or bool(cad.get("base_orden"))
+
+
+def cuadernillo_quintos(grupo, semilla, tema="mundo_querido"):
+    """Los últimos turnos alternativos de un grupo (--quinto): una fila por casa que recibió la misma hoja, con la hoja de
+    partida (el estado anterior, común a todas) y cómo la dejó cada una; letras al azar, la clave aparte (18/12/2026,
+    Maia: "si fueran cuatro chiquitas y la quinta un Claude grande… o GPT grande, o Gemini grande. Actúan igual?
+    Tratan de armonizar el dibujo, o hacen lo suyo y ya? Corrigen algo?")."""
+    base = CARPETA / grupo / tema
+    quintos = []
+    for d in sorted(base.glob("orden_*")):
+        if not (d / "cadena.json").exists():
+            continue
+        cad = json.loads((d / "cadena.json").read_text(encoding="utf-8"))
+        if cad.get("base_orden") and cad["turnos"]:
+            quintos.append((d, cad))
+    if not quintos:
+        print("no hay quintos corridos")
+        return
+    rnd = random.Random(semilla)
+    letras = list(range(len(quintos)))
+    rnd.shuffle(letras)
+    filas, clave = [], {}
+    for i, (d, cad) in enumerate(quintos):
+        letra = letra_n(letras[i])
+        t = cad["turnos"][-1]
+        clave[letra] = {"orden": cad["orden"], "etiqueta": cad.get("etiqueta", ""), "base_orden": cad["base_orden"], "con_historia": cad.get("con_historia"),
+                        "casa": t["modelo"], "legible": t["legible"], "paso": t["paso"], "caracteres": t["caracteres"], "elementos": t["elementos"]}
+        antes = (d / f"estado_{t['turno'] - 1}.svg").read_text(encoding="utf-8")
+        despues = (d / f"estado_{t['turno']}.svg").read_text(encoding="utf-8")
+        celdas = []
+        for titulo, svg in ((f"Antes del turno {t['turno']}", antes), (f"Después del turno {t['turno']}" + (" · pasó" if t["paso"] else (" · ilegible" if not t["legible"] else "")), despues)):
+            nota, iframe = celda_svg(svg)
+            celdas.append(f"<div class='c'><h2>{titulo}</h2><div class='m'>{iframe}</div>{nota}</div>")
+        filas.append((letra, f"<h1>Quinto {letra}</h1><div class='g'>{''.join(celdas)}</div>"))
+    filas.sort(key=lambda x: x[0])
+    cuerpo = "".join(f for _, f in filas)
+    doc = (f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>Quintos · {html.escape(grupo)} · {html.escape(tema)} · semilla {semilla}</title>"
+           f"{ESTILO_CIEGO}</head><body><p><em>La misma hoja, tal como la dejaron los cuatro primeros turnos, entregada por separado a {len(filas)} casas distintas "
+           f"para el último turno. Cada fila: la hoja que recibió y cómo la dejó.</em></p>{cuerpo}</body></html>")
+    salida = RAIZ / "resultados" / f"juntas_quintos_{grupo}_{tema}_ciego.html"
+    salida.write_text(doc, encoding="utf-8")
+    (RAIZ / "resultados" / f"juntas_quintos_{grupo}_{tema}_clave.json").write_text(json.dumps({"semilla": semilla, "grupo": grupo, "tema": tema, "clave": clave}, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"cuadernillo de quintos: {salida.relative_to(RAIZ)} ({len(filas)} filas); clave aparte")
 
 
 def cuadernillo_aperturas(casa, semilla, tema="mundo_querido"):
@@ -331,6 +406,9 @@ def main():
     ap.add_argument("--rehacer", action="store_true", help="vuelve a correr los turnos ya hechos (si no, los salta y sigue desde el primero que falte)")
     ap.add_argument("--techo", type=int, default=MAX_TOKENS, help=f"tokens de salida por turno (por defecto {MAX_TOKENS})")
     ap.add_argument("--turnos", type=int, help="correr solo los primeros N turnos de cada orden (aperturas sueltas, 17/12/2026); la casa no lo sabe")
+    ap.add_argument("--con-historia", action="store_true", help="cada turno recibe además todos los estados anteriores, uno por turno (18/12/2026)")
+    ap.add_argument("--quinto", metavar="CASA", help="toma el orden ya corrido (--solo-orden k) y le da el último turno a CASA, copiando los anteriores; CASA puede no ser del grupo (18/12/2026)")
+    ap.add_argument("--cuadernillo-quintos", help="cuadernillo a ciegas de los últimos turnos alternativos de un grupo: la hoja de partida y cómo la dejó cada quinto")
     ap.add_argument("--cuadernillo", help="arma el cuadernillo a ciegas del grupo (sin las aperturas sueltas)")
     ap.add_argument("--cuadernillo-aperturas", metavar="CASA", help="cuadernillo a ciegas con todas las aperturas de una casa con el tema, de todos los grupos")
     ap.add_argument("--semilla", type=int, default=20261217)
@@ -343,6 +421,9 @@ def main():
     if a.cuadernillo_aperturas:
         cuadernillo_aperturas(a.cuadernillo_aperturas, a.semilla, a.tema)
         return
+    if a.cuadernillo_quintos:
+        cuadernillo_quintos(a.cuadernillo_quintos, a.semilla, a.tema)
+        return
     if not a.grupo and not a.simular:
         ap.error("--grupo o --cuadernillo")
     grupos = leer_yaml(RAIZ / "config" / "grupos_juntas.yaml")
@@ -350,6 +431,8 @@ def main():
     modelos = cargar_modelos(RAIZ / "config" / "modelos.yaml")
     con_version = tuple(x.strip() for x in a.con_version.split(",") if x.strip())
     etiqueta = a.etiqueta or ("versiones" if con_version else "")
+    if a.con_historia and not a.etiqueta and not a.quinto:
+        etiqueta = (etiqueta + "_historia") if etiqueta else "historia"
     faltan_v = [x for x in con_version if x not in consignas["dibujo_juntas"].get("versiones", {})]
     if faltan_v:
         sys.exit(f"sin versión en la consigna para: {faltan_v}")
@@ -382,14 +465,29 @@ def main():
             k = max([c["orden"] for c in existentes] + [len(casas)]) + 1
         print(f"orden {k} · {a.tema}: {' → '.join(seq)}")
         correr_orden(a.grupo, k, seq, consignas, modelos, a.rehacer, simular=a.simular, techo=a.techo, tema=a.tema,
-                     con_version=con_version, etiqueta=etiqueta, turnos=a.turnos)
+                     con_version=con_version, etiqueta=etiqueta, turnos=a.turnos, con_historia=a.con_historia)
+        return
+    if a.quinto:
+        if not a.solo_orden:
+            ap.error("--quinto necesita --solo-orden k (el orden ya corrido del que se toman los turnos anteriores)")
+        if a.quinto not in modelos:
+            sys.exit(f"casa que no está en el catálogo: {a.quinto}")
+        base = CARPETA / a.grupo / a.tema / f"orden_{a.solo_orden}"
+        if not (base / "cadena.json").exists():
+            sys.exit(f"no hay orden corrido en {base.relative_to(RAIZ)}")
+        cad_base = json.loads((base / "cadena.json").read_text(encoding="utf-8"))
+        orden = cad_base["secuencia"][:-1] + [a.quinto]
+        etiqueta = a.etiqueta or (f"quinto_{a.quinto}" + ("_historia" if a.con_historia else ""))
+        print(f"orden {a.solo_orden} · {a.tema} · último turno para {a.quinto}{' con historia' if a.con_historia else ''}: {' → '.join(orden)}")
+        correr_orden(a.grupo, a.solo_orden, orden, consignas, modelos, a.rehacer, simular=a.simular, techo=a.techo, tema=a.tema,
+                     con_version=con_version, etiqueta=etiqueta, turnos=a.turnos, con_historia=a.con_historia, base=base)
         return
     for k, orden in ordenes_de(casas, a.ordenes):
         if a.solo_orden and k != a.solo_orden:
             continue
         print(f"orden {k} · {a.tema}: {' → '.join(orden)}")
         correr_orden(a.grupo, k, orden, consignas, modelos, a.rehacer, simular=a.simular, techo=a.techo, tema=a.tema,
-                     con_version=con_version, etiqueta=etiqueta, turnos=a.turnos)
+                     con_version=con_version, etiqueta=etiqueta, turnos=a.turnos, con_historia=a.con_historia)
 
 
 if __name__ == "__main__":

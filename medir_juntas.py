@@ -176,8 +176,16 @@ def main():
         print(f"\n{a.grupo} · {a.tema} · orden {cad['orden']}{(' · ' + cad['etiqueta']) if cad.get('etiqueta') else ''}: {' → '.join(cad['secuencia'])}")
         print(f"  {'turno':<5} {'casa':<26} {'carac':>6} {'elem':>5} {'mant':>5} {'saca':>5} {'agre':>5} {'col+':>4} {'col=':>4} {'libres':>6} {'tocad':>5} {'pisad':>5}  nota")
         tocadas_antes = set()  # celdas que tocaron las casas 2..n-1 (la base de la primera no cuenta)
+        copiados = cad.get("turnos_copiados") or 0  # --quinto (18/12/2026): los turnos copiados de otro orden ya están medidos allá
         for t in cad["turnos"]:
             n = t["turno"]
+            if n <= copiados:
+                # igual hay que acumular lo tocado por las casas 2..n-1 para las pisadas del último
+                if n >= 2:
+                    img_a = libres.get(d / f"estado_{n - 1}.svg", (None, None, None))[2]
+                    img_b = libres.get(d / f"estado_{n}.svg", (None, None, None))[2]
+                    tocadas_antes |= celdas_cambiadas(img_a, img_b)
+                continue
             antes = (d / f"estado_{n - 1}.svg").read_text(encoding="utf-8")
             despues = (d / f"estado_{n}.svg").read_text(encoding="utf-8")
             meta = json.loads((d / f"turno_{n}_{t['modelo']}" / "meta.json").read_text(encoding="utf-8"))

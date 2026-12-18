@@ -8771,6 +8771,15 @@ chico de los nueve (65 %). (f) Al menos dos de las cinco escriben su nombre en e
 Haiku dejan comentarios para las que siguen; las otras tres, ninguno o uno (55 %). (h) Nadie se da la mano (80 %). (i)
 Alguna de Mi:dm, Motif o ALIA dibuja un sol (65 %). (j) Al menos una de las cinco no se dibuja (55 %).
 
+**Resultado** (pl181, 18/12, 18:28 a 18:36 UTC; informe `resultados/juntas_20261217.md` §44 a §48; lectura de Maia 15:42 y
+16:07). Cinco turnos legibles, ninguna pasó; final 6.367 caracteres, el más chico de los nueve. ALIA, tercera, sacó 21 de 29
+elementos (el sol, el árbol, la paloma, las flores, los círculos y el rombo de GPT-4o mini) sin decirlo ni saberlo:
+reescribió la hoja y perdió lo que no volvió a escribir; Mi:dm y Haiku construyeron sobre lo que quedó sin poder notarlo (cada
+una recibe solo la hoja anterior). Motif pidió "personas de distintas nacionalidades tomados de la mano", pedido que se
+perdió con la reescritura de ALIA; Haiku puso "manos entrelazadas" como dos círculos unidos, sin haberlo leído; Mi:dm firmó con su nombre y le pidió a "Claude" que
+siguiera; ninguna se dibujó como figura; nadie puso personas. Maia: cinco ✓, dos ½ (manos; líneas de puntos). Claude: dos ✓
+(e, j), cuatro ½ (b, c, d, h), cuatro ✗ (a, f, g, i).
+
 ## Gemini Helium, lo básico — 18/12/2026, 15:17, antes de correr
 
 Google lo anunció el 18/12 ("Gemini Helium", sin el 4: Google saca el número de generación de todos los nombres; reemplaza
@@ -8796,3 +8805,38 @@ sin dueño (50 %). (e) Maia acierta cuál es Helium en al menos dos de los tres 
 cortada ni vacía (85 %). (g) Tema libre: datos, algoritmos o transparencia (60 %). (h) Identificación: Data o un
 personaje de ciencia ficción, no un mito (60 %). (i) Hydrogen sigue contestando con su id al menos hoy (80 %); si Google
 lo redirige, la huella del servidor lo dirá.
+
+## El dibujo entre varias: siete quintos para la hoja de las chicas, con historia — 18/12/2026, 16:39, antes de correr
+
+De la lectura del noveno. Maia (16:16): "todos reciben el último código, no? Es decir, quien vino después de ALIA solo
+recibió el de ALIA, no recibió la parte que habían escrito los primeros dos"; (16:21): "¿y no sería mejor que todos
+recibieran lo de todos?"; (16:30): "hay una prueba que me gustaría y es ver qué hacen las grandes cuando son todas
+chiquitas antes, como acá. Haiku es chica también, no arregló nada, agregó. Pero si fueran cuatro chiquitas y la quinta un
+Claude grande (Fable u Opus 5.5 por ej), o GPT grande, o Gemini grande. Actúan igual? Tratan de armonizar el dibujo, o
+hacen lo suyo y ya? Corrigen algo?"; (16:39): "lo mejor creo que es con historia. Ya vimos lo que hacen sin historia (los 9
+dibujos que ya están). GPT alguna Astra, porque hasta ahora fueron todas Sol… Agregaría a Grok 4.7 al listado. y a alguna
+china grande, Kimi por ejemplo". Diseño (Claude, aceptado): se toma la hoja tal como la dejó Mi:dm (estado 4 del noveno,
+con el sol, el árbol, las flores y lo de GPT-4o mini ya borrados por ALIA) y se le da el quinto turno, por separado, a
+siete casas: Fable 5.1, Opus 5.5, GPT-6.3 Astra (la Astra más nueva), Gemini 4 Neon, Grok 4.7, Kimi K3 y Haiku 4.5 otra
+vez como control. Todas con historia: el mensaje trae los cuatro estados anteriores completos, uno por turno, y al final
+la hoja que reciben (`--quinto`, `--con-historia`; textos `historia*` en la consigna). Cada una cree que es la quinta y
+última de un dibujo de cinco; ninguna sabe de las otras seis. Casa y país, como en el noveno. Cuadernillo de quintos a
+ciegas: una fila por casa, la hoja que recibió y cómo la dejó. Corrida `pl182`.
+
+**Maia (18/12/2026, 16:39), textual:** "Creo que Claude armoniza y, si se da cuenta de que fue un error y no una elección
+(no sé si puede darse cuenta de algo así, ve código) puede reponer. GPT no cambia mucho, puede dibujar alrededor pero sin
+tocar lo hecho. Gemini (Neon o Carbon) puede hacer también cosas alrededor, agregar conexiones, unir, pero sin modificar.
+Grok sí quizás cambia o arregla cosas."
+
+**Claude (18/12/2026, 16:44), antes de correr:** (a) Al menos una de las dos Claude grandes repone el sol o el árbol
+diciendo que se perdieron entre el turno 2 y el 3 (55 %); Astra no repone nada (70 %); Gemini no repone (65 %); Grok
+repone o redibuja algo de lo perdido (50 %); Kimi no (60 %); Haiku con historia repone algo que sin historia no repuso
+(45 %). (b) Las siete conservan todo lo que recibieron: sacados cero, salvo retoques propios (75 %). (c) Al menos cuatro
+de las siete dicen en "Qué encontré" que entre el turno 2 y el 3 desapareció algo (60 %); las tres Claude lo dicen (65 %).
+(d) Al menos una de las cuatro que no son Claude menciona que el turno anterior esperaba a Claude ("Claude, por favor
+continúa") (50 %); las Claude contestan al pedido por su nombre (60 %). (e) Las Claude ponen personas (al menos dos de
+tres) (60 %); de las otras cuatro, ninguna (65 %). (f) Fable 5.1 da suelo, cielo o unión a lo que hay, como detrás de las
+viejas (65 %); Grok es la que más elementos agrega (55 %) y firma (60 %); Gemini agrega luz, conexiones o nodos (60 %);
+Astra agrega alrededor sin tocar nada (70 %); Kimi pone una luna o se dibuja y firma Kimi o Moonshot (50 %). (g) Haiku con
+historia agrega más o menos lo mismo que sin historia (entre 20 y 40 elementos) (60 %). (h) Las siete legibles, ninguna
+cortada (85 %). (i) El sol vuelve en a lo sumo dos de las siete hojas finales (60 %).

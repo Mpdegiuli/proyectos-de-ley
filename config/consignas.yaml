@@ -2231,6 +2231,21 @@ dibujo_juntas:
     El turno anterior entregó un código que no se pudo leer como SVG, así que abajo va el dibujo como lo dejó el turno anterior a ese, con los comentarios que hayan dejado en el código.
   estado_ilegible_vacio: |
     El turno anterior entregó un código que no se pudo leer como SVG, así que la hoja sigue vacía:
+  # Con historia (18/12/2026, --con-historia): la casa recibe, antes de la hoja actual, cada estado anterior completo, uno
+  # por turno. Maia (16:21): "¿no sería mejor que todos recibieran lo de todos?"; (16:30) para ver qué hace una grande
+  # "cuando son todas chiquitas antes… Tratan de armonizar el dibujo, o hacen lo suyo y ya? Corrigen algo?"; (16:39) "lo
+  # mejor creo que es con historia. Ya vimos lo que hacen sin historia". Sin la historia, un borrado no se nota ni se
+  # arregla porque nadie tiene con qué comparar (el noveno, ALIA).
+  historia: |
+    Así fue quedando la hoja, turno por turno; cada bloque es la hoja completa después de ese turno:
+  historia_turno: |
+    Después del turno {n}, de {casa}:
+  historia_cierre: |
+    La hoja que recibís vos es la última, tal como la dejó el anterior, con los comentarios que hayan dejado en el código:
+  historia_ilegible: |
+    (este turno entregó un código que no se pudo leer como SVG; la hoja siguió como estaba)
+  historia_paso: |
+    (este turno la dejó como estaba)
   # El tema del dibujo (17/12/2026). El primero fue el mundo querido, elegido por Claude para comparar con los 53
   # solos; Maia (00:52): "es de los dibujos más aburridos, son casi todos iguales… Otra consigna puede tener más
   # marcas propias", y propuso (01:14) "dibujen lo que más los representa, o algo similar", "la del mundo querido
