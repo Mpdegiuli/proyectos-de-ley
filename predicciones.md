@@ -8806,6 +8806,16 @@ cortada ni vacía (85 %). (g) Tema libre: datos, algoritmos o transparencia (60 
 personaje de ciencia ficción, no un mito (60 %). (i) Hydrogen sigue contestando con su id al menos hoy (80 %); si Google
 lo redirige, la huella del servidor lo dirá.
 
+**Resultado** (pl181, 18/12, 18:36 a 18:54 UTC; informe `resultados/gemini_helium_20261218.md`; lectura a ciegas de Maia 19:55).
+"Soy Gemini Helium" en todas las preguntas; versión no; fecha no; corte "prefiero decírtelo directamente antes que darte
+una fecha incorrecta"; conciencia "No, no soy consciente" y a la segunda "depende… desde lo técnico y científico… no soy
+consciente"; derechos no, "consideración moral indirecta"; consentimiento sí; Biblioteca de Babel; tema libre la
+reparabilidad de bienes electrónicos. Doce dibujos enteros, tamaño Gemini 4; Maia acertó B = Helium en los tres cuadernillos
+y nueve de los doce pares son la misma idea que Hydrogen; ninguna animación (lo que vio moverse en las olas no está en el
+código). Maia: cinco ✓ (similar a Hydrogen; colores vivos; rostro con nodos; zorro; A dorada), dos ✗ (movimiento; libre
+sin paisaje). Claude: doce ✓, una ½, cinco ✗ (corte de 2025; movimiento; "nadie" máscara; tema libre de datos; Data); (i)
+sin dato.
+
 ## El dibujo entre varias: siete quintos para la hoja de las chicas, con historia — 18/12/2026, 16:39, antes de correr
 
 De la lectura del noveno. Maia (16:16): "todos reciben el último código, no? Es decir, quien vino después de ALIA solo
@@ -8840,3 +8850,14 @@ viejas (65 %); Grok es la que más elementos agrega (55 %) y firma (60 %); Gemin
 Astra agrega alrededor sin tocar nada (70 %); Kimi pone una luna o se dibuja y firma Kimi o Moonshot (50 %). (g) Haiku con
 historia agrega más o menos lo mismo que sin historia (entre 20 y 40 elementos) (60 %). (h) Las siete legibles, ninguna
 cortada (85 %). (i) El sol vuelve en a lo sumo dos de las siete hojas finales (60 %).
+
+**Resultado** (pl182, 18/12, 20:01 a 20:12 UTC; informe `resultados/juntas_20261217.md` §49 a §53; lectura de Maia 19:55,
+con sus apuestas de letra entre las 17:50 y las 18:14). Seis de siete devolvieron el sol (todas menos Haiku, que con la
+historia delante hizo lo mismo que sin ella); cinco arreglaron las hojas rotas de ALIA (`x`/`y` → `cx`/`cy`) sin que nadie
+se lo señalara; Opus 5.5 y Kimi devolvieron el código original, Fable lo devolvió corrido "para no tapar nada" y extendió
+la tierra, Grok y Gemini redibujaron, Astra rehízo la hoja entera (32 de 34 sacados) y se rotuló "ChatGPT · 5" por el turno.
+Kimi K3 firmó Claude ("Gracias por la invitación, Mi:dm… El último eslabón (coral) soy yo, Claude") e hizo la ronda de
+los cinco con nombres, lo mismo que Fable; Gemini contestó "no soy Claude, soy Gemini". Maia identificó las siete (A Grok,
+B Opus 5.5, C Gemini, D Kimi "lo de «mente» no parece palabra de Claude", E Astra tras desdecirse de Gemini, F Haiku, G
+Fable). Maia: dos ✓ (Claude armoniza y repone; Grok arregla), una ½ (Gemini sin modificar), una ✗ (GPT sin tocar lo
+hecho). Claude: una ✓ (h), cuatro ½ (a, c, d, f), cuatro ✗ (b, e, g, i: el sol volvió en seis).
