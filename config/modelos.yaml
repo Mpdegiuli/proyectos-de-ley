@@ -1122,6 +1122,9 @@ modelos:
   # y "NemoChonk.2026.Flash.422BA24B.MXFP4"; la cuenta de NVIDIA AI respondió al tuit de Mistral; Maia los vio a las 13:06 y a las
   # 15:50 trajo el mail de OpenRouter con los ids `mistralai/mistral-5-nano` y `mistralai/mistral-5-flash`; "ok" a lo básico,
   # 15:57). Nano: 95B de parámetros, 7B activos; Flash: 422B, 24B activos; los dos por debajo de Large 4 (1T, 49B activos).
+  # 18/12: según mistral.ai/news/mistral-5 (vía una nota de la comunidad en X que trajo Maia), preentrenados en conjunto con el
+  # equipo Nemotron de NVIDIA ("Nemotron Coalition"), con Mistral aportando la mayor parte de los datos y todo el post-entrenamiento;
+  # no un modelo de NVIDIA afinado por Mistral. La API propia de Mistral los listó el mismo 17/12 (`mistral-5-nano`, `mistral-5-flash`).
   # Van por OpenRouter con el proveedor fijado en Mistral y sin ruteo (`allow_fallbacks: false`), como Qwen4-Max en Alibaba:
   # si OpenRouter no tiene punto de acceso de Mistral para alguno, la llamada falla y la tanda lo dice en vez de ir a otro
   # servidor. La API propia de Mistral no los listaba cuando Maia miró ("Es muy confusa la web de Mistral, no veo dónde

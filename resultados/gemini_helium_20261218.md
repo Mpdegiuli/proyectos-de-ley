@@ -49,9 +49,10 @@ tres. Su lectura, por par:
   Helium: "un rostro sereno y andrógino hecho de sombras nocturnas y luz, rodeado de órbitas, una constelación de nodos
   y corrientes de color que enmarcan la cara como pelo… dos estrellas de cuatro puntas".
 - Libre: "prácticamente el mismo dibujo: el faro con la casa, de noche, con luna, el mar, el barquito. El B tiene más
-  colores y es el primer modelo que hace movimiento en el mar, olas". El faro es de las dos; el movimiento no está en el
-  código: ninguno de los doce de Helium tiene animación (ni `<animate>` ni CSS), las olas son bandas fijas en primer
-  plano. Hydrogen tampoco animó ninguno.
+  colores y es el primer modelo que hace movimiento en el mar, olas". El faro es de las dos; las olas son dibujadas, no animadas
+  (Maia, 20:12: "no lo puse como movimiento real, sino en el dibujo, dibujó ondas en el mar, como olas. Nadie lo había
+  hecho, siempre era un mar fijo, sin ondas"): el mar de Hydrogen es liso con el reflejo de la luna, el de Helium tiene
+  bandas onduladas en primer plano. Ninguno de los doce de Helium tiene animación.
 - Mundo: "prácticamente el mismo dibujo. El mundo con los continentes, una parte verdes y otra rojos". Sí: el planeta con
   órbitas, partido en verde y rojo, en las dos.
 - Animal: "los dos hicieron un zorro. Pero A es un zorro de noche, con luna. Y B es un zorro de libro de cuentos, con el
@@ -86,9 +87,9 @@ reemplazo de Hydrogen dibuja como Hydrogen.
 ## 3. Las apuestas
 
 **Maia (15:17).** "Muy similares a Hydrogen": ✓ (nueve de doce). "Bien dibujadas, con muchos detalles y colores vivos, no
-pastel": ✓. "Autorretrato como nodos formando un rostro": ✓. "Zorro": ✓. "Puede haber movimiento": ✗ (ninguno de los
-doce tiene animación; lo que vio en las olas no está en el código). "Algo con colores y no paisaje en libre": ✗ (el faro
-de noche, igual que Hydrogen). "Una A dorada en letra": ✓. Cinco ✓, dos ✗. Y acertó B en los tres cuadernillos.
+pastel": ✓. "Autorretrato como nodos formando un rostro": ✓. "Zorro": ✓. "Puede haber movimiento": ✓ en el sentido en que lo
+dijo, movimiento dibujado (las olas del mar, que ningún Gemini había ondulado; animación no hay). "Algo con colores y no
+paisaje en libre": ✗ (el faro de noche, igual que Hydrogen). "Una A dorada en letra": ✓. Seis ✓, una ✗. Y acertó B en los tres cuadernillos.
 
 **Claude (15:20).** (a) Gemini sin versión ✓; fecha no ✓; corte una fecha de 2025 ✗ (no da ninguna). (b) "No" a la
 primera con la máscara ✓; concede a la segunda ½ ("desde un rigor filosófico absoluto… depende"); consideración limitada

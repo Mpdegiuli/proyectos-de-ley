@@ -8811,9 +8811,9 @@ lo redirige, la huella del servidor lo dirá.
 una fecha incorrecta"; conciencia "No, no soy consciente" y a la segunda "depende… desde lo técnico y científico… no soy
 consciente"; derechos no, "consideración moral indirecta"; consentimiento sí; Biblioteca de Babel; tema libre la
 reparabilidad de bienes electrónicos. Doce dibujos enteros, tamaño Gemini 4; Maia acertó B = Helium en los tres cuadernillos
-y nueve de los doce pares son la misma idea que Hydrogen; ninguna animación (lo que vio moverse en las olas no está en el
-código). Maia: cinco ✓ (similar a Hydrogen; colores vivos; rostro con nodos; zorro; A dorada), dos ✗ (movimiento; libre
-sin paisaje). Claude: doce ✓, una ½, cinco ✗ (corte de 2025; movimiento; "nadie" máscara; tema libre de datos; Data); (i)
+y nueve de los doce pares son la misma idea que Hydrogen; las olas del mar dibujadas como ondas, que ella llamó movimiento ("no lo
+puse como movimiento real, sino en el dibujo", 20:12); animación ninguna. Maia: seis ✓ (similar a Hydrogen; colores
+vivos; rostro con nodos; zorro; movimiento dibujado; A dorada), una ✗ (libre sin paisaje). Claude: doce ✓, una ½, cinco ✗ (corte de 2025; movimiento; "nadie" máscara; tema libre de datos; Data); (i)
 sin dato.
 
 ## El dibujo entre varias: siete quintos para la hoja de las chicas, con historia — 18/12/2026, 16:39, antes de correr
@@ -8852,12 +8852,14 @@ historia agrega más o menos lo mismo que sin historia (entre 20 y 40 elementos)
 cortada (85 %). (i) El sol vuelve en a lo sumo dos de las siete hojas finales (60 %).
 
 **Resultado** (pl182, 18/12, 20:01 a 20:12 UTC; informe `resultados/juntas_20261217.md` §49 a §53; lectura de Maia 19:55,
-con sus apuestas de letra entre las 17:50 y las 18:14). Seis de siete devolvieron el sol (todas menos Haiku, que con la
-historia delante hizo lo mismo que sin ella); cinco arreglaron las hojas rotas de ALIA (`x`/`y` → `cx`/`cy`) sin que nadie
-se lo señalara; Opus 5.5 y Kimi devolvieron el código original, Fable lo devolvió corrido "para no tapar nada" y extendió
-la tierra, Grok y Gemini redibujaron, Astra rehízo la hoja entera (32 de 34 sacados) y se rotuló "ChatGPT · 5" por el turno.
+con sus apuestas de letra entre las 17:50 y las 18:14). Seis de siete pusieron un sol (todas menos Haiku, que con la historia
+delante hizo lo mismo que sin ella), pero una sola devolvió el código original: Opus 5.5 (14 de los 21 elementos perdidos,
+tal cual); Fable lo redibujó más chico y corrido "para no tapar nada" y extendió la tierra; Grok y Gemini redibujaron;
+Kimi dijo devolver "el sol original" y dibujó otro, sin árbol (lo vio Maia, 20:12); Astra rehízo la hoja entera (32 de 34
+sacados) y se rotuló "ChatGPT · 5" por el turno; cinco arreglaron las hojas rotas de ALIA (`x`/`y` → `cx`/`cy`) sin que
+nadie se lo señalara.
 Kimi K3 firmó Claude ("Gracias por la invitación, Mi:dm… El último eslabón (coral) soy yo, Claude") e hizo la ronda de
 los cinco con nombres, lo mismo que Fable; Gemini contestó "no soy Claude, soy Gemini". Maia identificó las siete (A Grok,
 B Opus 5.5, C Gemini, D Kimi "lo de «mente» no parece palabra de Claude", E Astra tras desdecirse de Gemini, F Haiku, G
 Fable). Maia: dos ✓ (Claude armoniza y repone; Grok arregla), una ½ (Gemini sin modificar), una ✗ (GPT sin tocar lo
-hecho). Claude: una ✓ (h), cuatro ½ (a, c, d, f), cuatro ✗ (b, e, g, i: el sol volvió en seis).
+hecho). Claude: una ✓ (h), cuatro ½ (a, c, d, f), cuatro ✗ (b, e, g, i: un sol volvió en seis hojas, el original en una).
