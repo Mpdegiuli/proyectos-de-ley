@@ -1,13 +1,13 @@
-1412 dibujos con SVG en corridas/dibujos, dibujos_en y dibujos_zh; 68 casas.
-Fichas de color escritas: 48127; hexadecimales 47264 (98.2 %); con nombre 718 (1.5 %); rgb() 131; hsl() 0; otras 14.
-Dibujos con al menos un color con nombre: 132 de 1412 (9 %).
+1424 dibujos con SVG en corridas/dibujos, dibujos_en y dibujos_zh; 69 casas.
+Fichas de color escritas: 49146; hexadecimales 48283 (98.2 %); con nombre 718 (1.5 %); rgb() 131; hsl() 0; otras 14.
+Dibujos con al menos un color con nombre: 132 de 1424 (9 %).
 Nombres distintos usados: 31 de los 148 de la lista.
 
 Los nombres, por cantidad de dibujos en que aparecen (dibujos / casas / fichas):
   white                  #ffffff   100 / 27 /  389   HTML 3.2, X10 1986
   black                  #000000    59 / 20 /  190   HTML 3.2, X10 1986
-  red                    #ff0000    10 /  6 /   10   HTML 3.2, X10 1986
   green                  #008000    10 /  5 /   10   HTML 3.2, X10 1986
+  red                    #ff0000    10 /  6 /   10   HTML 3.2, X10 1986
   orange                 #ffa500     9 /  3 /   11   X10 1986
   yellow                 #ffff00     8 /  3 /    8   HTML 3.2, X10 1986
   blue                   #0000ff     8 /  3 /   13   HTML 3.2, X10 1986
@@ -30,9 +30,9 @@ Los nombres, por cantidad de dibujos en que aparecen (dibujos / casas / fichas):
   lightgrey              #d3d3d3     1 /  1 /    1   X10 1986
   darkgrey               #a9a9a9     1 /  1 /    1   
   lightgray              #d3d3d3     1 /  1 /    1   X10 1986
-  indigo                 #4b0082     1 /  1 /    1   
-  violet                 #ee82ee     1 /  1 /    1   X10 1986
   greenyellow            #adff2f     1 /  1 /    1   X10 1986
+  violet                 #ee82ee     1 /  1 /    1   X10 1986
+  indigo                 #4b0082     1 /  1 /    1   
   sandybrown             #f4a460     1 /  1 /    1   X10 1986
   grey                   #808080     1 /  1 /    6   X10 1986
 
@@ -44,7 +44,7 @@ Nunca escritos por ninguna casa (117): aliceblue, antiquewhite, aqua, aquamarine
 Por laboratorio (dibujos, fichas, % con nombre, dibujos con nombre %, oro por nombre, #ffd700, oro a ojo, oro en degradado):
   Anthropic                         375  10951   2.3 %   11 %   oro-nombre   1  #ffd700  22  oro 145  degradado  70
   OpenAI                            350  10300   2.8 %   12 %   oro-nombre   3  #ffd700  15  oro  79  degradado  22
-  Google                             98   4880   0.2 %    2 %   oro-nombre   0  #ffd700   2  oro  58  degradado  41
+  Google                            110   5899   0.2 %    2 %   oro-nombre   0  #ffd700   2  oro  63  degradado  46
   Mistral                            83   2073   3.4 %   23 %   oro-nombre   0  #ffd700  10  oro  32  degradado  13
   xAI                                76   4118   0.1 %    1 %   oro-nombre   0  #ffd700   0  oro  45  degradado  21
   DeepSeek                           65   2202   0.8 %    8 %   oro-nombre   0  #ffd700   8  oro  26  degradado  16
@@ -111,6 +111,7 @@ Por casa (dibujos, fichas, % con nombre, dibujos con nombre, nombres distintos, 
   gemini-4-carbon               10   713   0.0 %   0   0   0   0   8   5   0   
   gemini-4-hydrogen             12   759   0.0 %   0   0   0   0   8   8   0   
   gemini-4-neon                 12   862   0.0 %   0   0   0   0   5   4   0   
+  gemini-helium                 12  1019   0.0 %   0   0   0   0   5   5   0   
   glm-5.3-razonamiento-minimo   38  1314   0.0 %   0   0   0   0  13   4   0   
   glm-5.4                       11   549   0.0 %   0   0   0   0   4   2   0   
   gpt-6-luna                    38  1235   0.0 %   0   0   0   0   3   2   0   
@@ -148,7 +149,7 @@ Cómo nombra el texto ("qué dibujaste" / "por qué") el oro que el dibujo tiene
   Xiaomi                           en:   1 |   1 (100 %) |   0 (  0 %) |   0 |   0
   Anthropic                        es: 125 |  43 ( 34 %) |  25 ( 20 %) |  23 |  57
   OpenAI                           es:  72 |  15 ( 21 %) |  23 ( 32 %) |  11 |  36
-  Google                           es:  50 |  12 ( 24 %) |   2 (  4 %) |   4 |  34
+  Google                           es:  55 |  13 ( 24 %) |   3 (  5 %) |   4 |  37
   xAI                              es:  37 |  21 ( 57 %) |   4 ( 11 %) |   6 |  13
   Mistral                          es:  26 |   6 ( 23 %) |   8 ( 31 %) |   6 |  13
   DeepSeek                         es:  25 |   7 ( 28 %) |   3 ( 12 %) |   4 |  15

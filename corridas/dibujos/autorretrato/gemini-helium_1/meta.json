@@ -1,0 +1,44 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "gemini-helium",
+  "modelo_respondido": "gemini-helium",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-18T18:41:30+00:00",
+  "fuentes_md5": {
+    "consignas": "3cadb80b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 6846,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 12882,
+    "parsea": true,
+    "elementos": 171,
+    "textos": [],
+    "colores": 47,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 6,
+      "stop": 41,
+      "linearGradient": 7,
+      "filter": 3,
+      "feGaussianBlur": 3,
+      "feMerge": 2,
+      "feMergeNode": 4,
+      "clipPath": 1,
+      "path": 39,
+      "rect": 1,
+      "circle": 43,
+      "g": 13,
+      "ellipse": 7
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gemini-helium",
+    "motivo_fin": "stop",
+    "tokens_salida": 178
+  }
+}

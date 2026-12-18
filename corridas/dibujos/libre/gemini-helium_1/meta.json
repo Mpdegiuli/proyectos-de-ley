@@ -1,0 +1,44 @@
+{
+  "caso": "dibujo",
+  "consigna": "libre",
+  "idioma": "es",
+  "modelo": "gemini-helium",
+  "modelo_respondido": "gemini-helium",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-18T18:42:10+00:00",
+  "fuentes_md5": {
+    "consignas": "3cadb80b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 6815,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 12816,
+    "parsea": true,
+    "elementos": 178,
+    "textos": [],
+    "colores": 90,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 9,
+      "stop": 33,
+      "radialGradient": 2,
+      "mask": 1,
+      "rect": 21,
+      "circle": 25,
+      "clipPath": 2,
+      "polygon": 18,
+      "g": 14,
+      "path": 39,
+      "ellipse": 1,
+      "line": 11,
+      "polyline": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gemini-helium",
+    "motivo_fin": "stop",
+    "tokens_salida": 211
+  }
+}

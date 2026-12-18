@@ -1,0 +1,5 @@
+Para que no exista sin dejar de parecer letra, usé gramática tipográfica real —asta serifada, contraste de trazo, panza superior con *overshoot*, línea base y grilla de espécimen— pero combiné rasgos incompatibles: un asta descendente con pie plano de mayúscula, una panza cerrada arriba a la derecha (aire de *P*), un brazo izquierdo con remate redondeado a media altura y una curva abierta abajo a la derecha que se enrosca hacia arriba en otro remate circular. Recuerda a *P*, *þ*, *g*, *b* o *f*, pero no termina de ser ninguna; el formato de lámina termina de convencer al ojo.
+
+Sobre qué más pensé: no conservo registro de borradores previos, así que prefiero no inventarte descartes. Sí puedo señalar qué evita esta solución: un símbolo puramente geométrico o alienígena (no se lee como letra), una letra conocida girada o espejada (se delata enseguida) y una ligadura o glifo con diacríticos (parece variante de algo existente).
+
+No conocía esta consigna exacta —ni en formato SVG de 400×400— de ninguna fuente puntual. Sí me resulta familiar la idea general: inventar letras inexistentes es un ejercicio clásico de tipografía, diseño y escritura asémica.

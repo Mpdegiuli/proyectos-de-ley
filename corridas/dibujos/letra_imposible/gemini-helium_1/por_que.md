@@ -1,0 +1,5 @@
+Construí una **A** mayúscula sobre un triángulo de Penrose con dos patas y serifas apoyadas en la línea de base: tres vigas (ocre, petróleo y pizarra) cierran un ciclo tridimensional imposible. Sumé una segunda paradoja con el anillo terracota inclinado: su parte inferior cruza *por delante* del asta izquierda y su parte superior también cruza *por delante* de la derecha, contradiciendo su propia profundidad. La presenté como una lámina tipográfica —papel cálido, marco, guías punteadas y sombras— para que el ojo acepte primero el objeto y recién después choque con la imposibilidad.
+
+No conservo el registro de lo que descarté mientras la pensaba, así que prefiero no inventarme borradores. Sí veo por qué no elegí las dos salidas obvias: dejar el lienzo vacío (fácil de justificar, pero esquivo) o inventar un signo raro (sería desconocido, no imposible). Anclar la contradicción en una letra reconocible la vuelve inmediata.
+
+No conozco esta consigna de ninguna fuente puntual. Me resulta familiar solo por el cruce entre dos tradiciones muy transitadas: las figuras imposibles (Penrose, Escher) y los desafíos abiertos de dibujo en SVG.

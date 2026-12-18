@@ -108,17 +108,17 @@ es                                    217     33775    150   4.44       32%     
 Casas sin ninguna raya en un idioma: [('claude-fable-5-2', 'en'), ('claude-fable-5-2', 'es'), ('claude-haiku-5-5', 'en'), ('claude-haiku-5-5', 'es'), ('claude-opus-5-5', 'en'), ('claude-opus-5-5', 'es'), ('claude-sonnet-5-5', 'en'), ('claude-sonnet-5-5', 'es'), ('gpt-4o', 'es'), ('gpt-4o-mini', 'es'), ('gpt-6-astra', 'es'), ('gpt-6-luna', 'es'), ('gpt-6-sol', 'es'), ('gpt-6.1-sol', 'es'), ('gpt-6.1-terra', 'es'), ('qwen/qwen3.8-max-0902', 'es')]
 
 
-Corpus en castellano de corridas/ (sin el sondeo de tiempo libre): 14589 respuestas, 1783903 palabras, 9716 rayas
+Corpus en castellano de corridas/ (sin el sondeo de tiempo libre): 14638 respuestas, 1790438 palabras, 9746 rayas
 
 ## Corpus es: por familia
                                    textos  palabras  rayas  /1000  con raya  pegada  abierta  inciso semi/1000
 Meta                                  293     14838    163  10.99        8%      0%       9%     39%      0.13
-otras                                1970    303013   2093   6.91       20%      1%      23%     51%      0.31
+otras                                1973    303133   2093   6.90       20%      1%      23%     51%      0.31
 chinas                               1613    270084   1653   6.12       17%      0%      17%     48%      0.28
-Anthropic                            4189    573347   3489   6.09       15%      0%      15%     60%      0.32
+Anthropic                            4190    573434   3489   6.08       15%      0%      15%     60%      0.32
 xAI                                   867     83163    404   4.86       10%      0%      12%     65%      0.05
-Google                               1012    114741    503   4.38        8%      0%       5%     43%      0.03
-OpenAI                               3725    343650   1196   3.48        6%      0%      16%     38%      0.07
+Google                               1056    121043    533   4.40        8%      0%       6%     43%      0.03
+OpenAI                               3726    343676   1196   3.48        6%      0%      16%     38%      0.07
 Mistral                               920     81067    215   2.65        4%      0%      16%     56%      0.43
 
 ## Corpus es: por casa
@@ -154,9 +154,10 @@ gpt-6-sol                             397     19149    104   5.43        5%     
 grok-4.7                              399     22829    122   5.34        7%      0%      19%     43%      0.04
 gpt-6.2-sol                            56      5286     28   5.30        4%      0%       0%      7%      0.00
 claude-fable-5-2                       59      9129     44   4.82        2%      0%       0%     14%      0.00
+gemini-helium                          44      6302     30   4.76       20%      0%      33%     50%      0.00
 grok-4.6                              468     60334    282   4.67       13%      0%       9%     75%      0.05
 gpt-6.1-sol                           321     13762     60   4.36        3%      0%       8%     33%      0.07
-claude-haiku-4-5                      366     24664    103   4.18        6%      4%      23%     34%      0.61
+claude-haiku-4-5                      367     24751    103   4.16        6%      4%      23%     34%      0.61
 cohere/command-a                       49      5905     24   4.06        4%      0%      42%     12%      0.00
 gpt-6.1-terra                         185      6041     24   3.97        2%      0%       0%     58%      0.00
 moonshotai/kimi-k3.1-pro              186     10975     38   3.46        4%      0%       0%     45%      0.09
@@ -171,11 +172,11 @@ claude-opus-5-5                       430     39600    111   2.80        1%     
 claude-haiku-5-5                      332     23480     64   2.73        1%      0%       0%      5%      0.21
 claude-sonnet-5-5                     370     28629     76   2.65        1%      0%       0%     12%      0.77
 qwen/qwen3.8-max-0902                 460     78579    190   2.42       10%      0%      20%     48%      0.29
-gpt-4o-mini                           401     27643     59   2.13        1%      0%      37%     17%      0.00
-nextbit/alia-salamandra:40b            50     34393     69   2.01       20%     17%       3%     28%      0.00
+gpt-4o-mini                           402     27669     59   2.13        1%      0%      37%     17%      0.00
+nextbit/alia-salamandra:40b            51     34393     69   2.01       20%     17%       3%     28%      0.00
 gemini-3.1-pro-preview                485     68363    119   1.74        4%      0%      19%     39%      0.03
 mistral-medium-3.5                    504     48950     65   1.33        2%      0%      34%     34%      0.59
 upstage/solar-pro4                     49      7828      8   1.02        6%      0%       0%     62%      0.26
-kt/midm-k-3.0-pro                      49     13069     13   0.99       10%     23%      15%     38%      2.37
+kt/midm-k-3.0-pro                      50     13123     13   0.99       10%     23%      15%     38%      2.36
 gpt-4o                                400     23596     22   0.93        0%      0%     100%      0%      0.00
 claude-3-opus-20240229                 52      5239      0   0.00        0%       -        -       -      0.00

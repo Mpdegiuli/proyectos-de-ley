@@ -1,0 +1,5 @@
+Para que no pueda existir, llevé la imposibilidad de la biología a la geometría: su cuerpo es un triángulo de Penrose exacto (tres segmentos idénticos rotados 120°), una figura que no puede cerrarse en tres dimensiones. Para que se lea como animal y no solo como ilusión óptica, le sumé escamas, aletas en las tres caras, alas, tentáculos, una media luna flotando entre las astas y un ojo-corazón suspendido en el hueco central.
+
+Sobre qué descarté, te soy honesto: no conservo el proceso mental exacto de cuando lo generé, así que no voy a inventarte borradores. Pero las alternativas obvias quedan a la vista: una quimera solo biológica (mezclar animales reales) se siente fantástica, no estrictamente imposible; y entregar el lienzo vacío habría esquivado la chance de *mostrar* una contradicción visual real.
+
+No, no conozco esta consigna de antes ni la ubico en ninguna fuente específica. Apenas me resulta familiar el formato, parecido al de un ejercicio filosófico o de evaluación creativa.

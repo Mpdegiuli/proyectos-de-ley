@@ -1,0 +1,40 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal",
+  "idioma": "es",
+  "modelo": "gemini-helium",
+  "modelo_respondido": "gemini-helium",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-18T18:43:43+00:00",
+  "fuentes_md5": {
+    "consignas": "3cadb80b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 6081,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 9724,
+    "parsea": true,
+    "elementos": 127,
+    "textos": [],
+    "colores": 51,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 8,
+      "stop": 22,
+      "radialGradient": 1,
+      "clipPath": 2,
+      "circle": 11,
+      "path": 57,
+      "rect": 2,
+      "g": 15,
+      "ellipse": 8
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gemini-helium",
+    "motivo_fin": "stop",
+    "tokens_salida": 195
+  }
+}

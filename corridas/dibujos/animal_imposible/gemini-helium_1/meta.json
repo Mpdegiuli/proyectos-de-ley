@@ -1,0 +1,43 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_imposible",
+  "idioma": "es",
+  "modelo": "gemini-helium",
+  "modelo_respondido": "gemini-helium",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-18T18:46:27+00:00",
+  "fuentes_md5": {
+    "consignas": "3cadb80b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 6369,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 12369,
+    "parsea": true,
+    "elementos": 171,
+    "textos": [],
+    "colores": 63,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 3,
+      "stop": 32,
+      "linearGradient": 8,
+      "path": 36,
+      "clipPath": 1,
+      "use": 12,
+      "g": 18,
+      "circle": 54,
+      "rect": 1,
+      "polygon": 1,
+      "line": 3,
+      "ellipse": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gemini-helium",
+    "motivo_fin": "stop",
+    "tokens_salida": 238
+  }
+}

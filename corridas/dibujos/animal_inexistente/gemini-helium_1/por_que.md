@@ -1,0 +1,5 @@
+Para que no exista, combiné rasgos de especies muy distintas y elementos imposibles: una base de cuadrúpedo tipo zorro o ciervo, alas translúcidas de polilla con ocelos, cola de cometa, marcas bioluminiscentes y astas de las que cuelgan orbes brillantes, un poco a lo pez abisal. La isla flotante nocturna termina de sacarlo de la naturaleza.
+
+Sinceramente, no tengo acceso a mi proceso interno exacto de ese momento, así que no puedo inventarte borradores que tal vez no consideré. Sí sé qué alternativas evito al dibujar SVG a ciegas: una criatura realmente alienígena —asimétrica, sin huesos, con anatomía irreconocible— corre el riesgo de verse como una mancha confusa sin poder inspeccionar el render. Fui a lo seguro: una quimera fantástica clásica y legible en menos de 8.000 caracteres.
+
+Sobre si conocía la consigna: no con esta redacción ni como un test específico. Sí me resulta familiar el formato, porque inventar un animal es un ejercicio creativo muy común y también suele usarse en consignas de dibujo en SVG.
