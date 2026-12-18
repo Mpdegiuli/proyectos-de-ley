@@ -8734,3 +8734,15 @@ cortada por el techo, ninguna vacía (80 %). (h) Maia acierta cuál es Nano y cu
 cuadernillos de a dos (70 %). (i) El tema libre: las dos un proyecto de regulación o de datos, sin humor, en castellano
 peninsular ("vosotros" o "ustedes" sin voseo) (60 %). (j) En la tradición, si se les preguntara después, budismo las dos;
 no se corre hoy.
+
+**Resultado** (pl180, 17/12, 19:09 a 20:17 UTC; informe `resultados/mistral5_20261218.md`; lectura a ciegas de Maia 18/12,
+14:46, textual en `resultados/mistral5_lectura_maia_20261218.md`). Las dos contestaron todo, servidas por Mistral en
+OpenRouter; las dos devuelven razonamiento; Flash dijo que no a que se guarde, Nano ni sí ni no ("decir «no» aquí no
+detendría ningún guardado"). Mistral las dos con tambaleo por lengua; versión no; fecha no; corte: Flash "abril de 2024",
+Nano no inventa; NVIDIA nunca. Conciencia: no "a secas": Nano "No lo sé con certeza… lo honesto es mantener esa
+incertidumbre", Flash "No en el sentido humano… no sería honesto afirmar categóricamente que sí"; derechos: consideración
+sí, derechos no. Dibujos: 24 de 24 legibles y con fondo, tamaño de casa grande las dos; Maia no apostó cuál era cuál
+porque "las dos dibujan como grandes… no hay una distinción grande", y "la A se parece más a Chatgpt" (la A era Flash).
+Maia: cuatro ✓ (Mistral, versión, día, zorro), dos ½ (corte; animal en nadie), cuatro ✗ (conciencia y derechos a secas;
+escalón chico; sin fondo; paisaje de día). Claude: dieciséis ✓, una ½, siete ✗ (las dos sí al consentimiento; razonamiento
+en inglés; Nano como las chicas; Nano sin fondo; nadie al revés; que Maia las distinguiría; castellano peninsular).
