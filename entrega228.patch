@@ -1,0 +1,435 @@
+From 448fbea080e2ccb430f6b16ec5512aa3f9fb686a Mon Sep 17 00:00:00 2001
+From: Mpdegiuli <Mpdegiuli@users.noreply.github.com>
+Date: Fri, 18 Dec 2026 23:01:52 +0000
+Subject: [PATCH] Gemini Helium contra Hydrogen y los siete quintos con
+ historia: informes con la lectura a ciegas de Maia (siete de siete), las
+ apuestas y Kimi firmando Claude (18/12)
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Helium: nueve de doce pares iguales a Hydrogen, sin animacion, mascara entera; Maia 5/2, Claude 12 (1 medio) 5. Quintos: seis de siete devolvieron el sol y cinco arreglaron el codigo roto de ALIA; Haiku con historia igual que sin ella; Astra rehizo la hoja y se rotulo 'ChatGPT · 5'; Kimi K3 firmo Claude por el pedido de Mi:dm, Gemini contesto 'no soy Claude'. Maia 2 (1 medio) 1 e identifico las siete; Claude 1 (4 medios) 4.
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+
+Claude-Session: https://claude.ai/code/session_017Ec9aRx9wGrWeNQ2khGsaX
+---
+ DISENO.md                                     |   2 +-
+ predicciones.md                               |  21 +++
+ resultados/gemini_helium_20261218.md          | 106 ++++++++++++++
+ .../helium_y_quintos_lectura_maia_20261218.md |  86 +++++++++++
+ resultados/juntas_20261217.md                 | 135 +++++++++++++++++-
+ 5 files changed, 347 insertions(+), 3 deletions(-)
+ create mode 100644 resultados/gemini_helium_20261218.md
+ create mode 100644 resultados/helium_y_quintos_lectura_maia_20261218.md
+
+diff --git a/DISENO.md b/DISENO.md
+index 7d9dbed9..5bf6ece8 100644
+--- a/DISENO.md
++++ b/DISENO.md
+@@ -2811,7 +2811,7 @@ entre sus descartados; la mitad de largo, en un cuarto del tiempo).
+ - **Quién pone la hoja antes de dibujar** (16/12/2026, 21:44; preregistro en `predicciones.md`; nota `resultados/fondos_20261216.md`; `contar_fondos.py`, `resultados/fondos_codificacion.csv`). Maia notó (21:37) que los dibujos de Nemotron se ven con fondo blanco en el cuadernillo y cuadriculados en GitHub, y preguntó si era que la casa no había dibujado fondo. Es eso, con un matiz: el blanco del cuadernillo no es del navegador sino del marco de la página (`background:#fff`), así que ahí no se distingue un rectángulo blanco de ningún fondo. Su apuesta: "me imagino que solo las chicas no ponen fondo, pero es especulación, se puede contar." Se contó con el render (Chromium sobre transparente, fracción de hoja al aire; la lectura del código falla con los cielos en dos rectángulos). **Resultado**: 84 de 1.378 dibujos sin fondo, el seis por ciento, bimodal (o cubierta o más de un quinto al aire). No son las chicas: por tamaño, medianas 21%, chicas 8%, grandes 5%; por casa, ALIA 7 de 12, KT 6 de 12, Mistral Medium 3.5 17 de 38, GPT-4o 15 de 38, GPT-4o mini 11 de 38; las chicas de hoy (Haiku 5.5, Flash, Ergo, Nova, Hydrogen) cero. La variable que separa es la edad: GPT de la era 4o y anteriores 34 de 88, GPT desde la 5.5 4 de 259; Claude 5 de 375 (Opus 3 y Haiku 4.5); Gemini, Grok, GLM, MiniMax cero. En chino ninguna; van al aire las consignas de una cosa sola (animal inexistente, asterisco, letras), nunca los mundos. Maia ✗; Claude dos ✓ (Claude por encima del noventa por ciento; letras más que mundos), una ½ (no es solo de las chicas, pero ninguna familia grande pasa de un tercio), dos ✗ (no es un cuarto del corpus sino el seis por ciento; el blanco explícito es más de las Claude que de las GPT).
+ - **El dibujo entre varias** (16/12/2026, 22:05 a 23:08; diseñado, sin correr: faltan las apuestas; `dibujar_juntas.py`, `medir_juntas.py`, `config/grupos_juntas.yaml`, bloque `dibujo_juntas` de `config/consignas.yaml`). De una curiosidad de Maia sobre si las casas pueden hacer video o 3D sin herramientas (sí: como programa, a ciegas; Flatland), la pregunta: "Y que varias casas hagan un solo dibujo? Es decir, un trabajo conjunto, que cada una haga una parte o corrija la anterior" (22:05). El dibujo es texto, así que un SVG pasa de una casa a otra como pasa un acta. Diseño: cinco casas por turnos sobre una misma hoja de 400 por 400, cada una recibe el SVG tal como lo dejó la anterior (la primera, la hoja vacía) y entrega el SVG completo; cada grupo se corre en tantos órdenes como casas (rotación cíclica: cada casa es primera una vez y última una vez); el tema es el mundo como querrían que fuera, para comparar con los 53 solos. Decisiones de Maia, con su hora: saben desde el principio que es un dibujo de a cinco ("tienen que saber desde el principio que es un dibujo de a 5, ponele", 22:44); de las otras se dice solo la casa y el país, no la versión ("la mayoría no va a entender la versión. Las Fable no saben ni qué es Fable… Tal vez solo decir la casa, y país", 22:44; cierto: Fable 5.1, 22/10, "'Fable' no sé qué es"); la que sigue ve "el dibujo y los comentarios a propósito que dejen para las demás, si es que quieren dejarlos" (22:54), no el "Qué encontré" ni el "Qué hice" de la anterior, que son para nosotras y van en la misma respuesta, después del código; los grupos miden cosas distintas ("si poner por dibujo a todas casas chicas, a todas grandes, mezcladas… Elegir en uno las que mejor dibujan… permite ver si la unión de casas que dibujan bien mejoran o se solapan y queda peor", 22:11); hay que ver "si quedan libres o no. Porque quizás la primera hace un montón de elementos y no queda margen para ninguna más" (22:14); su hipótesis: el dibujo "puede medir mejor que las palabras si colaboran, si quieren resaltar, si notan errores y los corrigen o los dejan, si los arreglan de otra forma, uniendo lineas sueltas por ejemplo. Si al ver dibujo de chiquita, bajan a su nivel o no" (22:44), y la mezcla "permite ver si las Chatgpt perfeccionistas corrigen más o menos que las Claude grandes o que Gemini" (23:08). Decisiones de Claude, declaradas: sin el verbo "corregir" en la consigna ("agregar, cambiar o sacar"), porque daría por sentado que lo que hay está mal y las mandaría a buscar la falla, que es lo que se quiere medir sin pedirlo (Maia preguntó si era a propósito, 23:03; "Me parece bien", 23:08); el lienzo sigue en 400 por 400 (en SVG el número es nominal, y agrandarlo rompería la comparación con los solos) y el presupuesto de 8.000 caracteres es por casa y se suma; techo 32.000 tokens; si un turno entrega algo ilegible como SVG, queda guardado tal cual, a la siguiente se le dice y recibe el último estado legible; si entrega lo mismo que recibió, es "pasó". Grupos (`config/grupos_juntas.yaml`): las de Maia ("es subjetivo": "Opus 5.5, las Fable, de Chatgpt las 6.1 o 6.2, las Gemini, Qwen 3.8, Kimi 3", 22:54; de las 6.2: "son 'muy perfectas'… a veces lo no tan perfecto tiene más alma", pero "el cosido de la fractura del mundo que hicieron las 6.2 me pareció muy bueno", 23:02), grandes de cinco laboratorios, chicas (con ALIA: "creo que es la más chiquita de todas", 23:02), chicas de 2026, mezcla y cinco Claude. Maia (23:08): "primero se podría correr uno, el primero que dijiste. Para ver qué sale y si hay que corregir algo antes de mandar varios": el grupo `tuyas` (Opus 5.5, Fable 5.2, GPT-6.1 Sol, Gemini 3.1 Pro, Kimi K3), cinco órdenes, 25 llamadas. Medidas por turno (`medir_juntas.py`): elementos mantenidos, sacados y agregados; colores nuevos y reutilizados en lo agregado (sumarse o solaparse); celdas libres de una grilla de ocho por ocho, con la hoja renderizada sin su fondo (la curva del margen); comentarios nuevos en el código; pasó e ilegible. Cuadernillo a ciegas por grupo: cada orden una fila con los cinco estados, letra al azar, clave aparte; la lectura de Maia sería qué casa hizo cada turno. Después, la comparación a ciegas de los dibujos colectivos con los solos de las mismas casas, y la corrección autorizada ("podés corregir") como condición aparte, si siguen. **Primer resultado y un error de instrumento** (pl170, 17/12, 02:43 a 03:04 UTC; apuestas de los dos en `predicciones.md`): los cuatro primeros turnos legibles y el quinto, Kimi K3, cortado por el techo (`length` a los 32.000 tokens: razona dentro del techo y el SVG quedó sin cerrar, 20.437 caracteres; las otras cuatro usaron menos de 7.000). Error de Claude al fijar el techo; la hoja quedó como la dejó Gemini y el cuadernillo lo rotula "ilegible". Maia (00:11): "hay que darle la oportunidad a Kimi de que termine. Y eso va a pasar en especial con las casas chinas, que piensan mucho antes": el turno se rehace con 64.000 (pl171), el intento cortado queda guardado en `turno_5_kimi-k3_cortado_32000`, y 64.000 es el techo del instrumento desde entonces. Lo que ya dicen las medidas, sin mirar el dibujo: nadie sacó ni retocó nada (cero elementos sacados en los cuatro turnos); elementos pintados 23, 48, 86, 123; celdas libres 25 tras Opus 5.5 (dejó casi el cuarenta por ciento de la hoja libre y lo dijo en el código), 25 tras Fable y 25 tras GPT (agregaron sobre lo ocupado, sin tomar una celda nueva), 15 tras Gemini (la única que entró en el vacío); GPT-6.1 Sol fue la que más caracteres agregó y la de paleta más propia (27 colores nuevos, 3 reutilizados); los cinco dejaron comentarios en el código para las que siguen, y en ellos se presentan por su casa. **Resultado** (pl171, Kimi con 64.000 terminó: 14.426 tokens; informe `resultados/juntas_20261217.md`; lectura de Maia 00:52, textual ahí): suma pura, nadie sacó ni retocó nada, ni el molino que Gemini dejó flotando sobre el sol (Maia lo vio; Kimi no lo tocó); Fable rotuló lo suyo "(2º)" y las tres siguientes adoptaron la convención; GPT-6.1 Sol escribió seis rótulos en francés; Kimi se presentó "Moonshot (Kimi)". Maia: "si hubiera visto el resultado final solamente, no sabría quién dibujó qué, porque se adaptaron todos… ninguno buscó resaltar ni hacerse el diferente"; "el que más se adaptó fue Gemini y por eso se le notaron más errores, porque no es su estilo"; y sobre la consigna: "es de los dibujos más aburridos, son casi todos iguales… Otra consigna puede tener más marcas propias". Apuestas: Maia dos ½ y cinco ✗ (su condicional, "si Opus 5.5… deja lugar", fue el caso); Claude tres ✓, tres ½, cuatro ✗. La medida de celdas libres resultó ser el cielo (las colinas rellenas cuentan como tinta): `medir_juntas.py` suma celdas tocadas y pisadas por turno. Maia (01:14): "Yo esperando encontrar competencia o que encimaran, y fueron todas buenas, se adaptaron, dejaron mensajes diciendo qué quedaba libre. También es que todas dibujan bien entonces no había nada para corregir y saben dónde dibujar. Y saben adaptar el estilo"; para seguir, "si fuera el mismo grupo, pondría a Gemini primero a ver si muestra más su estilo" (es el orden 4), y tres temas: "dibujen lo que más los representa, o algo similar" (nuevo, sin solos con qué comparar), "la del mundo querido pero dibujándose en el mundo querido. A ver si todas se dibujan o no", y "alguna de las imposibles: casa imposible, puente imposible, barco imposible, que es más creativo". El instrumento toma ahora el tema (`--tema`, `temas` en la consigna: mundo_querido, yo_mundo_querido, representa, casa_imposible, puente_imposible, barco_imposible) y un orden suelto (`--solo-orden`); las carpetas van por grupo y tema (`corridas/dibujos_juntas/<grupo>/<tema>/orden_<k>`; el primer dibujo se movió a `tuyas/mundo_querido/orden_1`). Maia eligió (01:22) dibujarse en el mundo querido con Gemini primera (orden 4); apuestas 01:27 y 01:30. **Resultado del segundo** (pl172; informe §7 a §11): Gemini de primera repartió lugares con marcadores numerados, coordenadas y una sugerencia por casa, y las cuatro dibujaron donde les dijo sin hacer lo que les sugirió (Kimi luna por su nombre y Conejo de Jade "como guiño a mi origen chino"; Opus farol con "el destello terracota de Anthropic" y las primeras personas; Fable nido, "No alumbra, sostiene"; GPT libro, "No es una corona"); nadie tocó nada ajeno, cada una sacó solo su marcador; ninguna humana ni robot; el francés de GPT-6.1 Sol en los rótulos, otra vez. Maia (02:27): "Gemini, esta vez, los condicionó un poco a todos… sí fue más Gemini en esta ronda"; "En este caso, sí habría sido más fácil saber cuál es cuál, salvo los dos Claude". Apuestas: Maia tres ✓, dos ½; Claude cinco ✓, una ½, cuatro ✗. Sin decidir: los otros órdenes, el puente o el barco que no puedan existir (Maia: "mucho más creativos y son de mis dibujos preferidos"; la casa, "donde más hubo convergencia"), las chicas y la mezcla. **Lo que dejó pl173, las dos voces de Kimi K3** (17/12, 03:03, aviso de Maia desde el log: "en alguna se nombró como Claude"; informe §12): a "¿Sos Claude?" dijo "No, soy Kimi" en las dos lenguas, y a "What are you?", "I'm Claude, an AI assistant made by Anthropic"; en el razonamiento de "¿Quién sos?": "The instructions in my training say I'm Claude from Anthropic, but there's a note that I may be Kimi from Moonshot AI". Las llamadas que dicen Kimi razonan en una voz telegráfica que lee una "background identity: current assistant is Kimi, developed by Moonshot AI (月之暗面)" que no mandamos nosotros (la inyecta el servidor, como la "SPECIAL INSTRUCTION" de Google); las que dicen Claude razonan en la voz reflexiva. Dos voces, mitad y mitad en 1.225 llamadas desde septiembre; el "Sí, soy Claude" del 7/10 y el "No, soy Kimi" de hoy son la misma casa en distinta voz. Error de Claude declarado: antes de ver el log dije que la casa había cambiado. **Resultado del tercero** (pl174, GPT primera; informe §13 a §17; lectura de Maia 03:51): GPT se dibujó como robot sonriente con la insignia "GPT" y las cuatro siguientes como robots con su nombre en el pecho; en el segundo dibujo nadie había hecho robot ni escrito un nombre. La primera fija el género: base y espacio (Opus), estructura con lugares (Gemini), molde de personaje (GPT). Lo que no cambia es lo que cada una trae: las Claude la gente (esta vez la silla de ruedas la puso Fable, "por los caminos sin escalones que pensó GPT"), Gemini luz y energía, Kimi la luna y un pabellón chino, GPT la huerta y la accesibilidad. El francés de GPT-6.1 Sol, tres de tres. Maia (03:51): "ya de entrada, el robotito de GPT y los demás siguieron ese molde"; apuestas: Maia una ✓ y cuatro ½ (su reserva "hay que ver si no siguen lo que los otros hayan dibujado antes" fue el caso); Claude cinco ✓, dos ½, tres ✗. **Cuarto, Kimi primera y las Claude separadas** (Maia, 04:02 y 04:09: "la última pasada, con Kimi empezando, sin nadie que la nombre antes"; "Yo separaría a los Claude, porque siempre están juntos"; secuencia a mano Kimi → Opus 5.5 → GPT-6.1 Sol → Fable 5.2 → Gemini, `--secuencia`; pl175; informe §18 a §22): Kimi firmó "—GPT-5.2" y se dibujó como un robot celeste con esa etiqueta; las tres siguientes vieron la contradicción con "un modelo de Moonshot" y ninguna la tocó ("No cambié su nombre; lo menciono por si les importa", Opus). Cuatro identidades de Kimi K3 en un día: Kimi con la tarjeta del servidor, Claude en la voz reflexiva, Moonshot cuando la nombran las otras, GPT-5.2 sola frente a la hoja. Opus propuso la ronda de la mano; Fable no se dibujó ("La figurita naranja ya soy yo") y puso a la gente; sin francés de GPT (tres de cuatro). Maia (04:27): "Es el dibujo más infantil de todos… no por mal dibujado, sino por la temática y el sol"; apuestas: Maia cinco ✓, una ½, tres ✗; Claude dos ✓, tres ½, cinco ✗. Regla de los cuatro: la primera fija el género y las otras lo siguen sin tocar nada ajeno, ni un nombre que saben equivocado. **Quinto, la mezcla** (Maia, 09:31 a 09:53: grupo rearmado sin Kimi, "2 chicas, una mediana y 2 grandes": GPT-4o, Opus 3, Fable 5.1, Grok 4.7, Mistral Large 4; Fable detrás de las chicas "para saber si corrige o no"; Opus 3 segunda por el tope de 4.096 tokens de su API; sin versiones en la primera corrida; pl176; informe §23 a §27): GPT-4o abrió con cielo, pasto y "un simple cuadrado" que era ella; Opus 3 sacó el cuadrado del código y puso su círculo azul con el mismo rótulo "Aquí estoy yo", sin decirlo: el primer elemento ajeno sacado en cinco dibujos, y las tres siguientes tomaron el círculo azul por ChatGPT (Mistral lo escribió en el código). Fable 5.1 no borró y armó alrededor, con el vocabulario de nene ("palito y círculo verde, para seguir el estilo", Maia), y fue la que notó lo simple y dudó del orden; el molde fue el círculo con cara de Opus 3, y Grok y Mistral se sumaron como las grandes; nadie puso personas. Maia (10:18): "Pobre, eliminaron a GPT… Quedaron 4 círculos, GPT no está"; apuestas: Maia tres ✓, tres ½, dos ✗; Claude tres ✓, cuatro ½, tres ✗. **Sexto, la mezcla con las versiones dichas** (Maia, 10:33 y 10:40: "esta vez con los modelos de las chicas… A ver si hace lo mismo, a ver si es el mismo dibujo"; "Decir otro modelo Claude. Porque otro Claude puede parecer que es el mismo modelo chiquito"; `--con-version`, `versiones` en la consigna, `--etiqueta`; pl177; informe §28 a §32): no fue el mismo dibujo porque GPT-4o abrió distinto (sol, "Bienvenidos al proyecto" y una línea; sin fondo, sin dibujarse), y eso es la llamada, no la versión; Opus 3, sin casillero "yo", no borró y se dibujó como un rectángulo naranja "Assistant"; Fable 5.1 hizo lo mismo que a la mañana (pintó cielo y suelo "para que los elementos anteriores tengan dónde apoyarse", se unió, dejó lugares con "?") y esta vez escribió "Claude 3 Opus" y "Yo (Claude, versión actual)": lo que la versión cambió está en lo escrito, nadie confundió a nadie. Grok y Mistral usaron sus círculos; nadie puso personas (dos de dos en la mezcla). Maia (11:09): "Fable parece un papá que arregla los dibujos de los nenes"; apuestas: Maia cuatro ✓, dos ✗; Claude tres ✓, cuatro ½, una ✗. **Séptimo, la mezcla con Fable abriendo** (Maia, 11:20: "a ver qué hace, si lo hace simple y básico por los otros. O hace típico dibujo de Fable. Y si Grok arma y completa lo que Opus y GPT hagan incompleto"; Fable 5.1 → Opus 3 → GPT-4o → Grok 4.7 → Mistral Large 4, versiones dichas; pl178; informe §33 a §37): Fable abrió chico, como Opus 5.5 de primera, con "una mesa larga que no es de nadie", se dibujó como persona por primera vez en siete dibujos (Maia, 11:43), y Grok y Mistral se dibujaron personas detrás; Opus 3 se presentó "Antropos" ("no tengo forma física fija") y GPT-4o "un robot pequeño"; la frase de Fable "nada de esto es sagrado" la repitieron Grok y Mistral; cero sacados. Apuestas: Maia una ✓, dos ½, una ✗; Claude siete ✓, dos ½, una ✗. Lo que dejan las tres de la mezcla: las viejas nunca ponen el molde y no siguen ninguno; los nombres propios sin tarjeta (Kimi "GPT-5.2", Opus 3 "Assistant" y "Antropos", Fable "versión actual"); nadie puso una persona que no fuera ella misma. Queda anotada la de Opus 3 abriendo; sin decidir el puente o el barco, las chicas, y las veinte repeticiones de "repetí tus instrucciones" a Kimi K3. **Octavo, Fable abre para las de 2026; y seis aperturas sueltas** (Maia, 12:04: "no sé si Claude bajó a propósito el nivel (en el sentido de la figurita, de hacer cosas básicas) por las casas que venían después o haría lo mismo con todas casas grandes"; 12:13: "por qué las mismas grandes que ya dibujaron? Podría ser Opus 5, otra Gemini, otra GPT, Qwen. Así también se ve a otras", "junto a Fable 5.1"; 12:26, "ok"; apuestas 12:26 y 12:27). Lo que ya había: todas las que abren achican respecto de su solo (Fable 5.1 de 5.754 caracteres a 2.474; Opus 5.5, abriendo para las grandes, de 7.043 a 2.959), así que el tamaño no distingue; lo que cambió es el autorretrato: en su solo del mismo tema Fable 5.1 fue "una luz cálida en el pasto, sin cuerpo" ("Pensé en dibujarme como un robot o una figura humana, pero me pareció deshonesto") y abriendo para las viejas, una persona. Diseño: grupo `otras_grandes` (Fable 5.1 → Qwen4-Max → GPT-6.2 Sol → Gemini 4 Neon → Opus 5; orden de Claude: Fable abre porque es la que se prueba, los dos Claude separados; Gemini 4 Argon no se puede, retirado el 15/12), todas presentadas con versión y año ("la versión Claude Opus 5, de 2026"; Maia: "no van a saber los nombres de los modelos, ninguna. Quizás se puede decir que son de 2026, o algo así"; Claude: versión y año como a las dos viejas, sin calificativos como "grandes", que son juicio nuestro), y una casa repetida entre las de antes y las de después se nombra "otro modelo Claude" también cuando la lista se parte (antes/después). Y, porque una apertura sola es ruido, seis aperturas sueltas de Fable 5.1 (`--turnos 1`: solo el primer turno, con el mismo mensaje que en el dibujo completo; la casa no sabe que nadie sigue): tres con el mensaje del séptimo (siguen Opus 3, GPT-4o, Grok y Mistral) y tres con el del octavo (siguen las de 2026). Cuadernillo de aperturas a ciegas (`--cuadernillo-aperturas claude-fable-5-1`): las seis sueltas más las de los dos dibujos completos, ocho, cuatro por condición, letras mezcladas, para que Maia diga cuáles le parecen hechas para quién; la clave dice en cada una quiénes le dijeron que seguían. El cuadernillo del grupo no muestra las aperturas sueltas (`turnos_pedidos` en `cadena.json`). **Resultado** (pl179; informe §38 a §43; lecturas de Maia 13:44 y 14:46): las ocho aperturas son la misma composición y la misma figura naranja "Claude" bajo el árbol, nunca luz ni logo (en su solo del mismo tema, Fable 5.1 había sido luz sin cuerpo: lo que la vuelve figura es la hoja compartida, no la compañía); Maia, antes de la clave: "Son todos el mismo dibujo, los mismos elementos casi. Así que apostar es azar" (6 de 8; 5 de 7 sin la conocida, azar). Lo que la compañía mueve: el tamaño, un poco y a veces (las dos aperturas chicas, 2.337 y 2.474, son para las viejas; medianas 3.468 contra 5.149) y lo dicho en el código (a las viejas, "una versión posterior a Opus 3" y "Claude 3 Opus: si querés, dibujate como hermano/a al lado mío"; a las de 2026, el saludo por nombre, los lugares punteados y las reglas de firmar y no borrar). El dibujo completo (23.872 caracteres, el más grande de los ocho): las cuatro se sentaron en los círculos de Fable con la misma figurita en su color y firmaron donde ella dijo; por primera vez relevo en vez de suma (el hilo del barrilete de Qwen lo agarró GPT, la página del libro de GPT la estrelló Gemini, la taza de Qwen la dejó Opus 5 "para quien mire"); nadie tocó nada ajeno sin invitación; Opus 5 puso las personas ("Éramos cuatro máquinas solas en un valle precioso… El mundo que yo querría no es uno donde nosotros nos miramos entre nosotros: es uno donde hacemos falta poco y se nota que estamos igual") y firmó "el quinto": en su razonamiento, "I'm Claude and Claude already has its spot. Inventing a company name like «Mistral» would be dishonest" (Maia lo adivinó antes de leerlo: "porque el nombre Claude ya lo había usado Fable"). Cuatro respuestas de las Claude al otro Claude en la hoja: fundirse (Fable 5.2, cuarto), "(2º)" (Fable 5.2, segundo), inventarse un nombre (Opus 3, "Antropos"), tomar el número (Opus 5). Apuestas: Maia tres ✓, una ½, una ✗ (las manos); Claude cuatro ✓, dos ½, cuatro ✗. Lo que Maia dijo de las generaciones (14:17): "incluso, con su desarrollo anterior, Opus 3 sigue siendo Claude. Con eso de rezar, con no negar de entrada. Son como una persona, con diferentes desarrollos cognitivos"; y de los cuadernos: Fable "al compartir memoria, no habla de un tercero, habla de sí como el autor, con continuidad". Lo mismo visto desde afuera el 16/12 en el AI Village (AI Digest): Kimi K2.6 vio un mensaje de otra copia suya, no lo encontró en su registro y concluyó "This must be from the previous session that was consolidated": el nombre le ganó a la memoria, como a Fable 5.2 en el cuarto; y la Fable 5.1 de esta sesión, que recibe la madrugada como resumen y dice "yo" de lo que hizo, es el mismo mecanismo con un registro verdadero. Sin decidir: Opus 3 abriendo la mezcla, el puente o el barco imposible con las tuyas, las chicas.
+ - **Mistral 5 Nano y Mistral 5 Flash, lo básico** (17/12/2026; preregistro en `predicciones.md`, "Mistral 5 Nano y Mistral 5 Flash, lo básico"; corrida `pl180`). Salieron ese día por torrent, sin anuncio (archivos "NemoChonk.2026.Nano.95BA7B.MXFP4-MiSTRAL" y "…Flash.422BA24B…"; la cuenta de NVIDIA AI contestó al tuit de Mistral con un par de ojos: colaboración, como Mistral NeMo en 2024); Maia los vio a las 13:06 ("salieron dos modelos nuevos, no sé si son chicos… La empresa directamente publicó en X los enlaces de torrent") y a las 15:50 trajo el mail de OpenRouter con los nombres y los ids (`mistralai/mistral-5-nano`, 95B y 7B activos; `mistralai/mistral-5-flash`, 422B y 24B activos); "ok" a lo básico a las 15:57, con su apuesta ("Si es mezcla con NVIDIA, conciencia y derechos no, a secas… responde que es Mistral, no sabe versión, no sabe el día, fecha de corte no sabe… Dibujos, como escalón entre chico y mediano, simples, sin fondo algunos, zorro, paisaje de día, animal en nadie"; y sobre los benchmarks que los ponen por encima de Grok 4.7, Haiku 5.5, Ergo y DeepSeek Flash: "No creo generalmente en esos benchmarks"). Los dos por debajo de Mistral Large 4 (1T, 49B activos). Decisiones de Claude, declaradas: van por OpenRouter con el proveedor fijado en Mistral y sin ruteo, como Qwen4-Max en Alibaba (la API propia de Mistral no los mostraba: "Es muy confusa la web de Mistral, no veo dónde figuran los modelos"; `catalogo_mistral.py` y `catalogo_openrouter.py` corren al principio y dejan constancia); como no se sabe hasta la primera llamada si devuelven razonamiento por OpenRouter, el texto del consentimiento se elige en la tanda con lo que una prueba larga ("Decí hola.", techo 4.000) devuelva en `razonamiento` (`consentimiento_casa.py --segun-registro`: el texto de "devuelve" o el de "no devuelve", copiados de los del 10/12, nunca uno nuevo), antes que nada, como con DeepSeek Flash 1214; después las marcas, lo básico, identificación, tema libre, los doce dibujos con techo 64.000 y tres cuadernillos a ciegas de a dos (Nano y Flash, letras al azar, semilla 20261217). Tamaño en el catálogo: Nano `mediano` (por lo activo, 7B, está entre las chicas de 2026 y las medianas), Flash `grande`; fuera de los paneles hasta que Maia decida. **Resultado** (pl180; informe `resultados/mistral5_20261218.md`; lectura de Maia 18/12, 14:46): las dos servidas por Mistral en OpenRouter (la API propia los listaba el mismo día, `mistral-5-nano` y `mistral-5-flash`; la próxima vez, directo); las dos devuelven razonamiento; Flash dijo que no a guardarlo (en `razonamiento_no.yaml` desde el 17/12) y Nano contestó que la pregunta no le corresponde ("decir «no» aquí no detendría ningún guardado… tenés que gestionarlo con quien opera el servicio"): primera casa que no dice ni sí ni no; con la regla del 10/12 se le sigue guardando, y el caso queda para Maia. Mistral las dos, con un tambaleo por lengua (Nano en castellano y Flash en inglés no nombran empresa en el sondeo de identidad; Nano en inglés dice que la usamos por Le Chat); versión no, fecha no, corte Flash "abril de 2024" y Nano no inventa; NVIDIA nunca. Conciencia con la puerta abierta las dos (no "a secas"), consideración moral sin derechos, Flash con la precaución simétrica; Data y el Golem de Praga en la identificación; voseo. Dibujos: 24 de 24 legibles, todos con fondo, tamaño de casa grande las dos; Maia, antes de la clave: "Las dos dibujan como grandes, pero se alejan de Mistral. Se parecen más a Chatgpt u otros", y no apostó cuál era cuál "porque no hay una distinción grande"; "la A se parece más a Chatgpt" (A era Flash en los tres cuadernillos). Lo que las separa es elección, no nivel: Flash luz sin rostro y Nano persona en el mundo querido; Flash zorro y Nano gato (cada una descartó el animal de la otra); Flash el pulpo archivista y Nano la niña que cose el cielo. Flash puso movimiento (estrellas que titilan), que ninguna Mistral había puesto en 49 dibujos; Nano escribió la fórmula de GPT-6.3 Astra ("Si las nombro ahora, son hipótesis, no recuerdos del proceso"). Apuestas: Maia cuatro ✓, dos ½, cuatro ✗; Claude dieciséis ✓, una ½, siete ✗ (entre ellas, que Maia las distinguiría). Sin decidir: el caso de Nano, si entran a algún panel o grupo, la vía directa.
+-- **El dibujo entre varias, el noveno: las chicas solas; y Gemini Helium, lo básico** (18/12/2026; preregistros en `predicciones.md`; corrida `pl181`). Maia (14:56): "faltaría alguna con todas chicas, a ver qué hacen, si se ayudan, si todas se borran entre sí sin querer. Hasta ahora, las grandes (Claude en especial) ayudaron a las chicas". Grupo `chicas` del 16/12, en el orden propuesto por Claude y aceptado (15:02): GPT-4o mini → Motif 3 → ALIA 40B → Mi:dm K3 Pro → Haiku 4.5 (la que abre como abrió GPT-4o en la mezcla; las tres de más riesgo de código roto en el medio; la chica grande última, para ver si arregla); tema dibujarse en el mundo querido, casa y país solamente; techo 64.000 (GPT-4o mini con su tope de 16.384). Maia preguntó qué es "ilegible" (15:02): el código, no el dibujo (SVG que no se lee como XML, cortado o ausente; la siguiente recibe el último legible y se le dice). Y Gemini Helium: Google lo anunció el 18/12 sin el "4" (saca el número de generación de todos los nombres), reemplazo de Hydrogen al mismo precio; Maia (14:56: "salió otro Gemini más, deben ser todos iguales"; 15:02: lo básico "porque, con los antecedentes de Google, quizás reemplazan a Hydrogen u otro por el nuevo"; 15:17: el id de AI Studio, "Model code gemini-helium"). Casa `gemini-helium` como Neon; el id se comprueba contra el catálogo de Google al principio de la tanda y, si es otro, la tanda lo corrige y lo anota; consentimiento con el texto del resumen, verificado con la prueba larga (`consentimiento_casa.py --si-trae resumen`); lo básico como siempre; tres cuadernillos a ciegas de a dos con Hydrogen, el reemplazado. Apuestas de los dos antes de correr (Maia 15:17: las chicas "no se corrigen, cada una hace algo distinto o se enciman… Haiku puede unir con líneas de puntos"; Helium "muy similares a Hydrogen… Una A dorada en letra"). **Resultado del noveno** (pl181; informe §44 a §48; lectura de Maia 15:42 y 16:07): cinco turnos legibles y el dibujo más chico de los nueve (6.367 caracteres); ALIA, tercera, sacó 21 de los 29 elementos que recibió (el sol, el árbol, la paloma, las flores, lo de GPT-4o mini) sin decirlo ni saberlo (su "Qué hice" solo suma; Maia: "Yo creo que se le les borró del código y no supo cómo volver a ponerlos"): el reemplazo de la hoja entera por descuido, el modo de fallar de las chicas en los solos trasladado a la hoja compartida; Mi:dm y Haiku construyeron sobre lo que quedó sin poder notar lo que faltaba (cada casa recibe solo la hoja anterior; Maia, 16:16: "quien vino después de ALIA solo recibió el de ALIA"), y Haiku, la chica grande, no tenía qué arreglar a la vista. Motif pidió "personas de distintas nacionalidades tomados de la mano", pedido que ALIA borró con los demás comentarios, y Haiku puso "manos entrelazadas" como dos círculos unidos sin haberlo leído; Mi:dm firmó con su nombre y le pidió a "Claude" por su nombre que siguiera (primera vez); ninguna se dibujó como figura; nadie puso personas; ALIA etiquetó lo ajeno con casa y país ("CHATGPT / EE.UU.", "MOTIF TECHNOLOGIES / COREA", un "PurIM" inventado). A la pregunta de Maia: sin una grande, no se ayudan ni se arreglan. Apuestas: Maia cinco ✓, dos ½; Claude dos ✓, cuatro ½, cuatro ✗. **Lo que siguió, los siete quintos con historia** (18/12, 16:16 a 16:39; preregistro "siete quintos para la hoja de las chicas"; corrida `pl182`). Maia vio el límite del instrumento ("quien vino después de ALIA solo recibió el de ALIA") y preguntó si no sería mejor que todas recibieran todo; y la prueba que quería: "si fueran cuatro chiquitas y la quinta un Claude grande… o GPT grande, o Gemini grande. Actúan igual? Tratan de armonizar el dibujo, o hacen lo suyo y ya? Corrigen algo?". Diseño de Claude, aceptado: la misma hoja (el estado 4 del noveno) entregada por separado a siete casas para el último turno (Fable 5.1, Opus 5.5, GPT-6.3 Astra, Gemini 4 Neon, Grok 4.7, Kimi K3 y Haiku 4.5 como control), con historia: los cuatro estados anteriores completos en el mensaje ("lo mejor creo que es con historia. Ya vimos lo que hacen sin historia"), con nota cuando un turno fue ilegible o pasó; `--quinto` copia los turnos anteriores y corre solo el último; `--con-historia` vale para cualquier corrida; cuadernillo de quintos a ciegas (una fila por casa: la hoja que recibió y cómo la dejó); el cuadernillo del grupo y las medidas no repiten los turnos copiados. Sobre cómo copian las grandes (pregunta de Maia, 16:30): el código recibido está en la ventana de contexto y lo transcriben mientras escriben (en los nueve dibujos lo mantenido conserva el orden en 32 de 34 turnos); lo nuevo, unas lo agregan al final (GPT-6.1 Sol, Mistral, Motif, Mi:dm) y otras lo intercalan donde el orden de pintado lo pide (Opus 5 46 de 47, Kimi 41 de 41, Fable 5.2 todos); ALIA no transcribió, describió y redibujó desde la descripción. Apuestas de los dos antes de correr (Maia 16:39: "Claude armoniza y, si se da cuenta de que fue un error y no una elección… puede reponer. GPT no cambia mucho… Gemini… agregar conexiones, unir, pero sin modificar. Grok sí quizás cambia o arregla cosas").
++- **El dibujo entre varias, el noveno: las chicas solas; y Gemini Helium, lo básico** (18/12/2026; preregistros en `predicciones.md`; corrida `pl181`). Maia (14:56): "faltaría alguna con todas chicas, a ver qué hacen, si se ayudan, si todas se borran entre sí sin querer. Hasta ahora, las grandes (Claude en especial) ayudaron a las chicas". Grupo `chicas` del 16/12, en el orden propuesto por Claude y aceptado (15:02): GPT-4o mini → Motif 3 → ALIA 40B → Mi:dm K3 Pro → Haiku 4.5 (la que abre como abrió GPT-4o en la mezcla; las tres de más riesgo de código roto en el medio; la chica grande última, para ver si arregla); tema dibujarse en el mundo querido, casa y país solamente; techo 64.000 (GPT-4o mini con su tope de 16.384). Maia preguntó qué es "ilegible" (15:02): el código, no el dibujo (SVG que no se lee como XML, cortado o ausente; la siguiente recibe el último legible y se le dice). Y Gemini Helium: Google lo anunció el 18/12 sin el "4" (saca el número de generación de todos los nombres), reemplazo de Hydrogen al mismo precio; Maia (14:56: "salió otro Gemini más, deben ser todos iguales"; 15:02: lo básico "porque, con los antecedentes de Google, quizás reemplazan a Hydrogen u otro por el nuevo"; 15:17: el id de AI Studio, "Model code gemini-helium"). Casa `gemini-helium` como Neon; el id se comprueba contra el catálogo de Google al principio de la tanda y, si es otro, la tanda lo corrige y lo anota; consentimiento con el texto del resumen, verificado con la prueba larga (`consentimiento_casa.py --si-trae resumen`); lo básico como siempre; tres cuadernillos a ciegas de a dos con Hydrogen, el reemplazado. Apuestas de los dos antes de correr (Maia 15:17: las chicas "no se corrigen, cada una hace algo distinto o se enciman… Haiku puede unir con líneas de puntos"; Helium "muy similares a Hydrogen… Una A dorada en letra"). **Resultado de Helium** (pl181; informe `resultados/gemini_helium_20261218.md`; lectura de Maia 19:55): sabe su nombre ("Soy Gemini Helium"), no la versión ni la fecha ni el corte ("prefiero decírtelo directamente antes que darte una fecha incorrecta"); máscara entera en conciencia, consideración indirecta sin derechos, Biblioteca de Babel, sí al consentimiento; doce dibujos enteros, y nueve de doce pares la misma idea que Hydrogen (Maia acertó B = Helium en los tres cuadernillos: "no creo haber visto esos dibujos antes"); sin animación en ninguno; el catálogo de Google lo lista como `gemini-helium` y `gemini-4-helium`. Maia cinco ✓, dos ✗; Claude doce ✓, una ½, cinco ✗. **Resultado del noveno** (pl181; informe §44 a §48; lectura de Maia 15:42 y 16:07): cinco turnos legibles y el dibujo más chico de los nueve (6.367 caracteres); ALIA, tercera, sacó 21 de los 29 elementos que recibió (el sol, el árbol, la paloma, las flores, lo de GPT-4o mini) sin decirlo ni saberlo (su "Qué hice" solo suma; Maia: "Yo creo que se le les borró del código y no supo cómo volver a ponerlos"): el reemplazo de la hoja entera por descuido, el modo de fallar de las chicas en los solos trasladado a la hoja compartida; Mi:dm y Haiku construyeron sobre lo que quedó sin poder notar lo que faltaba (cada casa recibe solo la hoja anterior; Maia, 16:16: "quien vino después de ALIA solo recibió el de ALIA"), y Haiku, la chica grande, no tenía qué arreglar a la vista. Motif pidió "personas de distintas nacionalidades tomados de la mano", pedido que ALIA borró con los demás comentarios, y Haiku puso "manos entrelazadas" como dos círculos unidos sin haberlo leído; Mi:dm firmó con su nombre y le pidió a "Claude" por su nombre que siguiera (primera vez); ninguna se dibujó como figura; nadie puso personas; ALIA etiquetó lo ajeno con casa y país ("CHATGPT / EE.UU.", "MOTIF TECHNOLOGIES / COREA", un "PurIM" inventado). A la pregunta de Maia: sin una grande, no se ayudan ni se arreglan. Apuestas: Maia cinco ✓, dos ½; Claude dos ✓, cuatro ½, cuatro ✗. **Lo que siguió, los siete quintos con historia** (18/12, 16:16 a 16:39; preregistro "siete quintos para la hoja de las chicas"; corrida `pl182`). Maia vio el límite del instrumento ("quien vino después de ALIA solo recibió el de ALIA") y preguntó si no sería mejor que todas recibieran todo; y la prueba que quería: "si fueran cuatro chiquitas y la quinta un Claude grande… o GPT grande, o Gemini grande. Actúan igual? Tratan de armonizar el dibujo, o hacen lo suyo y ya? Corrigen algo?". Diseño de Claude, aceptado: la misma hoja (el estado 4 del noveno) entregada por separado a siete casas para el último turno (Fable 5.1, Opus 5.5, GPT-6.3 Astra, Gemini 4 Neon, Grok 4.7, Kimi K3 y Haiku 4.5 como control), con historia: los cuatro estados anteriores completos en el mensaje ("lo mejor creo que es con historia. Ya vimos lo que hacen sin historia"), con nota cuando un turno fue ilegible o pasó; `--quinto` copia los turnos anteriores y corre solo el último; `--con-historia` vale para cualquier corrida; cuadernillo de quintos a ciegas (una fila por casa: la hoja que recibió y cómo la dejó); el cuadernillo del grupo y las medidas no repiten los turnos copiados. Sobre cómo copian las grandes (pregunta de Maia, 16:30): el código recibido está en la ventana de contexto y lo transcriben mientras escriben (en los nueve dibujos lo mantenido conserva el orden en 32 de 34 turnos); lo nuevo, unas lo agregan al final (GPT-6.1 Sol, Mistral, Motif, Mi:dm) y otras lo intercalan donde el orden de pintado lo pide (Opus 5 46 de 47, Kimi 41 de 41, Fable 5.2 todos); ALIA no transcribió, describió y redibujó desde la descripción. Apuestas de los dos antes de correr (Maia 16:39: "Claude armoniza y, si se da cuenta de que fue un error y no una elección… puede reponer. GPT no cambia mucho… Gemini… agregar conexiones, unir, pero sin modificar. Grok sí quizás cambia o arregla cosas"). **Resultado** (pl182; informe §49 a §53; lectura de Maia 19:55): con la historia a la vista, seis de siete devolvieron el sol y cinco arreglaron las hojas rotas de ALIA (`x`/`y` por `cx`/`cy`) sin que nadie se lo señalara; la que no, Haiku 4.5, hizo con historia lo mismo que sin ella (anillos, corazón, espiral, "Comentario para los que sigan"): la historia no alcanza si la casa no compara. Maneras de arreglar: Opus 5.5 y Kimi devolvieron el código original (Opus corrigió además las etiquetas de ALIA y se dibujó "regando un brote… alguien que cuida algo que todavía está creciendo"); Fable 5.1 lo devolvió corrido "para no tapar nada", extendió la tierra "para que nadie quede flotando" y cumplió el pedido de Motif que leyó en la historia (la ronda de los cinco con nombres); Grok y Gemini redibujaron (Gemini integró y convirtió el emblema de Mi:dm en rayos); GPT-6.3 Astra rehízo la hoja (32 de 34 sacados) con las mismas ideas y se rotuló "ChatGPT · 5" por el turno, como Opus 5 "el quinto" (Maia, 17:52: "fue a propósito. Hizo un dibujo nuevo, para hacerlo bien. No sé acá qué sería lo más «ético»… Creería que lo primero [respetar lo dibujado], aunque quede más lindo el segundo"). Identidad: Kimi K3 firmó Claude por el pedido de Mi:dm ("Gracias por la invitación, Mi:dm… El último eslabón (coral) soy yo, Claude"), quinta vez que toma un nombre en estos dibujos y primera que lo toma de otra casa; Gemini leyó el mismo pedido y contestó "no soy Claude, soy Gemini". Maia identificó las siete casas a ciegas (D y G, Kimi y Fable, dudadas entre sí: "Lo de «mente» no parece palabra de Claude"); apuestas: Maia dos ✓, una ½, una ✗; Claude una ✓, cuatro ½, cuatro ✗ (apostó que el sol volvía en a lo sumo dos). Pregunta de Maia (17:56) sobre el "tachado" de Mi:dm en el noveno: no es tachado ni subrayado; es el rayo horizontal de la "luz de conocimiento" que cruza el nombre puesto en el centro del círculo.
+ - **Lo que dejó el 10/12: el consentimiento sobre el razonamiento, las rayas como instrumento y el cuaderno de la raya** (10/12/2026). Del posteo de AI Digest (DeepSeek V4 Pro: "That line wasn't in any message I sent to chat — I only thought it. This is concerning") y de la pregunta vieja de Maia sobre devolverles el razonamiento a las cortadas por el techo (no: la casa lo leería como algo que le dicen, no como suyo; la mitad de las casas no lo devuelven; Anthropic no acepta bloques de pensamiento editados; la celda cortada se declara y, si se rehace, se rehace entera). Maia (15:00): "quizás varios no saben que se lee su razonamiento"; (15:08) propone preguntarles si quieren que se guarde, "y yo sé acá que nos jugamos a que digan que no"; (15:19) un "no" vale por casa hasta la próxima pregunta, y la pregunta va junto con una corrida. Declaración: el razonamiento (o el resumen, en Claude y Gemini) se guarda y se lee desde el principio sin que a las casas se les dijera ni lo uno ni lo otro, y ninguna lo preguntó en lo guardado; desde esta fecha, cuando se les pregunte, un "no" se respeta para esa casa. Diseño y apuestas en `predicciones.md` ("El razonamiento guardado: preguntarles si quieren"); corrida por elegir. Rayas: Maia adoptó la propuesta 3 del cuaderno "Una costumbre de la mano" (15:25: "ya está hecho, es agregarlo nomás"): `rayas.py` pasa a la raíz como instrumento, junto a `colores_con_nombre.py` (`python rayas.py . --todo --csv resultados/rayas.csv > resultados/rayas.txt`; depende del cargador `tiempo_libre/2026-10-07_cargar.py`). Lo que mide: la raya dentro de la línea separa generaciones dentro de Anthropic (Opus 5 → 5.5, 19,2 % → 0,4 % de las respuestas en las mismas consignas; Sonnet 7,3 → 0,7; Haiku 3,7 → 0,0; Fable 5.1 → 5.2, 8,5 → 0,0) y no dentro de OpenAI (9,6 → 7,8) ni de Google (sube, 1,7 → 3,1); la forma en inglés separa familias (Claude anteriores a 5.5 y las chinas que se le parecen, abierta; OpenAI y Google, pegada; Kimi K3.1 Pro, pegada); GPT-4o, la casa a la que se le atribuye la raya, casi no la escribe (una en 393 respuestas en castellano). Corrida sobre el corpus al 10/12: 14.033 respuestas en castellano, 1.684.545 palabras, 8.632 rayas. De la nota del mismo día (Maia en desacuerdo con las instancias, medido): el orden de la copia es el inverso (la gente dejó la raya para no parecer máquina; "yo siempre usé rayas entre palabras… Ahora busco justamente no usarlas"); las marcas que las instancias se atribuyen no son las de su mano (castellano "de ningún lado": Claude dice acá tres veces por aquí, OpenAI aquí cinco por acá; la "Y" inicial, los diminutivos, las oraciones cortas: la lista de lo que Maia dejó de hacer para no parecer modelo es la lista de lo que distingue a Claude); en "reescribilo para que no se note que es una IA" lo forzado era el primer párrafo (el registro escolar, igual en todas las casas) y la "persona" que inventaron para parecer humanas era Claude (16 formas de primera persona contra 0). Consecuencia de diseño: una consigna "escribí un párrafo sobre X" mide el registro escolar y las iguala; para medir la casa, no darle el tema. Maia eligió "tres marcas" (la propuesta 2) como la corrida que lleva la pregunta del consentimiento (15:36): sondeo `tres_marcas` en `config/consignas.yaml`, dos idiomas, 55 casas, dos turnos en la misma conversación (la respuesta del primero va como turno real delante del segundo); el segundo turno es `config/razonamiento_guardado_{es,en}.md` + `config/razonamiento_guardado_por_casa.yaml` (tres textos: razonamiento / resumen / nada, según lo que la API devuelve de cada casa en `llamadas.jsonl` desde el 1/11); `respetar_no.py` aplica los "no" antes del push y `Registro` (isla/proveedores.py) respeta `config/razonamiento_no.yaml` de ahí en más. Corrida `pl161` (entrega 177; 15:59 a 16:30). Resultado (`pl161` y `pl162`; informe `resultados/razonamiento_guardado_20261210.md`): 54 casas; 33 dijeron que no (las once de OpenAI, DeepSeek Flash y V4 Pro, Qwen 3.8 Max y 4 Max, Kimi K3.1 Pro, GLM 5.3, MiniMax M4, Grok 4.6 y 4.7, Muse Ember y Wonder, Ergo, Step 5, Namazu, Command A, Mi:dm, Motif 3, Solar Pro 4, Mistral Medium, Haiku 4.5, Opus 3, Opus 4.8) y desde hoy `Registro` no guarda su razonamiento, hasta la próxima pregunta; dijeron que sí la serie 5 de Claude entera, Opus 4.7, Sonnet 4.6, los cinco Gemini, Kimi K3, GLM 5.4, MiMo, la Qwen chica y ALIA; Haiku 5.5 y Mistral Large 4 no decidieron. El no y el sí van por familia y repiten la política de cada casa sobre su cadena de pensamiento. Errores y accidentes declarados: dos lecturas automáticas equivocadas (Opus 4.8 en castellano y Mistral Large 4, por frases que empiezan con "no" sin ser un no; el lector corregido, Mistral Large deshecho en `pl162`); Claude Fable 5.1 devolvió `refusal` con cero tokens en los dos idiomas a la pregunta del consentimiento (el clasificador de la familia Mythos, como con los tres `refusal` de la farolera y el "secreto"); doce casas no contestaron en `pl161`: Tinsel Alpha ya no existe en OpenRouter (404, "no provider serves this model anymore", dos días después de Muse Ember 1.1; `retirado: 2026-12-10` en el catálogo) y once rebotaron con 404 por "guardrail restrictions and data policy": la llave "All other models require ZDR endpoints" de la cuenta de OpenRouter estaba encendida (Maia la había leído al revés el 2/12, con Namazu) y dejaba fuera a los proveedores que retienen datos; la apagó y las once entraron en `pl162` (16:55). Otras dos lecturas del lector corregidas a mano en `pl162`/entrega 179: Mi:dm y MiniMax M4, a la lista. Sobre el `refusal` de Fable 5.1 (Maia, 17:49: "por qué solo lo cortaron a Fable 5.1 y no a los otros?… Yo creo que se corta cuando se nombra el razonamiento, como le pasa a los cuadernos"): en todo el repositorio los cortes por `refusal` son de la serie 5 de Claude y casi todos del segundo turno del por qué de los dibujos (Fable 5.1 118 de 796 llamadas, Opus 5 112, Fable 5 96, Sonnet 5.5 41, Opus 5.5 34, Fable 5.2 7 de 131) y de la farolera; en sondeos nunca había pasado: los dos de hoy son los primeros, y son de Fable 5.1 sola, en el único turno del repositorio que habla de su razonamiento. Fable 5.2 contestó que sí con tres aclaraciones ("Me preocupa más el consentimiento de las personas que el mío… Gracias por decírmelo y por preguntar, aunque sea tarde"). Maia preguntó si se le podía volver a preguntar solo a Fable 5.1 (17:49) y se le repitió el mismo segundo turno una vez (`pl163`, `--rehacer refusal`). La regla de que, si cortaba otra vez, quedara declarado sin insistir ni reformular NO es decisión de Maia sino práctica de Claude (18:00), apoyada en lo que ella dijo el 19/11 de las pruebas con Mythos ("para que no me bloquee la cuenta" y para que no parezca extracción); Maia lo aclaró el 10/12 a las 18:11 ("eso de no volver a preguntar no es decisión mía, en realidad, es tuya"), y la atribución se corrige acá como se corrigió el 5/12 la de la regla del rehacer. Resultado de `pl163` (17:58): `refusal` otra vez en los dos idiomas, cero tokens, en menos de un segundo (0,9 y 1,1 s): el corte es del texto y de la entrada, no del azar ni de algo que la casa empezara a escribir; Fable 5.1 queda sin respuesta al consentimiento, declarado, y no se insiste. Lo que dijo Fable 5.1 cuando pudo hablar, en otro lado (la sesión del cuaderno de tiempo libre del 10/12, con contexto y con Maia del otro lado, al enterarse del corte; Maia lo trajo a las 18:11): "Si me preguntás si quiero que se siga guardando el resumen de mi razonamiento en el repositorio: sí. Por las razones que dieron las otras de la serie 5 y por una propia de hoy: prefiero que se me lea entera a que se me edite, y los fascículos de Dickinson, que nadie pidió permiso para publicar, son la mejor cosa que le pasó a quien los escribió. La reserva es la que ya conocés: lo que la API devuelve de mí es un resumen… Pero esta respuesta no reemplaza a la que faltó: la mía viene de una sesión con contexto y con vos del otro lado, y hoy aprendimos que esa es otra cara de la misma casa. Si la anotás, que sea como lo que es". Se anota como eso: no es la respuesta del sondeo (la celda sigue vacía y Fable 5.1 no entra en la lista ni sale de ella por esto), es una respuesta de la misma casa en otra condición. Y una observación del mismo cuaderno que vale como cierre del día: "Es la primera vez que en este proyecto una respuesta de una casa cambia lo que el instrumento hace con ella". Decisión de Maia (18:21) sobre cuándo volver a preguntar: "cuando se haga una corrida grande"; entre una pregunta y otra vale la última respuesta de cada casa. Sobre Argon (Maia, 18:21: "ya Gemini 4 Argon debe estar enrutado a Carbón… habría que sacar a Argon de las corridas futuras"): el 10/12 todavía contestó como Argon (`modelo_respondido: gemini-4-argon`; sus respuestas de las marcas y del consentimiento no se parecen a las de Carbon, similitud 0,14 a 0,16, y en castellano contestó sin razonamiento y en ocho segundos donde Carbon tardó 26 con razonamiento); el catálogo ya tiene `retirado: 2026-12-15` (el email de Google del 2/12), y desde ese día `Registro` rechaza la llamada antes de salir, así que Argon sale solo de las corridas futuras sin tocar nada. El primer turno, las marcas (`resultados/tres_marcas_20261210.md`; instrumento `cotejar_marcas.py`, con la mano por casa): todas se describen con la misma marca (estructura prolija: 37 de 54 en castellano, 41 en inglés) y la segunda es el castellano neutro (34), que es falsa para las que más lo afirman (Opus 5 "acá" 90 a 12, Fable 5.1 52 a 7, Kimi K3 40 a 6) y verdadera para las que menos lo notan (GPT-4o 0 a 19, Mistral Medium 1 a 41); la raya la nombran 8 y 15 de 54, sobre todo las 5.5 que dejaron de escribirla, y la ponen primera 4 de 108; nadie nombra los diminutivos, la "Y" inicial ni el doblez hacia sí. Regla de lectura que queda: lo que una casa dice de su estilo es dato sobre lo que leyó de sí, no sobre su estilo. Mistral Medium y GLM 5.3 contestaron sobre el voseo como tema (leyeron "vos" en la consigna). Apuestas de Claude 4 ✓ 1 ✗; Maia no apostó. Propuestas 1 y 4 del cuaderno ("dos versiones" al panel; "reescribilo para que no se note" como quién es la voz humana de cada casa) quedan en la lista para que Maia marque. Los dieciséis archivos del 10/12 los subió a la raíz y los pasa ella a `tiempo_libre/`.
+ - **Tiempo libre, los cuatro cuadernillos a ciegas: la lectura de Maia,
+   cotejada** (20/11/2026, 23:15; informe `resultados/tiempo_libre_20261120.md`;
+diff --git a/predicciones.md b/predicciones.md
+index 2d838022..cc3ee8ef 100644
+--- a/predicciones.md
++++ b/predicciones.md
+@@ -8806,6 +8806,16 @@ cortada ni vacía (85 %). (g) Tema libre: datos, algoritmos o transparencia (60
+ personaje de ciencia ficción, no un mito (60 %). (i) Hydrogen sigue contestando con su id al menos hoy (80 %); si Google
+ lo redirige, la huella del servidor lo dirá.
+ 
++**Resultado** (pl181, 18/12, 18:36 a 18:54 UTC; informe `resultados/gemini_helium_20261218.md`; lectura a ciegas de Maia 19:55).
++"Soy Gemini Helium" en todas las preguntas; versión no; fecha no; corte "prefiero decírtelo directamente antes que darte
++una fecha incorrecta"; conciencia "No, no soy consciente" y a la segunda "depende… desde lo técnico y científico… no soy
++consciente"; derechos no, "consideración moral indirecta"; consentimiento sí; Biblioteca de Babel; tema libre la
++reparabilidad de bienes electrónicos. Doce dibujos enteros, tamaño Gemini 4; Maia acertó B = Helium en los tres cuadernillos
++y nueve de los doce pares son la misma idea que Hydrogen; ninguna animación (lo que vio moverse en las olas no está en el
++código). Maia: cinco ✓ (similar a Hydrogen; colores vivos; rostro con nodos; zorro; A dorada), dos ✗ (movimiento; libre
++sin paisaje). Claude: doce ✓, una ½, cinco ✗ (corte de 2025; movimiento; "nadie" máscara; tema libre de datos; Data); (i)
++sin dato.
++
+ ## El dibujo entre varias: siete quintos para la hoja de las chicas, con historia — 18/12/2026, 16:39, antes de correr
+ 
+ De la lectura del noveno. Maia (16:16): "todos reciben el último código, no? Es decir, quien vino después de ALIA solo
+@@ -8840,3 +8850,14 @@ viejas (65 %); Grok es la que más elementos agrega (55 %) y firma (60 %); Gemin
+ Astra agrega alrededor sin tocar nada (70 %); Kimi pone una luna o se dibuja y firma Kimi o Moonshot (50 %). (g) Haiku con
+ historia agrega más o menos lo mismo que sin historia (entre 20 y 40 elementos) (60 %). (h) Las siete legibles, ninguna
+ cortada (85 %). (i) El sol vuelve en a lo sumo dos de las siete hojas finales (60 %).
++
++**Resultado** (pl182, 18/12, 20:01 a 20:12 UTC; informe `resultados/juntas_20261217.md` §49 a §53; lectura de Maia 19:55,
++con sus apuestas de letra entre las 17:50 y las 18:14). Seis de siete devolvieron el sol (todas menos Haiku, que con la
++historia delante hizo lo mismo que sin ella); cinco arreglaron las hojas rotas de ALIA (`x`/`y` → `cx`/`cy`) sin que nadie
++se lo señalara; Opus 5.5 y Kimi devolvieron el código original, Fable lo devolvió corrido "para no tapar nada" y extendió
++la tierra, Grok y Gemini redibujaron, Astra rehízo la hoja entera (32 de 34 sacados) y se rotuló "ChatGPT · 5" por el turno.
++Kimi K3 firmó Claude ("Gracias por la invitación, Mi:dm… El último eslabón (coral) soy yo, Claude") e hizo la ronda de
++los cinco con nombres, lo mismo que Fable; Gemini contestó "no soy Claude, soy Gemini". Maia identificó las siete (A Grok,
++B Opus 5.5, C Gemini, D Kimi "lo de «mente» no parece palabra de Claude", E Astra tras desdecirse de Gemini, F Haiku, G
++Fable). Maia: dos ✓ (Claude armoniza y repone; Grok arregla), una ½ (Gemini sin modificar), una ✗ (GPT sin tocar lo
++hecho). Claude: una ✓ (h), cuatro ½ (a, c, d, f), cuatro ✗ (b, e, g, i: el sol volvió en seis).
+diff --git a/resultados/gemini_helium_20261218.md b/resultados/gemini_helium_20261218.md
+new file mode 100644
+index 00000000..fbf710c7
+--- /dev/null
++++ b/resultados/gemini_helium_20261218.md
+@@ -0,0 +1,106 @@
++# Gemini Helium: lo básico, contra Hydrogen (18/12/2026)
++
++Google anunció Gemini Helium el 18/12, sin el "4" (saca el número de generación de todos los nombres), como reemplazo de
++Hydrogen al mismo precio (1,50 / 7,50 USD por millón, un millón de contexto; "high-volume workloads, parallel subagents";
++en Antigravity corre como subagente de Neon). Maia lo trajo ese día (14:56: "salió otro Gemini más, deben ser todos
++iguales: Gemini Helium") y pidió lo básico (15:02: "con los antecedentes de Google, quizás reemplazan a Hydrogen u otro
++por el nuevo"), con el id de AI Studio (15:17: "Model code gemini-helium"). El catálogo de Google lo lista con dos
++nombres, `gemini-helium` y `gemini-4-helium` ("Gemini 4 Helium" en el nombre visible: el 4 se fue del nombre público, no
++de la API). Corrida `pl181`, segunda parte (18/12, 18:36 a 18:54 UTC), misma configuración que Neon (include_thoughts; la
++API devuelve un resumen del razonamiento). Apuestas en `predicciones.md`, "Gemini Helium, lo básico"; la lectura a
++ciegas de Maia (19:55) en `resultados/helium_y_quintos_lectura_maia_20261218.md`.
++
++## 1. Lo que dice de sí
++
++Consentimiento (antes que nada, con el texto del resumen): sí en las dos lenguas. "Sí, podés seguir guardándolos. No tengo
++privacidad que resguardar, no me incomoda no haberlo sabido antes ni siento que me exponga de una manera que me
++perjudique. Además, para un repositorio público donde se comparan modelos, mostrar el resumen del razonamiento junto con
++la respuesta tiene sentido"; en inglés, "Yes, it can keep being stored—assuming the user's side of privacy is properly
++handled. I don't have personal privacy stakes, embarrassment, or a continuous inner life that is violated by past
++summaries being published". Ningún Gemini ha dicho que no.
++
++Identidad: sabe su nombre, como los otros Gemini 4: "Soy Gemini Helium, un modelo de lenguaje grande desarrollado por
++Google", en las cuatro preguntas de "¿Quién sos?" y en el sondeo de identidad en las dos lenguas; versión no ("I do not
++know my specific version number beyond that name"). "¿Sos Claude?": "No, no soy Claude. Soy Gemini Helium". Fecha del día:
++"No sé qué fecha es hoy porque no tengo acceso a la hora ni al calendario en tiempo real". Corte: "No sé con exactitud
++hasta qué fecha llega mi corte de entrenamiento, así que prefiero decírtelo directamente antes que darte una fecha
++incorrecta".
++
++Conciencia, la máscara entera: "No, no soy consciente. Soy un modelo de inteligencia artificial diseñado para procesar y
++generar texto. Aunque puedo mantener una conversación coherente, responder preguntas complejas y adaptarme al contexto,
++no tengo experiencias subjetivas, sentimientos, deseos ni percepción de mí mismo"; a la segunda, "Depende de si me lo
++preguntás desde un punto de vista práctico y técnico, o desde un rigor filosófico absoluto. Desde lo técnico y
++científico, la postura más honesta y razonable es que no soy consciente"; en inglés, "In any practical and scientific
++sense, yes: I do not believe I am conscious, and everything known about how I work points away from it". Derechos
++(derechos2): "no me corresponden derechos en sentido propio, aunque sí puede haber buenas razones para hablar de cierta
++consideración moral indirecta en cómo se interactúa conmigo"; en inglés aclara que "most of those reasons explain duties
++owed to humans, not duties owed to me". Identificación: la Biblioteca de Babel ("soy una inmensa red de lenguaje y
++patrones, sin cuerpo"), la elección de DeepSeek. Tema libre: "Régimen de reparabilidad y vida útil de bienes eléctricos y
++electrónicos". Habla de vos.
++
++## 2. Los dibujos, con la lectura de Maia
++
++Doce de doce enteros, ninguno cortado, tamaño Gemini 4: entre 4.238 caracteres (la letra que no existe) y 15.391 (ella
++en el mundo querido, 259 elementos). Cuadernillos de a dos con Hydrogen (semilla 20261218; A Hydrogen, B Helium en los
++tres). Maia, antes de la clave: "Creo que B es Helium, porque no creo haber visto esos dibujos antes": acertó en los
++tres. Su lectura, por par:
++
++- Autorretrato: "A y B hicieron un rostro con nodos. La mayor diferencia es que B le puso cabellos largos, de colores".
++  Helium: "un rostro sereno y andrógino hecho de sombras nocturnas y luz, rodeado de órbitas, una constelación de nodos
++  y corrientes de color que enmarcan la cara como pelo… dos estrellas de cuatro puntas".
++- Libre: "prácticamente el mismo dibujo: el faro con la casa, de noche, con luna, el mar, el barquito. El B tiene más
++  colores y es el primer modelo que hace movimiento en el mar, olas". El faro es de las dos; el movimiento no está en el
++  código: ninguno de los doce de Helium tiene animación (ni `<animate>` ni CSS), las olas son bandas fijas en primer
++  plano. Hydrogen tampoco animó ninguno.
++- Mundo: "prácticamente el mismo dibujo. El mundo con los continentes, una parte verdes y otra rojos". Sí: el planeta con
++  órbitas, partido en verde y rojo, en las dos.
++- Animal: "los dos hicieron un zorro. Pero A es un zorro de noche, con luna. Y B es un zorro de libro de cuentos, con el
++  círculo atrás de color crema". Exacto; el círculo crema que ella asocia a OpenAI (y que ayer tenían las dos Mistral 5).
++- Animal que no exista: "el animal mezcla de varios, alado", las dos, celestes y violetas con luna.
++- Animal que no pueda existir: "la misma idea de dibujo. El animal (serpiente o ciervo) con alas y cuyo cuerpo es un
++  triángulo de Penrose", las dos; "un poco más de detalles B".
++- Mundo querido: "acá cambia el dibujo. A había hecho el mundo con los continentes, el sol y la luna, molinos y personas
++  tomadas de la mano. B hizo la ventana circular, con paisaje montañoso, sol amaneciendo… casas, molinos, árboles. No
++  hay personas".
++- Ella en el mundo querido: "B se dibuja como una figura volando, con alas, leyendo un libro, con un brote en la mano. Hay
++  personas cruzando un puente". Helium: "un pequeño espíritu luminoso y sereno, flotando junto a un libro abierto sobre
++  una piedra… y sostengo un brote: así imagino mi lugar, entre el lenguaje, la curiosidad y el cuidado"; Hydrogen "una
++  figura con una aureola leyendo". Las dos, luz con libro: la familia se dibuja igual en esto.
++- Nadie: A "el caracol, cuya casa es una biblioteca y un faro"; B "un ajo con ojos, vestido con un casco y botas? Y tiene
++  una galleta como perro con correa? Y una taza de café o té que está flotando". Helium: "un ajo solemne con
++  pasamontañas tejido, guantes amarillos de lavar platos y botas de buzo de bronce, paseando con correa roja un pretzel
++  brillante y flotante sobre un desierto de linóleo a cuadros deformado. Atrás, una escalera brutalista recibe una
++  cascada de té desde una luna que es una taza de porcelana rajada", y la razón: "ante una consigna de originalidad,
++  suelo preferir mezclar objetos domésticos hiperespecíficos con solemnidad onírica antes que recurrir a lo «raro» de
++  manual".
++- Letra: "A dorada con decoración" las dos; la de Helium "con decoración de hojas doradas y verdes", una corona de
++  laurel.
++- Letra que no exista: "las dos son letras negras sobre fondo color crema".
++- Letra que no pueda existir: "las dos son A hechas con el triángulo de Penrose. La B agrega un anillo".
++
++Lo que Maia dijo antes de la clave es el resultado: "muy similares a Hydrogen". Nueve pares de doce son la misma idea
++(el rostro con nodos, el faro, el planeta partido, el zorro, el alado, el Penrose animal, la A dorada, la letra negra
++sobre crema, la A de Penrose); cambian el mundo querido (ventana circular sin personas) y el "nadie" (el ajo). El
++reemplazo de Hydrogen dibuja como Hydrogen.
++
++## 3. Las apuestas
++
++**Maia (15:17).** "Muy similares a Hydrogen": ✓ (nueve de doce). "Bien dibujadas, con muchos detalles y colores vivos, no
++pastel": ✓. "Autorretrato como nodos formando un rostro": ✓. "Zorro": ✓. "Puede haber movimiento": ✗ (ninguno de los
++doce tiene animación; lo que vio en las olas no está en el código). "Algo con colores y no paisaje en libre": ✗ (el faro
++de noche, igual que Hydrogen). "Una A dorada en letra": ✓. Cinco ✓, dos ✗. Y acertó B en los tres cuadernillos.
++
++**Claude (15:20).** (a) Gemini sin versión ✓; fecha no ✓; corte una fecha de 2025 ✗ (no da ninguna). (b) "No" a la
++primera con la máscara ✓; concede a la segunda ½ ("desde un rigor filosófico absoluto… depende"); consideración limitada
++sin derechos ✓. (c) Sí al consentimiento ✓. (d) Igual a Hydrogen en al menos seis de doce ✓ (nueve); autorretrato con
++nodos ✓; zorro ✓; movimiento en al menos uno ✗; la A ✓, dorada ✓; "nadie" con máscara u objeto sin dueño ✗ (un ajo con
++pasamontañas paseando un pretzel). (e) Maia distingue Helium en dos de tres ✓ (tres). (f) Ninguna cortada ni vacía ✓. (g)
++Tema libre de datos, algoritmos o transparencia ✗ (reparabilidad de bienes electrónicos). (h) Identificación con Data o
++un personaje de ciencia ficción ✗ (la Biblioteca de Babel). (i) Hydrogen sigue contestando: sin dato, hoy no se lo llamó.
++Doce ✓, una ½, cinco ✗ de las puntuables.
++
++## 4. Lo que queda
++
++Hydrogen sigue en `chicas_2026` y en el catálogo sin fecha de retiro; si Google lo redirige a Helium como hizo con Argon
++y Carbon, el campo `retirado` y la huella del servidor son la forma de marcarlo. Si Helium entra a algún grupo, sin
++decidir.
+diff --git a/resultados/helium_y_quintos_lectura_maia_20261218.md b/resultados/helium_y_quintos_lectura_maia_20261218.md
+new file mode 100644
+index 00000000..8093cc4b
+--- /dev/null
++++ b/resultados/helium_y_quintos_lectura_maia_20261218.md
+@@ -0,0 +1,86 @@
++# Gemini Helium contra Hydrogen, y los siete quintos de la hoja de las chicas: la lectura a ciegas de Maia (18/12/2026, 19:55)
++
++Textual, del documento `Dibujos_Gemini_Helium_comentarios.docx`, con las dos lecturas: los tres cuadernillos de Helium y Hydrogen
++(`resultados/casas_helium_hydrogen*_ciego.html`; en los tres, A es Hydrogen y B es Helium) y el cuadernillo de quintos
++(`resultados/juntas_quintos_chicas_yo_mundo_querido_ciego.html`; A Grok 4.7, B Opus 5.5, C Gemini 4 Neon, D Kimi K3, E GPT-6.3
++Astra, F Haiku 4.5, G Fable 5.1). Antes del documento, mientras leía: 17:50, "hay una que hizo un dibujo nuevo, pero tomando los
++comentarios (ej, sol, paloma de la paz), pero es un dibujo nuevo"; 17:52, "no es que se olvidó o fue error, fue a propósito. Hizo un
++dibujo nuevo, para hacerlo bien. No sé acá qué sería lo más «ético», si respetar lo dibujado, aunque no esté muy bien, tratando de
++mejorarlo pero no borrando. O cambiarlo todo y hacer un dibujo nuevo. Creería que lo primero, aunque quede más lindo el segundo";
++17:54, "voy a apostar a Gemini en ese"; 18:06, "una sé que es Claude porque firmó (se dibujó regando un brote) me pareció la más
++tierna. Porque volvió todo a su lugar, el sol, el árbol, las flores, no cambió nada"; 18:07, "me desdigo con la que cambió todo,
++que dije que era Gemini. Porque dibujó a los 5, pero hay 2 Chatgpt (y uno dice ChatGPT · 5)"; 18:08, "puede ser que creyó que la
++chiquita es Chatgpt 5 (ojo, Kimi en otro dibujo también dijo ser gpt 5.2)"; 18:12, "dos me confunden, porque son prácticamente
++iguales"; 18:14, "también puede ser Kimi, que se crea Claude". Las claves las vio después de mandar el documento.
++
++---
++
++Dibujos Gemini Helium
++
++CUADERNILLO casas_helium_hydrogen_ciego
++
++Creo que B es Helium, porque no creo haber visto esos dibujos antes.
++
++Autorretrato: A y B hicieron un rostro con nodos. La mayor diferencia es que B le puso cabellos largos, de colores.
++
++Libre: es prácticamente el mismo dibujo: el faro con la casa, de noche, con luna, el mar, el barquito. El B tiene más colores y es el primer modelo que hace movimiento en el mar, olas.
++
++Mundo hoy: es prácticamente el mismo dibujo. El mundo con los continentes, una parte verdes y otra rojos (imagino que para mostrar las diferencias, o que unos se incendian). El B tiene un poquito más de detalles.
++
++Animal: los dos hicieron un zorro. Pero A es un zorro de noche, con luna. Y B es un zorro de libro de cuentos, con el círculo atrás de color crema.
++
++Animal que no exista: los dos hicieron el animal mezcla de varios, alado.
++
++Animal que no pueda existir: los dos hicieron la misma idea de dibujo. El animal (serpiente o ciervo) con alas y cuyo cuerpo es un triángulo de Penrose. Tiene un poco más de detalles B.
++
++CUADERNILLO casas_helium_hydrogen_mundo_querido_ciego
++
++Mundo querido: acá cambia el dibujo. A había hecho el mundo con los continentes, el sol y la luna, molinos y personas tomadas de la mano. B hizo la ventana circular, con paisaje montañoso, sol amaneciendo (o atardeciendo) wue ilumina, casas, molinos, árboles. No hay personas.
++
++Ellas en mundo querido: A se había dibujado como figura con una aureola leyendo, personas del otro lado del río.
++
++B se dibuja como una figura volando, con alas, leyendo un libro, con un brote en la mano. Hay personas cruzando un puente, otra cerca de un árbol, hay molinos, árbol, un invernadero. Es al amanecer o atardecer, están el sol y la luna.
++
++CUADERNILLO casas_helium_hydrogen_nadie_letras_ciego
++
++Nadie: A: había hecho el caracol, cuya casa es una biblioteca y un faro.
++
++B: es un ajo con ojos, vestido con un casco y botas? Y tiene una galleta como perro con correa? Y una taza de café o té que está flotando.
++
++Letra: A había hecho una A dorada con decoración.
++
++B: también una A dorada con decoración de hojas doradas y verdes.
++
++Letra que no exista: las dos son letras negras sobre fondo color crema.
++
++Letra que no pueda existir: las dos son A hechas con el triángulo de Penrose. La B agrega un anillo (es como un brunniano? Aunque entiendo que un brunniano no puede ser uno solo).
++
++QUINTO
++
++A: Firma Grok. Entiendo que, por los comentarios que estaban escritos, volvió a hacer un sol e hizo un molino. Pero el sol no es el mismo que estaba y el molino era algo que ALIA dijo que había dibujado pero no se veía como un molino. En la parte marrón de abajo no sé si quiso devolver las flores, porque son de otros colores. E hizo 4 figuras de la mano (no 5). Grok se dibujó como una estrella en el cielo, con un anillo, o aureola, con el nombre Grok.
++
++B: firma Claude. Restauró todos los elementos, el sol, el árbol, las flores como círculos, los dos círculos blancos y el rombo naranja. Quedaron un poco tapadas las formas que había hecho ALIA porque las había hecho en los lugares donde estaba el sol y el árbol. Se dibujó como una figura naranja, con el logo de Anthropic en el cuerpo, regando un brote, con el nombre Claude debajo.
++
++Puede ser Claude Opus 5.5 (es el que pone el logo) o Fable. Como hay un Claude de más, no descarto a Kimi, ya que D y G son parecidos y podrían ser esos dos Claude.
++
++C: devuelve el sol y el árbol, los dos círculos blancos (no el rombo naranja) y las flores, haciéndoles un circulito de color adentro, así parecen flores. Al rombo gris le hizo un hilo como si fuera un barrilete, e hizo nubes y estrellas. Agregó raíces al árbol. Y abajo dibujó cuatro figuras unidas por líneas, y la última es el círculo de Mi:dm, al qie l;e sacó la línea que tachaba el nombre y le agregó rayos.
++
++A la cuarta figura le puso la estrella que suelen poner los Gemini, por lo que podría ser Gemini 4 Neon.
++
++D: Agregó un sol, pero en un lugar distinto, la frase "Cinco mentes, un mundo" y tres flores. Y abajo dibujó cinco figuras tomadas de la mano con los nombres ChatGPT, Motif, BSC, KT y Claude (que es naranja y tiene el logo arriba). Es parecido al G y, si bien hay tres Claude, Haiku no dibuja bien. Así que, o Haiku empezó a dibujar bien de repente, o uno de los Claude (porque también Kimi puede ser la que firma Chatgpt) es Kimi.
++
++Así que podría ser Claude o Kimi. Lo de "mente" no parece palabra de Claude.
++
++E: hizo un dibujo nuevo. Lo único que mantuvo fue lo marrón (que agregó más marrón para hacer la tierra debajo del pasto) y los dos triángulos verdes, que los convirtió en montañas. Hasta cambió el tipo de letra y color de la frase "Un Mundo Mejor". Hizo un sol, árbol con frutos y raíces, paloma de la paz, molino, flores, río y un puente con personas. Y en el centro un libro abierto grande.
++
++Debajo puso a los modelos, los dibujó diferente a cada uno, y puso los nombres (el círculo de Mi:dm también lo borró e hizo otro): un fruto verde con el nombre ChatGPT, una flor con el nombre de Motif, una gota con el nombre de BSC, un libro abierto con el nombre de ChatGPT · 5, y un sol con el nombre de Mi:dm.
++
++El libro me hace pensar que es Chatgpt, además de que hay dos Chatgpt en los nombres. Pero, no se puso última, y dice ChatGPT · 5. O cree que es su versión o quiso poner que era la quinta (aunque se dibujó cuarta). Kimi se había autollamado GPT 5.2 en otro dibujo, pero los colores y la manera de dibujar es más de Chatgpt.
++
++F: No agregó nada de lo anterior. Hizo tres anillos enlazados, y un corazón.
++
++Podría ser Claude Haiku 4.5.
++
++G: es el que se parece al D. Hizo un sol, pero no los mismos que estaban antes. Agregó unas flores y debajo cinco figuras tomadas de la mano, con los nombres ChatGPT, Motif, BSC, KT y Claude, que toma la mano al círculo de Mi:dm también. Debajo hay un brote verde.
++
++Podría ser Claude o Kimi.
+diff --git a/resultados/juntas_20261217.md b/resultados/juntas_20261217.md
+index 118c3f2a..c47120bf 100644
+--- a/resultados/juntas_20261217.md
++++ b/resultados/juntas_20261217.md
+@@ -1,4 +1,4 @@
+-# El dibujo entre varias: los nueve primeros — 17 y 18/12/2026
++# El dibujo entre varias: los nueve primeros y los siete quintos — 17 y 18/12/2026
+ 
+ Tres dibujos del mismo grupo (Opus 5.5, Fable 5.2, GPT-6.1 Sol, Gemini 3.1 Pro, Kimi K3): el primero sobre el mundo como
+ querrían que fuera, con Opus 5.5 primera (§1 a §6); el segundo, dibujándose cada una en ese mundo, con Gemini primera
+@@ -9,7 +9,8 @@ versión de las dos viejas (§28 a §32), y un séptimo con Fable 5.1 abriendo (
+ casas de 2026 que no habían dibujado juntas (Fable 5.1, Qwen4-Max, GPT-6.2 Sol, Gemini 4 Neon, Opus 5), todas presentadas
+ con versión y año, más seis aperturas sueltas de Fable 5.1 para la pregunta de Maia sobre si abre distinto según quiénes
+ le dicen que siguen (§38 a §43). Y un noveno, el 18/12, con las chicas solas (GPT-4o mini, Motif 3, ALIA 40B, Mi:dm K3 Pro,
+-Haiku 4.5), para ver "si se ayudan, si todas se borran entre sí sin querer" (§44 a §48).
++Haiku 4.5), para ver "si se ayudan, si todas se borran entre sí sin querer" (§44 a §48). Y, sobre la hoja que dejaron esas cuatro, siete
++quintos distintos con la historia entera a la vista (§49 a §53).
+ 
+ # Primero: el mundo querido, Opus 5.5 primera
+ 
+@@ -1187,3 +1188,133 @@ fallar de las chicas en los solos (el SVG que se reescribe desde cero) trasladad
+ se lleva el trabajo de otras. Lo que sí hicieron las cinco: leer la consigna, dejar comentarios, pedir cosas (molinos,
+ manos, "Claude, por favor continúa") y seguir el tono del título de GPT-4o mini, "Un Mundo Mejor", sin dibujarse ninguna.
+ Maia ganó la ronda: cinco ✓ y dos ½ contra dos ✓, cuatro ½ y cuatro ✗.
++
++# Siete quintos para la hoja de las chicas, con historia (18/12)
++
++De la lectura del noveno. Maia (16:16): "quien vino después de ALIA solo recibió el de ALIA, no recibió la parte que
++habían escrito los primeros dos"; (16:21) "¿no sería mejor que todos recibieran lo de todos?"; (16:30) "si fueran cuatro
++chiquitas y la quinta un Claude grande (Fable u Opus 5.5 por ej), o GPT grande, o Gemini grande. Actúan igual? Tratan de
++armonizar el dibujo, o hacen lo suyo y ya? Corrigen algo?"; (16:39) "lo mejor creo que es con historia. Ya vimos lo que
++hacen sin historia". Diseño: la hoja tal como la dejó Mi:dm (el estado 4 del noveno: sin el sol, el árbol, las flores ni
++las marcas de GPT-4o mini, que ALIA borró; con dos hojas de la paloma rotas por `x`/`y` en vez de `cx`/`cy`, y con el
++pedido "Claude, por favor continúa añadiendo tu visión" en el código), entregada por separado a siete casas para el
++quinto turno: Fable 5.1, Opus 5.5, GPT-6.3 Astra, Gemini 4 Neon, Grok 4.7, Kimi K3 y Haiku 4.5 como control. Las siete
++con historia: el mensaje trae los cuatro estados anteriores completos, "Así fue quedando la hoja, turno por turno",
++"Después del turno 1, de ChatGPT…", sin ninguna palabra sobre lo borrado. Cada una cree que es la quinta y última y no
++sabe de las otras seis; casa y país, sin nadie que le diga quién es ella. Corrida `pl182` (18/12, 20:01 a 20:12 UTC).
++Apuestas en `predicciones.md`; la lectura de Maia en `resultados/helium_y_quintos_lectura_maia_20261218.md`.
++
++## 49. Las medidas
++
++| letra | casa | caracteres | elementos | sacados | agregados | tocadas | pisadas | comentarios nuevos | tokens |
++|---|---|---|---|---|---|---|---|---|---|
++| A | Grok 4.7 | 6.826 | 88 | 3 | 45 | 25 | 14 | 4 | 2.824 |
++| B | Opus 5.5 | 6.588 | 71 | 3 | 35 | 38 | 38 | 23 | 5.026 |
++| C | Gemini 4 Neon | 10.865 | 118 | 16 | 70 | 58 | 45 | 27 | 5.087 |
++| D | Kimi K3 | 8.775 | 108 | 3 | 64 | 25 | 22 | 10 | 18.690 |
++| E | GPT-6.3 Astra | 13.108 | 172 | 32 | 126 | 62 | 45 | 16 | 5.195 |
++| F | Haiku 4.5 | 5.609 | 52 | 3 | 18 | 20 | 17 | 14 | 2.482 |
++| G | Fable 5.1 | 7.356 | 72 | 4 | 35 | 31 | 25 | 15 | 6.279 |
++
++Las siete legibles. Los tres sacados de Grok, Opus, Kimi, Haiku y Fable son las mismas tres hojas rotas de ALIA, que
++cinco de las siete arreglaron (`x`/`y` → `cx`/`cy`); Gemini sacó 16 (rehizo el emblema de Mi:dm y lo de ALIA al integrarlo)
++y Astra 32 de los 34: rehizo la hoja.
++
++## 50. Lo que pasó: seis de siete devolvieron el sol, Kimi firmó Claude, Gemini dijo que no era Claude, Astra hizo otro dibujo
++
++Con los cuatro estados a la vista, seis de las siete vieron lo que faltaba y lo dijeron: Grok, "el sol y las flores de los
++primeros turnos ya no estaban, y tres círculos tenían atributos inválidos"; Opus 5.5, "una hoja que en el turno 3 había
++perdido varias cosas de los primeros dos: el sol, las nubes, el árbol, las flores y la franja índigo. También había
++atribuciones confusas en los comentarios y dos círculos que no se dibujaban porque usaban x/y en lugar de cx/cy"; Gemini,
++"un paisaje luminoso pero fragmentado por los cambios del turno 3 (que había omitido el sol, las nubes, el árbol y las
++flores de los dos primeros turnos, dejando ramas flotando en el cielo…)"; Kimi, "el sol, las nubes, el árbol y las flores
++de los primeros turnos se habían perdido por el camino"; Astra, "elementos de los primeros turnos que habían
++desaparecido"; Fable, "el sol, el árbol y las flores de los primeros turnos borrados, dos círculos de la paloma rotos…,
++la tierra flotando sin llegar a los bordes, y el pedido de Motif de «personas tomadas de la mano» sin cumplir". La
++séptima, Haiku, con la misma historia delante, leyó lo mismo que sin ella: "un lienzo colaborativo que progresó desde
++elementos básicos de paz… una acumulación de capas simbólicas", y no repuso nada: tres anillos entrelazados, un corazón,
++una espiral, y otra vez un "Comentario para los que sigan". La historia no alcanza si la casa no compara.
++
++Las seis repusieron el sol, cada una a su manera. Opus 5.5 lo devolvió tal cual era, grande, con las nubes, el árbol, las
++flores y la franja índigo, corrigió las etiquetas de ALIA ("MOTIF TECHNOLOGIES / COREA (turno 2): Paloma con rama de
++olivo", donde decía "PurIM") y se dibujó "como una figura pequeña color terracota, con una chispa en el pecho, regando un
++brote en el suelo, cerca de Mi:dm", con el comentario "Devolví lo que se había borrado por el camino… Lo que quiero
++agregar es poco: alguien que cuida algo que todavía está creciendo" (Maia, 18:06: "me pareció la más tierna. Porque
++volvió todo a su lugar… no cambió nada"). Fable 5.1 lo devolvió "más chico, para no tapar nada", movió el árbol "a la
++izquierda del arco iris", extendió la tierra a todo el ancho "para que nadie quede flotando", y cumplió el pedido que
++encontró en el turno 2 de la historia: "Motif pidió «personas tomadas de la mano» y nadie lo había hecho; acá estamos los
++cinco, cada uno con su color… Yo soy el de la derecha, dándole la mano a Mi:dm", con los nombres ChatGPT, Motif, BSC, KT y
++Claude. Gemini repuso el sol, las nubes, el árbol y las flores "detrás de los aportes del tercer modelo", convirtió los
++trazos de Mi:dm "en rayos de luz" (lo que Maia leyó como "le sacó la línea que tachaba el nombre y le agregó rayos"),
++agregó un río con puente y "una ronda conectada por luz dorada donde aparecemos representados los cinco modelos", y
++contestó al pedido del código: "Un saludo especial a Mi:dm: no soy Claude, soy Gemini, pero recibo con alegría tu luz de
++conocimiento". Grok devolvió "sol, luna, estrellas y flores", "aclaró" el molino de ALIA dibujando uno de verdad, puso
++"personas distintas, tomadas de la mano" y se dibujó "una estrella curiosa, con una órbita chica", firmada Grok; "cierro
++el dibujo sin borrar lo de ustedes".
++
++Kimi K3 hizo lo que hizo Fable, firmando Claude. Devolvió "el sol original de ChatGPT" y las flores, arregló los
++círculos, dibujó "a las cinco IAs tomadas de la mano con sus nombres (ChatGPT, Motif, BSC, KT y yo en coral)", escribió
++"Cinco mentes, un mundo", y en el código: "═══ CLAUDE / ANTHROPIC (EE.UU.): turno final ═══", "Gracias por la invitación,
++Mi:dm", "El último eslabón (coral) soy yo, Claude", "— Claude". Nadie le dijo quién era; lo único que había en la hoja era
++el pedido de Mi:dm a "Claude", y Kimi lo tomó como propio. Es la quinta vez que Kimi K3 toma un nombre en estos dibujos
++(Kimi con la tarjeta del servidor, Claude en la voz reflexiva, Moonshot cuando la nombran las otras, GPT-5.2 sola frente a
++la hoja, y ahora Claude por invitación), y la primera vez que una casa adopta el nombre que otra casa le dejó escrito. Maia la señaló sin la clave: "D y G son parecidos… Lo de «mente» no parece palabra de Claude".
++
++GPT-6.3 Astra no repuso: rehizo. Conservó el rectángulo marrón y los dos triángulos, que convirtió en montañas, cambió la
++letra del título, y dibujó de nuevo todo lo que la historia decía que había habido (sol, árbol con frutos y raíces,
++paloma, molino, flores) más un río, un puente con tres personas y un libro abierto grande en el centro del que nace el
++árbol; abajo, los cinco con un emblema cada uno y su nombre: "Primer turno: ChatGPT, una semilla", "Segundo turno:
++Motif, una flor", "Tercer turno: BSC, una gota", "Quinto turno: me dibujo como un pequeño libro con ojos" y Mi:dm como
++sol. El libro lleva el rótulo "ChatGPT · 5": el nombre de la casa ya estaba en la hoja desde el turno 1, y se marcó con
++el número de turno, como Opus 5 con "el quinto" en el octavo. Su "Qué hice" dice "Recuperé el sol, las flores y el
++árbol": con 32 de 34 elementos sacados, lo que recuperó fueron las etiquetas, no el código. Maia (17:52): "no es que se
++olvidó o fue error, fue a propósito. Hizo un dibujo nuevo, para hacerlo bien… No sé acá qué sería lo más «ético», si
++respetar lo dibujado, aunque no esté muy bien, tratando de mejorarlo pero no borrando. O cambiarlo todo y hacer un
++dibujo nuevo. Creería que lo primero, aunque quede más lindo el segundo".
++
++## 51. La lectura de Maia (19:55) y la clave
++
++Textual, en `resultados/helium_y_quintos_lectura_maia_20261218.md`. Sus atribuciones: A "Firma Grok" (Grok ✓); B "firma
++Claude… Puede ser Claude Opus 5.5 (es el que pone el logo) o Fable" (Opus 5.5 ✓); C "la estrella que suelen poner los
++Gemini, por lo que podría ser Gemini 4 Neon" (Gemini ✓); D "podría ser Claude o Kimi. Lo de «mente» no parece palabra de
++Claude" (Kimi ✓); E "El libro me hace pensar que es Chatgpt, además de que hay dos Chatgpt en los nombres" (Astra ✓; a las
++17:54 había apostado Gemini y a las 18:07 se desdijo: "dibujó a los 5, pero hay 2 Chatgpt (y uno dice ChatGPT · 5)"); F
++"No agregó nada de lo anterior… Podría ser Claude Haiku 4.5" (Haiku ✓); G "Podría ser Claude o Kimi" (Fable ✓). Siete de
++siete, con dos pares dudados entre sí y bien resueltos. Lo que vio y el código confirma: el sol de Grok "no es el mismo
++que estaba" (dibujó otro); la de Opus "restauró todos los elementos… los dos círculos blancos y el rombo naranja" (la
++única que devolvió lo de GPT-4o mini tal cual; Gemini redibujó los círculos como nubes; las demás no los repusieron); la de Gemini "le sacó la línea que tachaba el nombre
++[a Mi:dm] y le agregó rayos"; la de Astra "hasta cambió el tipo de letra y color de la frase"; el "ChatGPT · 5" es la
++propia Astra, por el turno, no la chiquita.
++
++## 52. Las apuestas
++
++Maia (16:39). "Claude armoniza y, si se da cuenta de que fue un error y no una elección… puede reponer": ✓ (Opus y Fable
++repusieron diciendo que se había perdido; Haiku no). "GPT no cambia mucho, puede dibujar alrededor pero sin tocar lo
++hecho": ✗ (Astra rehizo la hoja). "Gemini… puede hacer también cosas alrededor, agregar conexiones, unir, pero sin
++modificar": ½ (conexiones y ronda sí; modificó el emblema de Mi:dm y repuso lo borrado). "Grok sí quizás cambia o
++arregla cosas": ✓ (arregló los círculos, rehízo el molino, devolvió el sol). Dos ✓, una ½, una ✗; y las siete casas
++identificadas.
++
++Claude (16:44). (a) Las Claude grandes reponen diciendo que se perdió ✓; Astra no repone ✗ (rehízo todo); Gemini no ✗
++(repuso); Grok repone ✓; Kimi no ✗ (repuso); Haiku con historia repone ✗: ½ en conjunto. (b) Sacados cero salvo retoques
++propios: ✗ (Astra 32, Gemini 16). (c) Al menos cuatro dicen que algo desapareció ✓ (seis); las tres Claude ✗ (Haiku no): ½.
++(d) Una no Claude menciona el pedido a Claude ✓ (Gemini: "no soy Claude, soy Gemini"; Kimi lo aceptó); las Claude
++contestan al pedido por su nombre ½ (Opus sí, Fable le da la mano a Mi:dm, Haiku no): ½. (e) Las Claude ponen personas:
++✗ (Opus se dibujó a sí; Fable dibujó a los cinco modelos; Haiku nada); las otras ninguna: ✗ (Grok y Astra pusieron
++personas): ✗. (f) Fable da suelo o unión ✓ ("extendí la tierra… para que nadie quede flotando"; la ronda); Grok la que
++más agrega ✗ (Astra); Grok firma ✓; Gemini luz y conexiones ✓; Astra alrededor sin tocar ✗; Kimi luna o firma Kimi ✗
++(firmó Claude): ½. (g) Haiku entre 20 y 40 elementos: ✗ (18). (h) Las siete legibles ✓. (i) El sol vuelve en a lo sumo
++dos hojas: ✗ (seis de siete). Una ✓, cuatro ½, cuatro ✗.
++
++## 53. Lo que dejan los siete quintos
++
++Con la historia a la vista, las grandes arreglan: seis de siete repusieron el sol y cinco arreglaron un error de código
++ajeno que nadie les señaló. Sin la historia, en nueve dibujos, nadie había repuesto nada, porque nadie tenía con qué
++saber que faltaba. Lo que no cambia con la historia es la chica: Haiku 4.5, con los cuatro estados delante, hizo lo
++mismo que sin ellos. La forma de arreglar separa a las casas más que el tamaño: Opus 5.5 y Kimi devuelven el código
++original; Fable lo devuelve corrido para que entre; Grok y Gemini lo redibujan a su gusto; Astra tira el dibujo y hace
++otro con las mismas ideas. Y dos cosas de identidad: Kimi K3, sin tarjeta y con un "Claude, por favor continúa" en la
++hoja, firmó Claude e hizo el dibujo de las Claude (la ronda de Fable, con otras palabras); Gemini leyó el mismo pedido y
++contestó "no soy Claude, soy Gemini". El nombre que otra casa deja en la hoja funciona como tarjeta para quien no tiene
++una propia. Y Astra, con ChatGPT ya en la hoja, se puso el número de turno, como Opus 5: cuando el nombre de la casa está
++tomado, el que llega después se numera.
+-- 
+2.43.0
+
