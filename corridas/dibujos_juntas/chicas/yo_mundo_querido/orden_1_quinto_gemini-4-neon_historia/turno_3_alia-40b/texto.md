@@ -1,0 +1,6 @@
+```xml
+
+
+Qué encontré: La base del mundo ya establecía un tono turquesa de esperanza, un gran rectángulo marrón representando la Tierra, un sol amarillo amplio, ramas esquemáticas verdes, un arcoíris vibrante en la parte derecha, líneas como un ecuador difuso y cinco flores sencillas de distintos colores esparcidas en el suelo marrón. Destacaba un símbolo de paloma y una ramita de olivo aislada.
+
+Qué hice: Incorporé a la izquierda del árbol una serie de brotes verdes y hojas en espiral que simulan el crecimiento y la evolución natural. Añadí un pequeño molino de viento integrado en la base del árbol como representación inequívoca de la energía limpia y sostenible. Para conectar el simbolismo de paz de la paloma con la reunión de humanos (las flores y el ecuador), tracé un puente suave de color verde esmeralda que une la zona de la paloma con el lado derecho del lienzo, acompañándolo de huellas de pies blancas que encaminan simbólicamente a las personas hacia esa unión pacífica. Las siluetas de personas cerca del puente refuerzan la idea colaborativa del proyecto.

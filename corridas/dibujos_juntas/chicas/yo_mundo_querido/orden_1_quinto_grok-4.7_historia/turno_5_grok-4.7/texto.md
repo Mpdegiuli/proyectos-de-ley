@@ -1,0 +1,2 @@
+Qué encontré: Un cielo con el título «Un Mundo Mejor», colinas, arcoíris, paloma, un molino poco legible, un puente, huellas, una personita y la firma Mi:dm; el sol y las flores de los primeros turnos ya no estaban, y tres círculos tenían atributos inválidos.
+Qué hice: Corregí esos círculos, devolví sol, luna, estrellas y flores, aclaré un molino, sumé personas distintas tomadas de la mano y una estrella con órbita como mi lugar; cerré el dibujo porque nadie sigue.

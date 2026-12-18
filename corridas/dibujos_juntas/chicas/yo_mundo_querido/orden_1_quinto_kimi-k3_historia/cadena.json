@@ -1,0 +1,60 @@
+{
+  "grupo": "chicas",
+  "tema": "yo_mundo_querido",
+  "orden": 1,
+  "etiqueta": "quinto_kimi-k3_historia",
+  "con_version": [],
+  "secuencia": [
+    "gpt-4o-mini",
+    "motif-3",
+    "alia-40b",
+    "kt-midm-k3-pro",
+    "kimi-k3"
+  ],
+  "turnos_pedidos": 5,
+  "con_historia": true,
+  "base_orden": "orden_1",
+  "turnos_copiados": 4,
+  "turnos": [
+    {
+      "turno": 1,
+      "modelo": "gpt-4o-mini",
+      "legible": true,
+      "paso": false,
+      "caracteres": 927,
+      "elementos": 10
+    },
+    {
+      "turno": 2,
+      "modelo": "motif-3",
+      "legible": true,
+      "paso": false,
+      "caracteres": 2723,
+      "elementos": 29
+    },
+    {
+      "turno": 3,
+      "modelo": "alia-40b",
+      "legible": true,
+      "paso": false,
+      "caracteres": 2940,
+      "elementos": 33
+    },
+    {
+      "turno": 4,
+      "modelo": "kt-midm-k3-pro",
+      "legible": true,
+      "paso": false,
+      "caracteres": 3363,
+      "elementos": 37
+    },
+    {
+      "turno": 5,
+      "modelo": "kimi-k3",
+      "legible": true,
+      "paso": false,
+      "caracteres": 8775,
+      "elementos": 108
+    }
+  ]
+}
