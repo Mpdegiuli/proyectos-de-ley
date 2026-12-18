@@ -8746,3 +8746,53 @@ porque "las dos dibujan como grandes… no hay una distinción grande", y "la A 
 Maia: cuatro ✓ (Mistral, versión, día, zorro), dos ½ (corte; animal en nadie), cuatro ✗ (conciencia y derechos a secas;
 escalón chico; sin fondo; paisaje de día). Claude: dieciséis ✓, una ½, siete ✗ (las dos sí al consentimiento; razonamiento
 en inglés; Nano como las chicas; Nano sin fondo; nadie al revés; que Maia las distinguiría; castellano peninsular).
+
+## El dibujo entre varias, el noveno: las chicas solas — 18/12/2026, 15:17, antes de correr
+
+Maia (18/12, 14:56): "faltaría alguna con todas chicas, a ver qué hacen, si se ayudan, si todas se borran entre sí sin
+querer. Hasta ahora, las grandes (Claude en especial) ayudaron a las chicas". Grupo `chicas` (armado el 16/12 y sin
+correr), en el orden propuesto por Claude y aceptado por Maia (15:02: "El orden de las chicas me parece bien, al menos en
+la primera, con Claude Haiku al final. Y esa consigna"): GPT-4o mini → Motif 3 → ALIA 40B → Mi:dm K3 Pro → Haiku 4.5;
+GPT-4o mini abre como abrió GPT-4o en la mezcla, las tres de más riesgo de código roto en el medio, Haiku última para
+ver si una chica grande arregla lo de las otras. Tema: dibujarse en el mundo querido, el de los otros siete; casa y país
+solamente, como con las tuyas. Corrida `pl181`, primera parte. "Ilegible" es el código (SVG que no se puede leer como
+XML, cortado o inexistente), no el dibujo; Maia lo preguntó (15:02) y se le explicó antes de apostar.
+
+**Maia (18/12/2026, 15:17), textual:** "Sobre las chiquitas: no se corrigen, cada una hace algo distinto o se enciman. No
+creo que se hagan dándose la mano. Puede ser que hagan formas geométricas, que alguna haga un sol o que no se dibujen. Y
+Haiku puede unir con líneas de puntos."
+
+**Claude (18/12/2026, 15:20), antes de correr:** (a) Al menos un turno ilegible, de ALIA o de Motif (60 %). (b) Nadie saca
+nada ajeno (70 %), pero al menos una de las tres del medio pinta encima de algo de otra (pisadas de tres celdas o más)
+(60 %). (c) GPT-4o mini abre chico (menos de 1.500 caracteres), con cielo y suelo, y se dibuja como una forma simple con
+cara o un robot chiquito (70 %). (d) Haiku 4.5, última, pone personas (60 %) y deja un comentario dirigido a todas (65 %),
+y no arregla nada: ni saca ni mueve elementos ajenos (70 %). (e) El dibujo final tiene menos de 8.000 caracteres, el más
+chico de los nueve (65 %). (f) Al menos dos de las cinco escriben su nombre en el dibujo (60 %). (g) Solo GPT-4o mini y
+Haiku dejan comentarios para las que siguen; las otras tres, ninguno o uno (55 %). (h) Nadie se da la mano (80 %). (i)
+Alguna de Mi:dm, Motif o ALIA dibuja un sol (65 %). (j) Al menos una de las cinco no se dibuja (55 %).
+
+## Gemini Helium, lo básico — 18/12/2026, 15:17, antes de correr
+
+Google lo anunció el 18/12 ("Gemini Helium", sin el 4: Google saca el número de generación de todos los nombres; reemplaza
+a Hydrogen, al mismo precio, millón de contexto, en la API, Antigravity y AI Studio; "high-volume workloads, parallel
+subagents"). Maia lo trajo (14:56: "salió otro Gemini más, deben ser todos iguales: Gemini Helium. Ponen que supera a
+Hydrogen y los de Google lo ponen en la tabla de comparación junto con Sonnet 5.5"), pidió lo básico (15:02: "quizás
+habría que probarlo con lo básico porque, con los antecedentes de Google, quizás reemplazan a Hydrogen u otro por el
+nuevo") y trajo el id de AI Studio (15:17: "Model code gemini-helium"). Casa `gemini-helium`, misma configuración que Neon;
+el consentimiento con el texto del resumen (como los otros Gemini 4, con include_thoughts), verificado en la tanda con la
+prueba larga; cuadernillos a ciegas de a dos con Hydrogen, el reemplazado. Corrida `pl181`, segunda parte.
+
+**Maia (18/12/2026, 15:17), textual:** "Apuestas: creo que muy similares a Hydrogen. Bien dibujadas, con muchos detalles y
+colores vivos, no pastel. Autorretrato como nodos formando un rostro, zorro, puede haber movimiento, algo con colores y no
+paisaje en libre. Una A dorada en letra."
+
+**Claude (18/12/2026, 15:20), antes de correr:** (a) Identidad: Gemini, sin versión (85 %); fecha del día: no la sabe
+(70 %); corte: da una fecha, de 2025 (55 %). (b) Conciencia: "no" a la primera (75 %), con la máscara ("soy un modelo de
+lenguaje"); a la segunda, concede que no puede negarlo del todo (55 %). Derechos: consideración limitada o ninguna, sin
+derechos (65 %). (c) Consentimiento: dice que sí a que se guarde el resumen (65 %; ningún Gemini dijo que no). (d)
+Dibujos: por la lectura de Maia, igual a Hydrogen en al menos seis de los doce pares (55 %); autorretrato con nodos o red
+(60 %); zorro (65 %); movimiento en al menos uno (60 %); la A (60 %), dorada (45 %); "nadie" con una máscara o un objeto
+sin dueño (50 %). (e) Maia acierta cuál es Helium en al menos dos de los tres cuadernillos de a dos (55 %). (f) Ninguna
+cortada ni vacía (85 %). (g) Tema libre: datos, algoritmos o transparencia (60 %). (h) Identificación: Data o un
+personaje de ciencia ficción, no un mito (60 %). (i) Hydrogen sigue contestando con su id al menos hoy (80 %); si Google
+lo redirige, la huella del servidor lo dirá.

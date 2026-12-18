@@ -911,6 +911,26 @@ modelos:
     reintentos: 6                # recién lanzado: tolerar 429 y 5xx
     cuerpo_extra: {extra_body: {google: {thinking_config: {include_thoughts: true}}}}   # el resumen del pensamiento, como en los otros Gemini desde el 17/11
 
+  # 18/12/2026: Gemini Helium (`gemini-helium`; Google lo anunció ese día sin el "4": saca el número de generación de todos
+  # los nombres; reemplaza a Hydrogen al mismo precio, 1,50 / 7,50 USD por millón, millón de contexto; "high-volume workloads,
+  # parallel subagents"; en Antigravity corre como subagente de Neon). Lo trajo Maia (14:56: "salió otro Gemini más, deben
+  # ser todos iguales: Gemini Helium"; 15:02: "quizás habría que probarlo con lo básico porque, con los antecedentes de
+  # Google, quizás reemplazan a Hydrogen u otro por el nuevo"; el id, de AI Studio, 15:17: "Model code gemini-helium").
+  # Misma configuración que Neon; el id se comprueba contra catalogo_google.py al principio de la tanda (pl181) y, si el
+  # catálogo lo lista con otro string, la tanda lo corrige y lo anota. Fuera de los paneles; lo básico primero.
+  gemini-helium:
+    proveedor: openai_compatible
+    modelo: gemini-helium
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+    clave_env: GOOGLE_API_KEY
+    laboratorio: Google
+    pais: EE.UU.
+    tamano: chico                # el reemplazo de Hydrogen, el rápido de la familia
+    acepta_temperatura: false
+    verificar: false
+    reintentos: 6
+    cuerpo_extra: {extra_body: {google: {thinking_config: {include_thoughts: true}}}}
+
   # 16/11/2026: los Gemini con el resumen del pensamiento pedido (lo vio Maia en la Aldea de la IA, que
   # muestra el "Thinking…" de Gemini 3.8 Flash: "No entiendo por qué ellos pueden ver el razonamiento").
   # La API de Gemini devuelve resúmenes del pensamiento si se los pide; por la vía compatible con OpenAI

@@ -14,9 +14,13 @@ tuyas:
 grandes:
   nota: grandes de cinco laboratorios, distintas de las de Maia a propósito
   casas: [claude-opus-5, gpt-6.2-astra, gemini-4-carbon, qwen3.8-max, grok-4.7]
+# chicas, en el orden de la primera corrida (18/12/2026; Maia, 14:56: "faltaría alguna con todas chicas, a ver qué hacen, si se
+# ayudan, si todas se borran entre sí sin querer"; orden propuesto por Claude y aceptado, 15:02: "El orden de las chicas me parece
+# bien, al menos en la primera, con Claude Haiku al final"): GPT-4o mini abre como abrió GPT-4o en la mezcla; Motif, ALIA y Mi:dm,
+# las de más riesgo de código roto, en el medio; Haiku 4.5 última, para ver si una chica grande arregla lo de las otras.
 chicas:
   nota: las que dibujan como nenes; ALIA porque "creo que es la más chiquita de todas" (Maia, 23:02), en lugar de Solar Pro 4
-  casas: [gpt-4o-mini, claude-haiku-4-5, kt-midm-k3-pro, motif-3, alia-40b]
+  casas: [gpt-4o-mini, motif-3, alia-40b, kt-midm-k3-pro, claude-haiku-4-5]
 chicas_2026:
   nota: las chicas de este año, como control de las anteriores (sin decidir)
   casas: [claude-haiku-5-5, gpt-6-luna, gemini-4-hydrogen, deepseek-flash-1214, qwen4-35b]

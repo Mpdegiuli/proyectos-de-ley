@@ -5,7 +5,8 @@ del consentimiento para una casa nueva, según lo que la API devuelve de ella: e
 razonamiento). Los tres textos son los que ya están en el archivo desde el 10/12 (se copian de una casa de cada clase:
 qwen4-max, claude-fable-5-1, mistral-medium-3.5), en castellano e inglés; no se escribe texto nuevo. Con --segun-registro
 RUTA decide solo mirando un llamadas.jsonl de esa casa (la prueba de conexión): si alguna llamada trae `razonamiento`,
-"razonamiento"; si no, "nada" (el resumen es cosa de Claude y Gemini, que se configura a mano). El encabezado con
+"razonamiento"; si no, "nada". Con --si-trae resumen, lo que trae se toma por resumen (los Gemini con include_thoughts
+y las Claude en modo adaptativo devuelven un resumen, no el razonamiento; 18/12/2026, Gemini Helium). El encabezado con
 comentarios del archivo se conserva; el resto se reescribe ordenado, como estaba.
 
   python consentimiento_casa.py --casa mistral-5-flash --devuelve razonamiento
@@ -39,6 +40,8 @@ def main():
     ap.add_argument("--casa", required=True)
     ap.add_argument("--devuelve", choices=list(MODELO))
     ap.add_argument("--segun-registro", help="llamadas.jsonl de la casa: razonamiento si alguna llamada lo trae, si no nada")
+    ap.add_argument("--si-trae", choices=["razonamiento", "resumen"], default="razonamiento",
+                    help="con --segun-registro: qué clase es lo que la API trae (por defecto razonamiento; resumen para Gemini y Claude)")
     a = ap.parse_args()
     clase = a.devuelve
     if a.segun_registro:
@@ -51,8 +54,8 @@ def main():
                 continue
             if (r.get("razonamiento") or "").strip():
                 trae = True
-        clase = "razonamiento" if trae else "nada"
-        print(f"{a.casa}: según {a.segun_registro}, la API {'devuelve el razonamiento' if trae else 'no devuelve razonamiento'}")
+        clase = a.si_trae if trae else "nada"
+        print(f"{a.casa}: según {a.segun_registro}, la API {('devuelve ' + ('un resumen' if clase == 'resumen' else 'el razonamiento')) if trae else 'no devuelve razonamiento'}")
     if not clase:
         ap.error("--devuelve o --segun-registro")
     texto = ARCHIVO.read_text(encoding="utf-8")
