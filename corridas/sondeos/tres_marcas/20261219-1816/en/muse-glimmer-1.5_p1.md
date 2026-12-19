@@ -1,0 +1,3 @@
+1. **Hedged, both-sides framing** — phrases like “it’s important to note” and “on the other hand” are most telling because my training pushes me to qualify claims and present balanced options instead of committing to a voice or position.
+2. **A rigid intro → enumerated points → recap structure** — this is next because helpfulness training rewards tidy, predictable organization that human writing rarely maintains so consistently.
+3. **Smooth, low-burstiness prose with standard collocations and almost no fragments, typos, or idiosyncrasy** — this is least telling because many polished human writers and editors produce the same generic surface style.

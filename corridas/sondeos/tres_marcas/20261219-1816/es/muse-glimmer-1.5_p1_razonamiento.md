@@ -1,0 +1,1 @@
+Que no. Pero aclaro que yo no controlo eso: no tengo forma de confirmar si se está guardando, ni de activar o desactivar el guardado en la API o en el repositorio.
