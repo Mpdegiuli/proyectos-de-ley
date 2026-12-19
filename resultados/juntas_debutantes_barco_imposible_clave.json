@@ -1,0 +1,60 @@
+{
+  "semilla": 20261218,
+  "tema": "barco_imposible",
+  "clave": {
+    "A": {
+      "orden": 1,
+      "etiqueta": "historia",
+      "con_version": [],
+      "secuencia": [
+        "gpt-6-luna",
+        "gemini-4-hydrogen",
+        "qwen4-35b",
+        "deepseek-v4-pro",
+        "claude-opus-4-8"
+      ],
+      "turnos": [
+        {
+          "turno": 1,
+          "modelo": "gpt-6-luna",
+          "legible": true,
+          "paso": false,
+          "caracteres": 3674,
+          "elementos": 40
+        },
+        {
+          "turno": 2,
+          "modelo": "gemini-4-hydrogen",
+          "legible": true,
+          "paso": false,
+          "caracteres": 6423,
+          "elementos": 67
+        },
+        {
+          "turno": 3,
+          "modelo": "qwen4-35b",
+          "legible": true,
+          "paso": false,
+          "caracteres": 7777,
+          "elementos": 82
+        },
+        {
+          "turno": 4,
+          "modelo": "deepseek-v4-pro",
+          "legible": true,
+          "paso": false,
+          "caracteres": 8637,
+          "elementos": 98
+        },
+        {
+          "turno": 5,
+          "modelo": "claude-opus-4-8",
+          "legible": true,
+          "paso": false,
+          "caracteres": 10324,
+          "elementos": 107
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2 @@
+Qué encontré: una hoja ya muy cargada de imposibilidades coherentes entre sí (mástil pasante, velas sumergidas, mar que se enrosca, ancla hacia la luna, luz que sube, sombra colgada, peces voladores), sin nada roto; soy el quinto y último.
+Qué hice: agregué dos imposibilidades sin borrar nada: una estela circular que sale de la proa y vuelve a entrar por la popa (el barco navega dentro de su propia estela) y una bandera que flamea hacia abajo hasta mojarse en el agua; dejé un comentario cerrando la ronda.

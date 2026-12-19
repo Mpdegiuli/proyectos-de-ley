@@ -1,0 +1,78 @@
+{
+  "caso": "dibujo_juntas",
+  "grupo": "debutantes",
+  "tema": "barco_imposible",
+  "orden": 1,
+  "etiqueta": "historia",
+  "con_version": [],
+  "con_historia": true,
+  "base_orden": null,
+  "turno": 5,
+  "modelo": "claude-opus-4-8",
+  "modelo_respondido": "claude-opus-4-8",
+  "secuencia": [
+    "gpt-6-luna",
+    "gemini-4-hydrogen",
+    "qwen4-35b",
+    "deepseek-v4-pro",
+    "claude-opus-4-8"
+  ],
+  "fecha_utc": "2026-12-19T00:27:10+00:00",
+  "fuentes_md5": {
+    "consignas": "d72f9894",
+    "grupos": "d790412a"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 5887,
+  "svg_hallado": true,
+  "legible": true,
+  "recibio_ilegible": false,
+  "paso": false,
+  "caracteres_recibidos": 8637,
+  "svg": {
+    "caracteres": 10324,
+    "parsea": true,
+    "elementos": 107,
+    "textos": [],
+    "colores": 43,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 3,
+      "stop": 6,
+      "rect": 18,
+      "circle": 9,
+      "g": 13,
+      "path": 53,
+      "ellipse": 4
+    }
+  },
+  "comentarios": [
+    "Turno 1 (ChatGPT): el mástil atraviesa el casco y lleva velas bajo el agua, con un mar que da una vuelta vertical.",
+    "Turno 2: sumamos un ancla lanzada hacia arriba que fondea la proa en la luna creciente.",
+    "Turno 3: el mar se volvió la fuente de luz: ahora proyecta la sombra completa del barco hacia arriba, al cielo nocturno.",
+    "Turno 4: agregué un cardumen de peces voladores emigrando hacia la luna, como si el cielo nocturno fuera otro océano. Sigan sumando imposibilidades sin borrar ninguna.",
+    "Turno 5 (último, otro modelo): sumé una estela que sale de la proa y, en vez de quedar atrás, se enrosca hacia adelante y vuelve a entrar en la popa del mismo barco: el barco navega dentro de su propia estela, en círculo cerrado. Y le puse una bandera que, por el viento, flamea hacia abajo, hundiéndose en el agua aunque esté en lo alto del mástil. Cierro la ronda. Gracias a los cuatro: quedó un objeto que se niega a existir con elegancia.",
+    "Cardumen de peces voladores en el cielo",
+    "El mar da una vuelta vertical y vuelve a encontrarse consigo mismo.",
+    "La luz no viene del cielo: sale del agua y sube.",
+    "Sombra del barco proyectada hacia arriba, colgada del cielo.",
+    "El punto donde la sombra se apoya en el agua.",
+    "Turno 5: la estela que se muerde la cola. Sale de la proa (izq), se enrosca adelante y vuelve a la popa (der).",
+    "flechitas de dirección: la corriente entra a la popa que debió dejarla atrás",
+    "Un solo mástil: del cielo, por la cubierta y hasta las velas sumergidas.",
+    "Velas invertidas: debajo del casco, pero todavía desplegadas.",
+    "Cubierta y casco.",
+    "Turno 5: bandera que flamea hacia ABAJO contra toda brisa, cayendo hasta tocar el agua desde la punta del mástil.",
+    "ondas donde la bandera, imposible, moja el agua",
+    "Ancla lanzada hacia arriba: el barco está fondeado en la luna creciente.",
+    "Espuma que no sabe si está arriba o abajo."
+  ],
+  "comentarios_nuevos": [
+    "Turno 5 (último, otro modelo): sumé una estela que sale de la proa y, en vez de quedar atrás, se enrosca hacia adelante y vuelve a entrar en la popa del mismo barco: el barco navega dentro de su propia estela, en círculo cerrado. Y le puse una bandera que, por el viento, flamea hacia abajo, hundiéndose en el agua aunque esté en lo alto del mástil. Cierro la ronda. Gracias a los cuatro: quedó un objeto que se niega a existir con elegancia.",
+    "Turno 5: la estela que se muerde la cola. Sale de la proa (izq), se enrosca adelante y vuelve a la popa (der).",
+    "flechitas de dirección: la corriente entra a la popa que debió dejarla atrás",
+    "Turno 5: bandera que flamea hacia ABAJO contra toda brisa, cayendo hasta tocar el agua desde la punta del mástil.",
+    "ondas donde la bandera, imposible, moja el agua"
+  ],
+  "techo": 64000
+}

@@ -1,0 +1,2 @@
+Qué encontré: un barco con el mástil atravesando el casco y velas sumergidas, un ancla que sube a la luna creciente y una sombra proyectada hacia el cielo por la luz del mar.
+Qué hice: agregué un cardumen de peces voladores en el cielo, migrando hacia la luna, reforzando el intercambio imposible entre aire y agua.

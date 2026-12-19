@@ -1,0 +1,2 @@
+Qué encontré: una hoja con tres imposibilidades ya puestas (mástil que atraviesa el casco y velas bajo el agua, mar en vuelta vertical, ancla que fondea la proa en la luna creciente) y un cielo nocturno con una luna que nadie estaba usando como fuente de luz.
+Qué hice: invertí el sentido de la iluminación —el mar ahora es la lámpara— y agregué la sombra completa del barco proyectada hacia arriba, colgada en el cielo, apoyada en la punta del mástil sobre la línea de agua; nada de lo anterior se borró.

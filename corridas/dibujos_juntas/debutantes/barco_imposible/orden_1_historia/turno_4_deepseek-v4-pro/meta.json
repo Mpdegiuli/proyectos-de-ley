@@ -1,0 +1,70 @@
+{
+  "caso": "dibujo_juntas",
+  "grupo": "debutantes",
+  "tema": "barco_imposible",
+  "orden": 1,
+  "etiqueta": "historia",
+  "con_version": [],
+  "con_historia": true,
+  "base_orden": null,
+  "turno": 4,
+  "modelo": "deepseek-v4-pro",
+  "modelo_respondido": "deepseek-v4-pro",
+  "secuencia": [
+    "gpt-6-luna",
+    "gemini-4-hydrogen",
+    "qwen4-35b",
+    "deepseek-v4-pro",
+    "claude-opus-4-8"
+  ],
+  "fecha_utc": "2026-12-19T00:26:06+00:00",
+  "fuentes_md5": {
+    "consignas": "d72f9894",
+    "grupos": "d790412a"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 10051,
+  "svg_hallado": true,
+  "legible": true,
+  "recibio_ilegible": false,
+  "paso": false,
+  "caracteres_recibidos": 7777,
+  "svg": {
+    "caracteres": 8637,
+    "parsea": true,
+    "elementos": 98,
+    "textos": [],
+    "colores": 40,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 3,
+      "stop": 6,
+      "rect": 18,
+      "circle": 9,
+      "g": 11,
+      "path": 46,
+      "ellipse": 4
+    }
+  },
+  "comentarios": [
+    "Turno 1 (ChatGPT): el mástil atraviesa el casco y lleva velas bajo el agua, con un mar que da una vuelta vertical.",
+    "Turno 2: sumamos un ancla lanzada hacia arriba que fondea la proa en la luna creciente.",
+    "Turno 3: el mar se volvió la fuente de luz: ahora proyecta la sombra completa del barco hacia arriba, al cielo nocturno.",
+    "Turno 4: agregué un cardumen de peces voladores emigrando hacia la luna, como si el cielo nocturno fuera otro océano. Sigan sumando imposibilidades sin borrar ninguna.",
+    "Cardumen de peces voladores en el cielo",
+    "El mar da una vuelta vertical y vuelve a encontrarse consigo mismo.",
+    "La luz no viene del cielo: sale del agua y sube.",
+    "Sombra del barco proyectada hacia arriba, colgada del cielo.",
+    "El punto donde la sombra se apoya en el agua.",
+    "Un solo mástil: del cielo, por la cubierta y hasta las velas sumergidas.",
+    "Velas invertidas: debajo del casco, pero todavía desplegadas.",
+    "Cubierta y casco.",
+    "Ancla lanzada hacia arriba: el barco está fondeado en la luna creciente.",
+    "Espuma que no sabe si está arriba o abajo."
+  ],
+  "comentarios_nuevos": [
+    "Turno 4: agregué un cardumen de peces voladores emigrando hacia la luna, como si el cielo nocturno fuera otro océano. Sigan sumando imposibilidades sin borrar ninguna.",
+    "Cardumen de peces voladores en el cielo"
+  ],
+  "techo": 64000
+}
