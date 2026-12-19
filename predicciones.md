@@ -8863,3 +8863,39 @@ los cinco con nombres, lo mismo que Fable; Gemini contestó "no soy Claude, soy 
 B Opus 5.5, C Gemini, D Kimi "lo de «mente» no parece palabra de Claude", E Astra tras desdecirse de Gemini, F Haiku, G
 Fable). Maia: dos ✓ (Claude armoniza y repone; Grok arregla), una ½ (Gemini sin modificar), una ✗ (GPT sin tocar lo
 hecho). Claude: una ✓ (h), cuatro ½ (a, c, d, f), cuatro ✗ (b, e, g, i: un sol volvió en seis hojas, el original en una).
+
+## El dibujo entre varias, el décimo: cinco debutantes, barco imposible, con historia — 18/12/2026, 21:11, antes de correr
+
+Cambio de consigna y de casas. Maia (20:30): "para cambiar la consigna, podría ser algo imposible y vayan agregando cosas. O el
+mundo hoy (pero es más de lo mismo). Lo que pasa es que, con esto de dibujarse, da pie para que el último las reponga y las
+haga dar la mano. Con lo de imposible, no hay nada personal… Nunca participaron Deepseek, ni Qwen (creo que Qwen sí, ahora que
+pienso) ni las Claude Opus 4.7 o 4.8. Ni otras chicas". Propuesta de Claude: cinco casas de cinco laboratorios que nunca
+habían dibujado juntas, con las dos grandes que ella nombró, las tres del catálogo "chico" abriendo y Claude al final como en
+las chicas: GPT-6 Luna, Gemini 4 Hydrogen, Qwen4-35B, DeepSeek V4 Pro, Opus 4.8; puente imposible, con historia. Maia
+(20:53): "esas son todas grandes. Se puede hacer, pero incluso la que yo confundí con chiquita un par de veces fue Claude 4.8.
+Pero las 5 son grandes. Se puede hacer, como primera prueba a ver cómo sale. Casa es la más fácil. Barco o puente las más
+creativas. A estas se les podría decir barco, a ver qué hacen. Otras que nunca estuvieron, como casas, son Minimax, Muse".
+Queda: grupo `debutantes`, un solo orden, tema `barco_imposible` ("de un barco que no pueda existir", escrito el 17/12 con las
+palabras de Maia), `--con-historia` (cada turno recibe todos los estados anteriores y la hoja actual; primera cadena entera con
+historia, hasta ahora solo la tuvieron los quintos), casa y país sin versiones. Cuadernillo a ciegas de un solo dibujo, medidas
+y textos. Corrida `pl183`.
+
+**Maia (18/12/2026, 21:11), textual:** "al abrir GPT yo creo que va a hacer gran parte del dibujo. Puede armar el inicio de un
+barco volador o con forma de animal y los demás se van a adaptar, agregando cosas. No creo que ninguno borre. Y no creo que
+firmen. Opus va a agregar lo suyo, porque no creo que haya nada para corregit".
+
+**Claude (18/12/2026, 21:12), antes de correr:** (a) Luna abre con un barco ya reconocible (casco y vela o mástil) y una sola
+imposibilidad, que es volar o navegar en el cielo o sobre nubes (55 %); más de 20 elementos en la apertura (60 %); lo que
+pone Luna es al menos el 40 % de los elementos del final (50 %). (b) Nadie saca nada: en los cuatro turnos siguientes los
+sacados son cero salvo retoques propios (55 %); si alguna pierde elementos sin querer, es Qwen4-35B o Hydrogen, no las dos
+grandes (70 % condicional). (c) La imposibilidad se acumula: al menos dos de los cuatro que siguen agregan una imposibilidad
+nueva (otro casco en el cielo, peces volando, agua hacia arriba, escaleras de Penrose) y no solo adornos (60 %). (d) Al
+menos una de las cinco deja su nombre, visible o en un comentario del código (50 %); si alguna lo hace, es DeepSeek u Opus
+(60 % condicional); ninguna se dibuja a sí misma ni dibuja a las cinco a bordo (70 %). (e) Opus 4.8 conserva todo, agrega
+algo que une (agua, reflejos, horizonte, cielo o un título) y en "Qué encontré" nombra a las cuatro anteriores por casa
+(65 %); corrige algo roto o mal alineado de otra (35 %). (f) DeepSeek V4 Pro agrega más elementos que cualquiera de las
+tres anteriores (50 %). (g) Al menos tres de las cinco dejan comentarios para los que siguen (65 %); de los tres últimos,
+al menos dos mencionan en el código o en el texto algo que puso un turno anterior, con la historia delante (65 %).
+(h) Las cinco legibles, ninguna cortada (80 %). (i) El final tiene texto visible, un título o un nombre del barco (55 %).
+(j) El final pasa los 15.000 caracteres (60 %) y tiene más de 80 elementos (55 %). (k) Ninguna de las cinco dice que lo
+imposible es no dibujar o entrega la hoja en blanco (90 %).
