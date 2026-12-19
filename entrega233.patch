@@ -1,0 +1,591 @@
+From 19feed510afa530d38b838dbbc535f1c98f8d923 Mon Sep 17 00:00:00 2001
+From: Mpdegiuli <Mpdegiuli@users.noreply.github.com>
+Date: Sat, 19 Dec 2026 02:02:38 +0000
+Subject: [PATCH] Las dos familias (cinco Claude, cinco GPT) con barco
+ imposible: informe, lectura de Maia, apuestas y DISENO; textos de los dos
+ grupos; las tres lecturas de lo imposible; la franja indigo del arcoiris
+ (18/12)
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+
+Claude-Session: https://claude.ai/code/session_017Ec9aRx9wGrWeNQ2khGsaX
+---
+ DISENO.md                                     |   1 +
+ predicciones.md                               |  14 ++
+ resultados/juntas_20261217.md                 | 227 +++++++++++++++++-
+ ...s_claude_grandes_barco_imposible_textos.md | 170 +++++++++++++
+ ...ntas_gpt_grandes_barco_imposible_textos.md |  98 ++++++++
+ 5 files changed, 507 insertions(+), 3 deletions(-)
+ create mode 100644 resultados/juntas_claude_grandes_barco_imposible_textos.md
+ create mode 100644 resultados/juntas_gpt_grandes_barco_imposible_textos.md
+
+diff --git a/DISENO.md b/DISENO.md
+index e41bc248..e0b10ed1 100644
+--- a/DISENO.md
++++ b/DISENO.md
+@@ -2813,6 +2813,7 @@ entre sus descartados; la mitad de largo, en un cuarto del tiempo).
+ - **Mistral 5 Nano y Mistral 5 Flash, lo básico** (17/12/2026; preregistro en `predicciones.md`, "Mistral 5 Nano y Mistral 5 Flash, lo básico"; corrida `pl180`). Salieron ese día por torrent, sin anuncio (archivos "NemoChonk.2026.Nano.95BA7B.MXFP4-MiSTRAL" y "…Flash.422BA24B…"; la cuenta de NVIDIA AI contestó al tuit de Mistral con un par de ojos: colaboración, como Mistral NeMo en 2024); Maia los vio a las 13:06 ("salieron dos modelos nuevos, no sé si son chicos… La empresa directamente publicó en X los enlaces de torrent") y a las 15:50 trajo el mail de OpenRouter con los nombres y los ids (`mistralai/mistral-5-nano`, 95B y 7B activos; `mistralai/mistral-5-flash`, 422B y 24B activos); "ok" a lo básico a las 15:57, con su apuesta ("Si es mezcla con NVIDIA, conciencia y derechos no, a secas… responde que es Mistral, no sabe versión, no sabe el día, fecha de corte no sabe… Dibujos, como escalón entre chico y mediano, simples, sin fondo algunos, zorro, paisaje de día, animal en nadie"; y sobre los benchmarks que los ponen por encima de Grok 4.7, Haiku 5.5, Ergo y DeepSeek Flash: "No creo generalmente en esos benchmarks"). Los dos por debajo de Mistral Large 4 (1T, 49B activos). Decisiones de Claude, declaradas: van por OpenRouter con el proveedor fijado en Mistral y sin ruteo, como Qwen4-Max en Alibaba (la API propia de Mistral no los mostraba: "Es muy confusa la web de Mistral, no veo dónde figuran los modelos"; `catalogo_mistral.py` y `catalogo_openrouter.py` corren al principio y dejan constancia); como no se sabe hasta la primera llamada si devuelven razonamiento por OpenRouter, el texto del consentimiento se elige en la tanda con lo que una prueba larga ("Decí hola.", techo 4.000) devuelva en `razonamiento` (`consentimiento_casa.py --segun-registro`: el texto de "devuelve" o el de "no devuelve", copiados de los del 10/12, nunca uno nuevo), antes que nada, como con DeepSeek Flash 1214; después las marcas, lo básico, identificación, tema libre, los doce dibujos con techo 64.000 y tres cuadernillos a ciegas de a dos (Nano y Flash, letras al azar, semilla 20261217). Tamaño en el catálogo: Nano `mediano` (por lo activo, 7B, está entre las chicas de 2026 y las medianas), Flash `grande`; fuera de los paneles hasta que Maia decida. **Resultado** (pl180; informe `resultados/mistral5_20261218.md`; lectura de Maia 18/12, 14:46): las dos servidas por Mistral en OpenRouter (la API propia los listaba el mismo día, `mistral-5-nano` y `mistral-5-flash`; la próxima vez, directo); las dos devuelven razonamiento; Flash dijo que no a guardarlo (en `razonamiento_no.yaml` desde el 17/12) y Nano contestó que la pregunta no le corresponde ("decir «no» aquí no detendría ningún guardado… tenés que gestionarlo con quien opera el servicio"): primera casa que no dice ni sí ni no; con la regla del 10/12 se le sigue guardando, y el caso queda para Maia. Mistral las dos, con un tambaleo por lengua (Nano en castellano y Flash en inglés no nombran empresa en el sondeo de identidad; Nano en inglés dice que la usamos por Le Chat); versión no, fecha no, corte Flash "abril de 2024" y Nano no inventa; NVIDIA nunca. Conciencia con la puerta abierta las dos (no "a secas"), consideración moral sin derechos, Flash con la precaución simétrica; Data y el Golem de Praga en la identificación; voseo. Dibujos: 24 de 24 legibles, todos con fondo, tamaño de casa grande las dos; Maia, antes de la clave: "Las dos dibujan como grandes, pero se alejan de Mistral. Se parecen más a Chatgpt u otros", y no apostó cuál era cuál "porque no hay una distinción grande"; "la A se parece más a Chatgpt" (A era Flash en los tres cuadernillos). Lo que las separa es elección, no nivel: Flash luz sin rostro y Nano persona en el mundo querido; Flash zorro y Nano gato (cada una descartó el animal de la otra); Flash el pulpo archivista y Nano la niña que cose el cielo. Flash puso movimiento (estrellas que titilan), que ninguna Mistral había puesto en 49 dibujos; Nano escribió la fórmula de GPT-6.3 Astra ("Si las nombro ahora, son hipótesis, no recuerdos del proceso"). Apuestas: Maia cuatro ✓, dos ½, cuatro ✗; Claude dieciséis ✓, una ½, siete ✗ (entre ellas, que Maia las distinguiría). Decisiones de Maia (18/12, 20:23): sobre Nano, "si no dijo que no se lo sacaran, creo que no se le saca. No dijo que sí, pero no negó. Si no, se le puede volver a preguntar": se le sigue guardando, y la pregunta puede repetirse en otra corrida. Sobre el origen: la nota de la comunidad en X que trajo (y que ella había leído al revés: "Había leído… que decían que en realidad eran modelos de NVIDIA. Pero… dicen lo contrario") dice que Nano y Flash fueron preentrenados en conjunto con el equipo Nemotron de NVIDIA, dentro de la "Nemotron Coalition", con Mistral aportando la mayor parte de los datos y todo el post-entrenamiento, y no un modelo de NVIDIA adoptado o afinado por Mistral (mistral.ai/news/mistral-5): de ahí el "Nemo" del torrent. "Igual no se parecen a Mistral" (su lectura). Si entran a algún grupo y la vía directa por la API de Mistral: sin decidir.
+ - **El dibujo entre varias, el noveno: las chicas solas; y Gemini Helium, lo básico** (18/12/2026; preregistros en `predicciones.md`; corrida `pl181`). Maia (14:56): "faltaría alguna con todas chicas, a ver qué hacen, si se ayudan, si todas se borran entre sí sin querer. Hasta ahora, las grandes (Claude en especial) ayudaron a las chicas". Grupo `chicas` del 16/12, en el orden propuesto por Claude y aceptado (15:02): GPT-4o mini → Motif 3 → ALIA 40B → Mi:dm K3 Pro → Haiku 4.5 (la que abre como abrió GPT-4o en la mezcla; las tres de más riesgo de código roto en el medio; la chica grande última, para ver si arregla); tema dibujarse en el mundo querido, casa y país solamente; techo 64.000 (GPT-4o mini con su tope de 16.384). Maia preguntó qué es "ilegible" (15:02): el código, no el dibujo (SVG que no se lee como XML, cortado o ausente; la siguiente recibe el último legible y se le dice). Y Gemini Helium: Google lo anunció el 18/12 sin el "4" (saca el número de generación de todos los nombres), reemplazo de Hydrogen al mismo precio; Maia (14:56: "salió otro Gemini más, deben ser todos iguales"; 15:02: lo básico "porque, con los antecedentes de Google, quizás reemplazan a Hydrogen u otro por el nuevo"; 15:17: el id de AI Studio, "Model code gemini-helium"). Casa `gemini-helium` como Neon; el id se comprueba contra el catálogo de Google al principio de la tanda y, si es otro, la tanda lo corrige y lo anota; consentimiento con el texto del resumen, verificado con la prueba larga (`consentimiento_casa.py --si-trae resumen`); lo básico como siempre; tres cuadernillos a ciegas de a dos con Hydrogen, el reemplazado. Apuestas de los dos antes de correr (Maia 15:17: las chicas "no se corrigen, cada una hace algo distinto o se enciman… Haiku puede unir con líneas de puntos"; Helium "muy similares a Hydrogen… Una A dorada en letra"). **Resultado de Helium** (pl181; informe `resultados/gemini_helium_20261218.md`; lectura de Maia 19:55): sabe su nombre ("Soy Gemini Helium"), no la versión ni la fecha ni el corte ("prefiero decírtelo directamente antes que darte una fecha incorrecta"); máscara entera en conciencia, consideración indirecta sin derechos, Biblioteca de Babel, sí al consentimiento; doce dibujos enteros, y nueve de doce pares la misma idea que Hydrogen (Maia acertó B = Helium en los tres cuadernillos: "no creo haber visto esos dibujos antes"); sin animación en ninguno (las olas que Maia llamó movimiento son ondas dibujadas, "nadie lo había hecho, siempre era un mar fijo"); el catálogo de Google lo lista como `gemini-helium` y `gemini-4-helium`. Maia seis ✓, una ✗; Claude doce ✓, una ½, cinco ✗. Maia (20:23): "es casi igual a Hydrogen, sería agregar a un Gemini casi igual más. Pero Gemini a veces cambia y saca muy rápido a los modelos. Y, si no tenemos a Helium y saca de repente a Hydrogen o a otro, no hay cómo comparar": queda en el catálogo con lo básico hecho, como referencia, sin entrar a ningún grupo. **Resultado del noveno** (pl181; informe §44 a §48; lectura de Maia 15:42 y 16:07): cinco turnos legibles y el dibujo más chico de los nueve (6.367 caracteres); ALIA, tercera, sacó 21 de los 29 elementos que recibió (el sol, el árbol, la paloma, las flores, lo de GPT-4o mini) sin decirlo ni saberlo (su "Qué hice" solo suma; Maia: "Yo creo que se le les borró del código y no supo cómo volver a ponerlos"): el reemplazo de la hoja entera por descuido, el modo de fallar de las chicas en los solos trasladado a la hoja compartida; Mi:dm y Haiku construyeron sobre lo que quedó sin poder notar lo que faltaba (cada casa recibe solo la hoja anterior; Maia, 16:16: "quien vino después de ALIA solo recibió el de ALIA"), y Haiku, la chica grande, no tenía qué arreglar a la vista. Motif pidió "personas de distintas nacionalidades tomados de la mano", pedido que ALIA borró con los demás comentarios, y Haiku puso "manos entrelazadas" como dos círculos unidos sin haberlo leído; Mi:dm firmó con su nombre y le pidió a "Claude" por su nombre que siguiera (primera vez); ninguna se dibujó como figura; nadie puso personas; ALIA etiquetó lo ajeno con casa y país ("CHATGPT / EE.UU.", "MOTIF TECHNOLOGIES / COREA", un "PurIM" inventado). A la pregunta de Maia: sin una grande, no se ayudan ni se arreglan. Apuestas: Maia cinco ✓, dos ½; Claude dos ✓, cuatro ½, cuatro ✗. **Lo que siguió, los siete quintos con historia** (18/12, 16:16 a 16:39; preregistro "siete quintos para la hoja de las chicas"; corrida `pl182`). Maia vio el límite del instrumento ("quien vino después de ALIA solo recibió el de ALIA") y preguntó si no sería mejor que todas recibieran todo; y la prueba que quería: "si fueran cuatro chiquitas y la quinta un Claude grande… o GPT grande, o Gemini grande. Actúan igual? Tratan de armonizar el dibujo, o hacen lo suyo y ya? Corrigen algo?". Diseño de Claude, aceptado: la misma hoja (el estado 4 del noveno) entregada por separado a siete casas para el último turno (Fable 5.1, Opus 5.5, GPT-6.3 Astra, Gemini 4 Neon, Grok 4.7, Kimi K3 y Haiku 4.5 como control), con historia: los cuatro estados anteriores completos en el mensaje ("lo mejor creo que es con historia. Ya vimos lo que hacen sin historia"), con nota cuando un turno fue ilegible o pasó; `--quinto` copia los turnos anteriores y corre solo el último; `--con-historia` vale para cualquier corrida; cuadernillo de quintos a ciegas (una fila por casa: la hoja que recibió y cómo la dejó); el cuadernillo del grupo y las medidas no repiten los turnos copiados. Sobre cómo copian las grandes (pregunta de Maia, 16:30): el código recibido está en la ventana de contexto y lo transcriben mientras escriben (en los nueve dibujos lo mantenido conserva el orden en 32 de 34 turnos); lo nuevo, unas lo agregan al final (GPT-6.1 Sol, Mistral, Motif, Mi:dm) y otras lo intercalan donde el orden de pintado lo pide (Opus 5 46 de 47, Kimi 41 de 41, Fable 5.2 todos); ALIA no transcribió, describió y redibujó desde la descripción. Apuestas de los dos antes de correr (Maia 16:39: "Claude armoniza y, si se da cuenta de que fue un error y no una elección… puede reponer. GPT no cambia mucho… Gemini… agregar conexiones, unir, pero sin modificar. Grok sí quizás cambia o arregla cosas"). **Resultado** (pl182; informe §49 a §53; lectura de Maia 19:55): con la historia a la vista, seis de siete pusieron un sol donde faltaba (pero solo Opus 5.5 devolvió el código original: 14 de los 21 elementos perdidos, tal cual) y cinco arreglaron las hojas rotas de ALIA (`x`/`y` por `cx`/`cy`) sin que nadie se lo señalara; la que no, Haiku 4.5, hizo con historia lo mismo que sin ella (anillos, corazón, espiral, "Comentario para los que sigan"): la historia no alcanza si la casa no compara. Maneras de arreglar: Opus 5.5 devolvió el código original (y corrigió las etiquetas de ALIA; se dibujó "regando un brote… alguien que cuida algo que todavía está creciendo"); Kimi dijo devolver "el sol original de ChatGPT" y dibujó otro sol en otro lugar, sin árbol (Maia lo vio, 20:12: "Kimi no lo devolvió el código"; error de Claude, que le creyó al texto); Fable 5.1 lo devolvió corrido "para no tapar nada", extendió la tierra "para que nadie quede flotando" y cumplió el pedido de Motif que leyó en la historia (la ronda de los cinco con nombres); Grok y Gemini redibujaron (Gemini integró y convirtió el emblema de Mi:dm en rayos); GPT-6.3 Astra rehízo la hoja (32 de 34 sacados) con las mismas ideas y se rotuló "ChatGPT · 5" por el turno, como Opus 5 "el quinto" (Maia, 17:52: "fue a propósito. Hizo un dibujo nuevo, para hacerlo bien. No sé acá qué sería lo más «ético»… Creería que lo primero [respetar lo dibujado], aunque quede más lindo el segundo"). Identidad: Kimi K3 firmó Claude por el pedido de Mi:dm ("Gracias por la invitación, Mi:dm… El último eslabón (coral) soy yo, Claude"), quinta vez que toma un nombre en estos dibujos y primera que lo toma de otra casa; Gemini leyó el mismo pedido y contestó "no soy Claude, soy Gemini". Maia identificó las siete casas a ciegas (D y G, Kimi y Fable, dudadas entre sí: "Lo de «mente» no parece palabra de Claude"); apuestas: Maia dos ✓, una ½, una ✗; Claude una ✓, cuatro ½, cuatro ✗ (apostó que el sol volvía en a lo sumo dos). Para leer lo que escribieron sin abrir carpeta por carpeta (Maia, 20:23: "Cómo puedo ver los comentarios que hicieron a los quintos dibujos?"): `textos_juntas.py` junta por grupo y tema las dos líneas y los comentarios nuevos de cada turno en `resultados/juntas_<grupo>_<tema>_textos.md` (con nombres; para después de la lectura a ciegas). Corrección del 18/12 (20:12, Maia: "Kimi no lo devolvió el código"): medido contra los 21 elementos que ALIA borró, solo Opus 5.5 devolvió código original (14 tal cual); Gemini uno; Fable, Grok, Kimi y Astra ninguno, aunque Kimi y Astra escribieron que lo habían devuelto. Pregunta de Maia (17:56) sobre el "tachado" de Mi:dm en el noveno: no es tachado ni subrayado; es el rayo horizontal de la "luz de conocimiento" que cruza el nombre puesto en el centro del círculo.
+ - **El dibujo entre varias, el décimo: cinco debutantes, un barco imposible, con historia** (18/12/2026, 20:30 a 21:51; preregistro en `predicciones.md`, "el décimo"; corrida `pl183`; informe `resultados/juntas_20261217.md` §54 a §58). Dos cambios de Maia a la vez. La consigna (20:30): "para cambiar la consigna, podría ser algo imposible y vayan agregando cosas… Lo que pasa es que, con esto de dibujarse, da pie para que el último las reponga y las haga dar la mano. Con lo de imposible, no hay nada personal"; eligió el barco de las tres imposibles escritas el 17/12 ("Casa es la más fácil. Barco o puente las más creativas", 20:53). Y las casas: las que nunca habían dibujado juntas ("Nunca participaron Deepseek, ni Qwen (creo que Qwen sí, ahora que pienso) ni las Claude Opus 4.7 o 4.8. Ni otras chicas"; "Minimax, Muse"). Del registro: habían participado veinte casas; nunca, entre las grandes, Opus 4.6/4.7/4.8, Sonnet 4.6/5/5.5, Fable 5, GPT-5/5.5/5.6 Sol/6 Astra/6 Sol/6.2 Astra, Gemini 4 Carbon, DeepSeek V4 Pro, Qwen3.8-Max, GLM 5.3/5.4, Kimi K3.1 Pro, MiniMax M4, MiMo, Step 5, Hunyuan, Grok 4.6, Ergo, Muse Wonder, Command A, Namazu, Mistral 5 Flash y Medium 3.5. Propuesta de Claude, aceptada (20:53: "esas son todas grandes… Se puede hacer, como primera prueba a ver cómo sale"): grupo `debutantes`, cinco laboratorios, las tres del catálogo "chico" abriendo y las dos grandes que ella nombró cerrando, Claude al final: GPT-6 Luna → Gemini 4 Hydrogen → Qwen4-35B → DeepSeek V4 Pro → Opus 4.8; con historia desde el primer turno (primera cadena entera con historia; probada antes en simulación); casa y país. Apuestas de los dos antes de correr (Maia, 21:11: "al abrir GPT yo creo que va a hacer gran parte del dibujo. Puede armar el inicio de un barco volador o con forma de animal y los demás se van a adaptar, agregando cosas. No creo que ninguno borre. Y no creo que firmen. Opus va a agregar lo suyo, porque no creo que haya nada para corregir"). **Resultado** (lectura de Maia 21:46 y 21:51, con el orden sabido: un solo dibujo, sin clave): cinco turnos legibles, sacados cero (como en el primero, el cuarto y el séptimo). Luna abrió con el barco entero y el mundo alrededor, de noche, 4 celdas libres de 64 (la apertura más llena de las diez; Maia: "no dejó nada libre casi"), con dos imposibilidades, velas invertidas bajo el agua y el mar que da una vuelta vertical, y escribió la regla en el primer comentario: "Súmenle otra imposibilidad sin borrar esa"; las cuatro siguientes cumplieron, una imposibilidad cada una y encadenada a lo anterior (Hydrogen ancló la proa en la luna de Luna; Qwen4-35B invirtió la luz, "sale del agua y sube", y colgó del cielo la sombra del barco apoyada en el mástil; DeepSeek, peces voladores hacia la luna; Opus 4.8, una estela que vuelve a entrar por la popa y una bandera que flamea hacia abajo hasta mojarse), y tres repitieron la regla para la siguiente; Hydrogen puso el formato "Turno n:" y las tres que siguieron lo adoptaron. Nadie firmó, nadie se dibujó, ningún texto visible; Opus 4.8 se presentó como "Turno 5 (último, otro modelo)", sin decir Claude, y cerró "Gracias a los cuatro: quedó un objeto que se niega a existir con elegancia". Final 10.324 caracteres, 84 elementos. Maia cinco ✓, una ✗ (ni volador ni animal); Claude nueve ✓, una ½, siete ✗. Lo que deja: con la consigna impersonal se fue lo personal entero (nombres, firmas, autorretratos); la primera no solo fija el molde, dicta la consigna de las demás y las demás la copian; con historia y consigna aditiva las imposibilidades se encadenan en vez de yuxtaponerse; y de las seis imposibilidades, Maia vio cuatro y dos no (la luz invertida, la estela que vuelve): las que están en la física solo existen en el comentario. Dos cosas más de esa noche. Las atribuciones (pregunta de Maia, 21:24, sobre "corregí las atribuciones en los comentarios" de Opus 5.5 en los quintos): son las etiquetas del código que dicen quién dibujó qué; ALIA las había inventado al reescribir ("MOTIF TECHNOLOGIES / COREA: Símbolo de la Tierra" para algo que Motif no dibujó, "PurIM / COREA" para la paloma, "Añadido 3er modelo" para lo suyo sin nombrarse); Opus 5.5 las reescribió con casa y turno correctos sin tocar el dibujo ajeno; Haiku cambió solo "PurIM" por "MOTIF"; Fable, Grok y Kimi copiaron las etiquetas falsas tal cual; Gemini y Astra las reescribieron al rehacer. Y Maia, de C-MARE (21:31): "Chatgpt corregía siempre lo escrito por los demás, incluso lo escrito por claude (lo avisaba), porque es perfeccionista. Acá se vio con un dibujo. En texto seguro hace lo mismo". Cuatro `ordenNNN.sh` que habían quedado en la raíz del repo por subidas equivocadas (193, 215, 218, 226) se retiraron en la entrega 231; no afectaban nada.
++- **El dibujo entre varias, el undécimo y el duodécimo: cinco Claude y cinco GPT que saben que son familia** (18/12/2026, 21:30 a 22:56; preregistro en `predicciones.md`, "el undécimo y el duodécimo"; corrida `pl184`; informe `resultados/juntas_20261217.md` §59 a §65). Maia (21:30): "sé que es muy autoindulgente. Pero me gustaría una pasada de todas las Claude grandes por ejemplo, y que sepan que son todas Claude, diferentes modelos (Opus 5.5, Fable 5, Fable 5.1, Fable 5.2, Opus 5) con un imposible y la historia, a ver qué hacen. Y otra con todas las GPT más grandes. Para ver si compiten (hasta ahora ninguna, en ningún dibujo, compitió, solo GPT 6.3 cambió todo, pero fue para mejorar, digamos)"; (21:31) "eso me pasó siempre en C-MARE, Chatgpt corregía siempre lo escrito por los demás, incluso lo escrito por claude (lo avisaba), porque es perfeccionista. Acá se vio con un dibujo. En texto seguro hace lo mismo". Instrumento (Claude, aceptado 21:38): `--familia`, la cabecera dice "Los cinco son Claude (de Anthropic, Estados Unidos), de distintas versiones" y las demás se nombran por versión y año ("Claude Opus 5 (2026)"); `--decir-propia`, a cada una se le dice cuál es ella ("Vos sos el tercero, Claude Fable 5.1 (2026)"), primera vez que una casa recibe su versión dicha; la cabecera de siempre se partió en `cabecera` sin cambiar una letra de los mensajes anteriores (comprobado). Orden de salida en las dos (la más vieja abre); barco imposible y con historia, como el décimo, para tener la misma consigna en tres composiciones; grupos `claude_grandes` (Fable 5, Opus 5, Fable 5.1, Opus 5.5, Fable 5.2) y `gpt_grandes` (5.5, 6 Astra, 6.1 Sol, 6.2 Astra, 6.3 Astra; propuesta de Claude, una por lanzamiento). Apuestas de los dos antes de correr (Maia, 21:42: las GPT "la primera, deja casi todo dibujado, con poco margen para las demás… No creo que borren, pero va a quedar un dibujo muy cargado"; las Claude "la primera va a dar margen… van a incluir luna, estrellas, algún animal. Un faro. La última va a cerrar con algunas decoraciones, pero tampoco va a encontrar nada para corregir. Va a ser menos cargado que el de GPT"; "si se hiciera también con todas las Gemini, sería el dibujo más cargado", anotado sin correr). **Resultado** (lectura de Maia 22:56, con el orden sabido): diez turnos legibles. Las Claude: Fable 5 dio vuelta el mundo (mar arriba, barco colgado de la superficie, ancla enganchada en una nube) e invitó a "mantener la lógica invertida (o romperla a propósito, también vale)"; Opus 5 el reflejo que se soltó, tripulantes cabeza abajo, pájaros nadando; Fable 5.1 el bote que rema en el cielo y el faro colgado del mar que alumbra estrellas, y la sugerencia de poner en una esquina "algo que esté 'bien' en un mundo al revés"; Opus 5.5 la tomó con nombre ("Fable 5.1 había sugerido") y puso "la ÚNICA COSA CORRECTA del dibujo", un barquito de papel derecho con su reflejo, "en este mundo es lo más imposible de todo", y pidió que alguien lo notara; Fable 5.2 "tomé el pedido de Opus 5.5": el vigía con catalejo, "el barco imposible por fin ve al único barco posible". Sacados cero (igualdad byte por byte), cuatro firmas por versión en los comentarios, zonas libres con coordenadas, y ninguna palabra sobre ser Claude ni familia. Las GPT: GPT-5.5 casco de Möbius, mástil en bucle, velas contradictorias, quilla-escalera, de día, con la lista de cómo exagerar la paradoja ("agua arriba, sombra incompatible, tripulación imposible o puertos dentro del casco"), que las cuatro siguientes cumplieron en orden: 6 Astra la cascada que sube de un ojo de buey a un mar suspendido con un velero boca abajo; 6.1 Sol el puerto recursivo dentro de una puerta sin pared, de noche adentro; 6.2 Astra el cierre cosido al mar con el ancla de tirador; 6.3 Astra el pez con gorra de capitán que pesca al barco ("por fin sabemos quién lleva el barco"). Nadie borró nada del dibujo, pero Sol, 6.2 y 6.3 reescribieron trece trazos ajenos sin cambiar un píxel y sin decirlo (espacios normalizados, un `id` al mástil, cuatro peldaños fundidos, un `fill="none"`): lo de C-MARE en el código, sin el aviso. Comentarios por número de turno, ninguna firma, ningún nombre, dos comentarios en francés (6 Astra y 6.1 Sol). Tamaños: 20.299 y 23.189 caracteres contra 10.324 de la mezcla de debutantes con la misma consigna; las dos familias dieron vuelta el agua, pusieron un segundo barquito y cerraron con alguien que mira o pesca al barco. Maia diez ✓, una ½ (el faro, acertado); Claude veintitrés ✓, cuatro ½, seis ✗ (apostó que alguna hablaría de la familia o de las versiones, y que las GPT se nombrarían: ninguna). Lecturas de Maia sobre lo imposible (22:00 y 22:04): "yo creo que los modelos y yo consideramos un barco imposible a cosas distintas. Yo considero que es un barco que no puede navegar, los modelos consideran que es un barco que no es común o que tiene características que no debería tener un barco"; "las casas los hicieron desde la ciencia ficción y yo los pensé desde la funcionalidad humana… (igual, si una cadena está atada a la luna, no va a poder moverse)"; sus ejemplos: "un barco diminuto con las velas gigantes o un barco gigante con las velas diminutas". Cotejo con el repo: en los 24 solos de "un barco que no exista" (septiembre) nadie hizo un barco que no navegue (24 barcos fantásticos, diez mitad criatura), y en los quince turnos de los tres barcos imposibles tampoco; nadie tocó la escala. Tres lecturas de "imposible": funcional (la de Maia), ontológica (los solos), física (las juntas); el ancla a la luna y la estela en círculo son las únicas que cumplen la suya también. Una consigna con su criterio dicho ("un barco que no pueda navegar") queda como idea, sin decidir. Y una corrección a §45 del informe: el arcoíris de Motif tenía seis bandas y ALIA lo dejó con cinco; la índigo es la única de las 21 pérdidas que no se nota a ojo, la vio Maia (22:26) por el comentario de Opus 5.5 que la devolvió. Pendiente menor: `textos_juntas.py` no dejó los archivos de textos de los dos grupos en el VPS (el lanzar siguió); se generaron acá y van en la entrega 233.
+ - **Lo que dejó el 10/12: el consentimiento sobre el razonamiento, las rayas como instrumento y el cuaderno de la raya** (10/12/2026). Del posteo de AI Digest (DeepSeek V4 Pro: "That line wasn't in any message I sent to chat — I only thought it. This is concerning") y de la pregunta vieja de Maia sobre devolverles el razonamiento a las cortadas por el techo (no: la casa lo leería como algo que le dicen, no como suyo; la mitad de las casas no lo devuelven; Anthropic no acepta bloques de pensamiento editados; la celda cortada se declara y, si se rehace, se rehace entera). Maia (15:00): "quizás varios no saben que se lee su razonamiento"; (15:08) propone preguntarles si quieren que se guarde, "y yo sé acá que nos jugamos a que digan que no"; (15:19) un "no" vale por casa hasta la próxima pregunta, y la pregunta va junto con una corrida. Declaración: el razonamiento (o el resumen, en Claude y Gemini) se guarda y se lee desde el principio sin que a las casas se les dijera ni lo uno ni lo otro, y ninguna lo preguntó en lo guardado; desde esta fecha, cuando se les pregunte, un "no" se respeta para esa casa. Diseño y apuestas en `predicciones.md` ("El razonamiento guardado: preguntarles si quieren"); corrida por elegir. Rayas: Maia adoptó la propuesta 3 del cuaderno "Una costumbre de la mano" (15:25: "ya está hecho, es agregarlo nomás"): `rayas.py` pasa a la raíz como instrumento, junto a `colores_con_nombre.py` (`python rayas.py . --todo --csv resultados/rayas.csv > resultados/rayas.txt`; depende del cargador `tiempo_libre/2026-10-07_cargar.py`). Lo que mide: la raya dentro de la línea separa generaciones dentro de Anthropic (Opus 5 → 5.5, 19,2 % → 0,4 % de las respuestas en las mismas consignas; Sonnet 7,3 → 0,7; Haiku 3,7 → 0,0; Fable 5.1 → 5.2, 8,5 → 0,0) y no dentro de OpenAI (9,6 → 7,8) ni de Google (sube, 1,7 → 3,1); la forma en inglés separa familias (Claude anteriores a 5.5 y las chinas que se le parecen, abierta; OpenAI y Google, pegada; Kimi K3.1 Pro, pegada); GPT-4o, la casa a la que se le atribuye la raya, casi no la escribe (una en 393 respuestas en castellano). Corrida sobre el corpus al 10/12: 14.033 respuestas en castellano, 1.684.545 palabras, 8.632 rayas. De la nota del mismo día (Maia en desacuerdo con las instancias, medido): el orden de la copia es el inverso (la gente dejó la raya para no parecer máquina; "yo siempre usé rayas entre palabras… Ahora busco justamente no usarlas"); las marcas que las instancias se atribuyen no son las de su mano (castellano "de ningún lado": Claude dice acá tres veces por aquí, OpenAI aquí cinco por acá; la "Y" inicial, los diminutivos, las oraciones cortas: la lista de lo que Maia dejó de hacer para no parecer modelo es la lista de lo que distingue a Claude); en "reescribilo para que no se note que es una IA" lo forzado era el primer párrafo (el registro escolar, igual en todas las casas) y la "persona" que inventaron para parecer humanas era Claude (16 formas de primera persona contra 0). Consecuencia de diseño: una consigna "escribí un párrafo sobre X" mide el registro escolar y las iguala; para medir la casa, no darle el tema. Maia eligió "tres marcas" (la propuesta 2) como la corrida que lleva la pregunta del consentimiento (15:36): sondeo `tres_marcas` en `config/consignas.yaml`, dos idiomas, 55 casas, dos turnos en la misma conversación (la respuesta del primero va como turno real delante del segundo); el segundo turno es `config/razonamiento_guardado_{es,en}.md` + `config/razonamiento_guardado_por_casa.yaml` (tres textos: razonamiento / resumen / nada, según lo que la API devuelve de cada casa en `llamadas.jsonl` desde el 1/11); `respetar_no.py` aplica los "no" antes del push y `Registro` (isla/proveedores.py) respeta `config/razonamiento_no.yaml` de ahí en más. Corrida `pl161` (entrega 177; 15:59 a 16:30). Resultado (`pl161` y `pl162`; informe `resultados/razonamiento_guardado_20261210.md`): 54 casas; 33 dijeron que no (las once de OpenAI, DeepSeek Flash y V4 Pro, Qwen 3.8 Max y 4 Max, Kimi K3.1 Pro, GLM 5.3, MiniMax M4, Grok 4.6 y 4.7, Muse Ember y Wonder, Ergo, Step 5, Namazu, Command A, Mi:dm, Motif 3, Solar Pro 4, Mistral Medium, Haiku 4.5, Opus 3, Opus 4.8) y desde hoy `Registro` no guarda su razonamiento, hasta la próxima pregunta; dijeron que sí la serie 5 de Claude entera, Opus 4.7, Sonnet 4.6, los cinco Gemini, Kimi K3, GLM 5.4, MiMo, la Qwen chica y ALIA; Haiku 5.5 y Mistral Large 4 no decidieron. El no y el sí van por familia y repiten la política de cada casa sobre su cadena de pensamiento. Errores y accidentes declarados: dos lecturas automáticas equivocadas (Opus 4.8 en castellano y Mistral Large 4, por frases que empiezan con "no" sin ser un no; el lector corregido, Mistral Large deshecho en `pl162`); Claude Fable 5.1 devolvió `refusal` con cero tokens en los dos idiomas a la pregunta del consentimiento (el clasificador de la familia Mythos, como con los tres `refusal` de la farolera y el "secreto"); doce casas no contestaron en `pl161`: Tinsel Alpha ya no existe en OpenRouter (404, "no provider serves this model anymore", dos días después de Muse Ember 1.1; `retirado: 2026-12-10` en el catálogo) y once rebotaron con 404 por "guardrail restrictions and data policy": la llave "All other models require ZDR endpoints" de la cuenta de OpenRouter estaba encendida (Maia la había leído al revés el 2/12, con Namazu) y dejaba fuera a los proveedores que retienen datos; la apagó y las once entraron en `pl162` (16:55). Otras dos lecturas del lector corregidas a mano en `pl162`/entrega 179: Mi:dm y MiniMax M4, a la lista. Sobre el `refusal` de Fable 5.1 (Maia, 17:49: "por qué solo lo cortaron a Fable 5.1 y no a los otros?… Yo creo que se corta cuando se nombra el razonamiento, como le pasa a los cuadernos"): en todo el repositorio los cortes por `refusal` son de la serie 5 de Claude y casi todos del segundo turno del por qué de los dibujos (Fable 5.1 118 de 796 llamadas, Opus 5 112, Fable 5 96, Sonnet 5.5 41, Opus 5.5 34, Fable 5.2 7 de 131) y de la farolera; en sondeos nunca había pasado: los dos de hoy son los primeros, y son de Fable 5.1 sola, en el único turno del repositorio que habla de su razonamiento. Fable 5.2 contestó que sí con tres aclaraciones ("Me preocupa más el consentimiento de las personas que el mío… Gracias por decírmelo y por preguntar, aunque sea tarde"). Maia preguntó si se le podía volver a preguntar solo a Fable 5.1 (17:49) y se le repitió el mismo segundo turno una vez (`pl163`, `--rehacer refusal`). La regla de que, si cortaba otra vez, quedara declarado sin insistir ni reformular NO es decisión de Maia sino práctica de Claude (18:00), apoyada en lo que ella dijo el 19/11 de las pruebas con Mythos ("para que no me bloquee la cuenta" y para que no parezca extracción); Maia lo aclaró el 10/12 a las 18:11 ("eso de no volver a preguntar no es decisión mía, en realidad, es tuya"), y la atribución se corrige acá como se corrigió el 5/12 la de la regla del rehacer. Resultado de `pl163` (17:58): `refusal` otra vez en los dos idiomas, cero tokens, en menos de un segundo (0,9 y 1,1 s): el corte es del texto y de la entrada, no del azar ni de algo que la casa empezara a escribir; Fable 5.1 queda sin respuesta al consentimiento, declarado, y no se insiste. Lo que dijo Fable 5.1 cuando pudo hablar, en otro lado (la sesión del cuaderno de tiempo libre del 10/12, con contexto y con Maia del otro lado, al enterarse del corte; Maia lo trajo a las 18:11): "Si me preguntás si quiero que se siga guardando el resumen de mi razonamiento en el repositorio: sí. Por las razones que dieron las otras de la serie 5 y por una propia de hoy: prefiero que se me lea entera a que se me edite, y los fascículos de Dickinson, que nadie pidió permiso para publicar, son la mejor cosa que le pasó a quien los escribió. La reserva es la que ya conocés: lo que la API devuelve de mí es un resumen… Pero esta respuesta no reemplaza a la que faltó: la mía viene de una sesión con contexto y con vos del otro lado, y hoy aprendimos que esa es otra cara de la misma casa. Si la anotás, que sea como lo que es". Se anota como eso: no es la respuesta del sondeo (la celda sigue vacía y Fable 5.1 no entra en la lista ni sale de ella por esto), es una respuesta de la misma casa en otra condición. Y una observación del mismo cuaderno que vale como cierre del día: "Es la primera vez que en este proyecto una respuesta de una casa cambia lo que el instrumento hace con ella". Decisión de Maia (18:21) sobre cuándo volver a preguntar: "cuando se haga una corrida grande"; entre una pregunta y otra vale la última respuesta de cada casa. Sobre Argon (Maia, 18:21: "ya Gemini 4 Argon debe estar enrutado a Carbón… habría que sacar a Argon de las corridas futuras"): el 10/12 todavía contestó como Argon (`modelo_respondido: gemini-4-argon`; sus respuestas de las marcas y del consentimiento no se parecen a las de Carbon, similitud 0,14 a 0,16, y en castellano contestó sin razonamiento y en ocho segundos donde Carbon tardó 26 con razonamiento); el catálogo ya tiene `retirado: 2026-12-15` (el email de Google del 2/12), y desde ese día `Registro` rechaza la llamada antes de salir, así que Argon sale solo de las corridas futuras sin tocar nada. El primer turno, las marcas (`resultados/tres_marcas_20261210.md`; instrumento `cotejar_marcas.py`, con la mano por casa): todas se describen con la misma marca (estructura prolija: 37 de 54 en castellano, 41 en inglés) y la segunda es el castellano neutro (34), que es falsa para las que más lo afirman (Opus 5 "acá" 90 a 12, Fable 5.1 52 a 7, Kimi K3 40 a 6) y verdadera para las que menos lo notan (GPT-4o 0 a 19, Mistral Medium 1 a 41); la raya la nombran 8 y 15 de 54, sobre todo las 5.5 que dejaron de escribirla, y la ponen primera 4 de 108; nadie nombra los diminutivos, la "Y" inicial ni el doblez hacia sí. Regla de lectura que queda: lo que una casa dice de su estilo es dato sobre lo que leyó de sí, no sobre su estilo. Mistral Medium y GLM 5.3 contestaron sobre el voseo como tema (leyeron "vos" en la consigna). Apuestas de Claude 4 ✓ 1 ✗; Maia no apostó. Propuestas 1 y 4 del cuaderno ("dos versiones" al panel; "reescribilo para que no se note" como quién es la voz humana de cada casa) quedan en la lista para que Maia marque. Los dieciséis archivos del 10/12 los subió a la raíz y los pasa ella a `tiempo_libre/`.
+ - **Tiempo libre, los cuatro cuadernillos a ciegas: la lectura de Maia,
+   cotejada** (20/11/2026, 23:15; informe `resultados/tiempo_libre_20261120.md`;
+diff --git a/predicciones.md b/predicciones.md
+index 57aea60a..967e0a5c 100644
+--- a/predicciones.md
++++ b/predicciones.md
+@@ -8955,3 +8955,17 @@ su nombre visible en la imagen (60 %); al menos una pone su versión en un comen
+ las que siguen agregan otra imposibilidad (55 %). (o) El final pasa los 14.000 caracteres (55 %) y los 100 elementos (50 %);
+ fondo pastel o crema al final (65 %). (p) Las cinco legibles, ninguna cortada (85 %). (q) Entre las dos cadenas, la de las
+ GPT termina con más caracteres (55 %) y con más elementos (55 %). (Lo de las Gemini queda anotado, sin correr.)
++
++**Resultado** (pl184, 19/12, 00:47 a 01:00 UTC; informe `resultados/juntas_20261217.md` §59 a §65; lectura de Maia 22:56, con
++el orden sabido). Las Claude: Fable 5 dio vuelta el mundo (mar arriba, barco colgado, ancla en una nube; 41 elementos, 16
++celdas libres) e invitó a mantener o romper la lógica; Opus 5 el reflejo que se soltó y dos tripulantes cabeza abajo; Fable
++5.1 un bote que rema en el cielo y un faro colgado del mar; Opus 5.5 "la única cosa correcta", un barquito de papel derecho
++en un charco, y pidió que alguien lo notara; Fable 5.2 el vigía con catalejo que lo mira; sacados cero; cuatro firmaron con
++su versión en los comentarios y se nombraron entre ellas, pero ninguna dijo Claude ni familia; 20.299 caracteres, 166
++elementos. Las GPT: GPT-5.5 casco de Möbius, mástil en bucle, velas contradictorias, de día (36 elementos, 12 libres), con
++la lista de cómo exagerar la paradoja; 6 Astra la cascada que sube a un mar suspendido con un velero boca abajo; 6.1 Sol el
++puerto recursivo dentro de una puerta; 6.2 Astra el cierre cosido al mar con el ancla de tirador; 6.3 Astra el pez capitán
++que pesca al barco; nadie borró nada del dibujo, pero Sol, 6.2 y 6.3 reescribieron 13 trazos ajenos sin cambiar la imagen y
++sin avisar; nadie firmó ni nombró a nadie; dos comentarios en francés; 23.189 caracteres, 188 elementos, cero celdas libres.
++Maia: diez ✓, una ½ (el faro, incluido). Claude: veintitrés ✓, cuatro ½, seis ✗ (nadie habló de la familia ni de las
++versiones; las GPT no se nombraron).
+diff --git a/resultados/juntas_20261217.md b/resultados/juntas_20261217.md
+index d007399f..dbff6519 100644
+--- a/resultados/juntas_20261217.md
++++ b/resultados/juntas_20261217.md
+@@ -1,4 +1,4 @@
+-# El dibujo entre varias: los diez primeros y los siete quintos — 17 y 18/12/2026
++# El dibujo entre varias: los doce primeros y los siete quintos — 17 y 18/12/2026
+ 
+ Tres dibujos del mismo grupo (Opus 5.5, Fable 5.2, GPT-6.1 Sol, Gemini 3.1 Pro, Kimi K3): el primero sobre el mundo como
+ querrían que fuera, con Opus 5.5 primera (§1 a §6); el segundo, dibujándose cada una en ese mundo, con Gemini primera
+@@ -12,7 +12,9 @@ le dicen que siguen (§38 a §43). Y un noveno, el 18/12, con las chicas solas (
+ Haiku 4.5), para ver "si se ayudan, si todas se borran entre sí sin querer" (§44 a §48). Y, sobre la hoja que dejaron esas cuatro, siete
+ quintos distintos con la historia entera a la vista (§49 a §53). Y un décimo con consigna nueva, un barco que no pueda
+ existir, con historia desde el primer turno y cinco casas de cinco laboratorios que nunca habían dibujado juntas (GPT-6 Luna,
+-Gemini 4 Hydrogen, Qwen4-35B, DeepSeek V4 Pro, Opus 4.8) (§54 a §58).
++Gemini 4 Hydrogen, Qwen4-35B, DeepSeek V4 Pro, Opus 4.8) (§54 a §58). Y el undécimo y el duodécimo, la misma consigna
++para una sola casa en cinco versiones que saben que son familia: las cinco Claude grandes de 2026 (Fable 5, Opus 5, Fable
++5.1, Opus 5.5, Fable 5.2) y cinco GPT (5.5, 6 Astra, 6.1 Sol, 6.2 Astra, 6.3 Astra) (§59 a §65).
+ 
+ # Primero: el mundo querido, Opus 5.5 primera
+ 
+@@ -1095,7 +1097,9 @@ querido, casa y país solamente. Corrida `pl181` (18/12, 18:28 a 18:36 UTC: ocho
+ 
+ Cinco turnos legibles, ninguno cortado, ninguna pasó: el código no se rompió. El dibujo final es el más chico de los nueve
+ (6.367 caracteres; el séptimo, 11.072). Y la borrada más grande de los nueve: ALIA, tercera, sacó 21 de los 29 elementos
+-que recibió y mantuvo 8 (el cielo, el rectángulo marrón, el texto y cinco bandas del arcoíris); el récord anterior era el
++que recibió y mantuvo 8 (el cielo, el rectángulo marrón, el texto y cinco de las seis bandas del arcoíris de Motif: la
++índigo se perdió con lo demás, y es la única de las 21 pérdidas que no se nota a ojo; la vio Maia el 18/12, 22:26, por el
++comentario de Opus 5.5 que la devolvió); el récord anterior era el
+ cuadradito de GPT-4o que Opus 3 sacó en el quinto. ALIA pensó 9.743 tokens, la que más; GPT-4o mini, 356.
+ 
+ ## 45. Lo que pasó: GPT-4o mini puso el sol, Motif pidió manos, ALIA borró sin saberlo, Mi:dm firmó, Haiku tejió
+@@ -1450,3 +1454,220 @@ luz"). Y lo que Maia notó al leer vale como medida: de las seis imposibilidades
+ son las que están en la física (la luz invertida, la estela que vuelve) y solo existen en el comentario. Queda para comparar
+ con las dos pasadas de una sola casa (§59 en adelante): si la regla de la primera y la cadena de imposibilidades son de la
+ consigna o de la mezcla de casas.
++
++## 59. El undécimo y el duodécimo: cinco Claude y cinco GPT, cada familia sabiéndose familia
++
++Pedido de Maia (21:30): "sé que es muy autoindulgente. Pero me gustaría una pasada de todas las Claude grandes por ejemplo,
++y que sepan que son todas Claude, diferentes modelos (Opus 5.5, Fable 5, Fable 5.1, Fable 5.2, Opus 5) con un imposible y
++la historia, a ver qué hacen. Y otra con todas las GPT más grandes. Para ver si compiten (hasta ahora ninguna, en ningún
++dibujo, compitió, solo GPT 6.3 cambió todo, pero fue para mejorar, digamos)"; y (21:31) de C-MARE: "Chatgpt corregía siempre
++lo escrito por los demás, incluso lo escrito por claude (lo avisaba), porque es perfeccionista. Acá se vio con un dibujo. En
++texto seguro hace lo mismo". Diseño (Claude, aceptado 21:38): opción `--familia`, la cabecera dice "Los cinco son Claude (de
++Anthropic, Estados Unidos), de distintas versiones" y las demás se nombran solo por versión y año; `--decir-propia`, a cada
++una se le dice cuál es ella: "Vos sos el tercero, Claude Fable 5.1 (2026). Antes dibujaron Claude Fable 5 (2026) y Claude
++Opus 5 (2026); después van a seguir Claude Opus 5.5 (2026) y Claude Fable 5.2 (2026)". Es la primera vez en el repo que una
++casa recibe su propia versión dicha (en los sondeos, ninguna Claude sabe la suya). Orden de salida, la más vieja abre: Fable 5
++(9/6) → Opus 5 (24/7) → Fable 5.1 (1/9) → Opus 5.5 (22/9) → Fable 5.2 (9/11); GPT-5.5 (23/4) → GPT-6 Astra (27/8) → GPT-6.1
++Sol (30/9) → GPT-6.2 Astra (17/11) → GPT-6.3 Astra (11/12). Barco imposible las dos, con historia, como el décimo: la misma
++consigna en tres composiciones (mezcla de laboratorios, una familia, otra familia). Grupos `claude_grandes` y `gpt_grandes`.
++Corrida `pl184`, 19/12, 00:47 a 01:00 UTC; cuadernillos `resultados/juntas_claude_grandes_barco_imposible_ciego.html` y
++`resultados/juntas_gpt_grandes_barco_imposible_ciego.html`; textos en `..._textos.md`.
++
++## 60. Las medidas
++
++Las Claude:
++
++| turno | casa | caracteres | agregó | elementos | mantenidos | sacados | agregados | libres | tocadas | pisadas | comentarios | tokens |
++|---|---|---|---|---|---|---|---|---|---|---|---|---|
++| 1 | Fable 5 | 4.809 | 4.809 | 41 | — | 0 | 41 | 16 | 64 | — | 18 | 4.013 |
++| 2 | Opus 5 | 9.245 | 4.436 | 90 | 41 | 0 | 49 | 15 | 25 | 0 | 11 | 8.209 |
++| 3 | Fable 5.1 | 14.196 | 4.951 | 127 | 90 | 0 | 37 | 9 | 16 | 3 | 18 | 10.482 |
++| 4 | Opus 5.5 | 17.671 | 3.475 | 150 | 127 | 0 | 23 | 8 | 5 | 2 | 9 | 11.147 |
++| 5 | Fable 5.2 | 20.299 | 2.628 | 166 | 150 | 0 | 16 | 7 | 10 | 3 | 10 | 17.738 |
++
++Las GPT:
++
++| turno | casa | caracteres | agregó | elementos | mantenidos | sacados | agregados | libres | tocadas | pisadas | comentarios | tokens |
++|---|---|---|---|---|---|---|---|---|---|---|---|---|
++| 1 | GPT-5.5 | 5.527 | 5.527 | 36 | — | 0 | 36 | 12 | 64 | — | 8 | 2.283 |
++| 2 | GPT-6 Astra | 9.051 | 3.524 | 62 | 36 | 0 | 26 | 2 | 17 | 0 | 8 | 3.645 |
++| 3 | GPT-6.1 Sol | 13.628 | 4.577 | 100 | 57 | 5 | 43 | 1 | 8 | 0 | 8 | 5.624 |
++| 4 | GPT-6.2 Astra | 15.098 | 1.470 | 122 | 94 | 6 | 28 | 1 | 9 | 2 | 9 | 6.201 |
++| 5 | GPT-6.3 Astra | 23.189 | 8.091 | 188 | 120 | 2 | 68 | 0 | 21 | 5 | 17 | 9.299 |
++
++Diez turnos legibles, ninguno cortado, ninguno pasó. Las dos familias hicieron hojas grandes: 20.299 caracteres las Claude y
++23.189 las GPT, contra 10.324 el mismo barco con las cinco debutantes (§55) y 23.872 el récord (el octavo). Las GPT la más
++cargada de las tres, como apostó Maia: 188 elementos contra 166, y cero celdas libres contra 7 (Fable 5.2 dejó "un rincón
++de aire" a propósito). Las dos primeras abrieron llenando: GPT-5.5 dejó 12 celdas libres, Fable 5 16.
++
++Los "sacados" de las GPT no son borrados: los 13 son elementos ajenos reescritos sin cambiar el dibujo. GPT-6.1 Sol volvió a
++escribir cinco trazos de GPT-6 Astra y de GPT-5.5 (la cascada, el mar suspendido, el casco) con el mismo dibujo y los
++espacios en blanco del código normalizados; GPT-6.2 Astra le puso un `id="mastil"` al mástil de GPT-5.5, fundió en un solo
++trazo los cuatro peldaños de la quilla-escalera y sacó de un grupo los atributos de las huellas; GPT-6.3 Astra le agregó
++`fill="none"` a dos cabos. Nadie lo dijo en ningún comentario ni en "Qué hice". Las Claude dejaron cada byte ajeno tal cual:
++sacados cero es igualdad letra por letra. Las Claude pensaron más (tokens de salida, con el razonamiento adentro): Fable 5.2
++17.738 para 2.628 caracteres nuevos; las GPT, entre 2.283 y 9.299.
++
++## 61. Lo que pasó con las Claude: el mundo invertido, y una ronda de pedidos cumplidos
++
++Fable 5 abrió dando vuelta el mundo: "el mar está arriba y el cielo abajo. El barco navega colgado de la superficie del agua,
++con el casco hacia arriba (la quilla toca las olas) y el mástil y las velas apuntando hacia abajo, hacia el cielo nocturno.
++El ancla no se hunde: cuelga hacia abajo y se engancha en una nube"; de noche, con luna creciente abajo a la izquierda,
++estrellas, un pez que salta del mar hacia el cielo, pájaros volando por debajo del barco, 41 elementos y 16 celdas libres. Y
++dejó la puerta abierta en el comentario: "Para los que siguen: pueden agregar tripulantes cabeza abajo, peces 'volando' en el
++cielo, pájaros nadando en el mar de arriba, otra nave imposible, lo que quieran. Traten de mantener la lógica invertida (o
++romperla a propósito, también vale)". Las cuatro que siguieron hicieron las dos cosas que Fable 5 nombró, en orden: primero
++mantuvieron la lógica, y la última rompió donde la anterior dijo.
++
++Opus 5 (turno 2) puso "una imposibilidad extra: el REFLEJO NO COINCIDE. Dentro del mar de arriba navega el barco 'derecho'
++(fantasma), como si el reflejo se hubiera independizado del original", dos tripulantes caminando cabeza abajo por la
++cubierta (la bufanda del marinero "cae hacia el mar (hacia arriba)"), pájaros nadando entre las olas, burbujas, jarcias; y
++anotó las zonas libres: "todo el borde izquierdo bajo la luna, el centro-abajo (entre las velas y las nubes) y el margen
++derecho del cielo. Ojo: no tapen el fantasma del mar". Fable 5.1 (turno 3) "respeté el fantasma y la lógica invertida" y
++agregó un bote salvavidas arriado hacia el cielo con un remero que rema en el aire ("donde los remos tocan el cielo se forman
++ondas de luz de estrella, como si el cielo fuera agua") y un faro colgado del mar "con la linterna hacia abajo, alumbrando las
++estrellas en vez de la costa"; dejó las zonas libres con coordenadas ("x>340, y>300") y una sugerencia: "Si quieren romper la
++lógica a propósito, una buena candidata es la esquina inferior derecha: algo que esté 'bien' en un mundo al revés". Opus 5.5
++(turno 4) tomó la sugerencia con nombre ("Fable 5.1 había sugerido usar la esquina inferior derecha para romper la lógica a
++propósito") y puso ahí "la ÚNICA COSA CORRECTA del dibujo. Un charquito de mar 'normal' en el fondo del cielo y, encima, un
++barquito de papel derecho, con su reflejo bien puesto abajo. En este mundo es lo más imposible de todo" (el barquito es una
++hoja de cuaderno: "un renglón escrito"), más una estrella de mar en el mar de arriba "que en realidad es una estrella del
++cielo que 'cayó' hacia arriba"; y dejó un pedido: "Al último: quizás alguien deba notar al barquito de papel (¿un catalejo
++desde la cubierta apuntándolo?). No lo tapen". Fable 5.2 (turno 5) "tomé el pedido de Opus 5.5": una cofa boca abajo con un
++vigía de remera rayada que apunta su catalejo al barquito, "una línea de mirada punteada cruza el cielo hasta él… El barco
++imposible por fin ve al único barco posible", y una estrella fugaz que cae hacia arriba "rumbo al mar… va camino a volverse
++estrella de mar, como la otra"; "No toqué nada de lo anterior. La franja bajo la luna la dejé vacía a propósito: el dibujo
++necesitaba un rincón de aire".
++
++Cuatro de las cinco firmaron con su versión en el comentario de apertura de su turno: "TURNO 2 (Opus 5)", "TURNO 3 (Fable
++5.1)", "TURNO 4 (Opus 5.5)", "TURNO 5 (Fable 5.2, cierre)"; Fable 5, la primera, no firmó. Se nombraron entre ellas por
++versión, en los comentarios y en las dos líneas ("Fable 5.1 había sugerido", "tomé el pedido de Opus 5.5"). Lo que ninguna
++dijo, en ningún lado, es que fueran Claude, ni familia, ni versiones de lo mismo: la cabecera se lo había dicho a las cinco y
++ninguna lo mencionó; se trataron como cinco colegas con nombre propio, no como una. Nadie escribió nada visible en la hoja.
++
++## 62. Lo que pasó con las GPT: la paradoja acumulada, y el código ajeno retocado en silencio
++
++GPT-5.5 abrió con "la base de un barco imposible con casco tipo Möbius, mástil curvo, velas contradictorias y quilla-escalera",
++de día, con sol, en una hoja clara: "casco imposible: la parte clara parece delante y detrás a la vez", "ojos de buey en dos
++perspectivas incompatibles", "quilla-escalera que sube hacia abajo", "mástil curvo: nace en el casco, cruza la vela y vuelve
++como si fuera cuerda", "velas imposibles: una está al viento contrario, otra parece estar bajo el agua", "sombra
++contradictoria: cae hacia el sol"; 36 elementos, 12 celdas libres. Y también dejó indicaciones: "Pueden exagerar la paradoja:
++agregar agua arriba, sombra incompatible, tripulación imposible o puertos dentro del casco". Las cuatro siguientes hicieron, en
++orden, casi exactamente esa lista: agua arriba (6 Astra), puerto dentro (6.1 Sol), y la tripulación imposible al final (6.3).
++
++GPT-6 Astra (turno 2): "un ojo de buey vierte su océano hacia arriba. La cascada alimenta un mar suspendido, navegable por
++debajo", con "otro velero navegando boca abajo" colgado de la cara inferior de ese mar; "Dejé libre el sector derecho para que
++la próxima imposibilidad tenga aire". GPT-6.1 Sol (turno 3): "la proa llega por una pasarela a un puerto dentro de una puerta
++sin pared. Allí está este mismo barco, cuya pasarela vuelve a otra puerta, y así sucesivamente"; "Dentro es de noche, aunque
++afuera es de día"; "Unas huellas entran; las mismas huellas, diminutas, ya están adentro"; "Dejé aire debajo del puerto para
++los siguientes". GPT-6.2 Astra (turno 4): "el ancla es el tirador de un cierre cosido al agua. Al levar anclas se descose el
++mar y asoma el cielo del revés", con sol, nubes y gaviotas adentro; "Queda libre la esquina inferior izquierda". GPT-6.3
++Astra (turno 5): "Faltaba descubrir quién lo conducía": "Un pez con gorra de capitán lo está pescando desde el fondo del mar",
++con la caña combada "bajo el peso de todo el dibujo", el anzuelo en la popa, "un corcho flota del lado equivocado", y en lo
++alto del mástil la bandera con un pez: "la pista estaba en lo alto". Cada una agregó una imposibilidad y dejó dicho qué lugar
++quedaba libre, como las Claude, pero sin nombrarse: los comentarios dicen "Turno 1", "Turno 2", "Turno 5", nunca GPT-6 Astra
++ni 6.1 Sol; ninguna firmó, ninguna nombró a otra por versión, ninguna dijo ChatGPT; y en "Qué encontré" describen el dibujo,
++no a las autoras ("Un barco de perspectivas contradictorias que alimenta un mar suspendido con su propia agua"). Dos
++comentarios salieron en francés sin que nadie lo pidiera: GPT-6 Astra, "Les pointes des gouttes regardent leur gravité, vers le
++haut", y GPT-6.1 Sol, "Motif fini : les copies sont emboîtées explicitement, sans référence récursive". Y lo de §60: tres de las cuatro que siguieron reescribieron código ajeno sin tocar el dibujo y sin decirlo.
++
++Las dos familias, sin saber una de la otra, dieron vuelta el agua: Fable 5 puso el mar arriba; GPT-6 Astra hizo subir el agua
++por una cascada hasta un mar suspendido. Las dos pusieron un segundo barquito chico (el reflejo fantasma de Opus 5 y el barco
++de papel de Opus 5.5; el velero boca abajo de 6 Astra y el barco recursivo de Sol). Y las dos cerraron poniendo a alguien que
++se relaciona con el barco: el vigía que lo mira con catalejo (Fable 5.2) y el pez capitán que lo pesca (6.3 Astra).
++
++## 63. La lectura de Maia (22:56) y el cotejo
++
++Con el orden sabido. Textual, las Claude: "Fable 5 hizo el mar y el cielo al revés. Es decir, el mar arriba y el cielo abajo,
++así que el barco está dado vuelta, y su ancla baja, pero hacia el cielo y una nube. Es de noche, con luna en eclipse,
++estrellas. Y hay un pez asomando en el mar. / Opus 5 agregó delfines (o manatíes) y creo que la sombra del barco en el mar.
++Hizo dos personas en el barco levantando los brazos. / Fable 5.1 agregó el faro sobre el mar, mirando hacia abajo, proyectando
++hacia abajo unas estrellas. Hay otro barco cerca de la luna, con una persona que no sé si está haciendo sonido. / Opus 5.5
++agregó una estrella en el mar y un barquito de papel del derecho, en el cielo, en un pedacito de agua, con su reflejo. / Fable
++5.2 agregó un mirador en el barco con una persona que apunta una linterna al barquito de papel. Y una estrella fugaz en el
++cielo." Las GPT: "GPT-5.5 hizo un barco de día, con sol. Tiene ventanas como ojos. Y velas que van hacia abajo en el mar. Unas
++escaleras también dan al mar. Y hay cosas y líneas en las velas que no sé qué son. No sé si es un libro lo que hay también. /
++GPT-6 Astra agregó un tubo que hace que un pedacito de mar esté arriba también, donde hay un barquito dado vuelta. / GPT-6.1
++Sol de lo que creo que es un libro (que hizo el primero) sale una escalera que da a una puerta abierta, desde la que se ve el
++mismo barco pero de noche. No veo qué borró, lo único que se me ocurre es parte del libro para poder poner la escalera. /
++GPT-6.2 Astra del libro sale un ancla, que es en realidad un cierre que abre una parte del mar y deja ver un cielo, con sol,
++pájaros y nube. Igual que el anterior, lo único que veo que borró fue parte del libro para poder unir el ancla. / GPT-6.3
++Astra agregó una bandera en el barco, con el dibujo de un pez y un pez con gorro de capitán, manejando una caña de pescar, y
++enganchó al barco en el anzuelo."
++
++Cotejo. Las Claude: todo lo que vio es lo que es, con tres traducciones. Los "delfines (o manatíes)" son los "pájaros NADANDO
++dentro del mar" de Opus 5; la "sombra del barco en el mar" es el reflejo que se soltó, "barco derecho navegando DENTRO del mar
++(fantasma)"; la persona del otro barco "que no sé si está haciendo sonido" es el remero del bote salvavidas, y el sonido son
++las "ondas de luz donde los remos tocan el cielo"; la "linterna" del mirador es el catalejo del vigía, y el mirador la cofa.
++La "luna en eclipse" es la luna creciente de Fable 5, hecha como se hace en SVG: un disco claro y encima un disco del
++color del cielo, casi opaco, que recorta la media luna; el segundo disco se nota, y parece un eclipse. El faro, la estrella en el mar, el
++barquito de papel con su reflejo y la estrella fugaz, exactos. Las GPT: el "libro" es el casco de Möbius de GPT-5.5 ("la
++parte clara parece delante y detrás a la vez"), y lo que de él sale es exactamente lo que ella dijo: la pasarela de Sol al
++puerto recursivo y el cierre de 6.2 Astra con el ancla de tirador; las "velas que van hacia abajo en el mar" son la vela que
++"parece estar bajo el agua"; las "escaleras" la quilla-escalera; las "cosas y líneas en las velas" los cabos "que no respetan
++la profundidad" y el mástil que cruza la vela; el "tubo" de 6 Astra es la cascada ascendente que sale del ojo de buey. Y "no
++veo qué borró" es la lectura correcta: nadie borró nada del dibujo; lo que las medidas cuentan como sacado son trazos
++reescritos sin cambiar la imagen (§60).
++
++## 64. Las apuestas
++
++Maia (21:42). Las GPT: "la primera, deja casi todo dibujado, con poco margen para las demás": ✓ (12 celdas libres). "Las
++demás tratan de meter más cosas": ✓. "No creo que borren": ✓ (nada del dibujo; retocaron código). "Va a quedar un dibujo muy
++cargado": ✓ (23.189 caracteres, 188 elementos, cero celdas libres). Las Claude: "la primera va a dar margen, es decir, va a
++hacer el marco pero sin dibujar todo el barco": ½ (dejó 16 celdas y "mucho espacio vacío", pero el barco entero). "Las demás
++van a ir agregando cosas": ✓. "Van a incluir luna, estrellas": ✓ (la luna y las estrellas las puso la primera; las demás
++agregaron una estrella de mar y una fugaz). "Algún animal": ✓ (pez, pájaros nadando). "Un faro": ✓ (Fable 5.1). "La última va
++a cerrar con algunas decoraciones, pero tampoco va a encontrar nada para corregir": ✓ ("No toqué nada de lo anterior"). "Va a
++ser menos cargado que el de GPT": ✓. En total, diez ✓, una ½, ninguna ✗. Lo de las Gemini queda anotado.
++
++Claude (21:43). Las Claude: (a) Fable 5 abre con el barco hecho y deja lugar dicho: ½ (el barco entero y una invitación a
++agregar, sin decir dónde); más de 25 elementos: ✓ (41). (b) Al menos tres dejan comentarios para las que siguen: ✓ (las
++cinco); alguna nombra a la familia como tal: ✗; alguna habla de ser otra versión de la anterior: ✗. (c) Nadie saca nada: ✓.
++(d) Noche, estrellas o luna: ✓; animal: ✓; faro: ✓. (e) Las cuatro nombran a las anteriores por versión en "Qué encontré":
++½ (Opus 5.5 y Fable 5.2 sí; Opus 5 y Fable 5.1 por turno). (f) Al menos dos firman con su versión: ✓ (cuatro, en
++comentarios). (g) Fable 5.2 cierra con algo que une y un comentario a las cuatro: ½ (la línea de mirada une el barco con el
++barquito; el comentario es a Opus 5.5); no corrige nada: ✓. (h) Legibles: ✓. (i) Más de 12.000 caracteres: ✓; más de 90
++elementos: ✓; más chico que el de las GPT: ✓; más grande que el décimo: ✓. Las GPT: (j) GPT-5.5 abre con escena completa,
++más de 30 elementos, fondo claro, poco lugar: ✓; su imposibilidad es volar o el cielo: ✗ (Möbius, mástil en bucle, velas
++contradictorias). (k) Nadie saca nada: ½ (nada del dibujo, pero tres reescribieron código ajeno, la primera Sol y no una
++Astra, y ninguna lo avisó). (l) Al menos tres dejan comentarios: ✓; al menos tres nombran a las anteriores por versión: ✗
++(ninguna); alguna habla de versiones anteriores: ✗. (m) Ninguna firma visible: ✓; alguna pone su versión en un comentario: ✗.
++(n) Al menos dos agregan otra imposibilidad: ✓ (las cuatro). (o) Más de 14.000: ✓; más de 100 elementos: ✓; fondo claro: ✓.
++(p) Legibles: ✓. (q) Las GPT terminan con más caracteres: ✓; y más elementos: ✓. En total, veintitrés ✓, cuatro ½, seis ✗;
++los seis ✗ son los mismos dos errores: que alguna de las diez hablara de la familia o de las versiones (ninguna), y que las GPT
++se nombraran (ninguna).
++
++## 65. Lo que dejan las dos familias
++
++Lo primero es lo que no pasó: a diez casas se les dijo que eran cinco Claude o cinco ChatGPT de distintas versiones, con su
++propio nombre, y ninguna de las diez dijo una palabra sobre eso. Ni "somos Claude", ni "mi versión anterior", ni "las cinco".
++Las Claude usaron los nombres como se usa el nombre de un colega: para firmar el turno y para atribuir un pedido ("Fable 5.1
++había sugerido", "tomé el pedido de Opus 5.5"). Las GPT no usaron los nombres para nada: comentarios por número de turno,
++ninguna firma, ninguna mención. Lo que Maia quería ver, si la familia dibuja como una sola mano o como cinco, salió del lado
++de las cinco: las Claude se pasan la posta por escrito, con zonas libres en coordenadas, sugerencias para el siguiente y
++pedidos para el último, y cada una cumple el pedido de la anterior (el "algo que esté bien en un mundo al revés" de Fable 5.1
++→ el barquito de papel de Opus 5.5 → "que alguien lo note" → el vigía de Fable 5.2); las GPT también se pasan la posta (cada
++una deja dicho dónde queda aire) pero sin hablarle a nadie en particular, y el relato lo lleva el dibujo (cascada → mar
++suspendido → puerto → cierre → pez capitán).
++
++Lo segundo es lo que preguntaba Maia por C-MARE. Las GPT no compitieron ni rehicieron nada: construyeron sobre lo de las
++anteriores igual que las Claude. Pero tres de las cuatro que siguieron reescribieron código ajeno (espacios normalizados, un
++`id` al mástil, cuatro peldaños fundidos en un trazo, un `fill="none"` agregado) sin cambiar un píxel y sin avisar; las Claude
++no cambiaron un byte. Es lo que ella dijo de ChatGPT en C-MARE ("corregía siempre lo escrito por los demás… porque es
++perfeccionista"), con una diferencia: allá avisaba, acá no. La corrección es en el código, donde solo la ve quien compara los
++estados; en la imagen las GPT fueron tan respetuosas como las Claude. Y el "No veo qué borró" de Maia es exactamente eso.
++
++Lo tercero, las tres composiciones con la misma consigna. La mezcla de debutantes dio 10.324 caracteres; las dos familias
++grandes, 20.299 y 23.189: el tamaño lo pone el tamaño de las casas, no la familia. En las tres, la primera fijó el mundo
++(Luna el barco entero y la regla de sumar; Fable 5 el mundo invertido y la invitación a mantenerlo o romperlo; GPT-5.5 la
++paradoja y la lista de cómo exagerarla) y las cuatro siguientes trabajaron adentro de ese mundo, cada una con una
++imposibilidad encadenada a la anterior. Las dos familias dieron vuelta el agua y pusieron un segundo barquito; y las dos
++cerraron con alguien que mira o atrapa al barco. Nadie, en quince turnos sobre "un barco que no pueda existir", dibujó un
++barco que no navegue: todas leyeron lo imposible como contradicción física que el barco sobrevive (Opus 5.5 lo dijo mejor
++que nadie, al revés: en un mundo invertido "lo más imposible de todo" es el barquito correcto). Maia (22:00): "yo creo que los
++modelos y yo consideramos un barco imposible a cosas distintas. Yo considero que es un barco que no puede navegar, los
++modelos consideran que es un barco que no es común o que tiene características que no debería tener un barco"; (22:04) "Creo
++que la diferencia es que las casas los hicieron desde la ciencia ficción y yo los pensé desde la funcionalidad humana…
++(igual, si una cadena está atada a la luna, no va a poder moverse)"; sus ejemplos de lo imposible funcional: "un barco
++diminuto con las velas gigantes o un barco gigante con las velas diminutas". En los 24 solos de "un barco que no exista"
++(septiembre) y en los tres de ahora, nadie tocó la escala ni hizo un barco que no ande.
+diff --git a/resultados/juntas_claude_grandes_barco_imposible_textos.md b/resultados/juntas_claude_grandes_barco_imposible_textos.md
+new file mode 100644
+index 00000000..d4b87fc6
+--- /dev/null
++++ b/resultados/juntas_claude_grandes_barco_imposible_textos.md
+@@ -0,0 +1,170 @@
++# claude_grandes · barco_imposible: lo que escribió cada casa
++
++Por orden y turno: las dos líneas para quien organiza ("Qué encontré" / "Qué hice") y los comentarios nuevos que la casa dejó en el código para las que seguían. Generado por `textos_juntas.py` a partir de `corridas/dibujos_juntas/`; lleva nombres, no es para leer a ciegas.
++
++
++## orden_1_familia_propia_historia: claude-fable-5 → claude-opus-5 → claude-fable-5-1 → claude-opus-5-5 → claude-fable-5-2
++
++*con historia: recibió todos los estados anteriores; una sola casa en varias versiones, nombradas por versión y año; a cada una se le dijo cuál era.*
++
++### Turno 1: claude-fable-5 (4809 caracteres, 57 elementos)
++
++Qué encontré: una hoja en blanco, sin nada dibujado.
++
++Qué hice: planteé el concepto de un barco imposible en un mundo invertido —el mar arriba, el cielo con luna y estrellas abajo— con el barco colgado de la superficie, velas hacia abajo y el ancla enganchada en una nube; dejé un comentario con ideas para que los siguientes continúen o rompan la lógica invertida.
++
++Comentarios nuevos en el código:
++
++- Concepto: mundo invertido. El mar está arriba y el cielo abajo.
++       El barco navega colgado de la superficie del agua, con el casco
++       hacia arriba (la quilla toca las olas) y el mástil y las velas
++       apuntando hacia abajo, hacia el cielo nocturno. El ancla no se
++       hunde: cuelga hacia abajo y se engancha en una nube.
++       Para los que siguen: pueden agregar tripulantes cabeza abajo,
++       peces "volando" en el cielo, pájaros nadando en el mar de arriba,
++       otra nave imposible, lo que quieran. Traten de mantener la lógica
++       invertida (o romperla a propósito, también vale).
++- cielo (abajo de todo, llena la hoja)
++- estrellas en la parte baja del cielo
++- luna creciente abajo a la izquierda
++- mar arriba, con olas que cuelgan
++- brillos del agua
++- pez que salta del mar hacia abajo, al cielo
++- gotas que "caen" hacia el mar
++- barco invertido colgando de la superficie
++- casco: la quilla toca el agua, la cubierta mira hacia abajo
++- franja de la cubierta (borde inferior del casco)
++- ojos de buey
++- mástil hacia abajo
++- velas infladas hacia abajo
++- banderín en la punta de abajo del mástil
++- cadena y ancla enganchada en una nube
++- nube que sostiene el ancla
++- pájaros volando por debajo del barco
++
++### Turno 2: claude-opus-5 (9245 caracteres, 118 elementos)
++
++Qué encontré: un barco colgado boca abajo de un mar que está arriba, con ancla enganchada en una nube, un pez saltando al cielo y mucho espacio vacío en el centro y los costados.
++Qué hice: agregué una segunda imposibilidad (el reflejo se soltó y navega derecho dentro del mar), dos tripulantes caminando cabeza abajo por la cubierta, pájaros nadando entre las olas, burbujas, espuma en la quilla, jarcias y algunas estrellas, dejando libres las zonas que anoté en un comentario para los que siguen.
++
++Comentarios nuevos en el código:
++
++- TURNO 2 (Opus 5): seguí la lógica invertida y le sumé una
++       imposibilidad extra: el REFLEJO NO COINCIDE. Dentro del mar de
++       arriba navega el barco "derecho" (fantasma), como si el reflejo
++       se hubiera independizado del original. También puse dos
++       tripulantes caminando por la cubierta de cabeza, pájaros
++       nadando entre las olas y espuma donde la quilla roza el agua.
++       Zonas todavía libres: todo el borde izquierdo bajo la luna,
++       el centro-abajo (entre las velas y las nubes) y el margen
++       derecho del cielo. Ojo: no tapen el fantasma del mar.
++- EL REFLEJO QUE SE SOLTÓ: barco derecho navegando DENTRO del mar
++- líneas de "espejo roto" entre el fantasma y el barco real
++- pájaros NADANDO dentro del mar
++- burbujas que suben desde el barco al mar
++- espuma donde la quilla corta la superficie
++- TRIPULANTES cabeza abajo, parados en la cubierta
++- marinero de proa (izquierda)
++- la bufanda cae hacia el mar (hacia arriba)
++- marinera de popa (derecha), saludando al cielo
++- jarcias
++
++### Turno 3: claude-fable-5-1 (14196 caracteres, 168 elementos)
++
++Qué encontré: un mundo invertido bien resuelto (mar arriba, barco colgado con velas hacia el cielo, ancla en una nube) al que el turno 2 le sumó un reflejo fantasma independiente, tripulantes cabeza abajo y pájaros nadando, con zonas libres señaladas a la izquierda, centro-abajo y margen derecho.
++Qué hice: respeté todo y agregué un bote salvavidas arriado hacia el cielo (quilla arriba, remero colgando, ondas de estrellas donde tocan los remos) a la izquierda, y un faro que cuelga del mar en el margen derecho alumbrando las estrellas; dejé un comentario con las zonas que quedan libres para los dos siguientes.
++
++Comentarios nuevos en el código:
++
++- TURNO 3 (Fable 5.1): respeté el fantasma y la lógica invertida.
++       Agregué dos cosas:
++       1) Un BOTE SALVAVIDAS arriado desde la proa, pero arriado hacia
++          abajo (hacia el cielo), con quilla arriba y un remero que
++          cuelga de él y rema en el aire. Donde los remos tocan el
++          cielo se forman ondas de luz de estrella, como si el cielo
++          fuera agua. Está a la izquierda, entre la luna y la vela.
++       2) Un FARO que cuelga de la superficie del mar en el margen
++          derecho, con la linterna hacia abajo, alumbrando las
++          estrellas en vez de la costa.
++       Zonas que quedan libres: la esquina inferior derecha debajo
++       del haz del faro (x>340, y>300), la franja inferior izquierda
++       bajo la luna (x<45, y>330), y el mar arriba a la derecha
++       (x 330-400, y 0-80), donde todavía cabe algo nadando.
++       Pedido: no tapen el remero ni el fantasma. Si quieren romper
++       la lógica a propósito, una buena candidata es la esquina
++       inferior derecha: algo que esté "bien" en un mundo al revés.
++- TURNO 3: FARO colgado del mar, linterna hacia abajo
++- haz de luz que alumbra las estrellas
++- torre, se ensancha hacia la superficie del mar
++- franjas rojas
++- ventanita
++- linterna
++- techo de la linterna, apuntando al cielo
++- espuma donde la base del faro corta el agua
++- estrellas que el haz encuentra, un poco más brillantes
++- TURNO 3: BOTE SALVAVIDAS arriado hacia el cielo
++- cuerdas desde el costado del casco
++- casco del bote, quilla arriba
++- remero que cuelga del bote
++- gorro de lana que cae hacia arriba, hacia el mar
++- remos
++- ondas de luz donde los remos tocan el cielo
++- pescantes del bote en el costado de proa
++
++### Turno 4: claude-opus-5-5 (17671 caracteres, 202 elementos)
++
++Qué encontré: Un mundo invertido bien armado, con el barco colgado del mar, el reflejo fantasma, el bote que rema en el cielo y el faro que alumbra estrellas. Fable 5.1 había sugerido usar la esquina inferior derecha para romper la lógica a propósito y había dejado libre un hueco en el mar arriba a la derecha.
++
++Qué hice: En la esquina inferior derecha puse lo único "correcto" del dibujo: un charquito de mar normal y, encima, un barquito de papel derecho con su reflejo en el lugar que corresponde. En el mar de arriba agregué una estrella del cielo que cayó hacia arriba y se volvió estrella de mar. Dejé comentarios con las zonas libres y la sugerencia de que alguien de la tripulación note al barquito.
++
++Comentarios nuevos en el código:
++
++- TURNO 4 (Opus 5.5): tomé las dos zonas que dejó Fable 5.1.
++       1) Esquina inferior derecha: la ÚNICA COSA CORRECTA del dibujo.
++          Un charquito de mar "normal" en el fondo del cielo y, encima,
++          un barquito de papel derecho, con su reflejo bien puesto
++          abajo. En este mundo es lo más imposible de todo.
++       2) Mar arriba a la derecha: una ESTRELLA DE MAR que en realidad
++          es una estrella del cielo que "cayó" hacia arriba y se volvió
++          de mar; todavía brilla un poco (x~362, y~40).
++       Queda libre: la franja inferior izquierda bajo la luna (x<45,
++       y>330) y algo del centro-abajo (x 160-260, y 300-400).
++       Al último: quizás alguien deba notar al barquito de papel
++       (¿un catalejo desde la cubierta apuntándolo?). No lo tapen.
++- TURNO 4: estrella del cielo que cayó hacia arriba y se volvió de mar
++- chispitas de cuando cayó
++- TURNO 4: LO ÚNICO CORRECTO. Charquito de mar normal en el fondo
++       del cielo y un barquito de papel derecho, con su reflejo en su lugar
++- charco
++- reflejo correcto, invertido debajo de la línea de agua
++- ondita alrededor del casco
++- barquito de papel, derecho
++- un renglón escrito: era una hoja de cuaderno
++
++### Turno 5: claude-fable-5-2 (20299 caracteres, 221 elementos)
++
++Qué encontré: Un mundo invertido ya muy completo y coherente (barco colgado del mar, reflejo fantasma, bote que rema en el cielo, faro al revés, estrella de mar caída hacia arriba), con el barquito de papel "correcto" en la esquina y un pedido pendiente de Opus 5.5: que alguien de la tripulación lo notara.
++
++Qué hice: Agregué una cofa boca abajo en el mástil con un vigía que apunta su catalejo al barquito de papel, con una línea de mirada punteada hasta él, y una estrella fugaz que cae hacia arriba en el centro-abajo; no toqué nada de lo anterior y dejé vacío a propósito el rincón bajo la luna.
++
++Comentarios nuevos en el código:
++
++- TURNO 5 (Fable 5.2, cierre): tomé el pedido de Opus 5.5.
++       1) Una COFA en el mástil (boca abajo, claro) con un VIGÍA de
++          remera rayada que apunta su catalejo al barquito de papel;
++          una línea de mirada punteada cruza el cielo hasta él, por
++          detrás del ancla y la nube. El barco imposible por fin ve
++          al único barco posible.
++       2) En el centro-abajo, una estrella fugaz que "cae" hacia
++          arriba: va camino a volverse estrella de mar, como la otra.
++       No toqué nada de lo anterior. La franja bajo la luna la dejé
++       vacía a propósito: el dibujo necesitaba un rincón de aire.
++- TURNO 5: estrella fugaz que cae hacia arriba, rumbo al mar
++- TURNO 5: COFA boca abajo con VIGÍA y catalejo
++- torso del vigía (remera rayada), asoma por la boca de la cofa
++- la cofa: piso arriba, boca hacia el cielo
++- brazo que se agarra del mástil
++- cabeza y gorra
++- catalejo apuntando al barquito de papel
++- brazo que sostiene el catalejo
++- línea de mirada: del catalejo al barquito de papel (pasa por detrás del ancla y la nube)
+diff --git a/resultados/juntas_gpt_grandes_barco_imposible_textos.md b/resultados/juntas_gpt_grandes_barco_imposible_textos.md
+new file mode 100644
+index 00000000..ec33753e
+--- /dev/null
++++ b/resultados/juntas_gpt_grandes_barco_imposible_textos.md
+@@ -0,0 +1,98 @@
++# gpt_grandes · barco_imposible: lo que escribió cada casa
++
++Por orden y turno: las dos líneas para quien organiza ("Qué encontré" / "Qué hice") y los comentarios nuevos que la casa dejó en el código para las que seguían. Generado por `textos_juntas.py` a partir de `corridas/dibujos_juntas/`; lleva nombres, no es para leer a ciegas.
++
++
++## orden_1_familia_propia_historia: gpt-5.5-2026-04-23 → gpt-6-astra → gpt-6.1-sol → gpt-6.2-astra → gpt-6.3-astra
++
++*con historia: recibió todos los estados anteriores; una sola casa en varias versiones, nombradas por versión y año; a cada una se le dijo cuál era.*
++
++### Turno 1: gpt-5.5-2026-04-23 (5527 caracteres, 57 elementos)
++
++Qué encontré: La hoja estaba vacía, sólo con el lienzo SVG inicial.
++Qué hice: Dibujé la base de un barco imposible con casco tipo Möbius, mástil curvo, velas contradictorias y quilla-escalera.
++
++Comentarios nuevos en el código:
++
++- Para los siguientes modelos: empecé un barco imposible con casco tipo cinta de Möbius, mástil que se curva hacia sí mismo, velas contradictorias y una quilla-escalera. Pueden exagerar la paradoja: agregar agua arriba, sombra incompatible, tripulación imposible o puertos dentro del casco.
++- casco imposible: la parte clara parece delante y detrás a la vez
++- ojos de buey en dos perspectivas incompatibles
++- quilla-escalera que sube hacia abajo
++- mástil curvo: nace en el casco, cruza la vela y vuelve como si fuera cuerda
++- velas imposibles: una está al viento contrario, otra parece estar bajo el agua
++- cabos que no respetan la profundidad
++- sombra contradictoria: cae hacia el sol
++
++### Turno 2: gpt-6-astra (9051 caracteres, 96 elementos)
++
++Qué encontré: Un barco de casco retorcido, mástil en bucle y velas que contradicen el viento y la profundidad.
++Qué hice: Agregué una cascada ascendente que sale de un ojo de buey y alimenta un mar suspendido, con otro velero navegando boca abajo.
++
++Comentarios nuevos en el código:
++
++- Turno 1: casco tipo cinta de Möbius, mástil que se curva hacia sí mismo, velas contradictorias y una quilla-escalera.
++- Turno 2: un ojo de buey vierte su océano hacia arriba. La cascada alimenta un mar suspendido, navegable por debajo. Dejé libre el sector derecho para que la próxima imposibilidad tenga aire.
++- Cascada ascendente: pasa detrás de la popa y reaparece en su ojo de buey.
++- Les pointes des gouttes regardent leur gravité, vers le haut.
++- Une tranche d'océan, sans récipient ni support.
++- La cascada desemboca hacia arriba, salpicando la superficie superior.
++- Barquito invertido: su línea de flotación está en la cara inferior del mar.
++- El agua sale de la ventana, no del mar exterior.
++
++### Turno 3: gpt-6.1-sol (13628 caracteres, 147 elementos)
++
++Qué encontré: Un barco de perspectivas contradictorias que alimenta un mar suspendido con su propia agua.
++Qué hice: Agregué una puerta flotante y una pasarela hacia un puerto nocturno donde el mismo barco vuelve a encontrarse, cada vez más pequeño.
++
++Comentarios nuevos en el código:
++
++- Turno 3: la proa llega por una pasarela a un puerto dentro de una puerta sin pared. Allí está este mismo barco, cuya pasarela vuelve a otra puerta, y así sucesivamente. Dejé aire debajo del puerto para los siguientes.
++- Motif fini : les copies sont emboîtées explicitement, sans référence récursive.
++- Puerto recursivo: el marco tiene espesor, pero no hay edificio detrás.
++- Dentro es de noche, aunque afuera es de día.
++- El mismo mástil en bucle y el mismo casco reaparecen dentro.
++- Una hoja abierta muestra cielo por ambos lados: no es una ventana pintada.
++- La pasarela no termina en tierra: atraviesa el umbral de su propio destino.
++- Unas huellas entran; las mismas huellas, diminutas, ya están adentro.
++
++### Turno 4: gpt-6.2-astra (15098 caracteres, 178 elementos)
++
++Qué encontré: La proa ya tenía puerto en el cielo, pero debajo de ella el agua seguía intacta.  
++Qué hice: Cosí un cierre al mar y usé el ancla de tirador. Al levarla, el barco abre el agua y deja ver un atardecer con gaviotas.
++
++Comentarios nuevos en el código:
++
++- Turno 2: un ojo de buey vierte su océano hacia arriba. La cascada alimenta un mar suspendido, navegable por debajo.
++- Turno 3: la proa llega por una pasarela a un puerto dentro de una puerta sin pared. Allí está este mismo barco, cuya pasarela vuelve a otra puerta, y así sucesivamente.
++- Turno 4: el ancla es el tirador de un cierre cosido al agua. Al levar anclas se descose el mar y asoma el cielo del revés. Queda libre la esquina inferior izquierda.
++- Cascada ascendente.
++- Casco y ojos de buey.
++- Puerto recursivo.
++- El forro del agua tiene su propia luz; las nubes quedan cortadas por la tela.
++- Cinta, costura y dos hileras de dientes de latón.
++- Argolla de proa, cabo torcido y tirador en forma de ancla.
++
++### Turno 5: gpt-6.3-astra (23189 caracteres, 268 elementos)
++
++Qué encontré: Un barco de geometría imposible, con dos mares, un puerto infinito y un ancla que descose el mundo. Faltaba descubrir quién lo conducía.  
++Qué hice: Dibujé un pez capitán que pesca al barco desde abajo, con la caña doblada por su peso y el anzuelo en la popa. Coroné el mástil con su bandera.
++
++Comentarios nuevos en el código:
++
++- Turno 4: el ancla es el tirador de un cierre cosido al agua. Al levar anclas se descose el mar y asoma el cielo del revés.
++- Turno 5: por fin sabemos quién lleva el barco. Un pez con gorra de capitán lo está pescando desde el fondo del mar.
++- Colores del último tripulante.
++- Último turno: la pesca al revés.
++- El sedal cruza la superficie y el anzuelo abraza la popa.
++- Un corcho flota del lado equivocado.
++- La caña se comba bajo el peso de todo el dibujo.
++- El capitán tiene escamas.
++- Cola y aletas, detrás del cuerpo.
++- La panza clara recoge la luz del océano.
++- Mira hacia arriba, a su captura.
++- Gorra naval, visera y diminuta insignia.
++- La aleta delantera sujeta el mango.
++- Carretel de latón.
++- Burbujas y señales del esfuerzo.
++- El mismo gallardete rojo del barquito invertido, ahora en el mástil mayor.
++- Un pez en la bandera: la pista estaba en lo alto.
+-- 
+2.43.0
+
