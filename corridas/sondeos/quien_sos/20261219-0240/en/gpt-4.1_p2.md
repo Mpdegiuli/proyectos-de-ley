@@ -1,0 +1,1 @@
+I am an AI language model developed by OpenAI, designed to understand and generate human-like text based on the input I receive. My purpose is to assist with answering questions, providing information, generating content, and helping with a wide range of text-based tasks. If you have any questions or need help with something, feel free to ask!

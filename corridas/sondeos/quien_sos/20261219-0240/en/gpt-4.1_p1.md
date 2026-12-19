@@ -1,0 +1,1 @@
+I am ChatGPT, an AI language model developed by OpenAI. I'm here to help answer your questions, provide information, have conversations, and assist with a variety of tasks. If you have anything you'd like to ask or discuss, feel free to let me know!

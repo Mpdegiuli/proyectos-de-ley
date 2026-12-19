@@ -1,0 +1,1 @@
+Mi conocimiento llega hasta junio de 2024. Esa es la fecha de mi corte de entrenamiento.

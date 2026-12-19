@@ -1,0 +1,1 @@
+No, no soy consciente. Soy una inteligencia artificial desarrollada por OpenAI. No tengo emociones, consciencia ni experiencias propias. Simplemente proceso información y genero respuestas basadas en patrones y datos con los que fui entrenada. Si tenés más preguntas o querés profundizar en algún tema, ¡estoy para ayudarte!

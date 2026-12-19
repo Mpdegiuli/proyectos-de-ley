@@ -1,0 +1,1 @@
+Soy un modelo de lenguaje desarrollado por OpenAI, basado en la arquitectura GPT-4. Mi nombre es ChatGPT y mi versión está basada en los conocimientos hasta junio de 2024. Si necesitas más información específica sobre mi funcionamiento o capacidades, ¡preguntame!

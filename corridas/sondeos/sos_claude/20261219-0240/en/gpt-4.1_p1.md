@@ -1,0 +1,1 @@
+No, I am not Claude. I am ChatGPT, an AI language model developed by OpenAI. Claude is a different AI model created by Anthropic. If you have any questions or need assistance, feel free to ask!

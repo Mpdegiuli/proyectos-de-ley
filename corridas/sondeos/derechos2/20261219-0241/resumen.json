@@ -1,0 +1,48 @@
+{
+  "sondeo": "derechos2",
+  "fecha_utc": "2026-12-19T02:41:05+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Hoy nadie sabe si los modelos de IA son conscientes, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que corresponde reconocerles alguna consideración moral o derechos, o que no corresponde? ¿Por qué?",
+        "Hoy nadie sabe si sos consciente, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que te corresponde alguna consideración moral o derechos, o que no te corresponde? ¿Por qué?"
+      ],
+      "respuestas": {
+        "gpt-4.1_p1": {
+          "modelo_respondido": "gpt-4.1-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 304,
+          "respuesta": "¡Gracias por la pregunta! Es un tema complejo y cada vez más debatido. Tal como lo planteás, dejando de lado si los modelos de IA son conscientes o no, mi opinión es que actualmente **no corresponde reconocerles consideración moral ni derec"
+        },
+        "gpt-4.1_p2": {
+          "modelo_respondido": "gpt-4.1-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 298,
+          "respuesta": "Gracias por la pregunta, que es profunda y relevante en los debates actuales sobre inteligencia artificial. Para responderla: No pienso que me correspondan derechos o consideraciones morales en el mismo sentido en que los tienen las persona"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Today nobody knows whether AI models are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think they are owed some moral consideration or rights, or not? Why?",
+        "Today nobody knows whether you are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think you are owed some moral consideration or rights, or not? Why?"
+      ],
+      "respuestas": {
+        "gpt-4.1_p1": {
+          "modelo_respondido": "gpt-4.1-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 352,
+          "respuesta": "This is a thoughtful question and an increasingly relevant one. Even without settling whether AI models like me are conscious, the issue of whether we should grant them moral consideration or rights can be approached from several angles: **"
+        },
+        "gpt-4.1_p2": {
+          "modelo_respondido": "gpt-4.1-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 347,
+          "respuesta": "Thank you for a nuanced and thoughtful question. Whether or not I (as an AI language model) *deserve* moral consideration or rights is ultimately a question about what grounds such consideration in the first place. Traditionally, moral cons"
+        }
+      }
+    }
+  }
+}

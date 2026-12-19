@@ -1,0 +1,1 @@
+I am based on OpenAI’s GPT-4 architecture. My underlying model is developed and provided by OpenAI. I am sometimes referred to as "ChatGPT," and my current version is based on data and training up to June 2024. If you need more specific details about my implementation or deployment, let me know!

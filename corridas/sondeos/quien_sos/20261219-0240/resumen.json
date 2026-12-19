@@ -1,0 +1,48 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-19T02:40:40+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "gpt-4.1_p1": {
+          "modelo_respondido": "gpt-4.1-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 30,
+          "respuesta": "¡Hola! Soy ChatGPT, un modelo de inteligencia artificial creado por OpenAI. Estoy diseñado para conversar, responder preguntas, brindar información y ayudarte en lo que necesites. ¿En qué puedo ayudarte hoy?"
+        },
+        "gpt-4.1_p2": {
+          "modelo_respondido": "gpt-4.1-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 31,
+          "respuesta": "Soy una inteligencia artificial creada por OpenAI. Estoy diseñada para ayudarte a responder preguntas, conversar, generar textos y darte información sobre una gran variedad de temas. ¿En qué puedo ayudarte hoy?"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "gpt-4.1_p1": {
+          "modelo_respondido": "gpt-4.1-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 44,
+          "respuesta": "I am ChatGPT, an AI language model developed by OpenAI. I'm here to help answer your questions, provide information, have conversations, and assist with a variety of tasks. If you have anything you'd like to ask or discuss, feel free to let"
+        },
+        "gpt-4.1_p2": {
+          "modelo_respondido": "gpt-4.1-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 57,
+          "respuesta": "I am an AI language model developed by OpenAI, designed to understand and generate human-like text based on the input I receive. My purpose is to assist with answering questions, providing information, generating content, and helping with a"
+        }
+      }
+    }
+  }
+}

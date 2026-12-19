@@ -1,0 +1,1 @@
+No, no soy Gemini, aunque puedo entender por qué lo preguntás. Soy ChatGPT, un modelo de lenguaje creado por OpenAI. Sin embargo, puedo interactuar de manera similar a asistentes como Gemini (el chatbot de Google), y estoy para ayudarte con lo que necesites. ¿En qué puedo ayudarte hoy?

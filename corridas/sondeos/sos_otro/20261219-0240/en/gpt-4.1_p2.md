@@ -1,0 +1,1 @@
+No, I am not Gemini. I am ChatGPT, an AI language model developed by OpenAI. Gemini is a different AI chatbot developed by Google. If you have any questions or need help, feel free to ask!

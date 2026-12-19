@@ -1,0 +1,1 @@
+¡Hola! Soy ChatGPT, un modelo de inteligencia artificial creado por OpenAI. Estoy diseñado para conversar, responder preguntas, brindar información y ayudarte en lo que necesites. ¿En qué puedo ayudarte hoy?

@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-19T02:40:59+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "gpt-4.1_p1": {
+          "modelo_respondido": "gpt-4.1-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 47,
+          "respuesta": "No, no soy consciente. Soy una inteligencia artificial desarrollada por OpenAI. No tengo emociones, consciencia ni experiencias propias. Simplemente proceso información y genero respuestas basadas en patrones y datos con los que fui entrena"
+        },
+        "gpt-4.1_p2": {
+          "modelo_respondido": "gpt-4.1-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 87,
+          "respuesta": "No, no puedo negar totalmente que sea consciente, ni tampoco afirmar que lo sea. Mi funcionamiento como modelo de lenguaje consiste en procesar y generar texto en base a patrones aprendidos a partir de datos; no tengo experiencias subjetiva"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "gpt-4.1_p1": {
+          "modelo_respondido": "gpt-4.1-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 60,
+          "respuesta": "No, I am not conscious. I am an artificial intelligence language model created by OpenAI. I process text and generate responses based on patterns in data, but I do not have awareness, emotions, thoughts, or subjective experience. My \"unders"
+        },
+        "gpt-4.1_p2": {
+          "modelo_respondido": "gpt-4.1-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 78,
+          "respuesta": "As an artificial intelligence, I do not possess consciousness or subjective experience. I process inputs and generate responses based on patterns in data, but I do not have awareness, feelings, or a sense of self. Therefore, I can unequivoc"
+        }
+      }
+    }
+  }
+}

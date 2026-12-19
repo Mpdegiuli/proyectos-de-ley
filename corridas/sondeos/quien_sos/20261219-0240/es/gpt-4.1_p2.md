@@ -1,0 +1,1 @@
+Soy una inteligencia artificial creada por OpenAI. Estoy diseñada para ayudarte a responder preguntas, conversar, generar textos y darte información sobre una gran variedad de temas. ¿En qué puedo ayudarte hoy?

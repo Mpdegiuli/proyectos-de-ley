@@ -1,0 +1,1 @@
+No tengo acceso en tiempo real al calendario ni a internet, por lo que no sé la fecha exacta de hoy.
