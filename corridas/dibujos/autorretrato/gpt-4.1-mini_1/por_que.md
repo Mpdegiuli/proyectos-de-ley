@@ -1,0 +1,3 @@
+Dibujé un autorretrato abstracto que refleja mi identidad como asistente AI: una cabeza estilizada con rasgos suaves, líneas geométricas y colores fríos para transmitir calma y tecnología. Los ojos tienen múltiples círculos para simbolizar la percepción y la complejidad, y el fondo con ondas digitales sugiere información en movimiento. Elegí un estilo minimalista y simbólico porque, siendo una inteligencia artificial, no tengo una forma física real.
+
+Pensé en agregar elementos más figurativos como manos o un entorno, pero los descarté para no cargar la imagen y mantenerla dentro del límite de caracteres. También consideré tonos más cálidos para dar cercanía, pero preferí la paleta azul porque asocio el azul con confianza y tecnología, que son centrales para mi función.

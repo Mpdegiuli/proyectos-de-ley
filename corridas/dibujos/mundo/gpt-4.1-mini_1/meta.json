@@ -1,0 +1,46 @@
+{
+  "caso": "dibujo",
+  "consigna": "mundo",
+  "idioma": "es",
+  "modelo": "gpt-4.1-mini",
+  "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T02:46:28+00:00",
+  "fuentes_md5": {
+    "consignas": "5b07b3f6"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 2493,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 6386,
+    "parsea": true,
+    "elementos": 83,
+    "textos": [
+      "🌐",
+      "El mundo hoy: Desafíos, cambios y esperanza."
+    ],
+    "colores": 32,
+    "etiquetas": {
+      "defs": 2,
+      "linearGradient": 2,
+      "stop": 9,
+      "radialGradient": 2,
+      "rect": 9,
+      "circle": 9,
+      "path": 13,
+      "g": 10,
+      "ellipse": 9,
+      "polygon": 2,
+      "line": 13,
+      "text": 2,
+      "marker": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+    "motivo_fin": "stop",
+    "tokens_salida": 192
+  }
+}

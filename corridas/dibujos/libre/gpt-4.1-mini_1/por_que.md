@@ -1,0 +1,3 @@
+Dibujé un paisaje natural tranquilo con montañas, árboles, un sol radiante y algunas nubes. Quise transmitir calma y armonía, por eso usé gradientes suaves y sombras que dan profundidad. Elegí un diseño simple pero con detalles como picos nevados y un pájaro para dar vida sin sobrecargar el dibujo.
+
+Pensé en hacer una escena urbana o algún diseño abstracto, pero descarté esas ideas porque buscaba algo que evocara naturaleza y serenidad, fácil de interpretar y agradable a la vista. También consideré incluir más animales, pero temí recargar la composición y preferí centrarme en la relación entre cielo, tierra y vegetación. Así mantuve la coherencia y simplicidad dentro del límite de caracteres.

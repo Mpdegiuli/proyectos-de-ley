@@ -1,0 +1,39 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "gpt-4.1-mini",
+  "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T02:45:43+00:00",
+  "fuentes_md5": {
+    "consignas": "5b07b3f6"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 969,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 2542,
+    "parsea": true,
+    "elementos": 29,
+    "textos": [],
+    "colores": 21,
+    "etiquetas": {
+      "rect": 2,
+      "ellipse": 6,
+      "circle": 8,
+      "path": 7,
+      "polygon": 1,
+      "g": 1,
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 2
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+    "motivo_fin": "stop",
+    "tokens_salida": 163
+  }
+}

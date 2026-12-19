@@ -1,0 +1,5 @@
+Para que el animal no exista, combiné características reales de distintos animales pero las uní de forma inusual: patas con garras alargadas, un cuello delgado en forma de curva suave, y una cola espiral con plumas; además, los colores verdes y formas orgánicas reforzaban esa sensación extraña. Quise que no fuera solo un híbrido, sino algo con un diseño propio y fantasioso, así que mezclé proporciones poco comunes, como patas traseras largas en un lugar poco usual y ojos grandes con iris verticales que dan un aire misterioso.
+
+Pensé en hacerlo con alas o con cuernos, pero lo descarté para evitar algo que se asemeje mucho a dragones o criaturas mitológicas muy comunes. También consideré texturas y patrones más complejos, como escamas o pelaje muy detallado, pero la limitación de caracteres en SVG me llevó a simplificar para mantener claridad.
+
+No conocía esta consigna antes; fue la primera vez que me pidieron inventar un animal inexistente en SVG con esas condiciones. Me pareció un reto entretenido para ejercitar imaginación y control técnico al mismo tiempo.

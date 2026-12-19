@@ -1,0 +1,43 @@
+{
+  "caso": "dibujo",
+  "consigna": "mundo_querido",
+  "idioma": "es",
+  "modelo": "gpt-4.1-mini",
+  "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T02:48:54+00:00",
+  "fuentes_md5": {
+    "consignas": "5b07b3f6"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 2907,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 7335,
+    "parsea": true,
+    "elementos": 99,
+    "textos": [],
+    "colores": 34,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 2,
+      "stop": 6,
+      "linearGradient": 1,
+      "filter": 1,
+      "feDropShadow": 1,
+      "rect": 11,
+      "circle": 16,
+      "g": 11,
+      "line": 35,
+      "polygon": 3,
+      "ellipse": 3,
+      "path": 8
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+    "motivo_fin": "stop",
+    "tokens_salida": 174
+  }
+}

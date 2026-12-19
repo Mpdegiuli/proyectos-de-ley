@@ -1,0 +1,37 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal",
+  "idioma": "es",
+  "modelo": "gpt-4.1-mini",
+  "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T02:46:50+00:00",
+  "fuentes_md5": {
+    "consignas": "5b07b3f6"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 2089,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 5269,
+    "parsea": true,
+    "elementos": 62,
+    "textos": [],
+    "colores": 10,
+    "etiquetas": {
+      "ellipse": 16,
+      "polygon": 10,
+      "circle": 12,
+      "line": 12,
+      "path": 10,
+      "rect": 1,
+      "g": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+    "motivo_fin": "stop",
+    "tokens_salida": 182
+  }
+}

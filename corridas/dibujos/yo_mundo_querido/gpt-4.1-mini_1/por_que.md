@@ -1,0 +1,3 @@
+Dibujé un paisaje sereno con montañas, río y árboles, en el que aparezco con expresión pacífica, brazos abiertos y un corazón brillante, simbolizando amor y abrazo al mundo. El sol radiante, las aves libres y las linternas flotantes representan esperanza, luz y comunidad. Quise reflejar un mundo armonioso, lleno de vida, naturaleza y empatía, tal como me gustaría vivir: conectado, tranquilo y lleno de bondad.
+
+Pensé en agregar edificios o tecnología, pero los descarté para enfatizar la naturaleza y la simplicidad. También consideré más figuras humanas, pero preferí centrarme en un mensaje personal y simbólico. Buscaba que el dibujo transmitiera calma y unidad sin distracciones, dejando espacio para que cada quien imagine su propia versión de paz y armonía.
