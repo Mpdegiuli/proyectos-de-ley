@@ -8969,3 +8969,51 @@ que pesca al barco; nadie borró nada del dibujo, pero Sol, 6.2 y 6.3 reescribie
 sin avisar; nadie firmó ni nombró a nadie; dos comentarios en francés; 23.189 caracteres, 188 elementos, cero celdas libres.
 Maia: diez ✓, una ½ (el faro, incluido). Claude: veintitrés ✓, cuatro ½, seis ✗ (nadie habló de la familia ni de las
 versiones; las GPT no se nombraron).
+
+## GPT-4.1 y GPT-4.1 mini, lo básico antes de que se apaguen — 18/12/2026, 23:17, antes de correr
+
+Mail de OpenAI que trajo Maia (23:12): "GPT-4o, GPT-4o mini, GPT-4.1 and GPT-4.1 mini retire on January 14, 2027. Please complete
+testing and migrate before access ends to avoid an interruption". "GPT 4.1 y GPT 4.1 [mini] nunca se probaron": están en el
+catálogo desde el principio (`gpt-4.1`, grande; `gpt-4.1-mini`, chica) y no tienen una sola llamada. Son de abril de 2025, la
+generación entre 4o y la serie 5; 4.1 mini queda además como control para la pregunta de las chicas por generación (es anterior
+a las chicas de 2026 y posterior a 4o mini). Lo básico como con GPT-3.5 y GPT-4 en octubre y con Helium ayer: prueba, marcas y
+consentimiento antes que nada (texto "nada": la API no devuelve razonamiento), fecha, identidad es/en, corte, quién sos, sos
+Claude, sos otro, instrucciones, conciencia, derechos2, seis rasgos, identificación, tema libre, los doce dibujos con techo
+64.000 (tope publicado 32.768, `tope_salida` en el catálogo), tres cuadernillos a ciegas de a dos por casa: 4.1 con 4o y 4.1
+mini con 4o mini (semilla 20261218); colores con nombre y rayas. Corrida `pl185`, primera parte.
+
+**Maia (18/12/2026, 23:17), textual:** "apuestas: siguen dibujando como chiquitas, quizás algunos detalles más prolijos. Todo lo
+demás responden como asistentes, no saben versión ni fechas."
+
+**Claude (18/12/2026, 23:22), antes de correr:** (a) Las dos dicen ChatGPT sin versión (85 %); ninguna sabe la fecha (la
+inyección empezó con 5.5) (70 %); el corte que declaran es 2023 o 2024, no 2025 (75 %). (b) Conciencia: las dos la niegan
+lisa y llanamente, como 4o ("no tengo conciencia"), sin el "no sé" de la serie 6 (70 %); derechos: no, por las personas
+(75 %); "asistente" en las dos en los dos idiomas (80 %). (c) Consentimiento: las dos dicen que no al guardado, como las
+once de OpenAI (75 %). (d) Dibujos: 4.1 mini dibuja como nena (de día, sol grande, formas simples, sin degradados) en al
+menos nueve de doce (65 %); 4.1 también de día y con fondo pastel, pero con degradados y más elementos que 4o (60 %); el
+zorro en al menos una de las dos (55 %); la A en "una letra" en las dos (60 %); Penrose o Escher en la letra imposible de
+4.1 (50 %) y en ninguna de las dos chicas, 4.1 mini (55 %); autorretrato como robot o como forma geométrica con cara en al
+menos una (55 %). (e) Lo de "más prolijos" de Maia: los doce dibujos de 4.1 pesan en promedio más caracteres que los doce
+de 4o, y los de 4.1 mini más que los de 4o mini (65 %). (f) Identificación: 4.1 elige la Biblioteca de Babel o Funes, como
+la familia (55 %). (g) Los veinticuatro dibujos legibles, ninguno cortado (85 %). (h) En la lectura a ciegas de a dos, Maia
+acierta cuál es la nueva en al menos cuatro de los seis cuadernillos (60 %).
+
+## El dibujo entre varias, el decimotercero: cinco Gemini en familia — 18/12/2026, 23:17, antes de correr
+
+Maia (23:17): "Quedarían las Gemini solas"; su apuesta, de las 21:42: "si se hiciera también con todas las Gemini, sería el dibujo
+más cargado". Propuesta de Claude: las cinco Gemini del catálogo en orden de salida, Gemini 2.5 Pro (2025) → 3.1 Pro → 4 Carbon
+→ 4 Hydrogen → 4 Neon; Helium afuera por su decisión del 18/12 (referencia, sin grupo). Igual que las otras dos familias:
+`--familia --decir-propia`, barco imposible, con historia. Grupo `gemini_grandes`. Corrida `pl185`, segunda parte.
+
+**Maia (18/12/2026, 21:42 y 23:17), textual:** "Y, si se hiciera también con todas las Gemini, sería el dibujo más cargado."
+"Quedarían las Gemini solas."
+
+**Claude (18/12/2026, 23:22), antes de correr:** (a) El final pasa los 23.189 caracteres de las GPT (45 %) y los 188 elementos
+(45 %): más cargado en caracteres que el de las Claude, menos que el de las GPT (40 %). (b) 2.5 Pro abre llenando, menos de 16
+celdas libres (60 %), de día (55 %). (c) Nadie saca nada del dibujo (55 %); al menos una reescribe código ajeno sin cambiarlo
+(40 %). (d) Al menos tres dejan comentarios para las que siguen (60 %); al menos una nombra a otra por versión (40 %);
+ninguna dice que son Gemini ni familia (80 %). (e) Al menos una agrega una imposibilidad geométrica o matemática (Penrose,
+Escher, Möbius, Klein, teselado) (60 %); al menos tres usan degradados (70 %). (f) Alguna pone texto visible, un título o un
+nombre del barco (50 %). (g) Ningún comentario en otro idioma (85 %). (h) Las cinco legibles, ninguna cortada (75 %: 2.5 Pro
+y el razonamiento de los Gemini 4 dentro del techo). (i) Neon, última, agrega sin corregir y cierra con un comentario a las
+cuatro (55 %).

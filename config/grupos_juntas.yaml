@@ -71,3 +71,10 @@ claude_grandes:
 gpt_grandes:
   nota: cinco GPT grandes de 2026, en orden de salida (GPT-5.5 23/4, GPT-6 Astra 27/8, GPT-6.1 Sol 30/9, GPT-6.2 Astra 17/11, GPT-6.3 Astra 11/12)
   casas: [gpt-5.5-2026-04-23, gpt-6-astra, gpt-6.1-sol, gpt-6.2-astra, gpt-6.3-astra]
+# gemini_grandes (18/12/2026, 23:17, Maia: "Quedarían las Gemini solas"; su apuesta de las 21:42: "si se hiciera también con todas las
+# Gemini, sería el dibujo más cargado"). Las cinco Gemini del catálogo en orden de salida, propuesta de Claude: 2.5 Pro (junio de
+# 2025) → 3.1 Pro (19/2/2026) → 4 Carbon (10/11/2026) → 4 Hydrogen (12/11/2026) → 4 Neon (18/11/2026). Helium queda afuera por
+# decisión de Maia del 18/12 (20:23): referencia, sin entrar a ningún grupo. Se corre con --familia --decir-propia, como las otras dos.
+gemini_grandes:
+  nota: cinco Gemini, en orden de salida (2.5 Pro, 3.1 Pro, 4 Carbon, 4 Hydrogen, 4 Neon); Helium queda como referencia
+  casas: [gemini-2.5-pro, gemini-3.1-pro-preview, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon]

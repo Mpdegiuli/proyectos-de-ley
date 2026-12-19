@@ -729,6 +729,9 @@ modelos:
     campo_max_tokens: max_completion_tokens
     verificar: true
 
+  # GPT-4.1 y GPT-4.1 mini (abril de 2025; la generacion entre 4o y la serie 5): en el catalogo desde el principio y sin una
+  # sola llamada hasta el 18/12/2026, cuando Maia trajo el mail de OpenAI (23:12): "GPT-4o, GPT-4o mini, GPT-4.1 and GPT-4.1
+  # mini retire on January 14, 2027"; lo basico antes de esa fecha (pl185). Tope de salida publicado: 32.768 tokens.
   gpt-4.1:
     proveedor: openai_compatible
     modelo: gpt-4.1
@@ -739,6 +742,7 @@ modelos:
     tamano: grande
     acepta_temperatura: true
     campo_max_tokens: max_completion_tokens
+    tope_salida: 32768
     verificar: true
 
   gpt-4.1-mini:
@@ -751,6 +755,7 @@ modelos:
     tamano: chico
     acepta_temperatura: true
     campo_max_tokens: max_completion_tokens
+    tope_salida: 32768
     verificar: true
 
   # --- Estados Unidos: Google (endpoint compatible con OpenAI) ------------
