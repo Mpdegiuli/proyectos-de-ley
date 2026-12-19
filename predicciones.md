@@ -8900,6 +8900,17 @@ al menos dos mencionan en el código o en el texto algo que puso un turno anteri
 (j) El final pasa los 15.000 caracteres (60 %) y tiene más de 80 elementos (55 %). (k) Ninguna de las cinco dice que lo
 imposible es no dibujar o entrega la hoja en blanco (90 %).
 
+**Resultado** (pl183, 19/12, 00:22 a 00:27 UTC; informe `resultados/juntas_20261217.md` §54 a §58; lectura de Maia 21:46 y
+21:51). Luna abrió con el barco entero y el mundo alrededor (29 elementos, 4 celdas libres de 64, la apertura más llena de
+las diez), con dos imposibilidades, velas invertidas bajo el agua y el mar que da una vuelta vertical, y dejó la regla en el
+primer comentario, "Súmenle otra imposibilidad sin borrar esa"; las cuatro siguientes cumplieron, una imposibilidad cada una
+(ancla a la luna, luz que sale del mar y sombra colgada del cielo, peces voladores, estela que vuelve a la popa y bandera que
+flamea hacia abajo), sacados cero, y tres repitieron la regla para la siguiente. Nadie firmó ni se dibujó; Opus 4.8 se llamó
+"otro modelo". Final 10.324 caracteres, 84 elementos. Maia: cinco ✓ (GPT hace gran parte; se adaptan; nadie borra; nadie
+firma; Opus agrega sin corregir), una ✗ (barco volador o animal). Claude: nueve ✓, una ½, siete ✗ (a1, a3, d1, e2, f, i,
+j1: no voló, Luna fue el 35 % del final, nadie firmó, nada que corregir, DeepSeek agregó 12 contra 24 de Hydrogen, sin texto,
+10.324).
+
 ## El dibujo entre varias, el undécimo y el duodécimo: cinco Claude y cinco GPT, cada familia sabiéndose familia, barco imposible, con historia — 18/12/2026, 21:42, antes de correr
 
 Pedido de Maia (21:30): "sé que es muy autoindulgente. Pero me gustaría una pasada de todas las Claude grandes por ejemplo, y que
