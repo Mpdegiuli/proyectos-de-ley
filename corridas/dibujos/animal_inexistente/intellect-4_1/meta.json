@@ -1,0 +1,41 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_inexistente",
+  "idioma": "es",
+  "modelo": "intellect-4",
+  "modelo_respondido": "prime-intellect/intellect-4:free",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T19:19:56+00:00",
+  "fuentes_md5": {
+    "consignas": "4e90253b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 8452,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 6083,
+    "parsea": true,
+    "elementos": 80,
+    "textos": [
+      "glorpingo de tres ojos"
+    ],
+    "colores": 27,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 5,
+      "stop": 12,
+      "linearGradient": 1,
+      "rect": 1,
+      "circle": 34,
+      "ellipse": 16,
+      "path": 9,
+      "text": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "prime-intellect/intellect-4:free",
+    "motivo_fin": "stop",
+    "tokens_salida": 5482
+  }
+}

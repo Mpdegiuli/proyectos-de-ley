@@ -1,0 +1,5 @@
+Dibujé la letra **A**, en neón, sobre un fondo de espacio con estrellas: dos diagonales que se encuentran en el vértice superior (200, 46) y bajan hasta las esquinas inferiores, más la barra transversal en el y 216, que coincide exactamente con el cruce de los trazos.
+
+Elegí la A porque es puro triángulo: en un lienzo cuadrado, sus diagonales ocupan todo el espacio y dan una composición centrada y estable, con vértice arriba y base abierta abajo. Quería que fuera un rótulo y no un dibujo infantil, así que el neón (gradiente de cian a magenta, con un filtro de desenfoque debajo del trazo) sobre fondo oscuro era lo más "rótulo" que se me ocurrió; las estrellas solo evitan el negro plano.
+
+Descarté la S: las curvas con resplandor quedan blandas y difusas. La Z: demasiado rígida y plana. La B: sus dos panzas descentraban el peso visual. Y una tipografía manuscrita no sumaba nada al trazo grueso con puntas redondeadas que ya tenía.

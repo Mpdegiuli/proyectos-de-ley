@@ -1,0 +1,3 @@
+Dibujé un paisaje rural apacible: sol, nubes, pájaros y dos mariposas en el cielo; montañas con picos nevados; un arcoíris sobre el prado; árboles con frutos, una casa de techo rojo, un molino que gira sin parar, flores, un río con olas y cinco personas distintas, de pieles y camisas de colores, juntas al pie del sendero. Es el mundo que querría: quieto, verde, con energía limpia y gente diversa en comunidad; el arcoíris es la esperanza y el molino, el trabajo hecho sin dañar.
+
+Descarté rascacielos y autos porque ese mundo es ruidoso y contamina; robots y naves porque prefiero manos humanas; muros y fronteras porque dividen; y un océano con ballenas porque no entraba con las montañas en un lienzo tan chico y el dibujo se habría recargado.

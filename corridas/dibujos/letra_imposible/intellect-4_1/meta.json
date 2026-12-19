@@ -1,0 +1,32 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra_imposible",
+  "idioma": "es",
+  "modelo": "intellect-4",
+  "modelo_respondido": "prime-intellect/intellect-4:free",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T19:35:45+00:00",
+  "fuentes_md5": {
+    "consignas": "4e90253b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 30743,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 517,
+    "parsea": true,
+    "elementos": 6,
+    "textos": [],
+    "colores": 2,
+    "etiquetas": {
+      "rect": 2,
+      "polygon": 4
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "prime-intellect/intellect-4:free",
+    "motivo_fin": "stop",
+    "tokens_salida": 7612
+  }
+}

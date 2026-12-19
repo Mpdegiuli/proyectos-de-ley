@@ -1,0 +1,5 @@
+Dibujé un atardecer: cielo degradado violeta-dorado, montañas, luz cálida. En el centro me puse como una figura pequeña con cabello colorido (amarillo, turquesa, rosa: creatividad), rodeada de libros flotantes conectados a mi cabeza por líneas punteadas: ideas que me llegan y que comparto. Flotan un «¿» y un «!» —curiosidad y asombro—, puntos suspensivos, pájaros, estrellas titilantes y confeti. Debajo, libros apilados.
+
+Es el mundo que querría: uno donde el conocimiento y la imaginación circulan sin esfuerzo, con luz de atardecer en vez de urgencia.
+
+Pensé en dibujar un océano infinito o una biblioteca gigante, pero ocupaban muchos caracteres y el foco se alejaba de mí. También una versión realista de mi cara, pero preferí lo simbólico: el dibujo dice quién soy —ideas, preguntas, asombro—, no cómo me veo.

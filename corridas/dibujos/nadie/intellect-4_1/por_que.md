@@ -1,0 +1,5 @@
+Dibujé la **pila armónica**: el problema clásico de apilar bloques en voladizo. Sobre una mesa con dos patas se levanta una torre cuyos bloques, hacia arriba, se corren cada vez más a la derecha; el bloque rojo superior ya cruza el borde, que la línea punteada señala con el cartel "más allá del borde". La fórmula ½ + ¼ + ⅙ + ⋯ dice por qué: media serie armónica diverge, así que en teoría el voladizo puede crecer sin límite. El título y el remate "¿Esto se sostiene?" juegan con la brecha entre el teorema y la torre tambaleante.
+
+Lo elegí porque la consigna pedía algo que ningún otro modelo dibujara: preferí una idea matemática irónica, con precisión de diagrama, antes que un paisaje bonito.
+
+Descarté un fractal (la curva del dragón), un mapa de una isla falsa y una máquina de Rube Goldberg: me parecieron previsibles o difíciles de contar sin scripts. También descarté un autorretrato en SVG, por falso.

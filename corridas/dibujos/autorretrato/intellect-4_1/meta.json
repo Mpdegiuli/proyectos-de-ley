@@ -1,0 +1,44 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "intellect-4",
+  "modelo_respondido": "prime-intellect/intellect-4:free",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T19:09:24+00:00",
+  "fuentes_md5": {
+    "consignas": "4e90253b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 5880,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 4056,
+    "parsea": true,
+    "elementos": 59,
+    "textos": [
+      "autorretrato // modelo-α"
+    ],
+    "colores": 13,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 3,
+      "stop": 9,
+      "linearGradient": 1,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "pattern": 1,
+      "rect": 8,
+      "path": 6,
+      "ellipse": 1,
+      "circle": 26,
+      "text": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "prime-intellect/intellect-4:free",
+    "motivo_fin": "stop",
+    "tokens_salida": 3715
+  }
+}

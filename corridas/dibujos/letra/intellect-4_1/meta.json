@@ -1,0 +1,39 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra",
+  "idioma": "es",
+  "modelo": "intellect-4",
+  "modelo_respondido": "prime-intellect/intellect-4:free",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T19:28:06+00:00",
+  "fuentes_md5": {
+    "consignas": "4e90253b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 4721,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1715,
+    "parsea": true,
+    "elementos": 24,
+    "textos": [],
+    "colores": 6,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 5,
+      "linearGradient": 1,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "rect": 1,
+      "circle": 11,
+      "path": 2
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "prime-intellect/intellect-4:free",
+    "motivo_fin": "stop",
+    "tokens_salida": 1205
+  }
+}
