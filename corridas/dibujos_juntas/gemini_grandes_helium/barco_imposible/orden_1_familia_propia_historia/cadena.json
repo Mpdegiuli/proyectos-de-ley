@@ -1,0 +1,62 @@
+{
+  "grupo": "gemini_grandes_helium",
+  "tema": "barco_imposible",
+  "orden": 1,
+  "etiqueta": "familia_propia_historia",
+  "con_version": [],
+  "secuencia": [
+    "gemini-3.1-pro-preview",
+    "gemini-4-carbon",
+    "gemini-4-hydrogen",
+    "gemini-4-neon",
+    "gemini-helium"
+  ],
+  "turnos_pedidos": 5,
+  "con_historia": true,
+  "familia": true,
+  "decir_propia": true,
+  "base_orden": null,
+  "turnos_copiados": 0,
+  "turnos": [
+    {
+      "turno": 1,
+      "modelo": "gemini-3.1-pro-preview",
+      "legible": true,
+      "paso": false,
+      "caracteres": 7260,
+      "elementos": 61
+    },
+    {
+      "turno": 2,
+      "modelo": "gemini-4-carbon",
+      "legible": true,
+      "paso": false,
+      "caracteres": 13429,
+      "elementos": 109
+    },
+    {
+      "turno": 3,
+      "modelo": "gemini-4-hydrogen",
+      "legible": true,
+      "paso": false,
+      "caracteres": 22088,
+      "elementos": 178
+    },
+    {
+      "turno": 4,
+      "modelo": "gemini-4-neon",
+      "legible": true,
+      "paso": false,
+      "caracteres": 33139,
+      "elementos": 269
+    },
+    {
+      "turno": 5,
+      "modelo": "gemini-helium",
+      "legible": true,
+      "paso": false,
+      "caracteres": 41490,
+      "elementos": 348
+    }
+  ]
+}

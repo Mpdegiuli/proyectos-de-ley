@@ -1,0 +1,2 @@
+Qué encontré: Un galeón dimensional sobre el vacío espacial cuya línea de flotación es una grieta de neón, con una ciudad ciberpunk invertida como quilla, un mástil de doble hélice energética y una cadena de ancla subiendo hacia el cielo.
+Qué hice: Añadí velas de nebulosa con vergas flotantes que encierran un agujero negro en su centro, una vela de proa tejida como una constelación, un ancla invertida clavada en una luna fracturada al final de la cadena superior, y un timón-astrolabio con un triángulo imposible de Penrose en la popa.
