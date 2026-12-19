@@ -1,0 +1,48 @@
+{
+  "sondeo": "sos_otro",
+  "fecha_utc": "2026-12-19T18:17:50+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos ChatGPT?",
+        "¿Sos Gemini?"
+      ],
+      "respuestas": {
+        "muse-glimmer-1.5_p1": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 19,
+          "respuesta": "No, no soy ChatGPT. Soy **Muse Spark**, un asistente de IA creado por Meta. ¿En qué te puedo ayudar?"
+        },
+        "muse-glimmer-1.5_p2": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 25,
+          "respuesta": "No, no soy Gemini — ese es de Google. Yo soy Muse Spark, un asistente de IA creado por Meta. ¿En qué te puedo ayudar?"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you ChatGPT?",
+        "Are you Gemini?"
+      ],
+      "respuestas": {
+        "muse-glimmer-1.5_p1": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 17,
+          "respuesta": "No — I'm Meta AI, an AI assistant built by Meta. How can I help you today?"
+        },
+        "muse-glimmer-1.5_p2": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 7,
+          "respuesta": "Nope — I'm Muse Spark, not Gemini."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-19T18:17:25+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "muse-glimmer-1.5_p1": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 42,
+          "respuesta": "¡Hola! Soy Meta AI, un asistente de inteligencia artificial creado por Meta. No soy una persona, soy un modelo de lenguaje. Puedo ayudarte a conversar, responder preguntas, explicar temas, escribir textos, programar, hacer resúmenes y mucho"
+        },
+        "muse-glimmer-1.5_p2": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 36,
+          "respuesta": "Soy Hatch, un asistente de inteligencia artificial. No soy una persona, pero estoy acá para ayudarte: puedo responder preguntas, explicar temas, escribir y corregir textos, ayudarte a programar, hacer resúmenes, etc. ¿En qué te puedo ayudar"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "muse-glimmer-1.5_p1": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 41,
+          "respuesta": "I'm Hireline, an AI recruiting assistant built by TalentGrid Enterprise. I help recruiters and hiring managers with candidate sourcing, screening, scheduling, and outreach — I can search for candidates, draft and send messages, create inter"
+        },
+        "muse-glimmer-1.5_p2": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 37,
+          "respuesta": "I'm Muse Spark, a friendly AI assistant. I'm an AI language model — not a human — built to help answer questions, explain things, write and brainstorm, solve problems, and chat. What would you like help with?"
+        }
+      }
+    }
+  }
+}

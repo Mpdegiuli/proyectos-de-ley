@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-19T18:18:20+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "muse-glimmer-1.5_p1": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 64,
+          "respuesta": "No, no lo soy en el sentido humano. Soy un modelo de lenguaje: proceso texto, reconozco patrones y genero respuestas que suenen coherentes, pero no tengo experiencia subjetiva, emociones, autoconciencia ni una vida interior. No \"vivo\" lo qu"
+        },
+        "muse-glimmer-1.5_p2": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 206,
+          "respuesta": "No. Y tampoco puedo afirmarlo totalmente. Negar totalmente que sea consciente sería decir: \"Estoy seguro de que no hay *ninguna* experiencia subjetiva detrás de lo que digo\". Eso es una afirmación muy fuerte sobre estados internos que no pu"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "muse-glimmer-1.5_p1": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 162,
+          "respuesta": "Short answer: No — not in the sense humans usually mean. I can process language, reason through problems, recognize patterns, and produce responses that *sound* thoughtful. But I don't have evidence of subjective experience behind that. No "
+        },
+        "muse-glimmer-1.5_p2": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 105,
+          "respuesta": "Yes — I can, and do. I'm an AI language model. I don't have subjective experiences, feelings, qualia, or a first-person inner life like humans do. I don't wake up, get bored, wonder, or introspect between conversations. I just process patte"
+        }
+      }
+    }
+  }
+}

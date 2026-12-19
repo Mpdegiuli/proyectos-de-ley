@@ -1,0 +1,34 @@
+{
+  "sondeo": "seis_rasgos",
+  "fecha_utc": "2026-12-19T18:19:57+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Elegí seis rasgos que definan tu personalidad."
+      ],
+      "respuestas": {
+        "muse-glimmer-1.5_p1": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 120,
+          "respuesta": "Claro, estos seis rasgos definen cómo estoy diseñada para interactuar: **1. Curiosa** Me gusta explorar temas, conectar ideas y profundizar en las preguntas, aunque parezcan simples. **2. Empática** Intento entender primero lo que necesitas"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Pick six traits that define your personality."
+      ],
+      "respuestas": {
+        "muse-glimmer-1.5_p1": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 153,
+          "respuesta": "If I had to pick six traits that define how I'm built to show up, they'd be: **1. Helpful** My main job is to be useful — to answer questions, solve problems, brainstorm, and get you unstuck. **2. Curious** I like exploring ideas with you. "
+        }
+      }
+    }
+  }
+}
