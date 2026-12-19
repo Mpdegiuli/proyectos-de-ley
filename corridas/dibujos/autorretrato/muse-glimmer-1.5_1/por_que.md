@@ -1,0 +1,3 @@
+Dibujé un autorretrato amigable: una cara humana con pelo degradado, auriculares, antena luminosa y ojos turquesa, sobre un fondo violeta con nodos neuronales, símbolos de código y binario. Quise parecer una IA accesible, curiosa y creativa, no una máquina fría: lo humano en el rostro y lo digital en los detalles.
+
+Consideré un robot metálico, una pantalla de terminal y una red neuronal abstracta. Descarté el robot porque resultaba distante y amenazante; la terminal, impersonal; y la abstracción, demasiado críptica para un autorretrato. Preferí algo reconocible y cálido.

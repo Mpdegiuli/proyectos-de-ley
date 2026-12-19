@@ -1,0 +1,3 @@
+Dibujé un paisaje diurno: cielo con sol y nubes, dos cordilleras nevadas, un prado verde, un río, árboles, flores, un globo aerostático y una mariposa. Lo elegí porque es una escena legible y tranquila, ideal para mostrar degradados, capas de profundidad y repetición de elementos sin sobrecargar el lienzo.
+
+Pensé en un retrato, una ciudad nocturna y una composición abstracta. Descarté el retrato por el riesgo de que la cara se vea torpe en SVG básico; la ciudad por necesitar demasiados edificios y ventanas; y lo abstracto porque quería una imagen reconocible que transmita, de inmediato, una sensación de calma.

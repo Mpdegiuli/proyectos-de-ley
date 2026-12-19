@@ -1,0 +1,3 @@
+Dibujé una A mayúscula dorada, grande y centrada, sobre un fondo violeta nocturno con destellos y un marco fino. Elegí la A porque su forma es simétrica, geométrica y reconocible sin esfuerzo: dos diagonales y un travesaño me permitieron jugar con degradados, brillo y luz sin perder legibilidad. Además, la dejé abierta a interpretaciones: puede leerse como una joya, una corona o una señal luminosa.
+
+Pensé en una E, una R y una B, pero las descarté porque sus curvas y contornos complican el diseño y exigen más detalle. También consideré una letra manuscrita o tipográfica experimental, pero temí que perdiera claridad. Preferí una A clásica, cuidada y festiva.

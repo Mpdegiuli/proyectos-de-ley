@@ -1,0 +1,3 @@
+Dibujé un paisaje luminoso y diverso: sol, arcoíris, mar, montañas, casas pequeñas, árboles y flores. En el centro, cinco personas de distintas pieles, vestidos y cabellos se toman de la mano. Escribí “UN MUNDO PARA TODXS” porque quería un mundo pacífico, natural y solidario, donde la diferencia sea parte de la belleza.
+
+Pensé también en una ciudad futurista sin naturaleza y en un mundo abstracto de formas geométricas. Los descarté: el primero parecía frío y excluyente, y el segundo no transmitía el abrazo, la alegría y la esperanza que buscaba.

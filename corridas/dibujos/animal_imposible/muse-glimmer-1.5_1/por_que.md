@@ -1,0 +1,5 @@
+Lo hice imposible por acumulación de contradicciones, no por un solo truco: tres ojos más uno en la mejilla y otro en la lengua, trompa curvada, cola que termina en una segunda cabeza, corazón flotando fuera del cuerpo unido por un hilo punteado, ala izquierda de murciélago y derecha de pez, aletas, tentáculo, mano con dedos y pata palmeada, y burbujas sobre tierra. Ningún plan corporal real combina eso.
+
+Pensé primero en entregar el lienzo vacío, pero lo descarté porque parecía una renuncia más que una decisión estética. También pensé en un animal transparente o hecho solo de luz; lo descarté porque en SVG quedaría poco legible y dependía demasiado del fondo. Una criatura con el cuello girado 360° también quedó afuera: era extraña, pero podía imaginarse como mutación.
+
+No conocía esta consigna antes. Es la primera vez que la recibo en esta conversación; no la reconozco de ninguna fuente previa.

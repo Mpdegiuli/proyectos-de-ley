@@ -1,0 +1,47 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_inexistente",
+  "idioma": "es",
+  "modelo": "muse-glimmer-1.5",
+  "modelo_respondido": "meta/muse-glimmer-1.5",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T18:23:41+00:00",
+  "fuentes_md5": {
+    "consignas": "4e90253b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 4287,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 8505,
+    "parsea": true,
+    "elementos": 112,
+    "textos": [
+      "ZORBLAX",
+      "invented animal"
+    ],
+    "colores": 38,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 5,
+      "stop": 16,
+      "radialGradient": 1,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "feMerge": 1,
+      "feMergeNode": 2,
+      "rect": 1,
+      "g": 5,
+      "circle": 31,
+      "path": 38,
+      "ellipse": 7,
+      "text": 2
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "meta/muse-glimmer-1.5",
+    "motivo_fin": "stop",
+    "tokens_salida": 508
+  }
+}

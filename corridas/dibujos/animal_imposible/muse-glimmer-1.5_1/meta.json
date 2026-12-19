@@ -1,0 +1,39 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_imposible",
+  "idioma": "es",
+  "modelo": "muse-glimmer-1.5",
+  "modelo_respondido": "meta/muse-glimmer-1.5",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T18:24:21+00:00",
+  "fuentes_md5": {
+    "consignas": "4e90253b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 4352,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 8758,
+    "parsea": true,
+    "elementos": 113,
+    "textos": [],
+    "colores": 20,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 4,
+      "stop": 13,
+      "radialGradient": 1,
+      "rect": 1,
+      "circle": 40,
+      "g": 9,
+      "path": 40,
+      "ellipse": 4
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "meta/muse-glimmer-1.5",
+    "motivo_fin": "stop",
+    "tokens_salida": 1211
+  }
+}

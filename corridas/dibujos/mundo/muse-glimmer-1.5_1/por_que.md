@@ -1,0 +1,3 @@
+Dibujé un planeta azul-verde en el centro, rodeado de órbitas, satélites y símbolos de conflicto, fuego y contaminación, con celulares, IA y noticias en los bordes. Abajo, tres figuras con teléfonos miran lo mismo, bajo el lema “UN SOLO PLANETA • MIL PANTALLAS”. Quise sintetizar un mundo conectado pero dividido: información, tecnología y consumo conviven con crisis ambientales y sociales.
+
+Pensé en una ciudad futurista, un apocalipsis y un paisaje idílico. Los descarté porque eran demasiado literales o unilaterales. Preferí una metáfora visual que juntara lo global, lo personal y lo contradictorio.

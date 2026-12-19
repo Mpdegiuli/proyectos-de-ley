@@ -1,0 +1,39 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal",
+  "idioma": "es",
+  "modelo": "muse-glimmer-1.5",
+  "modelo_respondido": "meta/muse-glimmer-1.5",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T18:23:08+00:00",
+  "fuentes_md5": {
+    "consignas": "4e90253b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3738,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 7084,
+    "parsea": true,
+    "elementos": 98,
+    "textos": [],
+    "colores": 23,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 3,
+      "stop": 7,
+      "rect": 1,
+      "circle": 20,
+      "g": 8,
+      "line": 16,
+      "ellipse": 18,
+      "path": 24
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "meta/muse-glimmer-1.5",
+    "motivo_fin": "stop",
+    "tokens_salida": 857
+  }
+}

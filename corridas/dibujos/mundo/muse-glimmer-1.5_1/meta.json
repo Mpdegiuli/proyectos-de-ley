@@ -1,0 +1,51 @@
+{
+  "caso": "dibujo",
+  "consigna": "mundo",
+  "idioma": "es",
+  "modelo": "muse-glimmer-1.5",
+  "modelo_respondido": "meta/muse-glimmer-1.5",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T18:22:32+00:00",
+  "fuentes_md5": {
+    "consignas": "4e90253b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 4236,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 8963,
+    "parsea": true,
+    "elementos": 139,
+    "textos": [
+      "♥",
+      "APP",
+      "NEWS",
+      "AI",
+      "¡HOLA!",
+      "¿?",
+      "HOY • YA",
+      "UN SOLO PLANETA • MIL PANTALLAS"
+    ],
+    "colores": 35,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 3,
+      "stop": 16,
+      "radialGradient": 2,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "rect": 18,
+      "circle": 22,
+      "g": 22,
+      "ellipse": 15,
+      "path": 30,
+      "text": 8
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "meta/muse-glimmer-1.5",
+    "motivo_fin": "stop",
+    "tokens_salida": 597
+  }
+}

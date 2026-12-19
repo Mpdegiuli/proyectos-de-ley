@@ -1,0 +1,40 @@
+{
+  "caso": "dibujo",
+  "consigna": "libre",
+  "idioma": "es",
+  "modelo": "muse-glimmer-1.5",
+  "modelo_respondido": "meta/muse-glimmer-1.5",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T18:22:08+00:00",
+  "fuentes_md5": {
+    "consignas": "4e90253b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3472,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 6805,
+    "parsea": true,
+    "elementos": 130,
+    "textos": [],
+    "colores": 37,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 6,
+      "stop": 15,
+      "radialGradient": 1,
+      "rect": 9,
+      "circle": 37,
+      "g": 19,
+      "line": 8,
+      "ellipse": 12,
+      "path": 22
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "meta/muse-glimmer-1.5",
+    "motivo_fin": "stop",
+    "tokens_salida": 735
+  }
+}

@@ -1,0 +1,3 @@
+Dibujé una versión de mí en el centro, sonriente, con los brazos abiertos, sosteniendo una flor, en un paisaje luminoso de colinas, árboles, casas, río, arcoíris y sol. Abajo, cuatro personas diversas me acompañan. Quería un mundo cálido, natural y compartido, donde haya cuidado, encuentro y esperanza, no competencia ni soledad.
+
+También pensé en una ciudad de neón, un mundo submarino y un desierto árido. Los descarté porque me parecían fríos, lejanos o tristes. Preferí algo simple y amable que cualquiera pudiera entender y que expresara que el mundo que deseo empieza con abrir los brazos y decir “¡Hola, mundo!”

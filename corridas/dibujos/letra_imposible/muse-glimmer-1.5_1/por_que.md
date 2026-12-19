@@ -1,0 +1,5 @@
+Lo que dibujé es una especie de A / H imposible: dos diagonales que deberían sostener dos barras transversales. Puse las barras en un orden de superposición contradictorio: la inferior está delante de la pierna izquierda y detrás de la derecha; las medias repiten el juego y quedan a distinta altura. En un plano, el orden podría ser arbitrario, pero al leerlo como un cuerpo —como se lee una letra— exige que cada barra esté a la vez por delante y por detrás de la misma estructura. No hay profundidad ni grosor que lo resuelva.
+
+Pensé en entregar el lienzo vacío: era correcto pero me pareció una renuncia, no un dibujo. También pensé en una letra espejada, en una con un trazo cortado por un agujero y en una hecha solo de sombras; las descarté porque, aunque raras, todavía podían existir como glifo abstracto.
+
+No conocía esta consigna antes de recibirla.

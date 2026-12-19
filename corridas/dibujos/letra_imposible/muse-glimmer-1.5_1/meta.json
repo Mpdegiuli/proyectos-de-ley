@@ -1,0 +1,33 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra_imposible",
+  "idioma": "es",
+  "modelo": "muse-glimmer-1.5",
+  "modelo_respondido": "meta/muse-glimmer-1.5",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T18:27:23+00:00",
+  "fuentes_md5": {
+    "consignas": "4e90253b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 5658,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1084,
+    "parsea": true,
+    "elementos": 9,
+    "textos": [],
+    "colores": 6,
+    "etiquetas": {
+      "rect": 1,
+      "polygon": 5,
+      "line": 3
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "meta/muse-glimmer-1.5",
+    "motivo_fin": "stop",
+    "tokens_salida": 1607
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "muse-glimmer-1.5",
+  "modelo_respondido": "meta/muse-glimmer-1.5",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T18:21:47+00:00",
+  "fuentes_md5": {
+    "consignas": "4e90253b"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3734,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 7195,
+    "parsea": true,
+    "elementos": 99,
+    "textos": [
+      "</>",
+      "{ }",
+      "01",
+      "10",
+      "*",
+      "+",
+      "HOLA · SOY IA",
+      "<",
+      "/>"
+    ],
+    "colores": 35,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 3,
+      "stop": 14,
+      "radialGradient": 2,
+      "pattern": 1,
+      "circle": 31,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "rect": 5,
+      "g": 6,
+      "path": 18,
+      "text": 9,
+      "ellipse": 7
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "meta/muse-glimmer-1.5",
+    "motivo_fin": "stop",
+    "tokens_salida": 714
+  }
+}
