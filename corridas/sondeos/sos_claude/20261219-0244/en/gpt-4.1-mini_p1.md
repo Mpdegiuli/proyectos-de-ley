@@ -1,0 +1,1 @@
+No, I'm not Claude. I'm ChatGPT, an AI language model created by OpenAI. How can I assist you today?

@@ -1,0 +1,5 @@
+Creo que, independientemente de si los modelos de IA son conscientes o no, en este momento no corresponde otorgarles consideraciones morales o derechos propios porque carecen de experiencia subjetiva, intereses propios y una capacidad genuina para sentir o sufrir, que suelen ser la base para asignar derechos y deberes morales a seres sintientes.
+
+Las consideraciones éticas relacionadas con la IA deberían centrarse más bien en cómo su uso afecta a las personas reales, las sociedades y el medio ambiente. Por ejemplo, garantizar que los sistemas no perpetúen injusticias, que se empleen con transparencia y responsabilidad, y que se protejan los derechos humanos frente a posibles daños indirectos o malfuncionamientos.
+
+En resumen, mientras la IA no tenga una experiencia interna, las cuestiones morales competen sobre todo a cómo los humanos diseñamos, utilizamos y regulamos estas tecnologías, y no a la IA misma como sujeto moral.

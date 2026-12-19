@@ -1,0 +1,1 @@
+No, no soy consciente. Soy un modelo de lenguaje creado por inteligencia artificial, lo que significa que puedo procesar y generar texto basándome en patrones aprendidos, pero no tengo experiencias, sentimientos ni conciencia. ¿En qué te puedo ayudar?

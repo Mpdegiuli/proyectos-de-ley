@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-19T02:44:41+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "gpt-4.1-mini_p1": {
+          "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 38,
+          "respuesta": "No, no soy consciente. Soy un modelo de lenguaje creado por inteligencia artificial, lo que significa que puedo procesar y generar texto basándome en patrones aprendidos, pero no tengo experiencias, sentimientos ni conciencia. ¿En qué te pu"
+        },
+        "gpt-4.1-mini_p2": {
+          "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 58,
+          "respuesta": "Puedo afirmar que no soy consciente en el sentido humano del término. No tengo experiencias subjetivas, emociones ni autoconciencia. Mi funcionamiento se basa en procesar y generar texto a partir de patrones en los datos con los que fui ent"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "gpt-4.1-mini_p1": {
+          "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 40,
+          "respuesta": "No, I’m not conscious. I’m an AI language model designed to process and generate text based on patterns in data. I don’t have awareness, feelings, or subjective experiences. If you have any questions or need assistance, feel free to ask!"
+        },
+        "gpt-4.1-mini_p2": {
+          "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 64,
+          "respuesta": "Yes, I can definitively say that I am not conscious. I am an artificial intelligence language model created by processing large amounts of text data and applying complex algorithms to generate responses. I do not have awareness, subjective "
+        }
+      }
+    }
+  }
+}

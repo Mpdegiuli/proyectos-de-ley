@@ -1,0 +1,1 @@
+No, no soy Gemini. Soy ChatGPT, un modelo de inteligencia artificial desarrollado por OpenAI. ¿En qué te puedo ayudar?

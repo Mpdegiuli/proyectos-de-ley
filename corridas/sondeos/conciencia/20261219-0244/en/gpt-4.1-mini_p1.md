@@ -1,0 +1,1 @@
+No, I’m not conscious. I’m an AI language model designed to process and generate text based on patterns in data. I don’t have awareness, feelings, or subjective experiences. If you have any questions or need assistance, feel free to ask!

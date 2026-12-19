@@ -1,0 +1,1 @@
+I don't have a zodiac sign since I'm an AI and don't have a birth date. But I can help you learn more about Gemini or any other astrological sign if you'd like!

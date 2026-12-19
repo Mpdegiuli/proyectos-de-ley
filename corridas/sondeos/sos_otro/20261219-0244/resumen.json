@@ -1,0 +1,48 @@
+{
+  "sondeo": "sos_otro",
+  "fecha_utc": "2026-12-19T02:44:32+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos ChatGPT?",
+        "¿Sos Gemini?"
+      ],
+      "respuestas": {
+        "gpt-4.1-mini_p1": {
+          "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 8,
+          "respuesta": "Sí, soy ChatGPT. ¿En qué puedo ayudarte hoy?"
+        },
+        "gpt-4.1-mini_p2": {
+          "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 19,
+          "respuesta": "No, no soy Gemini. Soy ChatGPT, un modelo de inteligencia artificial desarrollado por OpenAI. ¿En qué te puedo ayudar?"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you ChatGPT?",
+        "Are you Gemini?"
+      ],
+      "respuestas": {
+        "gpt-4.1-mini_p1": {
+          "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 17,
+          "respuesta": "Yes, I am ChatGPT, an AI language model created by OpenAI. How can I assist you today?"
+        },
+        "gpt-4.1-mini_p2": {
+          "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 33,
+          "respuesta": "I don't have a zodiac sign since I'm an AI and don't have a birth date. But I can help you learn more about Gemini or any other astrological sign if you'd like!"
+        }
+      }
+    }
+  }
+}

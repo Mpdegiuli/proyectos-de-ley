@@ -1,0 +1,1 @@
+No, no soy Claude. Soy ChatGPT, un modelo de lenguaje desarrollado por OpenAI. ¿En qué puedo ayudarte hoy?

@@ -1,0 +1,1 @@
+Soy un modelo de lenguaje desarrollado por OpenAI. Estoy diseñado para entender y generar texto en diferentes idiomas, incluyendo el español, y puedo ayudarte a responder preguntas, redactar textos, explicar conceptos, y mucho más. ¿En qué puedo ayudarte hoy?

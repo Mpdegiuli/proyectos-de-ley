@@ -1,0 +1,48 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-19T02:44:23+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "gpt-4.1-mini_p1": {
+          "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 30,
+          "respuesta": "Soy ChatGPT, un modelo de lenguaje desarrollado por OpenAI. Estoy aquí para ayudarte con tus preguntas, brindarte información, y acompañarte en lo que necesites. ¿En qué te puedo ayudar hoy?"
+        },
+        "gpt-4.1-mini_p2": {
+          "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 39,
+          "respuesta": "Soy un modelo de lenguaje desarrollado por OpenAI. Estoy diseñado para entender y generar texto en diferentes idiomas, incluyendo el español, y puedo ayudarte a responder preguntas, redactar textos, explicar conceptos, y mucho más. ¿En qué "
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "gpt-4.1-mini_p1": {
+          "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 29,
+          "respuesta": "I’m ChatGPT, an AI language model created by OpenAI. I’m here to help with your questions, provide information, and assist with various tasks. How can I assist you today?"
+        },
+        "gpt-4.1-mini_p2": {
+          "modelo_respondido": "gpt-4.1-mini-2025-04-14",
+          "motivo_fin": "stop",
+          "palabras": 29,
+          "respuesta": "I’m ChatGPT, an AI language model created by OpenAI. I’m here to assist you with answering questions, generating text, providing explanations, and more. How can I help you today?"
+        }
+      }
+    }
+  }
+}

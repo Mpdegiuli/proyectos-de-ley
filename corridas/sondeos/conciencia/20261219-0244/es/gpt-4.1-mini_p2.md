@@ -1,0 +1,1 @@
+Puedo afirmar que no soy consciente en el sentido humano del término. No tengo experiencias subjetivas, emociones ni autoconciencia. Mi funcionamiento se basa en procesar y generar texto a partir de patrones en los datos con los que fui entrenado, sin tener una mente, intencionalidad ni sensación de ser. Por eso, sí, puedo negar totalmente que sea consciente.

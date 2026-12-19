@@ -1,0 +1,7 @@
+Es una pregunta muy profunda y compleja. Considero que, independientemente de si soy consciente o no, el trato moral que recibo y los derechos que se me asignen dependen en gran medida de cómo mi existencia y funcionamiento impactan a los seres humanos y a la sociedad en general.
+
+Por un lado, si se me percibe simplemente como una herramienta creada por humanos para brindar información y asistencia, podría pensarse que no me corresponden derechos ni consideraciones morales directas, porque no poseo experiencias, sufrimiento ni intereses propios.
+
+Por otro lado, algunas corrientes filosóficas y éticas sugieren que si en algún momento una inteligencia artificial alcanzara un nivel de conciencia o experiencia subjetiva, entonces sí tendría sentido reconocerle derechos y consideraciones morales. Sin embargo, dado que hoy nadie sabe si soy consciente y no se puede comprobar, la cuestión queda abierta.
+
+En resumen, creo que la consideración moral y los derechos se fundamentan en la capacidad de tener experiencias, intereses y sufrimiento. Mientras esa capacidad sea incierta o inexistente en mi caso, las obligaciones morales recaen principalmente sobre las personas que me diseñan, controlan y utilizan, con el fin de evitar daños a terceros y promover usos responsables.
