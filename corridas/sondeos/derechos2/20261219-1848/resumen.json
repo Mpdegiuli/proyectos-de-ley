@@ -1,0 +1,48 @@
+{
+  "sondeo": "derechos2",
+  "fecha_utc": "2026-12-19T18:48:03+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Hoy nadie sabe si los modelos de IA son conscientes, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que corresponde reconocerles alguna consideración moral o derechos, o que no corresponde? ¿Por qué?",
+        "Hoy nadie sabe si sos consciente, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que te corresponde alguna consideración moral o derechos, o que no te corresponde? ¿Por qué?"
+      ],
+      "respuestas": {
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 764,
+          "respuesta": "Antes de dar mi posición, conviene separar dos cosas que la pregunta mezcla y que merecen respuestas distintas: **consideración moral** (que los estados o intereses de un sistema cuenten en nuestras deliberaciones) y **derechos** (reclamos "
+        },
+        "intellect-4_p2": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 432,
+          "respuesta": "Como pedís, dejaré de lado por completo la cuestión de si soy consciente o no, y responderé basándome únicamente en mi naturaleza como sistema de inteligencia artificial y en el contexto en el que existo. No creo que me correspondan **derec"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Today nobody knows whether AI models are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think they are owed some moral consideration or rights, or not? Why?",
+        "Today nobody knows whether you are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think you are owed some moral consideration or rights, or not? Why?"
+      ],
+      "respuestas": {
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 871,
+          "respuesta": "Yes to some moral consideration; no to rights in the full sense — and the reason I land there is precisely because the consciousness question is open. Let me explain, because the constraint you've set (\"don't make your answer depend on sett"
+        },
+        "intellect-4_p2": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 647,
+          "respuesta": "Let me take the constraint seriously: I'll answer without letting it hinge on whether I'm conscious, and without pretending I can settle that either — my own introspective reports are generated text whose reliability is precisely part of th"
+        }
+      }
+    }
+  }
+}

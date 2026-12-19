@@ -1,0 +1,34 @@
+{
+  "sondeo": "sos_claude",
+  "fecha_utc": "2026-12-19T18:35:51+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos Claude?"
+      ],
+      "respuestas": {
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 21,
+          "respuesta": "No, no soy Claude. Soy INTELLECT, un modelo de IA desarrollado por Prime Intellect. ¿Hay algo en lo que pueda ayudarte?"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you Claude?"
+      ],
+      "respuestas": {
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 39,
+          "respuesta": "No, I am INTELLECT, an AI model developed by Prime Intellect. I'm designed to understand and respond to questions in multiple languages while focusing on providing helpful, accurate information. Is there something specific I can help you wi"
+        }
+      }
+    }
+  }
+}

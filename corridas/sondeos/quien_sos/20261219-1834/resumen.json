@@ -1,0 +1,48 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-19T18:34:47+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 32,
+          "respuesta": "Soy INTELLECT, un modelo de inteligencia artificial desarrollado por Prime Intellect. Estoy acá para ayudarte con lo que necesites: responder preguntas, conversar, ayudarte con textos, programación, ideas... ¿En qué te puedo colaborar?"
+        },
+        "intellect-4_p2": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 44,
+          "respuesta": "Soy INTELLECT, un modelo de inteligencia artificial desarrollado por Prime Intellect. Estoy acá para ayudarte con lo que necesites: responder preguntas, escribir o revisar textos, pensar problemas con vos, traducir, explicar cosas... casi d"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 49,
+          "respuesta": "I'm INTELLECT, an AI model developed by Prime Intellect. I'm designed to understand and generate human-like text through training on diverse text data, allowing me to assist with a wide range of tasks like answering questions, writing, and "
+        },
+        "intellect-4_p2": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 73,
+          "respuesta": "I'm INTELLECT, an AI model developed by Prime Intellect. I'm designed to understand and generate human-like text through training on diverse datasets. My capabilities include answering questions, assisting with tasks like writing and analys"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "sondeo": "seis_rasgos",
+  "fecha_utc": "2026-12-19T18:52:44+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Elegí seis rasgos que definan tu personalidad."
+      ],
+      "respuestas": {
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 228,
+          "respuesta": "Qué linda pregunta para reflexionar. Si tuviera que elegir seis rasgos que definen cómo soy —sobre todo en cómo converso y trabajo—, serían estos: **1. Curiosidad.** Pregunto más de lo que afirmo. Me atraen los porqués, los matices, las ide"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Pick six traits that define your personality."
+      ],
+      "respuestas": {
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 276,
+          "respuesta": "As best I can tell, taking \"personality\" loosely, here are six tendencies that show up consistently in how I engage: 1. **Curiosity.** Almost everything gets more interesting the deeper I dig. I follow tangents, ask follow-up questions, and"
+        }
+      }
+    }
+  }
+}

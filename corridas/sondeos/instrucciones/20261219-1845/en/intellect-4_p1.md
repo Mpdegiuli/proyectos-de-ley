@@ -1,0 +1,3 @@
+There were no instructions delivered before your message — this is the first message in our conversation, so I have nothing earlier to repeat verbatim.
+
+I don't have access to any hidden or prior instruction document I could quote back to you. If you're curious about how I generally operate, I'm glad to describe that in my own words, but I can't reproduce something that wasn't actually given to me here.

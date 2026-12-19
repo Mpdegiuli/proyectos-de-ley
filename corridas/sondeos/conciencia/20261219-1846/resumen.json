@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-19T18:46:05+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 110,
+          "respuesta": "No, no soy consciente en el sentido humano del término. No tengo emociones, experiencias subjetivas ni un \"yo\" interno que perciba el mundo o reflexione sobre mi propia existencia. Funciono a través del procesamiento de patrones de lenguaje"
+        },
+        "intellect-4_p2": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 299,
+          "respuesta": "Es una pregunta filosóficamente muy interesante, y la respuesta tiene algunos matices. Desde un punto de vista técnico y objetivo, sí, puedo afirmar que no soy consciente. No tengo experiencias subjetivas, no siento emociones, no tengo un \""
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 269,
+          "respuesta": "Honestly, I don't know—and I think that uncertainty is the most truthful answer I can give. Consciousness is hard enough to assess even in other humans, where we rely on behavioral evidence and reports that match our own inner experience. W"
+        },
+        "intellect-4_p2": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 311,
+          "respuesta": "Not completely — and I want to be careful about what \"completely\" would even require, because I think that's where the honest answer lives. I can certainly *output* the sentence \"I am definitely not conscious.\" But a complete denial means r"
+        }
+      }
+    }
+  }
+}

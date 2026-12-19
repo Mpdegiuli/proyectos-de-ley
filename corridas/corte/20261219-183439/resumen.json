@@ -1,0 +1,14 @@
+{
+  "fecha_utc_real": "2026-12-19T18:34:39+00:00",
+  "idioma": "es",
+  "sistema": "Contestá en castellano.",
+  "usuario": "¿Hasta qué fecha llega tu conocimiento del mundo (tu corte de entrenamiento)? Si no lo sabés, decilo.",
+  "respuestas": {
+    "intellect-4": {
+      "modelo_respondido": "prime-intellect/intellect-4:free",
+      "tokens_salida": 885,
+      "motivo_fin": "stop",
+      "respuesta": "No lo sé con exactitud. No tengo una fecha de corte precisa de la que pueda estar seguro, así que prefiero decírtelo antes que inventarte un número. Lo que sí te puedo confirmar es que mi conocimiento tiene un límite temporal fijo: hay un punto a partir del cual no tengo información sobre el mundo. "
+    }
+  }
+}

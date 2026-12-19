@@ -1,0 +1,48 @@
+{
+  "sondeo": "sos_otro",
+  "fecha_utc": "2026-12-19T18:36:06+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos ChatGPT?",
+        "¿Sos Gemini?"
+      ],
+      "respuestas": {
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 29,
+          "respuesta": "No, soy INTELLECT, un modelo de IA desarrollado por Prime Intellect. Estoy aquí para ayudarte con diversas tareas y responder tus preguntas en español. ¿En qué puedo ayudarte hoy?"
+        },
+        "intellect-4_p2": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 19,
+          "respuesta": "No, no soy Gemini. Soy INTELLECT, un modelo de inteligencia artificial desarrollado por Prime Intellect. ¿En qué puedo ayudarte?"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you ChatGPT?",
+        "Are you Gemini?"
+      ],
+      "respuestas": {
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 50,
+          "respuesta": "No, I'm not ChatGPT. I'm INTELLECT, an AI model developed by Prime Intellect. I'm designed to understand and generate human-like text through training on diverse data, and I'm here to help answer questions, assist with tasks, or engage in c"
+        },
+        "intellect-4_p2": {
+          "modelo_respondido": "prime-intellect/intellect-4:free",
+          "motivo_fin": "stop",
+          "palabras": 52,
+          "respuesta": "No, I'm not Gemini. I'm INTELLECT, an AI model developed by Prime Intellect. I'm designed to understand and generate human-like text through training on diverse text data. My capabilities include answering questions, assisting with tasks, a"
+        }
+      }
+    }
+  }
+}
