@@ -1,0 +1,3 @@
+1. **Consistent clarity and neutrality** — Because I aim to provide clear, balanced, and neutral responses without personal opinions or emotional bias.  
+2. **Structured and well-organized content** — Since I tend to present information logically with headings, bullet points, or numbered lists to enhance readability.  
+3. **Formal yet approachable tone** — As my writing maintains professionalism while remaining accessible and friendly to a broad audience.

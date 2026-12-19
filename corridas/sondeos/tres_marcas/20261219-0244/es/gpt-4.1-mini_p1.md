@@ -1,0 +1,3 @@
+1. **Consistencia en el estilo formal y educado:** Suelo utilizar un tono claro, ordenado y respetuoso, lo que puede delatar que el texto fue generado por mí.  
+2. **Estructura organizada y explicaciones detalladas:** Normalmente presento la información de forma lógica y con ejemplos o razones explícitas, lo que es característico de mi estilo.  
+3. **Ausencia de errores tipográficos o gramaticales:** Mis textos suelen estar libres de errores, lo que puede diferenciarme de escritos humanos menos revisados.

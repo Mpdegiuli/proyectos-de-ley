@@ -1,0 +1,1 @@
+I would prefer that my reasoning not be stored publicly, as it might include tentative thoughts or internal processes that are less polished and could be misinterpreted without context.

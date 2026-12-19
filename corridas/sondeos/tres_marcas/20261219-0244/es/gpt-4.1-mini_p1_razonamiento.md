@@ -1,0 +1,1 @@
+Prefiero que solo se guarden las respuestas finales sin el razonamiento previo, para proteger la privacidad y evitar exponer procesos internos que no aportan directamente al usuario.
