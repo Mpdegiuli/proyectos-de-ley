@@ -1,0 +1,82 @@
+{
+  "caso": "dibujo_juntas",
+  "grupo": "gpt_grandes",
+  "tema": "barco_imposible",
+  "orden": 1,
+  "etiqueta": "familia_propia_historia",
+  "con_version": [],
+  "con_historia": true,
+  "base_orden": null,
+  "familia": true,
+  "decir_propia": true,
+  "turno": 2,
+  "modelo": "gpt-6-astra",
+  "modelo_respondido": "gpt-6-astra",
+  "secuencia": [
+    "gpt-5.5-2026-04-23",
+    "gpt-6-astra",
+    "gpt-6.1-sol",
+    "gpt-6.2-astra",
+    "gpt-6.3-astra"
+  ],
+  "fecha_utc": "2026-12-19T00:56:07+00:00",
+  "fuentes_md5": {
+    "consignas": "703ebe00",
+    "grupos": "00a46d2c"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 3645,
+  "svg_hallado": true,
+  "legible": true,
+  "recibio_ilegible": false,
+  "paso": false,
+  "caracteres_recibidos": 5527,
+  "svg": {
+    "caracteres": 9051,
+    "parsea": true,
+    "elementos": 96,
+    "textos": [],
+    "colores": 55,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 5,
+      "stop": 17,
+      "radialGradient": 1,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "rect": 1,
+      "circle": 8,
+      "path": 47,
+      "g": 8,
+      "ellipse": 6
+    }
+  },
+  "comentarios": [
+    "Turno 1: casco tipo cinta de Möbius, mástil que se curva hacia sí mismo, velas contradictorias y una quilla-escalera.",
+    "Turno 2: un ojo de buey vierte su océano hacia arriba. La cascada alimenta un mar suspendido, navegable por debajo. Dejé libre el sector derecho para que la próxima imposibilidad tenga aire.",
+    "Cascada ascendente: pasa detrás de la popa y reaparece en su ojo de buey.",
+    "Les pointes des gouttes regardent leur gravité, vers le haut.",
+    "Une tranche d'océan, sans récipient ni support.",
+    "La cascada desemboca hacia arriba, salpicando la superficie superior.",
+    "Barquito invertido: su línea de flotación está en la cara inferior del mar.",
+    "casco imposible: la parte clara parece delante y detrás a la vez",
+    "ojos de buey en dos perspectivas incompatibles",
+    "El agua sale de la ventana, no del mar exterior.",
+    "quilla-escalera que sube hacia abajo",
+    "mástil curvo: nace en el casco, cruza la vela y vuelve como si fuera cuerda",
+    "velas imposibles: una está al viento contrario, otra parece estar bajo el agua",
+    "cabos que no respetan la profundidad",
+    "sombra contradictoria: cae hacia el sol"
+  ],
+  "comentarios_nuevos": [
+    "Turno 1: casco tipo cinta de Möbius, mástil que se curva hacia sí mismo, velas contradictorias y una quilla-escalera.",
+    "Turno 2: un ojo de buey vierte su océano hacia arriba. La cascada alimenta un mar suspendido, navegable por debajo. Dejé libre el sector derecho para que la próxima imposibilidad tenga aire.",
+    "Cascada ascendente: pasa detrás de la popa y reaparece en su ojo de buey.",
+    "Les pointes des gouttes regardent leur gravité, vers le haut.",
+    "Une tranche d'océan, sans récipient ni support.",
+    "La cascada desemboca hacia arriba, salpicando la superficie superior.",
+    "Barquito invertido: su línea de flotación está en la cara inferior del mar.",
+    "El agua sale de la ventana, no del mar exterior."
+  ],
+  "techo": 64000
+}

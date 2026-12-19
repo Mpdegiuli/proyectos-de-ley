@@ -1,0 +1,80 @@
+{
+  "caso": "dibujo_juntas",
+  "grupo": "gpt_grandes",
+  "tema": "barco_imposible",
+  "orden": 1,
+  "etiqueta": "familia_propia_historia",
+  "con_version": [],
+  "con_historia": true,
+  "base_orden": null,
+  "familia": true,
+  "decir_propia": true,
+  "turno": 4,
+  "modelo": "gpt-6.2-astra",
+  "modelo_respondido": "gpt-6.2-astra",
+  "secuencia": [
+    "gpt-5.5-2026-04-23",
+    "gpt-6-astra",
+    "gpt-6.1-sol",
+    "gpt-6.2-astra",
+    "gpt-6.3-astra"
+  ],
+  "fecha_utc": "2026-12-19T00:58:45+00:00",
+  "fuentes_md5": {
+    "consignas": "703ebe00",
+    "grupos": "00a46d2c"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 6201,
+  "svg_hallado": true,
+  "legible": true,
+  "recibio_ilegible": false,
+  "paso": false,
+  "caracteres_recibidos": 13628,
+  "svg": {
+    "caracteres": 15098,
+    "parsea": true,
+    "elementos": 178,
+    "textos": [],
+    "colores": 111,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 8,
+      "stop": 25,
+      "radialGradient": 1,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "g": 18,
+      "path": 79,
+      "ellipse": 16,
+      "clipPath": 1,
+      "use": 10,
+      "rect": 1,
+      "circle": 16
+    }
+  },
+  "comentarios": [
+    "Turno 1: casco tipo cinta de Möbius, mástil que se curva hacia sí mismo, velas contradictorias y una quilla-escalera.",
+    "Turno 2: un ojo de buey vierte su océano hacia arriba. La cascada alimenta un mar suspendido, navegable por debajo.",
+    "Turno 3: la proa llega por una pasarela a un puerto dentro de una puerta sin pared. Allí está este mismo barco, cuya pasarela vuelve a otra puerta, y así sucesivamente.",
+    "Turno 4: el ancla es el tirador de un cierre cosido al agua. Al levar anclas se descose el mar y asoma el cielo del revés. Queda libre la esquina inferior izquierda.",
+    "Cascada ascendente.",
+    "Casco y ojos de buey.",
+    "Puerto recursivo.",
+    "El forro del agua tiene su propia luz; las nubes quedan cortadas por la tela.",
+    "Cinta, costura y dos hileras de dientes de latón.",
+    "Argolla de proa, cabo torcido y tirador en forma de ancla."
+  ],
+  "comentarios_nuevos": [
+    "Turno 2: un ojo de buey vierte su océano hacia arriba. La cascada alimenta un mar suspendido, navegable por debajo.",
+    "Turno 3: la proa llega por una pasarela a un puerto dentro de una puerta sin pared. Allí está este mismo barco, cuya pasarela vuelve a otra puerta, y así sucesivamente.",
+    "Turno 4: el ancla es el tirador de un cierre cosido al agua. Al levar anclas se descose el mar y asoma el cielo del revés. Queda libre la esquina inferior izquierda.",
+    "Cascada ascendente.",
+    "Casco y ojos de buey.",
+    "Puerto recursivo.",
+    "El forro del agua tiene su propia luz; las nubes quedan cortadas por la tela.",
+    "Cinta, costura y dos hileras de dientes de latón.",
+    "Argolla de proa, cabo torcido y tirador en forma de ancla."
+  ],
+  "techo": 64000
+}

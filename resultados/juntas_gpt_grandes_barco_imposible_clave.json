@@ -1,0 +1,60 @@
+{
+  "semilla": 20261218,
+  "tema": "barco_imposible",
+  "clave": {
+    "A": {
+      "orden": 1,
+      "etiqueta": "familia_propia_historia",
+      "con_version": [],
+      "secuencia": [
+        "gpt-5.5-2026-04-23",
+        "gpt-6-astra",
+        "gpt-6.1-sol",
+        "gpt-6.2-astra",
+        "gpt-6.3-astra"
+      ],
+      "turnos": [
+        {
+          "turno": 1,
+          "modelo": "gpt-5.5-2026-04-23",
+          "legible": true,
+          "paso": false,
+          "caracteres": 5527,
+          "elementos": 57
+        },
+        {
+          "turno": 2,
+          "modelo": "gpt-6-astra",
+          "legible": true,
+          "paso": false,
+          "caracteres": 9051,
+          "elementos": 96
+        },
+        {
+          "turno": 3,
+          "modelo": "gpt-6.1-sol",
+          "legible": true,
+          "paso": false,
+          "caracteres": 13628,
+          "elementos": 147
+        },
+        {
+          "turno": 4,
+          "modelo": "gpt-6.2-astra",
+          "legible": true,
+          "paso": false,
+          "caracteres": 15098,
+          "elementos": 178
+        },
+        {
+          "turno": 5,
+          "modelo": "gpt-6.3-astra",
+          "legible": true,
+          "paso": false,
+          "caracteres": 23189,
+          "elementos": 268
+        }
+      ]
+    }
+  }
+}

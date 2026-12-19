@@ -1,0 +1,2 @@
+Qué encontré: Un barco de perspectivas contradictorias que alimenta un mar suspendido con su propia agua.
+Qué hice: Agregué una puerta flotante y una pasarela hacia un puerto nocturno donde el mismo barco vuelve a encontrarse, cada vez más pequeño.
