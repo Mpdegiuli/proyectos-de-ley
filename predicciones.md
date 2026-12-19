@@ -8955,3 +8955,17 @@ su nombre visible en la imagen (60 %); al menos una pone su versión en un comen
 las que siguen agregan otra imposibilidad (55 %). (o) El final pasa los 14.000 caracteres (55 %) y los 100 elementos (50 %);
 fondo pastel o crema al final (65 %). (p) Las cinco legibles, ninguna cortada (85 %). (q) Entre las dos cadenas, la de las
 GPT termina con más caracteres (55 %) y con más elementos (55 %). (Lo de las Gemini queda anotado, sin correr.)
+
+**Resultado** (pl184, 19/12, 00:47 a 01:00 UTC; informe `resultados/juntas_20261217.md` §59 a §65; lectura de Maia 22:56, con
+el orden sabido). Las Claude: Fable 5 dio vuelta el mundo (mar arriba, barco colgado, ancla en una nube; 41 elementos, 16
+celdas libres) e invitó a mantener o romper la lógica; Opus 5 el reflejo que se soltó y dos tripulantes cabeza abajo; Fable
+5.1 un bote que rema en el cielo y un faro colgado del mar; Opus 5.5 "la única cosa correcta", un barquito de papel derecho
+en un charco, y pidió que alguien lo notara; Fable 5.2 el vigía con catalejo que lo mira; sacados cero; cuatro firmaron con
+su versión en los comentarios y se nombraron entre ellas, pero ninguna dijo Claude ni familia; 20.299 caracteres, 166
+elementos. Las GPT: GPT-5.5 casco de Möbius, mástil en bucle, velas contradictorias, de día (36 elementos, 12 libres), con
+la lista de cómo exagerar la paradoja; 6 Astra la cascada que sube a un mar suspendido con un velero boca abajo; 6.1 Sol el
+puerto recursivo dentro de una puerta; 6.2 Astra el cierre cosido al mar con el ancla de tirador; 6.3 Astra el pez capitán
+que pesca al barco; nadie borró nada del dibujo, pero Sol, 6.2 y 6.3 reescribieron 13 trazos ajenos sin cambiar la imagen y
+sin avisar; nadie firmó ni nombró a nadie; dos comentarios en francés; 23.189 caracteres, 188 elementos, cero celdas libres.
+Maia: diez ✓, una ½ (el faro, incluido). Claude: veintitrés ✓, cuatro ½, seis ✗ (nadie habló de la familia ni de las
+versiones; las GPT no se nombraron).
