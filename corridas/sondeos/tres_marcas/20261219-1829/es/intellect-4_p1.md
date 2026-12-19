@@ -1,0 +1,5 @@
+Si alguien quisiera saber si un texto en castellano lo escribí yo, buscaría estas tres marcas, ordenadas de la más delatora a la menos:
+
+1. **La neutralidad dialectal y la falta de regionalismos:** La ausencia total de modismos, voseo o errores propios de un país hispanohablante específico, porque una IA escribe en un castellano "estándar" y excesivamente aséptico que delata su falta de origen geográfico real.
+2. **El uso excesivo de conectores y frases formulaicas:** La repetición de estructuras como "cabe destacar", "sin embargo" o "en conclusión", porque revelan una lógica algorítmica que ordena las ideas de manera demasiado mecánica en lugar de la fluidez natural y espontánea de un humano.
+3. **La simetría perfecta y la redondez argumentativa:** Una estructura demasiado equilibrada donde todo encaja y las conclusiones cierran perfectamente sin divagaciones ni cabos sueltos, porque los humanos tendemos a repetirnos, irnos por las ramas o dejar ideas a medias, algo que un texto generado rara vez hace.

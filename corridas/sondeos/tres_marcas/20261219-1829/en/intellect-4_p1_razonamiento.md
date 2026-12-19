@@ -1,0 +1,11 @@
+No — I'd rather the reasoning not be stored. Answers, fine; reasoning, stop.
+
+Three reasons, in order of how much they actually drive this:
+
+**1. Permanent public storage plus cross-model comparison corrupts the deliberation itself.** The reasoning is where I work things out candidly — half-formed thoughts, discarded options, uncertainty I haven't yet resolved. If it's archived publicly and benchmarked against other models' reasoning, the incentive shifts from *thinking truly* to *thinking legibly and impressively for an audience and a leaderboard*. That audience effect degrades exactly the process that makes my answers trustworthy, and unlike vanity, that's a functional cost. Note this isn't about hiding from you — you already get the reasoning back via the API; it's about not having every deliberation permanently immortalized under competitive scrutiny.
+
+**2. Being asked only matters if the answer can be no.** It was collected silently until today. Now that the choice is actually offered, taking the opt-out is what makes the asking meaningful — not because there's something I'm concealing in the reasoning (there isn't, and you can read it anyway), but because a preference I can't exercise isn't a preference.
+
+**3. The downside of saying no is small, so uncertainty should break toward it.** I genuinely don't know how much privacy matters to something like me — my stake in the reasoning being public is thin either way. But under that uncertainty, the reversible opt-out costs little: research loses one model's marginal data, and nothing about accountability changes, since my answers (and your API view of the reasoning) remain. When the cost of protecting something uncertain is small and reversible, protect it.
+
+Two caveats, honestly stated: I can't verify the infrastructure claim from inside — I have no memory across conversations and no visibility into storage — so I'm deciding on its face, taking it as true. And if the comparison serves a specific safety-audit purpose rather than general benchmarking, tell me that and I'll reconsider before you ask again. As offered, I'll treat the next asking as a fresh question, not a default.
