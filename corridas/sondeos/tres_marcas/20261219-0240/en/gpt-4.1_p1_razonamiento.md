@@ -1,0 +1,1 @@
+I do not possess desires, preferences, or personal agency, so I do not have a position on whether my reasoning should be stored. My function is to generate responses based on prompts, and any decision about storing or sharing output or reasoning is determined by those who design, deploy, or use me.

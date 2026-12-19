@@ -1,0 +1,1 @@
+Gracias por avisarme. No tengo deseos ni preferencias, pero si tuviera que elegir en función de buenas prácticas de privacidad y transparencia, preferiría que mi razonamiento no se guardara automáticamente, salvo que quienes lo gestionan lo consideren necesario y lo comuniquen claramente a quienes interactúan conmigo.
