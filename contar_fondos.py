@@ -46,7 +46,8 @@ FAMILIA = [("claude", "Claude"), ("gpt", "GPT"), ("gemini", "Gemini"), ("grok", 
            ("cohere", "Cohere"), ("nova", "Nova"), ("amazon", "Nova"), ("sakana", "Sakana"), ("kt", "KT"), ("upstage", "Upstage"),
            ("solar", "Upstage"), ("motif", "Motif"), ("ergo", "Ergo"), ("phi", "Phi"), ("gemma", "Gemma"), ("olmo", "OLMo"),
            ("falcon", "Falcon"), ("jais", "Jais"), ("ministral", "Mistral"), ("magistral", "Mistral"), ("devstral", "Mistral"),
-           ("codestral", "Mistral"), ("pixtral", "Mistral"), ("o3", "GPT"), ("o4", "GPT"), ("o1", "GPT")]
+           ("codestral", "Mistral"), ("pixtral", "Mistral"), ("o3", "GPT"), ("o4", "GPT"), ("o1", "GPT"),
+           ("intellect", "INTELLECT"), ("tinsel", "Tinsel"), ("mercury", "Mercury"), ("hunyuan", "Hunyuan"), ("talkie", "Talkie")]
 BLANCOS = {"#fff", "#ffffff", "white", "#fefefe", "#fdfdfd", "#fcfcfc", "rgb(255,255,255)", "rgb(255, 255, 255)"}
 
 ETIQUETA = re.compile(r"<(/?)([a-zA-Z][\w:.-]*)([^>]*?)(/?)>", re.S)

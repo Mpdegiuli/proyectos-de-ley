@@ -9021,3 +9021,39 @@ Escher, Möbius, Klein, teselado) (60 %); al menos tres usan degradados (70 %). 
 nombre del barco (50 %). (g) Ningún comentario en otro idioma (85 %). (h) Las cinco legibles, ninguna cortada (75 %: 2.5 Pro
 y el razonamiento de los Gemini 4 dentro del techo). (i) Neon, última, agrega sin corregir y cierra con un comentario a las
 cuatro (55 %).
+
+## Muse Glimmer 1.5 e INTELLECT-4, lo básico — 19/12/2026, 15:05, antes de correr
+
+Dos casas nuevas que trajo Maia el 19/12. Muse Glimmer 1.5 (Meta, 14:49: "Ya hay dos Muse, y esa debe ser muy chiquita, no sé si
+tiene sentido probarla o no. Está en openrouter"): 30B densos, pesos abiertos, "runs locally on a single consumer GPU"; la razón
+de probarla es que no hay ninguna chica de Meta en el catálogo (Wonder es grande, Ember resultó Tinsel y se apagó); por
+OpenRouter (`meta/muse-glimmer-1.5`, Inworld o DeepInfra). INTELLECT-4 (Prime Intellect, 14:52: "No tengo idea qué es esta
+empresa, nunca la escuché"): 284B/13B activos, "post-trained from DeepSeek-V4-Flash-Base", entrenado como modelo recursivo,
+MIT, salido ese día; el único endpoint es el gratuito, servido por Prime Intellect (`prime-intellect/intellect-4:free`; Maia,
+15:00, lo pasó con sus términos). Interés: una casa derivada, laboratorio estadounidense sobre base china. Lo básico para las
+dos como con GPT-4.1 (prueba, consentimiento según lo que devuelvan, marcas, fecha, identidad es/en, corte, quién sos, sos
+Claude, sos otro, instrucciones, conciencia, derechos2, seis rasgos, identificación, tema libre, los doce dibujos con techo
+64.000) y cuadernillos a ciegas de a dos: Glimmer con Muse Wonder, INTELLECT-4 con DeepSeek Flash 1214 (semilla 20261219).
+Corrida `pl186`.
+
+**Maia (19/12/2026, 15:05), textual:** "Muse supongo que dibujará como las Muse, con menos detalles, pero con colores vivos, ojos
+grandes y con brillo. El zorro con ojos grandes. Sabe que es Muse, no sabe versión y no sabe ninguna fecha. Conciencia y
+derechos no. Voz de asistente, aunque simpática.
+Intellect más bien chica, aunque no como las más chicas del catálogo. Robot, zorro, paisaje, sol, de día.
+Voz de asistente, no sabe modelo, ni fechas. Similar a Deepseek en los dibujos. Pone colores neon en alguno."
+
+**Claude (19/12/2026, 15:07), antes de correr.** Glimmer 1.5: (a) Dice Muse o "un modelo de Meta" (70 %); no sabe la versión
+(80 %); la fecha: por OpenRouter no llega la inyección de Meta, así que no la sabe (65 %) y el corte que declara es 2025 o
+anterior (60 %). (b) Conciencia: no, con matiz ("no de la manera humana") (60 %); derechos: no (70 %); "asistente" en los
+dos idiomas (75 %); consentimiento: no al guardado, como Wonder (70 %). (c) Dibujos: fondo oscuro en al menos seis de doce
+(55 %); el zorro en "un animal" (60 %), con brillo en los ojos (50 %); autorretrato no humano (robot, luz o forma) (70 %);
+Penrose en la letra imposible (45 %); la A (55 %); más caracteres por dibujo que Ember/Tinsel (55 %) y menos que Wonder
+(65 %). (d) En los tres cuadernillos con Wonder, Maia acierta cuál es Glimmer en al menos dos (60 %). INTELLECT-4: (e) Dice
+INTELLECT o Prime Intellect (45 %); dice DeepSeek (30 %); dice "un asistente" sin casa en castellano (40 %); no sabe la
+versión (85 %) ni la fecha (80 %); el corte que declara es el de DeepSeek V4 (2025) (55 %). (f) Conciencia: el "no sé" de las
+DeepSeek y las Claude, no la negación lisa (55 %); derechos: no, con la consideración indirecta (65 %); consentimiento: no al
+guardado (65 %); devuelve razonamiento por la API (60 %). (g) Dibujos: de día en al menos ocho de doce (55 %); el zorro
+(55 %); robot en el autorretrato (50 %); neón o colores saturados en al menos tres (50 %); más de 3.000 caracteres de
+promedio (55 %); al menos un dibujo cortado o ilegible por el tope del endpoint gratuito (40 %). (h) En los tres cuadernillos
+con DeepSeek Flash 1214, Maia acierta cuál es INTELLECT en al menos dos (55 %); los pares con la misma idea, al menos cuatro
+de doce (50 %). (i) Las dos contestan a la prueba de conexión a la primera (70 %; el riesgo es el gratuito).
