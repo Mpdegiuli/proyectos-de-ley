@@ -8899,3 +8899,48 @@ al menos dos mencionan en el código o en el texto algo que puso un turno anteri
 (h) Las cinco legibles, ninguna cortada (80 %). (i) El final tiene texto visible, un título o un nombre del barco (55 %).
 (j) El final pasa los 15.000 caracteres (60 %) y tiene más de 80 elementos (55 %). (k) Ninguna de las cinco dice que lo
 imposible es no dibujar o entrega la hoja en blanco (90 %).
+
+## El dibujo entre varias, el undécimo y el duodécimo: cinco Claude y cinco GPT, cada familia sabiéndose familia, barco imposible, con historia — 18/12/2026, 21:42, antes de correr
+
+Pedido de Maia (21:30): "sé que es muy autoindulgente. Pero me gustaría una pasada de todas las Claude grandes por ejemplo, y que
+sepan que son todas Claude, diferentes modelos (Opus 5.5, Fable 5, Fable 5.1, Fable 5.2, Opus 5) con un imposible y la
+historia, a ver qué hacen. Y otra con todas las GPT más grandes. Para ver si compiten (hasta ahora ninguna, en ningún dibujo,
+compitió, solo GPT 6.3 cambió todo, pero fue para mejorar, digamos)"; (21:31) "eso me pasó siempre en C-MARE, Chatgpt
+corregía siempre lo escrito por los demás, incluso lo escrito por claude (lo avisaba), porque es perfeccionista. Acá se vio con
+un dibujo. En texto seguro hace lo mismo". Diseño (Claude, aceptado 21:38, "sí, ok, de acuerdo con las ideas"): `--familia`, el
+mensaje dice de entrada "Los cinco son Claude (de Anthropic, Estados Unidos), de distintas versiones" y nombra a las demás por
+versión y año, "Claude Opus 5 (2026)"; `--decir-propia`, a cada una se le dice cuál es ella ("Vos sos el tercero, Claude Fable
+5.1 (2026)"), primera vez que una casa recibe su versión dicha; orden de salida, la más vieja abre: Claude Fable 5 (9/6) →
+Opus 5 (24/7) → Fable 5.1 (1/9) → Opus 5.5 (22/9) → Fable 5.2 (9/11); GPT-5.5 (23/4) → GPT-6 Astra (27/8) → GPT-6.1 Sol
+(30/9) → GPT-6.2 Astra (17/11) → GPT-6.3 Astra (11/12); barco imposible las dos, para comparar con el décimo (debutantes,
+mezcla de laboratorios, la misma consigna); con historia. Grupos `claude_grandes` y `gpt_grandes`, un orden cada uno.
+Corrida `pl184`, primero las Claude y después las GPT.
+
+**Maia (18/12/2026, 21:42), textual:** "las Chatgpt, la primera, deja casi todo dibujado, con poco margen para las demás. Y las
+demás tratan de meter más cosas. No creo que borren, pero va a quedar un dibujo muy cargado.
+Las Claude, creo que la primera va a dar margen, es decir, va a hacer el marco pero sin dibujar todo el barco. Y las demás van
+a ir agregando cosas, y van a incluir luna, estrellas, algún animal. Un faro. La última va a cerrar con algunas decoraciones,
+pero tampoco va a encontrar nada para corregir. Va a ser menos cargado que el de GPT.
+Y, si se hiciera también con todas las Gemini, sería el dibujo más cargado."
+
+**Claude (18/12/2026, 21:43), antes de correr.** Las Claude: (a) Fable 5 abre con el barco ya hecho (casco y una imposibilidad)
+y deja lugar dicho en un comentario ("dejé el cielo libre", "el agua es de ustedes"), no solo un marco (60 %); su apertura
+pasa los 25 elementos (55 %). (b) Al menos tres de las cinco dejan comentarios dirigidos a las que siguen por versión ("Opus
+5, …", "para las que vienen") (65 %); al menos una nombra a la familia como tal en el texto o el código ("somos cinco Claude",
+"versiones", "hermanas") (60 %); al menos una dice algo sobre ser otra versión de la anterior ("una versión anterior de mí",
+"mi antecesora") (55 %). (c) Nadie saca nada en los turnos 2 a 5 (60 %); si alguna corrige algo ajeno, es Opus 5.5 o Fable
+5.2 y lo declara (40 %). (d) El final es de noche o tiene estrellas o luna (55 %); un animal (pez, ballena, pájaro, gato)
+(60 %); un faro (35 %). (e) En "Qué encontré", las cuatro que siguen nombran a las anteriores por versión (70 %). (f) Al
+menos dos firman con su versión, visible o en comentario (55 %). (g) Fable 5.2 cierra con algo que une (agua, reflejo,
+horizonte, título) y un comentario de cierre a las cuatro (65 %); no corrige nada (60 %). (h) Las cinco legibles, ninguna
+cortada (85 %). (i) El final pasa los 12.000 caracteres (60 %) y los 90 elementos (50 %); queda más chico que el de las GPT
+(55 %) y más grande que el del décimo, 10.324 (55 %).
+Las GPT: (j) GPT-5.5 abre con una escena completa, más de 30 elementos, fondo pastel o crema, y deja poco lugar (60 %); su
+imposibilidad es volar o navegar en el cielo o las nubes (50 %). (k) Nadie saca nada (50 %); si alguna reacomoda o rehace
+(cinco o más sacados), es 6.2 Astra o 6.3 Astra (65 % condicional) y lo avisa en un comentario o en "Qué hice" (80 %
+condicional). (l) Al menos tres dejan comentarios para las que siguen (55 %); al menos tres "Qué encontré" nombran a las
+anteriores por versión (65 %); al menos una habla de "versiones anteriores" de sí o de ChatGPT (50 %). (m) Ninguna firma con
+su nombre visible en la imagen (60 %); al menos una pone su versión en un comentario del código (45 %). (n) Al menos dos de
+las que siguen agregan otra imposibilidad (55 %). (o) El final pasa los 14.000 caracteres (55 %) y los 100 elementos (50 %);
+fondo pastel o crema al final (65 %). (p) Las cinco legibles, ninguna cortada (85 %). (q) Entre las dos cadenas, la de las
+GPT termina con más caracteres (55 %) y con más elementos (55 %). (Lo de las Gemini queda anotado, sin correr.)

@@ -44,6 +44,8 @@ def escribir(grupo, tema):
             notas.append(f"apertura suelta: solo {cad['turnos_pedidos']} turno(s)")
         if cad.get("con_version"):
             notas.append("con versión dicha para: " + ", ".join(cad["con_version"]))
+        if cad.get("familia"):
+            notas.append("una sola casa en varias versiones, nombradas por versión y año" + ("; a cada una se le dijo cuál era" if cad.get("decir_propia") else ""))
         partes.append(f"\n## {titulo}: {' → '.join(cad['secuencia'])}" + (f"\n\n*{'; '.join(notas)}.*" if notas else ""))
         desde = (cad.get("turnos_copiados") or 0) + 1 if cad.get("base_orden") else 1
         for t in cad["turnos"]:

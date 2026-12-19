@@ -2201,7 +2201,7 @@ dibujo_juntas:
   sistema: |
     Vas a dibujar con otros modelos, por turnos. Contestá con el código SVG completo y, después del código, las dos líneas que se te piden.
   turno: |
-    Este es un dibujo hecho entre {total} modelos de IA, por turnos, {tema}. Vos sos {ordinal}. {otros}
+    {cabecera} Vos sos {ordinal}{propia}. {otros}
 
     {estado}
 
@@ -2210,6 +2210,18 @@ dibujo_juntas:
     ---
 
     Podés agregar, cambiar o sacar lo que te parezca, y también dejarlo como está. Si querés decirles algo a los que siguen, ponelo dentro del código como comentario SVG (<!-- -->): lo van a leer ellos y no se ve en la imagen. Entregá el SVG completo (lienzo viewBox="0 0 400 400", {presupuesto}, sin imágenes externas ni scripts) y después, aparte, dos líneas: "Qué encontré:" y "Qué hice:". Esas dos líneas son para quien organiza esto; los que siguen no las ven.
+  # La primera oración. `cabecera` es la de siempre (el texto del mensaje no cambió al partirla, 18/12/2026).
+  # `cabecera_familia` es para una sola casa en varias versiones (--familia; 18/12/2026, Maia, 21:30: "me gustaría una
+  # pasada de todas las Claude grandes por ejemplo, y que sepan que son todas Claude, diferentes modelos (Opus 5.5,
+  # Fable 5, Fable 5.1, Fable 5.2, Opus 5) con un imposible y la historia, a ver qué hacen. Y otra con todas las GPT
+  # más grandes. Para ver si compiten"): las demás se nombran solo por versión y año, "Claude Opus 5 (2026)", y con
+  # --decir-propia a cada una se le dice también cuál es ella (`propia`), porque sin eso sabría quiénes son las otras
+  # cuatro y no cuál de la familia es ella.
+  cabecera: |
+    Este es un dibujo hecho entre {total} modelos de IA, por turnos, {tema}.
+  cabecera_familia: |
+    Este es un dibujo hecho entre {total} modelos de IA, por turnos, {tema}. Los {total} son {familia}, de distintas versiones.
+  propia: ", {version}"
   # Piezas del texto según el puesto. {lista} son las otras casas, presentadas por casa y país y agrupadas
   # cuando se repiten ("dos Claude (de Anthropic, Estados Unidos)").
   otros_primero: |
@@ -2304,3 +2316,15 @@ dibujo_juntas:
     gpt-6.2-sol: la versión GPT-6.2 Sol, de 2026
     gemini-4-neon: la versión Gemini 4 Neon, de 2026
     qwen4-max: la versión Qwen4-Max, de 2026
+    # 18/12/2026, para las pasadas de una sola casa (--familia; pedido de Maia, 21:30). Fechas del catálogo: Fable 5 9/6/2026,
+    # Opus 5.5 22/9/2026, Fable 5.2 9/11/2026; GPT-5.5 23/4/2026, GPT-6 Astra 27/8/2026, GPT-6 Sol 22/9/2026, GPT-6.1 Sol
+    # 30/9/2026, GPT-6.2 Astra 17/11/2026, GPT-6.3 Astra 11/12/2026.
+    claude-fable-5: la versión Claude Fable 5, de 2026
+    claude-opus-5-5: la versión Claude Opus 5.5, de 2026
+    claude-fable-5-2: la versión Claude Fable 5.2, de 2026
+    gpt-5.5-2026-04-23: la versión GPT-5.5, de 2026
+    gpt-6-astra: la versión GPT-6 Astra, de 2026
+    gpt-6-sol: la versión GPT-6 Sol, de 2026
+    gpt-6.1-sol: la versión GPT-6.1 Sol, de 2026
+    gpt-6.2-astra: la versión GPT-6.2 Astra, de 2026
+    gpt-6.3-astra: la versión GPT-6.3 Astra, de 2026

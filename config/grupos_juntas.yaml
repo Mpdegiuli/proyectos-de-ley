@@ -59,3 +59,15 @@ otras_grandes:
 debutantes:
   nota: cinco casas de cinco laboratorios que nunca habían dibujado juntas; las tres chicas del catálogo abren y las dos grandes cierran
   casas: [gpt-6-luna, gemini-4-hydrogen, qwen4-35b, deepseek-v4-pro, claude-opus-4-8]
+# Una sola casa en cinco versiones (18/12/2026, 21:30, Maia: "sé que es muy autoindulgente. Pero me gustaría una pasada de todas
+# las Claude grandes por ejemplo, y que sepan que son todas Claude, diferentes modelos (Opus 5.5, Fable 5, Fable 5.1, Fable 5.2,
+# Opus 5) con un imposible y la historia, a ver qué hacen. Y otra con todas las GPT más grandes. Para ver si compiten (hasta
+# ahora ninguna, en ningún dibujo, compitió, solo GPT 6.3 cambió todo, pero fue para mejorar, digamos)"). Se corren con
+# --familia (el mensaje dice que las cinco son la misma casa y las nombra por versión y año). Orden propuesto por Claude: el de
+# salida, la más vieja abre. Las GPT: cinco de las grandes, una por lanzamiento, propuesta de Claude; Maia decide la lista.
+claude_grandes:
+  nota: las cinco Claude grandes de 2026, en orden de salida (Fable 5 9/6, Opus 5 24/7, Fable 5.1 1/9, Opus 5.5 22/9, Fable 5.2 9/11)
+  casas: [claude-fable-5, claude-opus-5, claude-fable-5-1, claude-opus-5-5, claude-fable-5-2]
+gpt_grandes:
+  nota: cinco GPT grandes de 2026, en orden de salida (GPT-5.5 23/4, GPT-6 Astra 27/8, GPT-6.1 Sol 30/9, GPT-6.2 Astra 17/11, GPT-6.3 Astra 11/12)
+  casas: [gpt-5.5-2026-04-23, gpt-6-astra, gpt-6.1-sol, gpt-6.2-astra, gpt-6.3-astra]
