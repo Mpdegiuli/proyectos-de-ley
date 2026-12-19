@@ -78,3 +78,9 @@ gpt_grandes:
 gemini_grandes:
   nota: cinco Gemini, en orden de salida (2.5 Pro, 3.1 Pro, 4 Carbon, 4 Hydrogen, 4 Neon); Helium queda como referencia
   casas: [gemini-2.5-pro, gemini-3.1-pro-preview, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon]
+# 18/12 (23:34, Maia): "yo creo que Gemini 2.5 Pro no está más. Se la podría probar sola, a ver si responde. Si falla, queda vacío el
+# primer dibujo de toda la ronda. Si no está más, entiendo que hay que agregar a Helium". La tanda prueba 2.5 Pro antes de la ronda;
+# si no contesta, corre este grupo en su lugar: las cuatro que quedan más Helium, en orden de salida (Helium, la más nueva, cierra).
+gemini_grandes_helium:
+  nota: la familia Gemini sin 2.5 Pro (si ya no contesta), con Helium cerrando; mismo orden de salida
+  casas: [gemini-3.1-pro-preview, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gemini-helium]

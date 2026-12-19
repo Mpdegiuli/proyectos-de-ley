@@ -9003,7 +9003,11 @@ acierta cuál es la nueva en al menos cuatro de los seis cuadernillos (60 %).
 Maia (23:17): "Quedarían las Gemini solas"; su apuesta, de las 21:42: "si se hiciera también con todas las Gemini, sería el dibujo
 más cargado". Propuesta de Claude: las cinco Gemini del catálogo en orden de salida, Gemini 2.5 Pro (2025) → 3.1 Pro → 4 Carbon
 → 4 Hydrogen → 4 Neon; Helium afuera por su decisión del 18/12 (referencia, sin grupo). Igual que las otras dos familias:
-`--familia --decir-propia`, barco imposible, con historia. Grupo `gemini_grandes`. Corrida `pl185`, segunda parte.
+`--familia --decir-propia`, barco imposible, con historia. Grupo `gemini_grandes`. Corrida `pl185`, segunda parte. Maia (23:34):
+"yo creo que Gemini 2.5 Pro no está más. Se la podría probar sola, a ver si responde. Si falla, queda vacío el primer dibujo de
+toda la ronda. Si no está más, entiendo que hay que agregar a Helium": la tanda prueba 2.5 Pro antes de la ronda y, si no
+contesta, corre `gemini_grandes_helium` (3.1 Pro → Carbon → Hydrogen → Neon → Helium); las apuestas valen para la ronda que
+corra, y la (i) pasa a Helium si cierra ella.
 
 **Maia (18/12/2026, 21:42 y 23:17), textual:** "Y, si se hiciera también con todas las Gemini, sería el dibujo más cargado."
 "Quedarían las Gemini solas."
