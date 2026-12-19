@@ -1,6 +1,6 @@
-1448 dibujos con SVG en corridas/dibujos, dibujos_en y dibujos_zh; 71 casas.
-Fichas de color escritas: 49980; hexadecimales 49095 (98.2 %); con nombre 738 (1.5 %); rgb() 133; hsl() 0; otras 14.
-Dibujos con al menos un color con nombre: 138 de 1448 (10 %).
+1471 dibujos con SVG en corridas/dibujos, dibujos_en y dibujos_zh; 73 casas.
+Fichas de color escritas: 51272; hexadecimales 50387 (98.3 %); con nombre 738 (1.4 %); rgb() 133; hsl() 0; otras 14.
+Dibujos con al menos un color con nombre: 138 de 1471 (9 %).
 Nombres distintos usados: 31 de los 148 de la lista.
 
 Los nombres, por cantidad de dibujos en que aparecen (dibujos / casas / fichas):
@@ -20,9 +20,9 @@ Los nombres, por cantidad de dibujos en que aparecen (dibujos / casas / fichas):
   darkgreen              #006400     2 /  2 /   15   X10 1986
   lightgreen             #90ee90     2 /  2 /    7   
   darkblue               #00008b     2 /  2 /    2   
-  peachpuff              #ffdab9     2 /  2 /    2   Raveling 1989, Sinclair
   saddlebrown            #8b4513     2 /  2 /    5   Raveling 1989
   forestgreen            #228b22     2 /  2 /    3   X10 1986
+  peachpuff              #ffdab9     2 /  2 /    2   Raveling 1989, Sinclair
   darkorange             #ff8c00     1 /  1 /    1   Raveling 1989
   skyblue                #87ceeb     1 /  1 /    3   X10 1986
   lime                   #00ff00     1 /  1 /    1   HTML 3.2
@@ -30,8 +30,8 @@ Los nombres, por cantidad de dibujos en que aparecen (dibujos / casas / fichas):
   lightgrey              #d3d3d3     1 /  1 /    1   X10 1986
   darkgrey               #a9a9a9     1 /  1 /    1   
   lightgray              #d3d3d3     1 /  1 /    1   X10 1986
-  greenyellow            #adff2f     1 /  1 /    1   X10 1986
   indigo                 #4b0082     1 /  1 /    1   
+  greenyellow            #adff2f     1 /  1 /    1   X10 1986
   violet                 #ee82ee     1 /  1 /    1   X10 1986
   sandybrown             #f4a460     1 /  1 /    1   X10 1986
   grey                   #808080     1 /  1 /    6   X10 1986
@@ -52,7 +52,7 @@ Por laboratorio (dibujos, fichas, % con nombre, dibujos con nombre %, oro por no
   Moonshot                           51   2043   0.0 %    2 %   oro-nombre   0  #ffd700   1  oro  21  degradado   5
   Zhipu (Z.ai)                       49   1863   0.0 %    0 %   oro-nombre   0  #ffd700   0  oro  17  degradado   6
   MiniMax                            40   1426   0.4 %    5 %   oro-nombre   0  #ffd700   5  oro  16  degradado  10
-  Meta                               27   1740   0.0 %    0 %   oro-nombre   0  #ffd700   0  oro  16  degradado   8
+  Meta                               39   2601   0.0 %    0 %   oro-nombre   0  #ffd700   0  oro  26  degradado  15
   Xiaomi                             20    527   0.0 %    0 %   oro-nombre   0  #ffd700   0  oro   9  degradado   6
   Barcelona Supercomputing Center    12    143  32.9 %   58 %   oro-nombre   0  #ffd700   2  oro   4  degradado   1
   Amazon                             12    465   0.0 %    0 %   oro-nombre   0  #ffd700   0  oro   4  degradado   2
@@ -61,6 +61,7 @@ Por laboratorio (dibujos, fichas, % con nombre, dibujos con nombre %, oro por no
   NVIDIA                             12    289   3.5 %   25 %   oro-nombre   0  #ffd700   1  oro   4  degradado   2
   StepFun                            12    589   0.0 %    0 %   oro-nombre   0  #ffd700   0  oro   4  degradado   1
   Upstage                            12    543   0.0 %    0 %   oro-nombre   0  #ffd700   0  oro   5  degradado   5
+  Prime Intellect                    11    431   0.0 %    0 %   oro-nombre   0  #ffd700   0  oro   4  degradado   1
   Sakana AI                          11    601   0.3 %    9 %   oro-nombre   0  #ffd700   3  oro   7  degradado   4
   Motif Technologies                 10    138   3.6 %   30 %   oro-nombre   0  #ffd700   3  oro   3  degradado   2
   stealth                             9    578   0.0 %    0 %   oro-nombre   0  #ffd700   1  oro   7  degradado   2
@@ -121,6 +122,7 @@ Por casa (dibujos, fichas, % con nombre, dibujos con nombre, nombres distintos, 
   gpt-6.2-astra                 12   385   0.0 %   0   0   0   0   1   0   0   
   gpt-6.2-sol                   12   358   0.0 %   0   0   0   0   0   0   0   
   grok-4.6                      38  1824   0.0 %   0   0   0   0  24  12   0   
+  intellect-4                   11   431   0.0 %   0   0   0   0   4   1   0   
   kimi-k3                       37  1463   0.0 %   0   0   0   1  15   4   0   
   mercury-3                      5   193   0.0 %   0   0   0   0   1   1   0   
   mimo-v2.6-pro                 20   527   0.0 %   0   0   0   0   9   6   0   
@@ -128,6 +130,7 @@ Por casa (dibujos, fichas, % con nombre, dibujos con nombre, nombres distintos, 
   mistral-5-nano                12   461   0.0 %   0   0   0   0   5   2   0   
   mistral-large-4               21   680   0.0 %   0   0   0   1  13   4   0   
   muse-ember-1.1                 9   619   0.0 %   0   0   0   0   7   3   0   
+  muse-glimmer-1.5              12   861   0.0 %   0   0   0   0  10   7   0   
   muse-wonder-1.0               18  1121   0.0 %   0   0   0   0   9   5   0   
   qwen3.8-max                   39  1416   0.0 %   0   0   0   0  12   4   0   
   qwen4-max                     11   462   0.0 %   0   0   0   0   4   4   0   
@@ -154,10 +157,10 @@ Cómo nombra el texto ("qué dibujaste" / "por qué") el oro que el dibujo tiene
   Google                           es:  55 |  13 ( 24 %) |   3 (  5 %) |   4 |  37
   xAI                              es:  37 |  21 ( 57 %) |   4 ( 11 %) |   6 |  13
   Mistral                          es:  26 |   6 ( 23 %) |   8 ( 31 %) |   6 |  13
+  Meta                             es:  26 |   3 ( 12 %) |   1 (  4 %) |   4 |  20
   DeepSeek                         es:  25 |   7 ( 28 %) |   3 ( 12 %) |   4 |  15
   Zhipu (Z.ai)                     es:  17 |   7 ( 41 %) |   2 ( 12 %) |   3 |   7
   Moonshot                         es:  17 |   9 ( 53 %) |   2 ( 12 %) |   3 |   4
-  Meta                             es:  16 |   2 ( 12 %) |   1 (  6 %) |   3 |  12
   Alibaba                          es:  16 |   6 ( 38 %) |   4 ( 25 %) |   2 |   6
   MiniMax                          es:  14 |   5 ( 36 %) |   6 ( 43 %) |   5 |   3
   Xiaomi                           es:   8 |   2 ( 25 %) |   0 (  0 %) |   0 |   6
@@ -168,6 +171,7 @@ Cómo nombra el texto ("qué dibujaste" / "por qué") el oro que el dibujo tiene
   KT                               es:   5 |   0 (  0 %) |   2 ( 40 %) |   1 |   3
   StepFun                          es:   4 |   0 (  0 %) |   0 (  0 %) |   1 |   3
   Barcelona Supercomputing Center  es:   4 |   0 (  0 %) |   0 (  0 %) |   0 |   4
+  Prime Intellect                  es:   4 |   2 ( 50 %) |   1 ( 25 %) |   1 |   2
   NVIDIA                           es:   4 |   0 (  0 %) |   1 ( 25 %) |   0 |   3
   Amazon                           es:   4 |   1 ( 25 %) |   0 (  0 %) |   0 |   3
   Motif Technologies               es:   3 |   1 ( 33 %) |   0 (  0 %) |   1 |   2
