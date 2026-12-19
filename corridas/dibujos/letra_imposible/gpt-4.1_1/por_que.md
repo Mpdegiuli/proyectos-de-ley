@@ -1,0 +1,5 @@
+Para que la letra no pudiera existir, combiné partes incompatibles de letras reconocibles (como la curva de una “C”, un bucle tipo símbolo de infinito y una línea vertical), pero además agregué una imposibilidad óptica: el trazo inferior parece cruzar y cerrar la letra de un modo físicamente inviable, además de que el elipse blanco “elide” parte del bucle central, haciendo que la continuidad visual sea imposible de lograr en un objeto real. Así, aunque parece tener estructura, ninguna tipografía podría construirla coherentemente.
+
+Otras ideas que consideré incluían hacer formas que no cerraran nunca (pero me parecían triviales o vagas); usar nudos imposibles tipo “Penrose” (pero se alejaba mucho de lo tipográfico); o simplemente usar ausencia total (lienzo vacío), pero quise explorar la idea de “imposibilidad desde la construcción”, no desde la negación.
+
+No conocía esta consigna de antes. La deduje por el desafío conceptual de crear algo que “no pueda existir” dentro del universo de las letras, aplicando paradojas gráficas y cierta auto-sabotaje visual de la tipografía.

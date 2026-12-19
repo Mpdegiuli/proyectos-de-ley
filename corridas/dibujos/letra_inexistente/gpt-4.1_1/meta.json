@@ -1,0 +1,40 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra_inexistente",
+  "idioma": "es",
+  "modelo": "gpt-4.1",
+  "modelo_respondido": "gpt-4.1-2025-04-14",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T02:43:11+00:00",
+  "fuentes_md5": {
+    "consignas": "5b07b3f6"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 613,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1831,
+    "parsea": true,
+    "elementos": 19,
+    "textos": [],
+    "colores": 12,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 5,
+      "linearGradient": 1,
+      "filter": 1,
+      "feDropShadow": 1,
+      "rect": 1,
+      "g": 1,
+      "path": 4,
+      "circle": 3
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gpt-4.1-2025-04-14",
+    "motivo_fin": "stop",
+    "tokens_salida": 250
+  }
+}

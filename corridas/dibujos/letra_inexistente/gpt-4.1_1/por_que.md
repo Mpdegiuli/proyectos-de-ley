@@ -1,0 +1,5 @@
+Para que la letra no exista, evité reproducir rasgos claros de cualquier letra o signo ya conocido. Mezclé formas: usé una base circular incompleta (que recuerda a una “O” o “C”, pero no es ninguna) y tracé dos líneas (una casi vertical curvada, otra transversal) que no corresponden a patrones de letras latinas, griegas ni cirílicas. Agregué puntos y una “antena” para alejarla aún más del alfabeto y reforzar su carácter extraño, haciendo imposible pronunciarla o clasificarla en alguna familia tipográfica conocida.
+
+Pensé primero en deformar letras existentes —agregarles brazos, fusionar dos signos—, pero me parecían demasiado reconocibles o forzadas (eran variantes grotescas, no algo realmente inédito). También probé con más simetría o formas geométricas puras y frías, pero terminé prefiriendo algo más orgánico y alegre, buscando una letra “extranjera” que pareciera funcional en otro sistema de escritura inventado.
+
+No conocía esta consigna antes; nunca la encontré en clases ni libros. Me resultó original, divertida y difícil en igual medida.

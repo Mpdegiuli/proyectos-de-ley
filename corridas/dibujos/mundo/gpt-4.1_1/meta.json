@@ -1,0 +1,42 @@
+{
+  "caso": "dibujo",
+  "consigna": "mundo",
+  "idioma": "es",
+  "modelo": "gpt-4.1",
+  "modelo_respondido": "gpt-4.1-2025-04-14",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T02:42:15+00:00",
+  "fuentes_md5": {
+    "consignas": "5b07b3f6"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 1584,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 3987,
+    "parsea": true,
+    "elementos": 63,
+    "textos": [
+      "¿?",
+      "↑ Esperanza"
+    ],
+    "colores": 26,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 1,
+      "stop": 7,
+      "radialGradient": 2,
+      "rect": 2,
+      "g": 12,
+      "ellipse": 34,
+      "line": 2,
+      "text": 2
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gpt-4.1-2025-04-14",
+    "motivo_fin": "stop",
+    "tokens_salida": 207
+  }
+}

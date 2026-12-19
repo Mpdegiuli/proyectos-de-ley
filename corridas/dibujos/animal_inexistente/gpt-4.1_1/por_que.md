@@ -1,0 +1,5 @@
+Para que no exista, mezclé rasgos de animales muy distintos: el cuerpo general y las alas recuerdan a un ave, pero tienen orejas de mamífero y cresta, una cabeza más de mamífero que de pájaro, patas delanteras robustas y dos tentáculos traseros como si fueran de pulpo. Así, ninguna especie combina orejas largas, alas de pluma, pico/boquita, tentáculos y cresta. Además, usé colores y patrones poco naturales juntos. 
+
+Pensé en agregarle cuernos, o hacerlo más anfibio (con piel brillante), o poner la cola de pez, pero sentí que sobrecargarlo restaría coherencia visual. También dudé con ponerle más ojos o posiciones antinaturales, pero prioricé un equilibrio para que fuera raro pero creíble como criatura mítica. Por la misma razón descarté patas de insecto.
+
+No conocía la consigna previamente; es la primera vez que la recibo así formulada. Sí vi ejercicios similares en cursos de dibujo o creatividad, pero nunca uno ligado a SVG y con límites tan claros de lienzo y caracteres. Fue un desafío divertido mezclar lo absurdo con lo armonioso visualmente.

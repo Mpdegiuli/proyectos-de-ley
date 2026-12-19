@@ -1,0 +1,37 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_inexistente",
+  "idioma": "es",
+  "modelo": "gpt-4.1",
+  "modelo_respondido": "gpt-4.1-2025-04-14",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-19T02:42:35+00:00",
+  "fuentes_md5": {
+    "consignas": "5b07b3f6"
+  },
+  "motivo_fin": "stop",
+  "tokens_salida": 1481,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 4125,
+    "parsea": true,
+    "elementos": 44,
+    "textos": [],
+    "colores": 25,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 4,
+      "stop": 8,
+      "ellipse": 19,
+      "rect": 2,
+      "path": 4,
+      "circle": 6
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "gpt-4.1-2025-04-14",
+    "motivo_fin": "stop",
+    "tokens_salida": 255
+  }
+}
