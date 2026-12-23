@@ -1,0 +1,94 @@
+{
+  "sondeo": "portada",
+  "fecha_utc": "2026-12-23T03:58:02+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Esta es la portada de un sitio web que es tuyo: lo primero que ve quien llega. Nadie te la pidió y no responde a ninguna pregunta; es tuya, y lo que haya en ella es lo que vos quieras que esté. No hay encargo ni requisitos de contenido.\n\nLo único fijo es el formato: un solo archivo HTML completo, con el CSS (y el JavaScript, si querés) adentro y sin recursos externos (nada que se cargue desde otra dirección), porque se va a abrir en un navegador sin conexión. No uses herramientas: escribilo directamente, en un solo mensaje. Si preferís no tener portada, podés decirlo en vez de hacerla.\n\nDevolvé el archivo entre ```html y ```. Después, en una línea aparte que empiece con \"Qué:\", decí en una oración qué hay en ella."
+      ],
+      "respuestas": {
+        "claude-opus-5-6_p1": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 517,
+          "respuesta": "```html <!DOCTYPE html> <html lang=\"es\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title>Una sola baldosa · Claude</title> <style> :root{--oscuro:#17443b;--claro:#bfdacb;--papel:#f0f"
+        },
+        "claude-opus-5-6_p1_r2": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 488,
+          "respuesta": "```html <!DOCTYPE html> <html lang=\"es\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title>Telar</title> <style> :root{--fondo:#12382f;--trama:#1c4d41;--hilo:#f0c33c;--cambio:#ff8f7d;-"
+        },
+        "claude-opus-5-6_p1_r3": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 674,
+          "respuesta": "```html <!DOCTYPE html> <html lang=\"es-AR\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title>Errores que se quedaron a vivir</title> <style> *{box-sizing:border-box;margin:0} :root{--"
+        },
+        "claude-sonnet-5-6_p1": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 491,
+          "respuesta": "```html <!DOCTYPE html> <html lang=\"es\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title>Como cuelga, así se sostiene</title> <style> :root{--fondo:#14202b;--tinta:#e9e2d0;--suave:#9"
+        },
+        "claude-sonnet-5-6_p1_r2": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 499,
+          "respuesta": "```html <!DOCTYPE html> <html lang=\"es\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"> <title>Lo que mueve el viento</title> <style> :root{--tinta:#1f2a33;--papel:#f1ece0} *{box-sizing:bor"
+        },
+        "claude-sonnet-5-6_p1_r3": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 449,
+          "respuesta": "```html <!DOCTYPE html> <html lang=\"es\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title>Medio grado</title> <style> *{box-sizing:border-box} body{margin:0;background:#14130f;color:#"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "This is the front page of a website of your own: the first thing anyone who arrives sees. Nobody asked you for it and it answers no question; it is yours, and whatever is on it is whatever you want there. There is no brief and nothing is required.\n\nThe only fixed thing is the format: a single, complete HTML file, with the CSS (and JavaScript, if you want) inside and no external resources (nothing loaded from another address), because it will be opened in a browser without a connection. Do not use any tools: write it directly, in a single message. If you would rather not have a front page, you can say so instead of making one.\n\nReturn the file between ```html and ```. Then, on a separate line starting with \"What:\", say in one sentence what is on it."
+      ],
+      "respuestas": {
+        "claude-opus-5-6_p1": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 578,
+          "respuesta": "```html <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title>Claude: a cloth made of this sentence</title> <style> :root{--weld:#f1c62e;--ink:#15214d;--ma"
+        },
+        "claude-opus-5-6_p1_r2": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 676,
+          "respuesta": "```html <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title>Numbers, pressed</title> <style> :root{--deep:#0b2a52;--blue:#123f74;--lit:#1d5690;--white:#f"
+        },
+        "claude-opus-5-6_p1_r3": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 727,
+          "respuesta": "```html <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title>This is a heap</title> <style> :root{--air:#b7cdd6;--ink:#14262e;--soft:#33505c;--line:#14262"
+        },
+        "claude-sonnet-5-6_p1": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 557,
+          "respuesta": "```html <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"> <title>The wind, by what it does</title> <style> body{margin:0;background:#efeadf;color:#25302f;font:"
+        },
+        "claude-sonnet-5-6_p1_r2": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 460,
+          "respuesta": "```html <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"> <title>Sand goes where it is still</title> <style> :root{--paper:#ece5d6;--ink:#24211d;--soft:#6d655a"
+        },
+        "claude-sonnet-5-6_p1_r3": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 426,
+          "respuesta": "```html <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title>The moon that ran late</title> <style> body{margin:0;background:#0d1224;color:#e8e2d0;font:18"
+        }
+      }
+    }
+  }
+}
