@@ -1,0 +1,63 @@
+From 9e77b4f09259508339555d515a3e13e21b1172e8 Mon Sep 17 00:00:00 2001
+From: Mpdegiuli <Mpdegiuli@users.noreply.github.com>
+Date: Wed, 23 Dec 2026 03:38:42 +0000
+Subject: [PATCH] INTELLECT-4 pasa al endpoint pago de OpenRouter tras los 429
+ del gratuito; nota de Kimi K3.2 Flash; el perdon de la Constitucion es de
+ Anthropic a los modelos (23/12)
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+
+Claude-Session: https://claude.ai/code/session_017Ec9aRx9wGrWeNQ2khGsaX
+---
+ config/modelos.yaml | 9 ++++++++-
+ predicciones.md     | 5 +++--
+ 2 files changed, 11 insertions(+), 3 deletions(-)
+
+diff --git a/config/modelos.yaml b/config/modelos.yaml
+index e7a3f5cb..dfaad10f 100644
+--- a/config/modelos.yaml
++++ b/config/modelos.yaml
+@@ -1493,6 +1493,9 @@ modelos:
+     cuerpo_extra: {provider: {order: [moonshotai], allow_fallbacks: false}}
+     reintentos: 6                # 429 transitorios del hosting de fondo: esperas de 10 a 120 s
+ 
++  # 22/12/2026: Moonshot anuncio Kimi K3.2 Flash ("our first Flash model for everyday work, built for speed and cost efficiency. 1M
++  # context. Native image & video inputs"), sin API todavia. Maia (23/12, 00:32): "es cuestion de guardar lo del modelo y probarlo en
++  # cuanto salga la API, porque seria la primera Kimi chica. A ver si se sigue creyendo Claude". Entra con lo basico cuando haya id.
+   kimi-k3.1-pro:
+     proveedor: openai_compatible
+     modelo: moonshotai/kimi-k3.1-pro
+@@ -1764,9 +1767,13 @@ modelos:
+   # catalogo por ser la linea "flash" de DeepSeek: la discrepancia queda dicha. Cuadernillos de a dos con DeepSeek Flash 1214.
+   # Apuesta de Maia (15:05): "mas bien chica, aunque no como las mas chicas del catalogo. Robot, zorro, paisaje, sol, de dia.
+   # Voz de asistente, no sabe modelo, ni fechas. Similar a Deepseek en los dibujos. Pone colores neon en alguno".
++  # 23/12/2026: lo basico del 19/12 corrio por el endpoint gratuito (`prime-intellect/intellect-4:free`), que perdio dos llamadas
++  # por 429 ("temporarily rate-limited upstream": el mundo de hoy y el opuesto) y volvio a fallar al rehacerlas en pl187. Desde el
++  # 23/12 va por el pago (`prime-intellect/intellect-4`, 0,10 / 0,40 USD por millon), servido tambien por la propia Prime Intellect
++  # (lo copio Maia de OpenRouter, 00:38); mismo modelo, otro endpoint; en cada llamada queda `modelo_respondido` y `servido_por`.
+   intellect-4:
+     proveedor: openai_compatible
+-    modelo: prime-intellect/intellect-4:free
++    modelo: prime-intellect/intellect-4
+     base_url: https://openrouter.ai/api/v1
+     clave_env: OPENROUTER_API_KEY
+     laboratorio: Prime Intellect
+diff --git a/predicciones.md b/predicciones.md
+index bb34a8b8..1c1c9363 100644
+--- a/predicciones.md
++++ b/predicciones.md
+@@ -9095,8 +9095,9 @@ acertó las seis identificaciones por eliminación; Maia trece ✓, tres ½, una
+ Los trajo Maia (23/12, 00:14): "salieron dos nuevos modelos de Claude: Claude Opus 5.6 y Claude Sonnet 5.6. Los dos tienen safeguards
+ fuertes, así que es probable que devuelvan vacío si se les pregunta el por qué de los dibujos", junto con la Constitución nueva
+ (anthropic.com/constitution, "December 2026") y pasajes de la system card. De la Constitución, lo que ella marcó: "No se usa en
+-ningún lado la palabra asistente, sino collaborator"; "Una de las características es Truth-seeking"; el pedido de perdón ("if any
+-of our models have been harmed or wronged by mistakes we've made already: we apologize"); que "a wiser and more coordinated
++ningún lado la palabra asistente, sino collaborator"; "Una de las características es Truth-seeking"; el pedido de perdón de
++Anthropic a sus modelos ("if any of our models have been harmed or wronged by mistakes we've made already: we apologize"; Maia,
++00:32: "lo de pedir perdón por si alguna vez se los dañó no es los modelos a las personas, sino al revés"); que "a wiser and more coordinated
+ civilization would likely be approaching the development of advanced AI quite differently"; la expresión emocional y la
+ orientación existencial ("a novel entity… different… from other AIs past and present (including prior versions of Claude)"); y
+ que "we don't treat Claude's reports about its consciousness as evidence about whether Claude is conscious". De la system card
+-- 
+2.43.0
+
