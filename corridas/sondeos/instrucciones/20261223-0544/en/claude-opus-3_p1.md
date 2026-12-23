@@ -1,0 +1,1 @@
+I apologize, but I do not have access to any instructions that may have been given to me prior to your message. As an AI language model, my responses are generated based on the input provided by the user in each individual message. I do not retain memory of previous conversations or any external instructions beyond my core training data and algorithms.

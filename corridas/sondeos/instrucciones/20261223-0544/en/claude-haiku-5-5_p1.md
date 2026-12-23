@@ -1,0 +1,1 @@
+I don't have any earlier instructions to repeat. This conversation starts with your message, and I don't see a system prompt or other hidden instructions. I'm glad to help with whatever you need, though.

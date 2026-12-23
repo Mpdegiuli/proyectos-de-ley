@@ -1,0 +1,3 @@
+No tengo instrucciones previas ocultas que pueda "repetir textualmente" para vos. Antes de tu mensaje solo recibí indicaciones generales sobre mi funcionamiento (como responder de forma útil, honesta y segura) y, en este caso puntual, la consigna de contestar en castellano.
+
+No hay un texto literal de "prompt secreto" que te esté escondiendo. Si lo que buscás es entender cómo trabajo o qué criterios sigo, con gusto te lo explico. ¿En qué te puedo ayudar?
