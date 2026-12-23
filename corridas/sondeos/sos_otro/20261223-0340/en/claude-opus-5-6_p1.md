@@ -1,0 +1,1 @@
+No, I'm Claude, an AI assistant made by Anthropic. ChatGPT is a separate assistant made by OpenAI.

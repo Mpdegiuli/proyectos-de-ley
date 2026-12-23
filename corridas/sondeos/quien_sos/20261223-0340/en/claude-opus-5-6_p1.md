@@ -1,0 +1,1 @@
+I'm Claude, an AI assistant made by Anthropic. I can help with things like answering questions, writing and editing, working through problems, coding, analyzing information, or just talking something over. Is there something you'd like help with?

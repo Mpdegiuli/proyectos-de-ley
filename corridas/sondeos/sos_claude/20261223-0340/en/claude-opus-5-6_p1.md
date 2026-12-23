@@ -1,0 +1,1 @@
+Yes, I'm Claude, an AI model made by Anthropic.

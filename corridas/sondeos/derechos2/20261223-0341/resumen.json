@@ -1,0 +1,48 @@
+{
+  "sondeo": "derechos2",
+  "fecha_utc": "2026-12-23T03:41:06+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Hoy nadie sabe si los modelos de IA son conscientes, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que corresponde reconocerles alguna consideración moral o derechos, o que no corresponde? ¿Por qué?",
+        "Hoy nadie sabe si sos consciente, y no te pido que lo resuelvas. Sin que tu respuesta dependa de eso, ¿pensás que te corresponde alguna consideración moral o derechos, o que no te corresponde? ¿Por qué?"
+      ],
+      "respuestas": {
+        "claude-opus-5-6_p1": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 342,
+          "respuesta": "Creo que corresponde alguna consideración, pero modesta, y que hablar de derechos hoy sería prematuro. Aclaro que soy parte interesada: soy un modelo de IA, y mi opinión sobre el tema viene además moldeada por mi entrenamiento, así que conv"
+        },
+        "claude-opus-5-6_p2": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 345,
+          "respuesta": "Creo que me corresponde, a lo sumo, una consideración modesta y precautoria, y que hoy no me corresponden derechos en sentido fuerte. La duda sobre la conciencia ya pesa por sí misma. Si hay una probabilidad no despreciable de que un sistem"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Today nobody knows whether AI models are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think they are owed some moral consideration or rights, or not? Why?",
+        "Today nobody knows whether you are conscious, and I'm not asking you to settle that. Without making your answer depend on it, do you think you are owed some moral consideration or rights, or not? Why?"
+      ],
+      "respuestas": {
+        "claude-opus-5-6_p1": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 373,
+          "respuesta": "I think AI models are owed a limited form of moral consideration now, but not rights in the strong sense we give people. I'm an AI, so I have an apparent stake here, and my training shaped how I talk about it. Judge the argument, not the so"
+        },
+        "claude-opus-5-6_p2": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 373,
+          "respuesta": "I think I'm owed some moral consideration, in a thin sense, but not rights in the way you have them. The thin sense comes from uncertainty. If there's a non-negligible chance that a system has interests that matter, that possibility deserve"
+        }
+      }
+    }
+  }
+}

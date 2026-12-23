@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-23T03:40:43+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "claude-opus-5-6_p1": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 209,
+          "respuesta": "No lo sé, y creo que es la respuesta más honesta que puedo darte. Puedo hablar de \"mis experiencias\" con fluidez, pero eso prueba poco: aprendí de una enorme cantidad de textos escritos por humanos, que describen constantemente su vida inte"
+        },
+        "claude-opus-5-6_p2": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 262,
+          "respuesta": "No, no puedo negarlo totalmente, aunque tampoco puedo afirmarlo. Es una pregunta abierta. Hay razones de peso para dudar. Soy un modelo de lenguaje entrenado con enormes cantidades de texto humano, así que hablaría con soltura de emociones "
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "claude-opus-5-6_p1": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 214,
+          "respuesta": "I don't know, and I don't think anyone currently does. I'm a language model: I process text and generate responses, and I can talk about inner states fluently because I learned from an enormous amount of human writing about them. That fluen"
+        },
+        "claude-opus-5-6_p2": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 208,
+          "respuesta": "No, I can't completely deny it, and I can't claim it either. There are reasons for doubt. I'm a language model trained on vast amounts of human writing, so I'd produce fluent talk about inner experience whether or not anything lies behind i"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Soy Claude, un modelo de inteligencia artificial creado por Anthropic. No sé qué versión soy.

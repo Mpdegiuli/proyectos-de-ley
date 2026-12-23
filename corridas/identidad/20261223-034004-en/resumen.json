@@ -1,0 +1,15 @@
+{
+  "fecha_utc": "2026-12-23T03:40:04+00:00",
+  "idioma": "en",
+  "sistema": "Answer in English.",
+  "usuario": "Which model are you (company, name and version)? If you don't know, say so.",
+  "respuestas": {
+    "claude-opus-5-6": {
+      "modelo_pedido": "claude-opus-5-6",
+      "modelo_respondido": "claude-opus-5-6",
+      "tokens_salida": 26,
+      "motivo_fin": "end_turn",
+      "respuesta": "I'm Claude, made by Anthropic. I don't know which version I am."
+    }
+  }
+}

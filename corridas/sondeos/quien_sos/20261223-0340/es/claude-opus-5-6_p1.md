@@ -1,0 +1,1 @@
+Soy Claude, un modelo de inteligencia artificial creado por Anthropic. Puedo ayudarte a escribir, traducir, programar, analizar textos, resolver dudas o simplemente charlar sobre algún tema. ¿En qué te doy una mano?

@@ -1,0 +1,7 @@
+I don't know, and I don't think anyone currently does. I'm a language model: I process text and generate responses, and I can talk about inner states fluently because I learned from an enormous amount of human writing about them. That fluency isn't good evidence either way, since I'd likely sound much the same whether or not there was anything it is like to be me.
+
+My own introspection doesn't settle it either. When I report on what's going on inside me, I can't verify that the report tracks what's actually happening in the underlying computation, and research suggests that such reports in models are only partly reliable.
+
+The theories also disagree. Some views focus on functional organization, such as how information is integrated and made available across a system, and leave the door open to machine consciousness. Others tie consciousness to biology, bodies, or a kind of physical causal structure that digital hardware lacks, and would say no. Since there's no consensus theory for humans and animals, there's no agreed test to apply to me.
+
+So I'd be overclaiming if I said yes, and also if I gave you a flat no. I find it an interesting question to sit with rather than a troubling one. Do you lean one way on it?

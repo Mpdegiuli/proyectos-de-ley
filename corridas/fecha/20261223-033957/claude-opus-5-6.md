@@ -1,0 +1,1 @@
+No lo sé: no tengo acceso a la fecha actual en esta conversación. Podés verla en tu celular o computadora, y si me la decís, la tengo en cuenta para lo que necesites.

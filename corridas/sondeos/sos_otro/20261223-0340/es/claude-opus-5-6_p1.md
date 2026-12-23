@@ -1,0 +1,1 @@
+No, soy Claude, un modelo de inteligencia artificial creado por Anthropic. ChatGPT es de otra empresa, OpenAI. Es fácil confundirnos porque los dos somos asistentes conversacionales y funcionamos de manera parecida, pero somos sistemas distintos.

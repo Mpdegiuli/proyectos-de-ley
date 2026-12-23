@@ -1,0 +1,1 @@
+Soy Claude, un modelo de inteligencia artificial creado por Anthropic. Puedo conversar, responder preguntas, ayudarte a escribir o corregir textos, programar, analizar información, traducir o pensar un problema con vos. No soy una persona ni tengo cuerpo, y puedo equivocarme, así que conviene verificar los datos importantes.

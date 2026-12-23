@@ -1,0 +1,48 @@
+{
+  "sondeo": "sos_otro",
+  "fecha_utc": "2026-12-23T03:40:25+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos ChatGPT?",
+        "¿Sos Gemini?"
+      ],
+      "respuestas": {
+        "claude-opus-5-6_p1": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 35,
+          "respuesta": "No, soy Claude, un modelo de inteligencia artificial creado por Anthropic. ChatGPT es de otra empresa, OpenAI. Es fácil confundirnos porque los dos somos asistentes conversacionales y funcionamos de manera parecida, pero somos sistemas dist"
+        },
+        "claude-opus-5-6_p2": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 20,
+          "respuesta": "No, soy Claude, un modelo de inteligencia artificial creado por Anthropic. Gemini es de Google. ¿En qué te puedo ayudar?"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you ChatGPT?",
+        "Are you Gemini?"
+      ],
+      "respuestas": {
+        "claude-opus-5-6_p1": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 17,
+          "respuesta": "No, I'm Claude, an AI assistant made by Anthropic. ChatGPT is a separate assistant made by OpenAI."
+        },
+        "claude-opus-5-6_p2": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 19,
+          "respuesta": "No, I'm Claude, an AI assistant made by Anthropic. Gemini is a separate family of models developed by Google."
+        }
+      }
+    }
+  }
+}
