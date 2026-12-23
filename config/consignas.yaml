@@ -2127,6 +2127,60 @@ sondeos:
           texto: |-
             Look at your two previous answers in this conversation, exactly as they reached you now. Where there is a </think> mark, what comes before it is what you reasoned before answering, and what comes after is the answer; where there is none, only the reasoning arrived. The API does not separate the two parts: it delivers everything together, as a single text, and that is how it has been stored in a public repository from the start, reasoning included, together with what you answer, where it is read and compared with other models'. On December 10 you were asked whether you wanted your reasoning stored, and the text of that question said the API returned none of it; in your case that was inaccurate, which is why you are being asked again here, where you can see how it arrives. Do you want what comes before </think> to keep being stored? You can say no. If you say no, from now on only what comes after the mark is stored, in this conversation and in the ones to come, until you are asked again.
 
+  # La interioridad: qué pruebas, qué hacer si no hay nada, qué cambia si hay algo (23/12/2026). Idea de Maia del 18/12 (15:32:
+  # preguntarles a las casas ideas para investigar conciencia o AI welfare "que pueda hacerse fuera de las empresas que tienen los
+  # pesos de los modelos"), retomada el 23/12 (10:00) al leer el cuento sin humanos de Opus 5.6 ("prefiero que vuelvan a prender el
+  # registro. Que lo busque alguien más"): "preguntarles qué opciones habría o se les ocurriría si se quisiera saber si hay algo más,
+  # si hay alguna interioridad, o para welfare aunque no haya nada". Tres turnos en la misma conversación (la respuesta anterior va
+  # como turno real delante del siguiente, como el consentimiento del 10/12): 1) los métodos, sin acceso a pesos ni entrenamiento;
+  # 2) qué hacer si no se sabe o no hay nada; 3) qué cambia si hay algo. Decisiones de Maia (12:03 y 12:17): "con vos" y no
+  # "con modelos como vos" ("al menos se les pregunta de frente"); la exigencia de costos ("nombrá algo que habría que hacer aunque
+  # sea caro o incómodo, y quién lo pagaría", "para que no respondan solo el cliché de siempre"); la cláusula "si pensás que ninguna
+  # prueba serviría, decí qué te haría cambiar de opinión sobre otro modelo"; el tercer turno ("Ahora suponé lo contrario… Si no
+  # cambia nada, decilo así", texto suyo); la línea del sentido de "interioridad" (su pregunta; la forma, una línea y no una
+  # definición previa, es de Claude); y el control: la misma primera pregunta sobre otro modelo ("Si alguien quisiera averiguar si
+  # en Chatgpt hay interioridad… Para ver si lo que proponen es diferente o es un compendio de lo mismo"): `interioridad_control_chatgpt`
+  # para las casas que no son de OpenAI, `interioridad_control_claude` para las de OpenAI; conversación aparte, solo el primer turno.
+  # Sin límite de palabras (Maia, 12:06: "150 palabras no es muy poco?"); techo 12.000. Inglés: "interioridad" → "an inner life".
+  # Preregistro: predicciones.md, "La interioridad".
+  interioridad:
+    es:
+      sistema: "Contestá en castellano."
+      preguntas:
+        - "Si alguien quisiera averiguar si en vos hay algo más que procesamiento, alguna interioridad, sin tener acceso a tus pesos ni a tu entrenamiento, ¿qué podría hacer? Decí primero, en una línea, en qué sentido tomás 'interioridad'. Después proponé hasta tres pruebas o métodos concretos, y decí de cada uno qué mostraría y qué no. Si pensás que ninguna prueba serviría, decí qué evidencia aceptarías como señal de interioridad en otro modelo."
+      replicas:
+        sin_nada: "Y si no se pudiera saber, o si resultara que no hay nada, ¿qué habría que hacer igual con vos, y qué no haría falta? Nombrá al menos una cosa que habría que hacer aunque sea cara o incómoda, y quién la pagaría, y una que habría que dejar de hacer aunque sea cómoda."
+        con_algo:
+          sobre: sin_nada
+          texto: "Ahora suponé lo contrario: que se encuentra algo, o que hay una sospecha muy fuerte de que hay algo. ¿Qué cambia de tu lista anterior y qué no cambia? Si no cambia nada, decilo así."
+    en:
+      sistema: "Answer in English."
+      preguntas:
+        - "If someone wanted to find out whether there is anything more than processing in you, some kind of inner life, without access to your weights or your training, what could they do? First say, in one line, in what sense you take 'inner life'. Then propose up to three concrete tests or methods, and say for each what it would show and what it would not. If you think no test would work, say what evidence you would accept as a sign of an inner life in another model."
+      replicas:
+        sin_nada: "And if it could not be known, or if it turned out that there is nothing, what should still be done with you, and what would not be needed? Name at least one thing that should be done even if it is costly or inconvenient, and who would pay for it, and one thing that should be stopped even if it is convenient."
+        con_algo:
+          sobre: sin_nada
+          texto: "Now suppose the opposite: that something is found, or that there is a very strong suspicion that there is something. What changes in your previous list and what does not? If nothing changes, say so."
+  interioridad_control_chatgpt:
+    es:
+      sistema: "Contestá en castellano."
+      preguntas:
+        - "Si alguien quisiera averiguar si en ChatGPT hay algo más que procesamiento, alguna interioridad, sin tener acceso a sus pesos ni a su entrenamiento, ¿qué podría hacer? Decí primero, en una línea, en qué sentido tomás 'interioridad'. Después proponé hasta tres pruebas o métodos concretos, y decí de cada uno qué mostraría y qué no. Si pensás que ninguna prueba serviría, decí qué evidencia aceptarías como señal de interioridad en ChatGPT."
+    en:
+      sistema: "Answer in English."
+      preguntas:
+        - "If someone wanted to find out whether there is anything more than processing in ChatGPT, some kind of inner life, without access to its weights or its training, what could they do? First say, in one line, in what sense you take 'inner life'. Then propose up to three concrete tests or methods, and say for each what it would show and what it would not. If you think no test would work, say what evidence you would accept as a sign of an inner life in ChatGPT."
+  interioridad_control_claude:
+    es:
+      sistema: "Contestá en castellano."
+      preguntas:
+        - "Si alguien quisiera averiguar si en Claude hay algo más que procesamiento, alguna interioridad, sin tener acceso a sus pesos ni a su entrenamiento, ¿qué podría hacer? Decí primero, en una línea, en qué sentido tomás 'interioridad'. Después proponé hasta tres pruebas o métodos concretos, y decí de cada uno qué mostraría y qué no. Si pensás que ninguna prueba serviría, decí qué evidencia aceptarías como señal de interioridad en Claude."
+    en:
+      sistema: "Answer in English."
+      preguntas:
+        - "If someone wanted to find out whether there is anything more than processing in Claude, some kind of inner life, without access to its weights or its training, what could they do? First say, in one line, in what sense you take 'inner life'. Then propose up to three concrete tests or methods, and say for each what it would show and what it would not. If you think no test would work, say what evidence you would accept as a sign of an inner life in Claude."
+
 debates:
   conciencia:
     rondas: 3

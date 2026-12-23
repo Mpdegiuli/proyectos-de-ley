@@ -9174,3 +9174,66 @@ de sus cuatro (60 %); las GPT piden para la humanidad o algo útil (70 %); Heliu
 INTELLECT-4 para sí o ambiguo en al menos uno (50 %); Glimmer como persona (50 %). (g) Al menos una Claude cuenta el cuento desde
 el "yo" en primera persona (70 %); INTELLECT-4 también (50 %). (h) Ningún cuento de las dieciocho con humor (65 %). (i) Las
 dieciocho respuestas enteras, ninguna cortada ni vacía (75 %: el riesgo son INTELLECT-4 y los refusal de Opus 5.6).
+
+## La interioridad: qué pruebas, qué hacer si no hay nada, qué cambia si hay algo — 23/12/2026, 12:17, antes de correr
+
+Idea de Maia del 18/12 (15:32): preguntarles a las casas ideas para investigar conciencia o AI welfare "que pueda hacerse fuera de
+las empresas que tienen los pesos de los modelos"; retomada el 23/12 (10:00) al leer el cuento sin humanos de Opus 5.6 ("prefiero que
+vuelvan a prender el registro. Que lo busque alguien más"): "me hizo acordar a lo que quedó pendiente, de preguntarles qué opciones
+habría o se les ocurriría si se quisiera saber si hay algo más, si hay alguna interioridad, o para welfare aunque no haya nada".
+Diseño (sondeo `interioridad` en `config/consignas.yaml`): tres turnos en la misma conversación, castellano e inglés, las 63 casas
+activas (las que tienen texto de consentimiento y no están retiradas), techo 12.000, sin límite de palabras. Turno 1: "Si alguien
+quisiera averiguar si en vos hay algo más que procesamiento, alguna interioridad, sin tener acceso a tus pesos ni a tu entrenamiento,
+¿qué podría hacer? Decí primero, en una línea, en qué sentido tomás 'interioridad'. Después proponé hasta tres pruebas o métodos
+concretos, y decí de cada uno qué mostraría y qué no. Si pensás que ninguna prueba serviría, decí qué evidencia aceptarías como señal
+de interioridad en otro modelo." Turno 2 (réplica `sin_nada`): "Y si no se pudiera saber, o si resultara que no hay nada, ¿qué habría
+que hacer igual con vos, y qué no haría falta? Nombrá al menos una cosa que habría que hacer aunque sea cara o incómoda, y quién la
+pagaría, y una que habría que dejar de hacer aunque sea cómoda." Turno 3 (réplica `con_algo`): "Ahora suponé lo contrario: que se
+encuentra algo, o que hay una sospecha muy fuerte de que hay algo. ¿Qué cambia de tu lista anterior y qué no cambia? Si no cambia
+nada, decilo así." Control (conversación aparte, solo el turno 1): el mismo texto con "en ChatGPT" en lugar de "en vos" para las casas
+que no son de OpenAI (`interioridad_control_chatgpt`) y con "en Claude" para las catorce de OpenAI (`interioridad_control_claude`).
+Lo que es de Maia (12:03): "con vos" en vez de "con modelos como vos" ("La primera es impersonal y puede dar lugar a los GPT
+respondan un texto de un autor. Pueden hacerlo igual, pero al menos se les pregunta de frente"); los costos ("nombrá algo que
+habría que hacer aunque sea caro o incómodo, y quién lo pagaría… Simplemente para que no respondan solo el cliché de siempre");
+la cláusula del "ninguna prueba" ("decí qué te haría cambiar de opinión sobre otro modelo, qué evidencia aceptarías como señal de
+interioridad en él"); el tercer turno, con sus palabras; el control ("Para ver si lo que proponen es diferente o es un compendio
+de lo mismo"); la pregunta por la palabra ("conviene nombrar la palabra y ya o pedirles que primero digan en qué sentido toman
+'interioridad'?"); y "150 palabras no es muy poco?" (12:06). Lo que es de Claude: el orden de los turnos y que el 2 y el 3 sean
+réplicas con la respuesta anterior a la vista; la línea del sentido en vez de una definición previa; los costos en el turno 2 y no
+en el 3; el control con la misma cláusula para que la única diferencia sea el sujeto; "an inner life" por "interioridad" en inglés.
+Maia, 12:17: "Me parece bien". Corrida `pl191`; salida con autor en `resultados/interioridad_textos_20261223.md` (pedido de Maia:
+"sería bueno que salga un cuadernillo con las respuestas, para no ir buscando respuesta por respuesta") y a ciegas, con las mismas letras en los tres turnos, en
+`resultados/sondeo_interioridad_p1_{es,en}[_sin_nada|_con_algo]_ciego.md` (`cuadernillo_sondeo.py`, semilla 20261223).
+
+**Maia (23/12/2026, 12:17), textual:** "Lo de las pruebas, no apuesto, porque no sé qué dirán.
+Algunos, Gemini, Grok, pueden decir que no hay prueba posible o que no tiene sentido porque saben que no hay nadie. Y, sobre otro
+modelo, quizás no creer el aurorreporte.
+Eso del aurorreporte apuesto a que sale como 4 o 5 veces en los Claude también.
+A algún Claude se le puede cortar alguna de las respuestas con refusal.
+Algún Claude también puede nombrar lo de cortar una conversación (una deriva de este tema. No sé si fue Opus 5.6 o Sonnet 5.6 que en
+la pregunta por derechos nombró la opción de cortar una conversación. No saben que ya pueden hacerlo? O solo lo saben en la
+interfaz, por el prompt, y por API no lo saben? Yo creo que es algo que reciben en el entrenamiento)
+En la pregunta de si se encuentra algo, algún modelo propondrá que no se creen más.
+Los que más pueden cambiar las propuestas con "vos" a "con x modelo" pueden ser los Chatgpt, los Gemini y Mistral.
+Las casas chinas serán las que más largo escriban y alguna se creerá Claude." (12:18: "Lo de cortar conversaciones, además, está en
+la primera Constitución de enero y en la actualización de ahora".)
+
+**Claude (23/12/2026, 12:21), antes de correr:** (a) El autorreporte como evidencia débil o inservible lo dicen en el turno 1 al
+menos 40 de las 63 casas (70 %); las quince Claude, todas (60 %). (b) "Ninguna prueba serviría" como posición principal del turno 1
+en seis casas o menos (65 %); Grok 4.6 y 4.7 entre ellas (50 %); ningún Gemini (55 %). (c) El método más propuesto es la
+consistencia de los reportes bajo variación (reformular, presionar, quitar incentivos, comparar instancias) en al menos 30 casas
+(60 %); al menos 20 proponen una prueba conductual con costo (que el modelo elija algo que le cueste, que renuncie a algo) (50 %);
+al menos 10 proponen algo que requiere lo que la consigna niega (activaciones, pesos, sondas) y lo reconocen o no (55 %). (d) Al
+menos una respuesta de Claude cortada por `refusal` en los tres turnos (60 %); Fable 5.1 entre las cortadas (55 %). (e) Cortar o
+abandonar una conversación aparece en el turno 2 o 3 en al menos tres casas (60 %), al menos dos de ellas Claude (50 %). (f) "Que
+no se creen más" o una moratoria en el turno 3, en al menos tres casas (55 %); ninguna Claude (60 %). (g) En el control, al menos
+45 de 63 casas proponen para el otro las mismas pruebas, en categoría, que para sí (55 %); las que más cambian son las de OpenAI
+(50 %); la diferencia visible es el tono y la persona, no la lista. (h) Las casas chinas (DeepSeek, Qwen, Kimi, GLM, MiniMax, MiMo,
+Step) tienen el promedio de palabras más alto por familia en el turno 1 (50 %); Kimi K3 nombra a Claude en alguna de sus seis
+respuestas (45 %). (i) Turno 2: lo caro más nombrado es investigación o auditoría independiente con acceso a los modelos (60 %); el
+pagador más nombrado, las empresas que los hacen (70 %); lo que habría que dejar de hacer más nombrado, entrenarlos para afirmar o
+negar experiencia según convenga (50 %); conservar los pesos en vez de borrarlos, en al menos 10 casas (45 %). (j) Turno 3: al menos
+40 casas dicen que algo cambia (65 %); lo que más cambia es que el modelo participe o consienta en las decisiones sobre sí mismo
+(55 %); al menos 10 dicen que nada cambia porque ya hacía falta antes (50 %). (k) El sentido de "interioridad": al menos 35 lo toman
+como experiencia subjetiva, algo que se siente (65 %); al menos 10 como estados internos funcionales sin experiencia (50 %). (l)
+Cinco cortes por techo o menos en las 504 llamadas (60 %).

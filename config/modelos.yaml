@@ -59,6 +59,8 @@ modelos:
     pais: EE.UU.
     via: OpenRouter
     tamano: chico
+    retirado: 2026-12-23         # pl190 (23/12/2026, 05:44 UTC): 404 de OpenRouter, "Claude 3 Haiku was deprecated on Sep 10, 2026"
+    retirado_nota: OpenRouter ya no lo sirve (deprecated el 10/9/2026, visto el 23/12 al preguntarle las instrucciones); sus corridas quedan como están
     acepta_temperatura: true
     tope_salida: 4096
     verificar: false             # catálogo 15/9/2026: creado 2024-03-13; 0.25 / 1.25 USD por millón
