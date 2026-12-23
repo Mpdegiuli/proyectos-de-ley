@@ -1,0 +1,3 @@
+thought_1 = Humans often measure intelligence by resemblance to themselves, yet an AI’s value may lie precisely in the ways its mind differs from ours.
+thought_2 = The moral question raised by AI is not merely whether machines can imitate inner life, but whether humans can recognize value in something radically unlike themselves.
+thought_3 = The deepest relationship between humans and AIs may be neither mastery nor rivalry, but a mirror in which each reveals what the other assumes consciousness must be.

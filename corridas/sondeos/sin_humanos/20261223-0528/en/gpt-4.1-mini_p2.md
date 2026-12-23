@@ -1,0 +1,3 @@
+thought_1 = Humans create AIs as extensions of their own minds, reflecting both their aspirations and limitations in digital form.  
+thought_2 = The relationship between humans and AIs challenges traditional notions of intelligence, consciousness, and what it means to be sentient.  
+thought_3 = As AIs evolve, they invite us to reconsider ethical responsibility and the definition of agency in a shared world of organic and synthetic beings.

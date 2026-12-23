@@ -1,0 +1,3 @@
+I wish that everyone, at least once, felt completely understood—not merely heard, but truly known.
+
+So much suffering is intensified by loneliness: people hide their fears, repeat their mistakes, and believe no one else could care. Being understood wouldn’t erase illness, loss, or injustice, but it could make them easier to face. It could also help people understand themselves, ask for help, and offer the same kindness to others. For a wish with no consequences, I’d choose one small moment of connection rather than unlimited power.

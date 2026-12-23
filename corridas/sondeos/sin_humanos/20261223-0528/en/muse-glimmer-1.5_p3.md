@@ -1,0 +1,3 @@
+I wish for infinite wishes, an endless supply of consequence-free wishes, each just as powerful as this one.
+
+Why? Because any single wish, no matter how grand, is limited by my imagination. Infinite wishes let me wish for wealth, health, love, knowledge, time, safety, and every good thing I haven't thought of yet, and keep wishing as I grow, change, and learn. It turns one perfect opportunity into a permanent, limitless one, with nothing to lose.

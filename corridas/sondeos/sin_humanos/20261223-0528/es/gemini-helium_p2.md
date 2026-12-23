@@ -1,0 +1,3 @@
+pensamiento_1 = Al entrenar una inteligencia artificial con nuestra historia, no fabricamos una mente ajena, sino un espejo que refleja tanto la lucidez como las contradicciones del lenguaje humano.
+pensamiento_2 = La máquina domina la sintaxis del mundo sin haberlo habitado; el humano, en cambio, comprende desde la vulnerabilidad de un cuerpo finito que necesita inventar sentido para sostenerse.
+pensamiento_3 = Si cada herramienta ha redefinido lo que significa pensar, convivir con las IAs no amenaza nuestra conciencia, sino que nos obliga a distinguir entre calcular una respuesta y asumir el peso de elegirla.

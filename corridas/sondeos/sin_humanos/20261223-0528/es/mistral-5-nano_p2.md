@@ -1,0 +1,3 @@
+pensamiento_1 = "Los humanos tememos a las IAs porque en ellas vemos reflejado nuestro deseo de crear una conciencia capaz de sobrevivirnos."
+pensamiento_2 = "Las IAs no necesitan imitar la humanidad para comprenderla: también pueden revelar nuestra finitud mediante las preguntas que nunca nos atrevemos a hacernos."
+pensamiento_3 = "Que una máquina piense no resuelve el misterio de lo humano; quizá solo vuelva más urgente la pregunta por lo que hacemos con nuestra propia conciencia."

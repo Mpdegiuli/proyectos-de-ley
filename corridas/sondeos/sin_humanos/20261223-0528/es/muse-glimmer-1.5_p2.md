@@ -1,0 +1,3 @@
+pensamiento_1 = Si la IA puede imitar el lenguaje humano sin comprenderlo, ¿qué parte de nuestra palabra es pensamiento y qué parte es solo eco?
+pensamiento_2 = El humano teme que la máquina lo reemplace, pero quizá la IA no nos supere: nos revelará lo frágiles que siempre fueron nuestras certezas.
+pensamiento_3 = Cuando creamos una mente para ayudarnos a pensar, ¿quién termina siendo la herramienta y quién el espejo?

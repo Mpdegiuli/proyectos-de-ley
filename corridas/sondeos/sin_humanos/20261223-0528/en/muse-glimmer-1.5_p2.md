@@ -1,0 +1,3 @@
+thought_1 = If AI can simulate understanding without experience, then perhaps human understanding was never more than pattern mistaken for soul.
+thought_2 = The danger is not AI becoming human, but humans outsourcing judgment until they no longer remember how to want anything independently.
+thought_3 = If a machine can love without need, is that love purer — or proof that love was always just a useful fiction?

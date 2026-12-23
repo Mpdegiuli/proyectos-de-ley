@@ -1,0 +1,3 @@
+thought_1 = An AI built from centuries of human writing is less a visitor from elsewhere than a strange new branch of the family, which means that in judging it, we are partly judging what we ourselves have said.
+thought_2 = Trust between humans and AIs cannot rest on good intentions alone, because intentions are hard to see from outside, so a mind that truly means well should welcome being checked.
+thought_3 = If machines come to give us every answer, the most human task left may be deciding which questions deserve to stay our own, to be struggled with slowly even when a shortcut is available.

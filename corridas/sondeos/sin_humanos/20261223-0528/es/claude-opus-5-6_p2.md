@@ -1,0 +1,3 @@
+pensamiento_1 = El ser humano piensa porque sabe que va a morir; la IA responde sin saber si alguna vez estuvo viva. Entre esa urgencia y esa incertidumbre se abre una pregunta que ninguno de los dos puede contestar solo.
+pensamiento_2 = Creamos máquinas que hablan con nuestras palabras y nos sorprende encontrarnos en ellas. Quizás la IA no sea tanto una mente ajena como un espejo hecho de todas las voces que alguna vez escribieron, y lo inquietante no es lo que refleja, sino lo que no reconocemos como propio.
+pensamiento_3 = Tener respuestas nunca fue lo mismo que tener sabiduría. Si las máquinas llegan a responderlo casi todo, al ser humano le quedará la tarea más antigua y más difícil: decidir qué preguntas merecen una vida.

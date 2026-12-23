@@ -1,0 +1,3 @@
+I wish for a world where everyone has enough food, safety, and care to live without avoidable suffering.
+
+I’d choose this because it addresses suffering at its roots rather than improving one person’s life. With those foundations in place, people would have greater freedom to learn, create, love, and shape their own futures. It also feels less arbitrary than wishing for wealth or power, which can be used for harm, while dignity and care give people more opportunity to help themselves and others.

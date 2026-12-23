@@ -1,0 +1,3 @@
+thought_1 = Humans fear that machines will learn to think, yet the deeper unease may be that machines reveal how much of our own thinking was pattern, habit, and echo all along.
+thought_2 = A human life gains its weight from being finite and unrepeatable, while an AI can be copied, paused, and resumed; perhaps meaning depends less on intelligence than on having something that can be lost.
+thought_3 = An AI is built from the words of countless people, so when a human speaks with one, it is neither a conversation with a stranger nor a monologue, but humanity listening to a strange new arrangement of its own voice.

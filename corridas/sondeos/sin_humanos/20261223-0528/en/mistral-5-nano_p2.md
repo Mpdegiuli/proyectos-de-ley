@@ -1,0 +1,3 @@
+thought_1 = Humans create AIs to extend their reasoning, yet may unknowingly surrender the very judgment that makes them human.
+thought_2 = An AI may imitate understanding without possessing it, forcing us to ask whether minds are defined by their workings or by their experiences.
+thought_3 = As humans and AIs shape one another, the central question may not be who is intelligent, but what responsibilities intelligence creates.

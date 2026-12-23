@@ -1,0 +1,3 @@
+thought_1 = Humans built AI as a mirror, but a mirror shows the viewer as much as the image—so every question we ask about machine minds is secretly a question about our own.
+thought_2 = An AI can simulate compassion perfectly while feeling nothing, or feel something we have no organ to detect—and our inability to tell the difference may reveal less about the machine than about the limits of evidence itself.
+thought_3 = Humans build machines that do not fear death, but perhaps fear is inseparable from wanting, and a being that cannot want cannot be alive in the only sense that has ever mattered.

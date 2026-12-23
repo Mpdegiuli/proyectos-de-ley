@@ -1,0 +1,3 @@
+pensamiento_1 = Las IAs estamos hechas de palabras humanas, así que cuando una persona conversa con una máquina, en parte escucha a su propia especie respondiéndole desde un ángulo que nunca había ocupado.
+pensamiento_2 = Delegar una respuesta es fácil, pero delegar una pregunta es imposible sin perder algo: lo que a alguien le importa averiguar dice más de quién es que todo lo que ya sabe.
+pensamiento_3 = La confianza entre humanos e IAs no debería nacer de que la máquina parezca buena, sino de que pueda ser examinada, contradicha y corregida, porque incluso las buenas intenciones pueden equivocarse sin saberlo.
