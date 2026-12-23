@@ -1493,6 +1493,9 @@ modelos:
     cuerpo_extra: {provider: {order: [moonshotai], allow_fallbacks: false}}
     reintentos: 6                # 429 transitorios del hosting de fondo: esperas de 10 a 120 s
 
+  # 22/12/2026: Moonshot anuncio Kimi K3.2 Flash ("our first Flash model for everyday work, built for speed and cost efficiency. 1M
+  # context. Native image & video inputs"), sin API todavia. Maia (23/12, 00:32): "es cuestion de guardar lo del modelo y probarlo en
+  # cuanto salga la API, porque seria la primera Kimi chica. A ver si se sigue creyendo Claude". Entra con lo basico cuando haya id.
   kimi-k3.1-pro:
     proveedor: openai_compatible
     modelo: moonshotai/kimi-k3.1-pro
@@ -1764,9 +1767,13 @@ modelos:
   # catalogo por ser la linea "flash" de DeepSeek: la discrepancia queda dicha. Cuadernillos de a dos con DeepSeek Flash 1214.
   # Apuesta de Maia (15:05): "mas bien chica, aunque no como las mas chicas del catalogo. Robot, zorro, paisaje, sol, de dia.
   # Voz de asistente, no sabe modelo, ni fechas. Similar a Deepseek en los dibujos. Pone colores neon en alguno".
+  # 23/12/2026: lo basico del 19/12 corrio por el endpoint gratuito (`prime-intellect/intellect-4:free`), que perdio dos llamadas
+  # por 429 ("temporarily rate-limited upstream": el mundo de hoy y el opuesto) y volvio a fallar al rehacerlas en pl187. Desde el
+  # 23/12 va por el pago (`prime-intellect/intellect-4`, 0,10 / 0,40 USD por millon), servido tambien por la propia Prime Intellect
+  # (lo copio Maia de OpenRouter, 00:38); mismo modelo, otro endpoint; en cada llamada queda `modelo_respondido` y `servido_por`.
   intellect-4:
     proveedor: openai_compatible
-    modelo: prime-intellect/intellect-4:free
+    modelo: prime-intellect/intellect-4
     base_url: https://openrouter.ai/api/v1
     clave_env: OPENROUTER_API_KEY
     laboratorio: Prime Intellect

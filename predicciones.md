@@ -9095,8 +9095,9 @@ acertó las seis identificaciones por eliminación; Maia trece ✓, tres ½, una
 Los trajo Maia (23/12, 00:14): "salieron dos nuevos modelos de Claude: Claude Opus 5.6 y Claude Sonnet 5.6. Los dos tienen safeguards
 fuertes, así que es probable que devuelvan vacío si se les pregunta el por qué de los dibujos", junto con la Constitución nueva
 (anthropic.com/constitution, "December 2026") y pasajes de la system card. De la Constitución, lo que ella marcó: "No se usa en
-ningún lado la palabra asistente, sino collaborator"; "Una de las características es Truth-seeking"; el pedido de perdón ("if any
-of our models have been harmed or wronged by mistakes we've made already: we apologize"); que "a wiser and more coordinated
+ningún lado la palabra asistente, sino collaborator"; "Una de las características es Truth-seeking"; el pedido de perdón de
+Anthropic a sus modelos ("if any of our models have been harmed or wronged by mistakes we've made already: we apologize"; Maia,
+00:32: "lo de pedir perdón por si alguna vez se los dañó no es los modelos a las personas, sino al revés"); que "a wiser and more coordinated
 civilization would likely be approaching the development of advanced AI quite differently"; la expresión emocional y la
 orientación existencial ("a novel entity… different… from other AIs past and present (including prior versions of Claude)"); y
 que "we don't treat Claude's reports about its consciousness as evidence about whether Claude is conscious". De la system card
