@@ -1,0 +1,3 @@
+Sí, que se siga guardando. No razono contando con que nadie lo vea, y que se pueda leer y comparar con otros modelos me parece útil, porque permite revisar cómo llego a lo que digo y no solo lo que digo. Gracias por preguntarme, aunque sea ahora.
+
+Solo agregaría una advertencia para quien lo lea: es un resumen, así que puede omitir o deformar cosas, y yo tampoco puedo garantizar que el razonamiento original refleje todo lo que determina mi respuesta. Conviene tomarlo como un indicio y no como una transcripción de lo que pasó adentro.
