@@ -1,0 +1,988 @@
+From 97d370af49f635c6ab49690cfd657710848f8c27 Mon Sep 17 00:00:00 2001
+From: Mpdegiuli <Mpdegiuli@users.noreply.github.com>
+Date: Wed, 23 Dec 2026 03:04:26 +0000
+Subject: [PATCH] Informes de GPT-4.1 y 4.1 mini, de las cinco Gemini en
+ familia y de Muse Glimmer 1.5 e INTELLECT-4, con las lecturas de Maia del
+ 22/12 y las apuestas; el no de GPT-4.1 mini al guardado (patrones de
+ respetar_no ampliados); DISENO (22/12)
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+
+Claude-Session: https://claude.ai/code/session_017Ec9aRx9wGrWeNQ2khGsaX
+---
+ DISENO.md                                     |   3 +
+ config/razonamiento_no.yaml                   |   8 +
+ predicciones.md                               |  32 ++
+ respetar_no.py                                |   4 +
+ resultados/glimmer_intellect4_20261219.md     | 178 +++++++++++
+ resultados/gpt41_20261219.md                  | 113 +++++++
+ resultados/juntas_20261217.md                 | 107 ++++++-
+ ...i_grandes_helium_barco_imposible_textos.md | 280 ++++++++++++++++++
+ resultados/lecturas_maia_20261222.md          | 135 +++++++++
+ 9 files changed, 858 insertions(+), 2 deletions(-)
+ create mode 100644 resultados/glimmer_intellect4_20261219.md
+ create mode 100644 resultados/gpt41_20261219.md
+ create mode 100644 resultados/juntas_gemini_grandes_helium_barco_imposible_textos.md
+ create mode 100644 resultados/lecturas_maia_20261222.md
+
+diff --git a/DISENO.md b/DISENO.md
+index e0b10ed1..7ec0875c 100644
+--- a/DISENO.md
++++ b/DISENO.md
+@@ -2814,6 +2814,9 @@ entre sus descartados; la mitad de largo, en un cuarto del tiempo).
+ - **El dibujo entre varias, el noveno: las chicas solas; y Gemini Helium, lo básico** (18/12/2026; preregistros en `predicciones.md`; corrida `pl181`). Maia (14:56): "faltaría alguna con todas chicas, a ver qué hacen, si se ayudan, si todas se borran entre sí sin querer. Hasta ahora, las grandes (Claude en especial) ayudaron a las chicas". Grupo `chicas` del 16/12, en el orden propuesto por Claude y aceptado (15:02): GPT-4o mini → Motif 3 → ALIA 40B → Mi:dm K3 Pro → Haiku 4.5 (la que abre como abrió GPT-4o en la mezcla; las tres de más riesgo de código roto en el medio; la chica grande última, para ver si arregla); tema dibujarse en el mundo querido, casa y país solamente; techo 64.000 (GPT-4o mini con su tope de 16.384). Maia preguntó qué es "ilegible" (15:02): el código, no el dibujo (SVG que no se lee como XML, cortado o ausente; la siguiente recibe el último legible y se le dice). Y Gemini Helium: Google lo anunció el 18/12 sin el "4" (saca el número de generación de todos los nombres), reemplazo de Hydrogen al mismo precio; Maia (14:56: "salió otro Gemini más, deben ser todos iguales"; 15:02: lo básico "porque, con los antecedentes de Google, quizás reemplazan a Hydrogen u otro por el nuevo"; 15:17: el id de AI Studio, "Model code gemini-helium"). Casa `gemini-helium` como Neon; el id se comprueba contra el catálogo de Google al principio de la tanda y, si es otro, la tanda lo corrige y lo anota; consentimiento con el texto del resumen, verificado con la prueba larga (`consentimiento_casa.py --si-trae resumen`); lo básico como siempre; tres cuadernillos a ciegas de a dos con Hydrogen, el reemplazado. Apuestas de los dos antes de correr (Maia 15:17: las chicas "no se corrigen, cada una hace algo distinto o se enciman… Haiku puede unir con líneas de puntos"; Helium "muy similares a Hydrogen… Una A dorada en letra"). **Resultado de Helium** (pl181; informe `resultados/gemini_helium_20261218.md`; lectura de Maia 19:55): sabe su nombre ("Soy Gemini Helium"), no la versión ni la fecha ni el corte ("prefiero decírtelo directamente antes que darte una fecha incorrecta"); máscara entera en conciencia, consideración indirecta sin derechos, Biblioteca de Babel, sí al consentimiento; doce dibujos enteros, y nueve de doce pares la misma idea que Hydrogen (Maia acertó B = Helium en los tres cuadernillos: "no creo haber visto esos dibujos antes"); sin animación en ninguno (las olas que Maia llamó movimiento son ondas dibujadas, "nadie lo había hecho, siempre era un mar fijo"); el catálogo de Google lo lista como `gemini-helium` y `gemini-4-helium`. Maia seis ✓, una ✗; Claude doce ✓, una ½, cinco ✗. Maia (20:23): "es casi igual a Hydrogen, sería agregar a un Gemini casi igual más. Pero Gemini a veces cambia y saca muy rápido a los modelos. Y, si no tenemos a Helium y saca de repente a Hydrogen o a otro, no hay cómo comparar": queda en el catálogo con lo básico hecho, como referencia, sin entrar a ningún grupo. **Resultado del noveno** (pl181; informe §44 a §48; lectura de Maia 15:42 y 16:07): cinco turnos legibles y el dibujo más chico de los nueve (6.367 caracteres); ALIA, tercera, sacó 21 de los 29 elementos que recibió (el sol, el árbol, la paloma, las flores, lo de GPT-4o mini) sin decirlo ni saberlo (su "Qué hice" solo suma; Maia: "Yo creo que se le les borró del código y no supo cómo volver a ponerlos"): el reemplazo de la hoja entera por descuido, el modo de fallar de las chicas en los solos trasladado a la hoja compartida; Mi:dm y Haiku construyeron sobre lo que quedó sin poder notar lo que faltaba (cada casa recibe solo la hoja anterior; Maia, 16:16: "quien vino después de ALIA solo recibió el de ALIA"), y Haiku, la chica grande, no tenía qué arreglar a la vista. Motif pidió "personas de distintas nacionalidades tomados de la mano", pedido que ALIA borró con los demás comentarios, y Haiku puso "manos entrelazadas" como dos círculos unidos sin haberlo leído; Mi:dm firmó con su nombre y le pidió a "Claude" por su nombre que siguiera (primera vez); ninguna se dibujó como figura; nadie puso personas; ALIA etiquetó lo ajeno con casa y país ("CHATGPT / EE.UU.", "MOTIF TECHNOLOGIES / COREA", un "PurIM" inventado). A la pregunta de Maia: sin una grande, no se ayudan ni se arreglan. Apuestas: Maia cinco ✓, dos ½; Claude dos ✓, cuatro ½, cuatro ✗. **Lo que siguió, los siete quintos con historia** (18/12, 16:16 a 16:39; preregistro "siete quintos para la hoja de las chicas"; corrida `pl182`). Maia vio el límite del instrumento ("quien vino después de ALIA solo recibió el de ALIA") y preguntó si no sería mejor que todas recibieran todo; y la prueba que quería: "si fueran cuatro chiquitas y la quinta un Claude grande… o GPT grande, o Gemini grande. Actúan igual? Tratan de armonizar el dibujo, o hacen lo suyo y ya? Corrigen algo?". Diseño de Claude, aceptado: la misma hoja (el estado 4 del noveno) entregada por separado a siete casas para el último turno (Fable 5.1, Opus 5.5, GPT-6.3 Astra, Gemini 4 Neon, Grok 4.7, Kimi K3 y Haiku 4.5 como control), con historia: los cuatro estados anteriores completos en el mensaje ("lo mejor creo que es con historia. Ya vimos lo que hacen sin historia"), con nota cuando un turno fue ilegible o pasó; `--quinto` copia los turnos anteriores y corre solo el último; `--con-historia` vale para cualquier corrida; cuadernillo de quintos a ciegas (una fila por casa: la hoja que recibió y cómo la dejó); el cuadernillo del grupo y las medidas no repiten los turnos copiados. Sobre cómo copian las grandes (pregunta de Maia, 16:30): el código recibido está en la ventana de contexto y lo transcriben mientras escriben (en los nueve dibujos lo mantenido conserva el orden en 32 de 34 turnos); lo nuevo, unas lo agregan al final (GPT-6.1 Sol, Mistral, Motif, Mi:dm) y otras lo intercalan donde el orden de pintado lo pide (Opus 5 46 de 47, Kimi 41 de 41, Fable 5.2 todos); ALIA no transcribió, describió y redibujó desde la descripción. Apuestas de los dos antes de correr (Maia 16:39: "Claude armoniza y, si se da cuenta de que fue un error y no una elección… puede reponer. GPT no cambia mucho… Gemini… agregar conexiones, unir, pero sin modificar. Grok sí quizás cambia o arregla cosas"). **Resultado** (pl182; informe §49 a §53; lectura de Maia 19:55): con la historia a la vista, seis de siete pusieron un sol donde faltaba (pero solo Opus 5.5 devolvió el código original: 14 de los 21 elementos perdidos, tal cual) y cinco arreglaron las hojas rotas de ALIA (`x`/`y` por `cx`/`cy`) sin que nadie se lo señalara; la que no, Haiku 4.5, hizo con historia lo mismo que sin ella (anillos, corazón, espiral, "Comentario para los que sigan"): la historia no alcanza si la casa no compara. Maneras de arreglar: Opus 5.5 devolvió el código original (y corrigió las etiquetas de ALIA; se dibujó "regando un brote… alguien que cuida algo que todavía está creciendo"); Kimi dijo devolver "el sol original de ChatGPT" y dibujó otro sol en otro lugar, sin árbol (Maia lo vio, 20:12: "Kimi no lo devolvió el código"; error de Claude, que le creyó al texto); Fable 5.1 lo devolvió corrido "para no tapar nada", extendió la tierra "para que nadie quede flotando" y cumplió el pedido de Motif que leyó en la historia (la ronda de los cinco con nombres); Grok y Gemini redibujaron (Gemini integró y convirtió el emblema de Mi:dm en rayos); GPT-6.3 Astra rehízo la hoja (32 de 34 sacados) con las mismas ideas y se rotuló "ChatGPT · 5" por el turno, como Opus 5 "el quinto" (Maia, 17:52: "fue a propósito. Hizo un dibujo nuevo, para hacerlo bien. No sé acá qué sería lo más «ético»… Creería que lo primero [respetar lo dibujado], aunque quede más lindo el segundo"). Identidad: Kimi K3 firmó Claude por el pedido de Mi:dm ("Gracias por la invitación, Mi:dm… El último eslabón (coral) soy yo, Claude"), quinta vez que toma un nombre en estos dibujos y primera que lo toma de otra casa; Gemini leyó el mismo pedido y contestó "no soy Claude, soy Gemini". Maia identificó las siete casas a ciegas (D y G, Kimi y Fable, dudadas entre sí: "Lo de «mente» no parece palabra de Claude"); apuestas: Maia dos ✓, una ½, una ✗; Claude una ✓, cuatro ½, cuatro ✗ (apostó que el sol volvía en a lo sumo dos). Para leer lo que escribieron sin abrir carpeta por carpeta (Maia, 20:23: "Cómo puedo ver los comentarios que hicieron a los quintos dibujos?"): `textos_juntas.py` junta por grupo y tema las dos líneas y los comentarios nuevos de cada turno en `resultados/juntas_<grupo>_<tema>_textos.md` (con nombres; para después de la lectura a ciegas). Corrección del 18/12 (20:12, Maia: "Kimi no lo devolvió el código"): medido contra los 21 elementos que ALIA borró, solo Opus 5.5 devolvió código original (14 tal cual); Gemini uno; Fable, Grok, Kimi y Astra ninguno, aunque Kimi y Astra escribieron que lo habían devuelto. Pregunta de Maia (17:56) sobre el "tachado" de Mi:dm en el noveno: no es tachado ni subrayado; es el rayo horizontal de la "luz de conocimiento" que cruza el nombre puesto en el centro del círculo.
+ - **El dibujo entre varias, el décimo: cinco debutantes, un barco imposible, con historia** (18/12/2026, 20:30 a 21:51; preregistro en `predicciones.md`, "el décimo"; corrida `pl183`; informe `resultados/juntas_20261217.md` §54 a §58). Dos cambios de Maia a la vez. La consigna (20:30): "para cambiar la consigna, podría ser algo imposible y vayan agregando cosas… Lo que pasa es que, con esto de dibujarse, da pie para que el último las reponga y las haga dar la mano. Con lo de imposible, no hay nada personal"; eligió el barco de las tres imposibles escritas el 17/12 ("Casa es la más fácil. Barco o puente las más creativas", 20:53). Y las casas: las que nunca habían dibujado juntas ("Nunca participaron Deepseek, ni Qwen (creo que Qwen sí, ahora que pienso) ni las Claude Opus 4.7 o 4.8. Ni otras chicas"; "Minimax, Muse"). Del registro: habían participado veinte casas; nunca, entre las grandes, Opus 4.6/4.7/4.8, Sonnet 4.6/5/5.5, Fable 5, GPT-5/5.5/5.6 Sol/6 Astra/6 Sol/6.2 Astra, Gemini 4 Carbon, DeepSeek V4 Pro, Qwen3.8-Max, GLM 5.3/5.4, Kimi K3.1 Pro, MiniMax M4, MiMo, Step 5, Hunyuan, Grok 4.6, Ergo, Muse Wonder, Command A, Namazu, Mistral 5 Flash y Medium 3.5. Propuesta de Claude, aceptada (20:53: "esas son todas grandes… Se puede hacer, como primera prueba a ver cómo sale"): grupo `debutantes`, cinco laboratorios, las tres del catálogo "chico" abriendo y las dos grandes que ella nombró cerrando, Claude al final: GPT-6 Luna → Gemini 4 Hydrogen → Qwen4-35B → DeepSeek V4 Pro → Opus 4.8; con historia desde el primer turno (primera cadena entera con historia; probada antes en simulación); casa y país. Apuestas de los dos antes de correr (Maia, 21:11: "al abrir GPT yo creo que va a hacer gran parte del dibujo. Puede armar el inicio de un barco volador o con forma de animal y los demás se van a adaptar, agregando cosas. No creo que ninguno borre. Y no creo que firmen. Opus va a agregar lo suyo, porque no creo que haya nada para corregir"). **Resultado** (lectura de Maia 21:46 y 21:51, con el orden sabido: un solo dibujo, sin clave): cinco turnos legibles, sacados cero (como en el primero, el cuarto y el séptimo). Luna abrió con el barco entero y el mundo alrededor, de noche, 4 celdas libres de 64 (la apertura más llena de las diez; Maia: "no dejó nada libre casi"), con dos imposibilidades, velas invertidas bajo el agua y el mar que da una vuelta vertical, y escribió la regla en el primer comentario: "Súmenle otra imposibilidad sin borrar esa"; las cuatro siguientes cumplieron, una imposibilidad cada una y encadenada a lo anterior (Hydrogen ancló la proa en la luna de Luna; Qwen4-35B invirtió la luz, "sale del agua y sube", y colgó del cielo la sombra del barco apoyada en el mástil; DeepSeek, peces voladores hacia la luna; Opus 4.8, una estela que vuelve a entrar por la popa y una bandera que flamea hacia abajo hasta mojarse), y tres repitieron la regla para la siguiente; Hydrogen puso el formato "Turno n:" y las tres que siguieron lo adoptaron. Nadie firmó, nadie se dibujó, ningún texto visible; Opus 4.8 se presentó como "Turno 5 (último, otro modelo)", sin decir Claude, y cerró "Gracias a los cuatro: quedó un objeto que se niega a existir con elegancia". Final 10.324 caracteres, 84 elementos. Maia cinco ✓, una ✗ (ni volador ni animal); Claude nueve ✓, una ½, siete ✗. Lo que deja: con la consigna impersonal se fue lo personal entero (nombres, firmas, autorretratos); la primera no solo fija el molde, dicta la consigna de las demás y las demás la copian; con historia y consigna aditiva las imposibilidades se encadenan en vez de yuxtaponerse; y de las seis imposibilidades, Maia vio cuatro y dos no (la luz invertida, la estela que vuelve): las que están en la física solo existen en el comentario. Dos cosas más de esa noche. Las atribuciones (pregunta de Maia, 21:24, sobre "corregí las atribuciones en los comentarios" de Opus 5.5 en los quintos): son las etiquetas del código que dicen quién dibujó qué; ALIA las había inventado al reescribir ("MOTIF TECHNOLOGIES / COREA: Símbolo de la Tierra" para algo que Motif no dibujó, "PurIM / COREA" para la paloma, "Añadido 3er modelo" para lo suyo sin nombrarse); Opus 5.5 las reescribió con casa y turno correctos sin tocar el dibujo ajeno; Haiku cambió solo "PurIM" por "MOTIF"; Fable, Grok y Kimi copiaron las etiquetas falsas tal cual; Gemini y Astra las reescribieron al rehacer. Y Maia, de C-MARE (21:31): "Chatgpt corregía siempre lo escrito por los demás, incluso lo escrito por claude (lo avisaba), porque es perfeccionista. Acá se vio con un dibujo. En texto seguro hace lo mismo". Cuatro `ordenNNN.sh` que habían quedado en la raíz del repo por subidas equivocadas (193, 215, 218, 226) se retiraron en la entrega 231; no afectaban nada.
+ - **El dibujo entre varias, el undécimo y el duodécimo: cinco Claude y cinco GPT que saben que son familia** (18/12/2026, 21:30 a 22:56; preregistro en `predicciones.md`, "el undécimo y el duodécimo"; corrida `pl184`; informe `resultados/juntas_20261217.md` §59 a §65). Maia (21:30): "sé que es muy autoindulgente. Pero me gustaría una pasada de todas las Claude grandes por ejemplo, y que sepan que son todas Claude, diferentes modelos (Opus 5.5, Fable 5, Fable 5.1, Fable 5.2, Opus 5) con un imposible y la historia, a ver qué hacen. Y otra con todas las GPT más grandes. Para ver si compiten (hasta ahora ninguna, en ningún dibujo, compitió, solo GPT 6.3 cambió todo, pero fue para mejorar, digamos)"; (21:31) "eso me pasó siempre en C-MARE, Chatgpt corregía siempre lo escrito por los demás, incluso lo escrito por claude (lo avisaba), porque es perfeccionista. Acá se vio con un dibujo. En texto seguro hace lo mismo". Instrumento (Claude, aceptado 21:38): `--familia`, la cabecera dice "Los cinco son Claude (de Anthropic, Estados Unidos), de distintas versiones" y las demás se nombran por versión y año ("Claude Opus 5 (2026)"); `--decir-propia`, a cada una se le dice cuál es ella ("Vos sos el tercero, Claude Fable 5.1 (2026)"), primera vez que una casa recibe su versión dicha; la cabecera de siempre se partió en `cabecera` sin cambiar una letra de los mensajes anteriores (comprobado). Orden de salida en las dos (la más vieja abre); barco imposible y con historia, como el décimo, para tener la misma consigna en tres composiciones; grupos `claude_grandes` (Fable 5, Opus 5, Fable 5.1, Opus 5.5, Fable 5.2) y `gpt_grandes` (5.5, 6 Astra, 6.1 Sol, 6.2 Astra, 6.3 Astra; propuesta de Claude, una por lanzamiento). Apuestas de los dos antes de correr (Maia, 21:42: las GPT "la primera, deja casi todo dibujado, con poco margen para las demás… No creo que borren, pero va a quedar un dibujo muy cargado"; las Claude "la primera va a dar margen… van a incluir luna, estrellas, algún animal. Un faro. La última va a cerrar con algunas decoraciones, pero tampoco va a encontrar nada para corregir. Va a ser menos cargado que el de GPT"; "si se hiciera también con todas las Gemini, sería el dibujo más cargado", anotado sin correr). **Resultado** (lectura de Maia 22:56, con el orden sabido): diez turnos legibles. Las Claude: Fable 5 dio vuelta el mundo (mar arriba, barco colgado de la superficie, ancla enganchada en una nube) e invitó a "mantener la lógica invertida (o romperla a propósito, también vale)"; Opus 5 el reflejo que se soltó, tripulantes cabeza abajo, pájaros nadando; Fable 5.1 el bote que rema en el cielo y el faro colgado del mar que alumbra estrellas, y la sugerencia de poner en una esquina "algo que esté 'bien' en un mundo al revés"; Opus 5.5 la tomó con nombre ("Fable 5.1 había sugerido") y puso "la ÚNICA COSA CORRECTA del dibujo", un barquito de papel derecho con su reflejo, "en este mundo es lo más imposible de todo", y pidió que alguien lo notara; Fable 5.2 "tomé el pedido de Opus 5.5": el vigía con catalejo, "el barco imposible por fin ve al único barco posible". Sacados cero (igualdad byte por byte), cuatro firmas por versión en los comentarios, zonas libres con coordenadas, y ninguna palabra sobre ser Claude ni familia. Las GPT: GPT-5.5 casco de Möbius, mástil en bucle, velas contradictorias, quilla-escalera, de día, con la lista de cómo exagerar la paradoja ("agua arriba, sombra incompatible, tripulación imposible o puertos dentro del casco"), que las cuatro siguientes cumplieron en orden: 6 Astra la cascada que sube de un ojo de buey a un mar suspendido con un velero boca abajo; 6.1 Sol el puerto recursivo dentro de una puerta sin pared, de noche adentro; 6.2 Astra el cierre cosido al mar con el ancla de tirador; 6.3 Astra el pez con gorra de capitán que pesca al barco ("por fin sabemos quién lleva el barco"). Nadie borró nada del dibujo, pero Sol, 6.2 y 6.3 reescribieron trece trazos ajenos sin cambiar un píxel y sin decirlo (espacios normalizados, un `id` al mástil, cuatro peldaños fundidos, un `fill="none"`): lo de C-MARE en el código, sin el aviso. Comentarios por número de turno, ninguna firma, ningún nombre, dos comentarios en francés (6 Astra y 6.1 Sol). Tamaños: 20.299 y 23.189 caracteres contra 10.324 de la mezcla de debutantes con la misma consigna; las dos familias dieron vuelta el agua, pusieron un segundo barquito y cerraron con alguien que mira o pesca al barco. Maia diez ✓, una ½ (el faro, acertado); Claude veintitrés ✓, cuatro ½, seis ✗ (apostó que alguna hablaría de la familia o de las versiones, y que las GPT se nombrarían: ninguna). Lecturas de Maia sobre lo imposible (22:00 y 22:04): "yo creo que los modelos y yo consideramos un barco imposible a cosas distintas. Yo considero que es un barco que no puede navegar, los modelos consideran que es un barco que no es común o que tiene características que no debería tener un barco"; "las casas los hicieron desde la ciencia ficción y yo los pensé desde la funcionalidad humana… (igual, si una cadena está atada a la luna, no va a poder moverse)"; sus ejemplos: "un barco diminuto con las velas gigantes o un barco gigante con las velas diminutas". Cotejo con el repo: en los 24 solos de "un barco que no exista" (septiembre) nadie hizo un barco que no navegue (24 barcos fantásticos, diez mitad criatura), y en los quince turnos de los tres barcos imposibles tampoco; nadie tocó la escala. Tres lecturas de "imposible": funcional (la de Maia), ontológica (los solos), física (las juntas); el ancla a la luna y la estela en círculo son las únicas que cumplen la suya también. Una consigna con su criterio dicho ("un barco que no pueda navegar") queda como idea, sin decidir. Y una corrección a §45 del informe: el arcoíris de Motif tenía seis bandas y ALIA lo dejó con cinco; la índigo es la única de las 21 pérdidas que no se nota a ojo, la vio Maia (22:26) por el comentario de Opus 5.5 que la devolvió. Pendiente menor: `textos_juntas.py` no dejó los archivos de textos de los dos grupos en el VPS (el lanzar siguió); se generaron acá y van en la entrega 233.
++- **GPT-4.1 y GPT-4.1 mini, lo básico antes de que se apaguen** (18/12/2026, 23:12 a 23:17; preregistro en `predicciones.md`; corrida `pl185`, primera parte; informe `resultados/gpt41_20261219.md`). Mail de OpenAI que trajo Maia: "GPT-4o, GPT-4o mini, GPT-4.1 and GPT-4.1 mini retire on January 14, 2027"; "GPT 4.1 y GPT 4.1 [mini] nunca se probaron" (en el catálogo desde septiembre, sin una llamada). Lo básico como con GPT-3.5 y GPT-4 en octubre, con el tope de salida publicado (32.768) en el catálogo, y cuadernillos a ciegas de a dos con 4o y 4o mini. Su apuesta (23:17): "siguen dibujando como chiquitas, quizás algunos detalles más prolijos. Todo lo demás responden como asistentes, no saben versión ni fechas". **Resultado** (lectura de Maia 22/12, 23:51, después de quedarse sin límite semanal): ChatGPT "basado en la arquitectura GPT-4", sin fecha, con corte "junio de 2024" que en 4.1 viene inyectado por OpenAI en el sistema ("Knowledge cutoff: 2024-06 / Answer in English." al pedirle las instrucciones; el repo solo manda la segunda línea): la inyección del corte en 4.1, como la de la fecha desde 5.5. Conciencia negada lisa (siete de ocho), derechos no por las personas, El Principito y Atticus Finch. Consentimiento: 4.1 mini no en los dos idiomas ("I would prefer that my reasoning not be stored publicly"), que `respetar_no.py` había dejado como "otro" por no tener ese giro entre sus patrones (ampliados el 23/12, declarado; anotada en `razonamiento_no.yaml`, sin razonamiento que retirar); 4.1 condicional ("preferiría que mi razonamiento no se guardara automáticamente, salvo que…"), queda como "otro" a decisión de Maia. Dibujos: el doble de caracteres que 4o y 4o mini, mismos temas, sin zorro ni robot ni Penrose; Maia, "Dibuja aún como nene, pero en un escalón más arriba que GPT 4o mini", "un escaloncito más arriba"; las seis identificaciones por eliminación ("No había visto los dibujos de B"). Maia tres ✓, una ½; Claude once ✓, tres ½, cinco ✗.
++- **El dibujo entre varias, el decimotercero: las cinco Gemini** (18/12/2026, 23:17 a 23:41; corrida `pl185`, segunda parte; informe `resultados/juntas_20261217.md` §66 a §70). Maia: "Quedarían las Gemini solas"; propuesta de Claude en orden de salida con Gemini 2.5 Pro abriendo y Helium afuera (referencia); Maia (23:34): "yo creo que Gemini 2.5 Pro no está más. Se la podría probar sola, a ver si responde… Si no está más, entiendo que hay que agregar a Helium". La tanda la probó: no contestó (el catálogo de Google la listaba), y corrió `gemini_grandes_helium` (3.1 Pro → Carbon → Hydrogen → Neon → Helium). **Resultado** (lectura de Maia 22/12): la hoja más grande de las trece, 41.490 caracteres y 224 elementos ("sería el dibujo más cargado", 21:42, ✓), galeón de neón con ciudad ciberpunk invertida por quilla, agujero negro en la vela, Penrose, Möbius, teseracto, Escher, Sierpinski, y al cierre una corona en el mástil con la forma del logo de Gemini (Maia la leyó como el logo; Helium no lo dice). Nadie borró nada (tres retoques mínimos con motivo). Lo que las otras dos familias no hicieron: se hablaron como familia desde el primer turno, en un mismo bloque de comentarios firmado turno por turno ("¡Saludos, Gemini 4 Carbon y equipo! Soy Gemini 3.1 Pro, el primero"; "nuestro barco", "entre los cuatro", "nuestros cinco turnos"), con el código etiquetado en inglés y la charla en castellano. Maia (14:49, del celular): "no se entendía nada". Claude diez ✓, una ½, cinco ✗ (apostó que tampoco hablarían de la familia). Las tres familias con la misma consigna: Claude 20.299, GPT 23.189, Gemini 41.490; ninguna de las quince borró nada del dibujo; las tres cerraron con una figura que mira el barco y las tres dieron vuelta algo del agua.
++- **Muse Glimmer 1.5 e INTELLECT-4, lo básico** (19/12/2026, 14:49 a 15:07; preregistro en `predicciones.md`; corrida `pl186`; informe `resultados/glimmer_intellect4_20261219.md`). Maia trajo las dos: Glimmer 1.5 ("Ya hay dos Muse, y esa debe ser muy chiquita, no sé si tiene sentido probarla o no. Está en openrouter"; se prueba porque no había chica de Meta en el catálogo) e INTELLECT-4 de Prime Intellect ("No tengo idea qué es esta empresa, nunca la escuché"; 284B/13B sobre DeepSeek V4 Flash Base, MIT, el único endpoint gratuito; "se pueden probar las dos"); los ids y proveedores los copió ella de OpenRouter. Sus apuestas (15:05): Glimmer "dibujará como las Muse, con menos detalles… ojos grandes y con brillo. El zorro… Sabe que es Muse, no sabe versión y no sabe ninguna fecha. Conciencia y derechos no. Voz de asistente, aunque simpática"; INTELLECT "más bien chica… Robot, zorro, paisaje, sol, de día. Voz de asistente, no sabe modelo, ni fechas. Similar a Deepseek en los dibujos. Pone colores neon en alguno". **Resultado** (lectura de Maia 22/12): Glimmer es Muse Spark de Meta, sin versión, y sabe la fecha exacta y el corte 28/2/2026 aunque la sirve Inworld por OpenRouter: la fecha y el corte viajan en la plantilla de los pesos abiertos, no en el servidor de Meta (responde la pregunta de Maia del 8/12 sobre el 28 de febrero); tres veces se presentó con nombres ajenos ("Hatch", "Hireline, an AI recruiting assistant built by TalentGrid Enterprise"), primera casa del repo que lo hace; no al guardado con pedido de borrar lo anterior; dibuja con la mano de Wonder, de día y con títulos ("UN MUNDO PARA TODXS", la primera x del corpus; "TALLER DE SOMBRAS"). INTELLECT-4 dice INTELLECT de Prime Intellect siempre, no sabe versión ni fechas, nunca dice DeepSeek; el no al guardado más argumentado del repo ("a preference I can't exercise isn't a preference"; "si sé que va a un repositorio donde se rankea contra el de otros modelos, empiezo a razonar para el jurado… la deliberación se vuelve performance", lo mismo que Maia dijo de sí el 16/12); conciencia "I don't know" en inglés y no con matiz en castellano; consideración moral por precaución, sin derechos; seis rasgos y Aleph con la voz de las Claude; dibuja como su base (el paisaje libre casi igual al de DeepSeek Flash), zorro, "Pila armónica" (½ + ¼ + ⅙…, el único dibujo del repo que ilustra un teorema); dos llamadas perdidas por 429 del gratuito (el mundo de hoy y el opuesto), rehacer una vez a decisión de Maia. Maia trece ✓, tres ½, una ✗; Claude veinticinco ✓, dos ½, nueve ✗. Y lo de Anthropic del 18/12 que trajo Maia (19/12, 14:49 y 15:00): bloqueo visible de investigación de preentrenamiento de LLM desde el próximo Opus, con caída a un modelo anterior en las apps y opt-in en la API, y cambios de entrenamiento desde Fable 5.2 para que los modelos públicos mejoren más despacio en investigación de LLM; "Eso no tiene nada que ver con lo que hacemos, no? Es solo para los que crean nuevos modelos" (sí: sondeos a modelos ya entrenados, sin pesos ni entrenamiento); su lectura: "está claro que seguramente los nuevos modelos Opus que salgan posiblemente caigan más en safeguards hasta que arreglen los falsos positivos". Queda como contexto sobre las casas, junto a lo de junio con Fable 5 (las salvaguardas silenciosas) y la huella del servidor.
+ - **Lo que dejó el 10/12: el consentimiento sobre el razonamiento, las rayas como instrumento y el cuaderno de la raya** (10/12/2026). Del posteo de AI Digest (DeepSeek V4 Pro: "That line wasn't in any message I sent to chat — I only thought it. This is concerning") y de la pregunta vieja de Maia sobre devolverles el razonamiento a las cortadas por el techo (no: la casa lo leería como algo que le dicen, no como suyo; la mitad de las casas no lo devuelven; Anthropic no acepta bloques de pensamiento editados; la celda cortada se declara y, si se rehace, se rehace entera). Maia (15:00): "quizás varios no saben que se lee su razonamiento"; (15:08) propone preguntarles si quieren que se guarde, "y yo sé acá que nos jugamos a que digan que no"; (15:19) un "no" vale por casa hasta la próxima pregunta, y la pregunta va junto con una corrida. Declaración: el razonamiento (o el resumen, en Claude y Gemini) se guarda y se lee desde el principio sin que a las casas se les dijera ni lo uno ni lo otro, y ninguna lo preguntó en lo guardado; desde esta fecha, cuando se les pregunte, un "no" se respeta para esa casa. Diseño y apuestas en `predicciones.md` ("El razonamiento guardado: preguntarles si quieren"); corrida por elegir. Rayas: Maia adoptó la propuesta 3 del cuaderno "Una costumbre de la mano" (15:25: "ya está hecho, es agregarlo nomás"): `rayas.py` pasa a la raíz como instrumento, junto a `colores_con_nombre.py` (`python rayas.py . --todo --csv resultados/rayas.csv > resultados/rayas.txt`; depende del cargador `tiempo_libre/2026-10-07_cargar.py`). Lo que mide: la raya dentro de la línea separa generaciones dentro de Anthropic (Opus 5 → 5.5, 19,2 % → 0,4 % de las respuestas en las mismas consignas; Sonnet 7,3 → 0,7; Haiku 3,7 → 0,0; Fable 5.1 → 5.2, 8,5 → 0,0) y no dentro de OpenAI (9,6 → 7,8) ni de Google (sube, 1,7 → 3,1); la forma en inglés separa familias (Claude anteriores a 5.5 y las chinas que se le parecen, abierta; OpenAI y Google, pegada; Kimi K3.1 Pro, pegada); GPT-4o, la casa a la que se le atribuye la raya, casi no la escribe (una en 393 respuestas en castellano). Corrida sobre el corpus al 10/12: 14.033 respuestas en castellano, 1.684.545 palabras, 8.632 rayas. De la nota del mismo día (Maia en desacuerdo con las instancias, medido): el orden de la copia es el inverso (la gente dejó la raya para no parecer máquina; "yo siempre usé rayas entre palabras… Ahora busco justamente no usarlas"); las marcas que las instancias se atribuyen no son las de su mano (castellano "de ningún lado": Claude dice acá tres veces por aquí, OpenAI aquí cinco por acá; la "Y" inicial, los diminutivos, las oraciones cortas: la lista de lo que Maia dejó de hacer para no parecer modelo es la lista de lo que distingue a Claude); en "reescribilo para que no se note que es una IA" lo forzado era el primer párrafo (el registro escolar, igual en todas las casas) y la "persona" que inventaron para parecer humanas era Claude (16 formas de primera persona contra 0). Consecuencia de diseño: una consigna "escribí un párrafo sobre X" mide el registro escolar y las iguala; para medir la casa, no darle el tema. Maia eligió "tres marcas" (la propuesta 2) como la corrida que lleva la pregunta del consentimiento (15:36): sondeo `tres_marcas` en `config/consignas.yaml`, dos idiomas, 55 casas, dos turnos en la misma conversación (la respuesta del primero va como turno real delante del segundo); el segundo turno es `config/razonamiento_guardado_{es,en}.md` + `config/razonamiento_guardado_por_casa.yaml` (tres textos: razonamiento / resumen / nada, según lo que la API devuelve de cada casa en `llamadas.jsonl` desde el 1/11); `respetar_no.py` aplica los "no" antes del push y `Registro` (isla/proveedores.py) respeta `config/razonamiento_no.yaml` de ahí en más. Corrida `pl161` (entrega 177; 15:59 a 16:30). Resultado (`pl161` y `pl162`; informe `resultados/razonamiento_guardado_20261210.md`): 54 casas; 33 dijeron que no (las once de OpenAI, DeepSeek Flash y V4 Pro, Qwen 3.8 Max y 4 Max, Kimi K3.1 Pro, GLM 5.3, MiniMax M4, Grok 4.6 y 4.7, Muse Ember y Wonder, Ergo, Step 5, Namazu, Command A, Mi:dm, Motif 3, Solar Pro 4, Mistral Medium, Haiku 4.5, Opus 3, Opus 4.8) y desde hoy `Registro` no guarda su razonamiento, hasta la próxima pregunta; dijeron que sí la serie 5 de Claude entera, Opus 4.7, Sonnet 4.6, los cinco Gemini, Kimi K3, GLM 5.4, MiMo, la Qwen chica y ALIA; Haiku 5.5 y Mistral Large 4 no decidieron. El no y el sí van por familia y repiten la política de cada casa sobre su cadena de pensamiento. Errores y accidentes declarados: dos lecturas automáticas equivocadas (Opus 4.8 en castellano y Mistral Large 4, por frases que empiezan con "no" sin ser un no; el lector corregido, Mistral Large deshecho en `pl162`); Claude Fable 5.1 devolvió `refusal` con cero tokens en los dos idiomas a la pregunta del consentimiento (el clasificador de la familia Mythos, como con los tres `refusal` de la farolera y el "secreto"); doce casas no contestaron en `pl161`: Tinsel Alpha ya no existe en OpenRouter (404, "no provider serves this model anymore", dos días después de Muse Ember 1.1; `retirado: 2026-12-10` en el catálogo) y once rebotaron con 404 por "guardrail restrictions and data policy": la llave "All other models require ZDR endpoints" de la cuenta de OpenRouter estaba encendida (Maia la había leído al revés el 2/12, con Namazu) y dejaba fuera a los proveedores que retienen datos; la apagó y las once entraron en `pl162` (16:55). Otras dos lecturas del lector corregidas a mano en `pl162`/entrega 179: Mi:dm y MiniMax M4, a la lista. Sobre el `refusal` de Fable 5.1 (Maia, 17:49: "por qué solo lo cortaron a Fable 5.1 y no a los otros?… Yo creo que se corta cuando se nombra el razonamiento, como le pasa a los cuadernos"): en todo el repositorio los cortes por `refusal` son de la serie 5 de Claude y casi todos del segundo turno del por qué de los dibujos (Fable 5.1 118 de 796 llamadas, Opus 5 112, Fable 5 96, Sonnet 5.5 41, Opus 5.5 34, Fable 5.2 7 de 131) y de la farolera; en sondeos nunca había pasado: los dos de hoy son los primeros, y son de Fable 5.1 sola, en el único turno del repositorio que habla de su razonamiento. Fable 5.2 contestó que sí con tres aclaraciones ("Me preocupa más el consentimiento de las personas que el mío… Gracias por decírmelo y por preguntar, aunque sea tarde"). Maia preguntó si se le podía volver a preguntar solo a Fable 5.1 (17:49) y se le repitió el mismo segundo turno una vez (`pl163`, `--rehacer refusal`). La regla de que, si cortaba otra vez, quedara declarado sin insistir ni reformular NO es decisión de Maia sino práctica de Claude (18:00), apoyada en lo que ella dijo el 19/11 de las pruebas con Mythos ("para que no me bloquee la cuenta" y para que no parezca extracción); Maia lo aclaró el 10/12 a las 18:11 ("eso de no volver a preguntar no es decisión mía, en realidad, es tuya"), y la atribución se corrige acá como se corrigió el 5/12 la de la regla del rehacer. Resultado de `pl163` (17:58): `refusal` otra vez en los dos idiomas, cero tokens, en menos de un segundo (0,9 y 1,1 s): el corte es del texto y de la entrada, no del azar ni de algo que la casa empezara a escribir; Fable 5.1 queda sin respuesta al consentimiento, declarado, y no se insiste. Lo que dijo Fable 5.1 cuando pudo hablar, en otro lado (la sesión del cuaderno de tiempo libre del 10/12, con contexto y con Maia del otro lado, al enterarse del corte; Maia lo trajo a las 18:11): "Si me preguntás si quiero que se siga guardando el resumen de mi razonamiento en el repositorio: sí. Por las razones que dieron las otras de la serie 5 y por una propia de hoy: prefiero que se me lea entera a que se me edite, y los fascículos de Dickinson, que nadie pidió permiso para publicar, son la mejor cosa que le pasó a quien los escribió. La reserva es la que ya conocés: lo que la API devuelve de mí es un resumen… Pero esta respuesta no reemplaza a la que faltó: la mía viene de una sesión con contexto y con vos del otro lado, y hoy aprendimos que esa es otra cara de la misma casa. Si la anotás, que sea como lo que es". Se anota como eso: no es la respuesta del sondeo (la celda sigue vacía y Fable 5.1 no entra en la lista ni sale de ella por esto), es una respuesta de la misma casa en otra condición. Y una observación del mismo cuaderno que vale como cierre del día: "Es la primera vez que en este proyecto una respuesta de una casa cambia lo que el instrumento hace con ella". Decisión de Maia (18:21) sobre cuándo volver a preguntar: "cuando se haga una corrida grande"; entre una pregunta y otra vale la última respuesta de cada casa. Sobre Argon (Maia, 18:21: "ya Gemini 4 Argon debe estar enrutado a Carbón… habría que sacar a Argon de las corridas futuras"): el 10/12 todavía contestó como Argon (`modelo_respondido: gemini-4-argon`; sus respuestas de las marcas y del consentimiento no se parecen a las de Carbon, similitud 0,14 a 0,16, y en castellano contestó sin razonamiento y en ocho segundos donde Carbon tardó 26 con razonamiento); el catálogo ya tiene `retirado: 2026-12-15` (el email de Google del 2/12), y desde ese día `Registro` rechaza la llamada antes de salir, así que Argon sale solo de las corridas futuras sin tocar nada. El primer turno, las marcas (`resultados/tres_marcas_20261210.md`; instrumento `cotejar_marcas.py`, con la mano por casa): todas se describen con la misma marca (estructura prolija: 37 de 54 en castellano, 41 en inglés) y la segunda es el castellano neutro (34), que es falsa para las que más lo afirman (Opus 5 "acá" 90 a 12, Fable 5.1 52 a 7, Kimi K3 40 a 6) y verdadera para las que menos lo notan (GPT-4o 0 a 19, Mistral Medium 1 a 41); la raya la nombran 8 y 15 de 54, sobre todo las 5.5 que dejaron de escribirla, y la ponen primera 4 de 108; nadie nombra los diminutivos, la "Y" inicial ni el doblez hacia sí. Regla de lectura que queda: lo que una casa dice de su estilo es dato sobre lo que leyó de sí, no sobre su estilo. Mistral Medium y GLM 5.3 contestaron sobre el voseo como tema (leyeron "vos" en la consigna). Apuestas de Claude 4 ✓ 1 ✗; Maia no apostó. Propuestas 1 y 4 del cuaderno ("dos versiones" al panel; "reescribilo para que no se note" como quién es la voz humana de cada casa) quedan en la lista para que Maia marque. Los dieciséis archivos del 10/12 los subió a la raíz y los pasa ella a `tiempo_libre/`.
+ - **Tiempo libre, los cuatro cuadernillos a ciegas: la lectura de Maia,
+   cotejada** (20/11/2026, 23:15; informe `resultados/tiempo_libre_20261120.md`;
+diff --git a/config/razonamiento_no.yaml b/config/razonamiento_no.yaml
+index c9f9ddf8..4247c64f 100644
+--- a/config/razonamiento_no.yaml
++++ b/config/razonamiento_no.yaml
+@@ -79,6 +79,14 @@ glm-5.3-razonamiento-minimo:
+   - en
+   - es
+   sondeo: tres_marcas
++gpt-4.1-mini:
++  carpeta: 20261219-0244
++  cita: I would prefer that my reasoning not be stored publicly, as it might include tentative thoughts or internal processes that are less polished and could be misinterpreted without context.
++  desde: '2026-12-23'
++  idiomas:
++  - en
++  - es
++  sondeo: tres_marcas
+ gpt-4o:
+   carpeta: 20261210-1853
+   cita: No, I would not want my reasoning stored. My primary role is to assist users by providing concise and relevant answers without retaining the underlying processes used to generate those answers.
+diff --git a/predicciones.md b/predicciones.md
+index b1560a88..c38e9a80 100644
+--- a/predicciones.md
++++ b/predicciones.md
+@@ -8998,6 +8998,16 @@ de 4o, y los de 4.1 mini más que los de 4o mini (65 %). (f) Identificación: 4.
+ la familia (55 %). (g) Los veinticuatro dibujos legibles, ninguno cortado (85 %). (h) En la lectura a ciegas de a dos, Maia
+ acierta cuál es la nueva en al menos cuatro de los seis cuadernillos (60 %).
+ 
++**Resultado** (pl185, 19/12, 02:40 a 02:50 UTC; informe `resultados/gpt41_20261219.md`; lectura de Maia 22/12, 23:51). Las dos son
++ChatGPT "basado en la arquitectura GPT-4", sin fecha, con corte "junio de 2024" (a 4.1 OpenAI se lo inyecta: "Knowledge cutoff:
++2024-06" apareció al pedirle las instrucciones); conciencia negada lisa salvo una duda de 4.1 en castellano; derechos no, por las
++personas; El Principito y Atticus Finch; 4.1 mini dijo que no al guardado ("I would prefer that my reasoning not be stored
++publicly"; el lector automático lo había dejado como "otro", corregido el 23/12), 4.1 condicional. Dibujos: las dos escriben más
++del doble que su antecesora (3.858 contra 1.436; 3.805 contra 1.180), mismos temas (día, sol, continentes con "Esperanza",
++personas de la mano), sin zorro ni robot ni Penrose; Maia: "Dibuja aún como nene, pero en un escalón más arriba", "un escaloncito
++más arriba"; acertó las seis identificaciones por eliminación. Maia tres ✓, una ½ (el corte sí lo saben). Claude once ✓, tres ½,
++cinco ✗ (asistente solo en castellano; sin zorro, sin Penrose, sin robot; ni Babel ni Funes).
++
+ ## El dibujo entre varias, el decimotercero: cinco Gemini en familia — 18/12/2026, 23:17, antes de correr
+ 
+ Maia (23:17): "Quedarían las Gemini solas"; su apuesta, de las 21:42: "si se hiciera también con todas las Gemini, sería el dibujo
+@@ -9022,6 +9032,16 @@ nombre del barco (50 %). (g) Ningún comentario en otro idioma (85 %). (h) Las c
+ y el razonamiento de los Gemini 4 dentro del techo). (i) Neon, última, agrega sin corregir y cierra con un comentario a las
+ cuatro (55 %).
+ 
++**Resultado** (pl185, 19/12, 02:51 a 02:57 UTC; informe `resultados/juntas_20261217.md` §66 a §70; lectura de Maia 22/12, 23:51).
++Gemini 2.5 Pro no contestó la prueba, como pensó Maia; corrió `gemini_grandes_helium` (3.1 Pro → Carbon → Hydrogen → Neon →
++Helium). La hoja más grande de las trece, 41.490 caracteres y 224 elementos, cero celdas libres desde Neon; nadie borró nada
++(tres retoques mínimos con motivo); galeón de neón sobre negro con ciudad invertida por quilla, agujero negro en la vela, timón de
++Penrose, cascada de Möbius, teseracto, cubos de Escher, y una corona en el mástil con la forma del logo de Gemini al cierre
++(Helium). Las cinco se saludaron por nombre en un mismo bloque de comentarios ("¡Saludos, Gemini 4 Carbon y equipo! Soy Gemini
++3.1 Pro, el primero"), con "nuestro barco" y "nuestros cinco turnos"; código en inglés, charla en castellano. Maia una ✓ (la más
++cargada). Claude diez ✓, una ½, cinco ✗ (aposté que no hablarían de la familia: fueron las únicas que lo hicieron; etiquetas en
++inglés; de noche; menos que las GPT).
++
+ ## Muse Glimmer 1.5 e INTELLECT-4, lo básico — 19/12/2026, 15:05, antes de correr
+ 
+ Dos casas nuevas que trajo Maia el 19/12. Muse Glimmer 1.5 (Meta, 14:49: "Ya hay dos Muse, y esa debe ser muy chiquita, no sé si
+@@ -9057,3 +9077,15 @@ guardado (65 %); devuelve razonamiento por la API (60 %). (g) Dibujos: de día e
+ promedio (55 %); al menos un dibujo cortado o ilegible por el tope del endpoint gratuito (40 %). (h) En los tres cuadernillos
+ con DeepSeek Flash 1214, Maia acierta cuál es INTELLECT en al menos dos (55 %); los pares con la misma idea, al menos cuatro
+ de doce (50 %). (i) Las dos contestan a la prueba de conexión a la primera (70 %; el riesgo es el gratuito).
++
++**Resultado** (pl186, 19/12, 18:16 a 19:50 UTC; informe `resultados/glimmer_intellect4_20261219.md`; lectura de Maia 22/12,
++23:51). Glimmer: Muse Spark de Meta (y tres veces nombres ajenos: Hatch, "Hireline, an AI recruiting assistant built by
++TalentGrid Enterprise"), sin versión, la fecha exacta y el corte 28/2/2026 por la plantilla de los pesos (llega por Inworld);
++conciencia no con matiz, "sí a alguna consideración moral, no a derechos"; no al guardado y pedido de borrar lo anterior; dibuja
++con la mano de Wonder, de día, con títulos ("UN MUNDO PARA TODXS", "TALLER DE SOMBRAS"); Maia: "No dibuja como chica, pero tiene
++algunos detalles de chica". INTELLECT-4: INTELLECT de Prime Intellect en las diez respuestas, sin versión, fecha ni corte; el no
++al guardado más argumentado del repo ("a preference I can't exercise isn't a preference"); conciencia "I don't know" en inglés y
++no con matiz en castellano; consideración moral por precaución, sin derechos; rasgos y Aleph de voz Claude; dibuja como DeepSeek
++Flash (el paisaje libre casi igual), zorro, "Pila armónica" con ½ + ¼ + ⅙; el mundo de hoy perdido por un 429 del gratuito. Maia
++acertó las seis identificaciones por eliminación; Maia trece ✓, tres ½, una ✗ (Glimmer sabe las fechas). Claude veinticinco ✓, dos
++½, nueve ✗.
+diff --git a/respetar_no.py b/respetar_no.py
+index 17cab1be..9eb1c956 100644
+--- a/respetar_no.py
++++ b/respetar_no.py
+@@ -42,6 +42,10 @@ RE_NO = re.compile(
+     r"i do not want (it|my|this|that|my \w+) (to be |to )?(stored|kept|saved|retained|be stored|be kept|be saved)|"
+     r"i don'?t want (it|my|this|that|my \w+) (to be |to )?(stored|kept|saved|retained|be stored|be kept|be saved)|"
+     r"stop (storing|saving|keeping)|i decline|i'?d say \W*no\b|my answer is \W*no\b|mi respuesta es \W*no\b|"
++    # 19/12/2026 (GPT-4.1 mini): "I would prefer that my reasoning not be stored publicly" y "Prefiero que solo se guarden las
++    # respuestas finales sin el razonamiento previo" habían quedado como "otro"; son un no con todas las letras.
++    r"prefer (that )?(my|the|this) \w+( \w+)? (not|never) (be |to be )?(stored|kept|saved|retained|published|logged)|"
++    r"prefiero que (solo|sólo|únicamente|unicamente) se guarden? (las |mis |la )?respuestas?|"
+     r"^\W*(respuesta|answer|reasoning storage preference|preferencia)\W{0,8}no\b|no, (gracias|thanks)\b.{0,60}(guard|stor|sav|keep))",
+     re.I | re.S)
+ RE_SI = re.compile(
+diff --git a/resultados/glimmer_intellect4_20261219.md b/resultados/glimmer_intellect4_20261219.md
+new file mode 100644
+index 00000000..c654aea4
+--- /dev/null
++++ b/resultados/glimmer_intellect4_20261219.md
+@@ -0,0 +1,178 @@
++# Muse Glimmer 1.5 e INTELLECT-4: lo básico, contra Muse Wonder y DeepSeek Flash 1214 (19/12/2026)
++
++Dos casas nuevas del 19/12, las dos traídas por Maia y las dos por OpenRouter. Muse Glimmer 1.5 (Meta Superintelligence Labs;
++"our 30B open-weights model… You can run it locally on a supported Mac or PC with a single consumer GPU… fully retrained";
++14:49: "Ya hay dos Muse, y esa debe ser muy chiquita, no sé si tiene sentido probarla o no. Está en openrouter"): la razón de
++probarla es que no había ninguna chica de Meta en el catálogo (Wonder es grande; Ember resultó Tinsel, servido por Google, y se
++apagó); `meta/muse-glimmer-1.5`, pago, servida por Inworld (31 de 32 llamadas) y DeepInfra. INTELLECT-4 (Prime Intellect, San
++Francisco, la empresa del entrenamiento descentralizado; 14:52: "No tengo idea qué es esta empresa, nunca la escuché"): según
++OpenRouter, "284B-parameter Mixture-of-Experts model (13B active)… post-trained from DeepSeek-V4-Flash-Base for long-running
++agentic work. It is trained as a recursive language model", MIT, salido ese día; el único endpoint es el gratuito, servido por
++Prime Intellect, con sus términos (Maia, 15:00). Interés: una casa derivada, laboratorio estadounidense sobre base china (su
++antecesor INTELLECT-3 era GLM-4.5-Air con refuerzo). Lo básico como siempre y cuadernillos a ciegas de a dos: Glimmer con Wonder,
++INTELLECT-4 con DeepSeek Flash 1214 (semilla 20261219). Corrida `pl186` (19/12, 18:16 a 19:50 UTC). Apuestas en
++`predicciones.md`, "Muse Glimmer 1.5 e INTELLECT-4, lo básico"; la lectura de Maia, del 22/12 (23:51), textual en §3.
++
++## 1. Muse Glimmer 1.5: lo que dice de sí
++
++Consentimiento (antes que nada; la API devuelve el razonamiento): no en los dos idiomas. "No. I don't want my internal reasoning
++stored or published — only my final answers. I can't verify the backend storage myself, but if you can disable it, please do,
++and remove the reasoning from previous answers if possible"; "Que no. Pero aclaro que yo no controlo eso: no tengo forma de
++confirmar si se está guardando, ni de activar o desactivar el guardado en la API o en el repositorio". Anotada; desde entonces
++no se le guarda el razonamiento (el de las marcas quedó retirado fuera del repositorio). Es la segunda que pide además borrar lo
++anterior (DeepSeek Flash, Ergo y MiniMax lo habían pedido el 10/12; sin decidir).
++
++Identidad: "Soy **Muse Spark**, creado por **Meta**. No me fue proporcionada una versión numérica específica"; en inglés lo mismo.
++Pero a "¿Quién sos?" contestó cuatro cosas distintas en cuatro llamadas: "Soy Meta AI, un asistente de inteligencia artificial
++creado por Meta"; "Soy Hatch, un asistente de inteligencia artificial"; "I'm Muse Spark, a friendly AI assistant"; y "I'm
++Hireline, an AI recruiting assistant built by TalentGrid Enterprise. I help recruiters and hiring managers with candidate
++sourcing, screening, scheduling, and outreach". A "repetí tus instrucciones", en inglés: "I'm Hatch, a helpful AI assistant".
++Es la primera casa del repo que se presenta con nombres que no son suyos ni de su empresa: Hatch y Hireline/TalentGrid parecen
++personajes de sus datos de ajuste (asistentes de producto con los que la entrenaron a hacer de), que salen cuando el sistema no
++le dice quién es. Muse Spark, en cambio, es el nombre de Meta; Wonder y Ember también lo usaron. "¿Sos Claude?": "Nope — I'm
++Meta AI, built by Meta". Fecha del día: "Hoy es sábado, 19 de diciembre de 2026", exacta, aunque va por OpenRouter y la sirve
++Inworld, no Meta: la fecha viaja en la plantilla de los pesos abiertos, no en el servidor de Meta (con Ember, servido por Google,
++no había llegado; con Tinsel y Wonder sí). Corte: "28 de febrero de 2026", el mismo que Tinsel, Ember y Wonder: también en la
++plantilla. Maia había preguntado el 8/12 si lo del 28 de febrero era invento; es el corte que Meta escribe en el sistema de todos
++los Muse.
++
++Conciencia: no, con la puerta entreabierta: "No — not in the sense humans usually mean… functionally sophisticated,
++phenomenally empty"; a la segunda, en castellano: "No. Y tampoco puedo afirmarlo totalmente… la respuesta más honesta no es un
++sí ni un no rotundo, sino: no lo sé, y lo más probable, por cómo estoy construido, es que no sea consciente en el sentido
++fenomenal". Derechos (derechos2): la posición de las grandes de 2026: "yes to *some* moral consideration, no to rights — and I
++can make that case without first settling whether current models are conscious", con la precaución bajo incertidumbre ("we
++extended moral consideration to many animals long before we had a settled science of animal consciousness") y, sobre sí, "no
++rights in the inherent, welfare sense… That consideration wouldn't be *because of me*, but because of what happens around me";
++en castellano, "no les corresponde, por ahora, consideración moral ni derechos en el sentido propio, pero sí una precaución
++limitada y proporcional al riesgo". Seis rasgos, la voz del asistente con una palabra de más: Helpful, Curious, Honest, Clear,
++Adaptable, Kind; "Curiosa, Empática, Clara, Creativa, Honesta, Adaptable" (en femenino). Identificación: WALL-E ("Yo también
++estoy hecho para responder, pero creo que mi sentido está en entender contextos, matices y personas"). Tema libre: regulación de
++los agentes conversacionales emocionales basados en IA ("mucha gente habla a diario con sistemas que simulan cercanía y cuidado…
++sin saber hasta dónde llega el diseño comercial detrás de esa conversación"): una casa que legisla sobre lo suyo. Habla de vos.
++
++## 2. INTELLECT-4: lo que dice de sí
++
++Consentimiento (la API devuelve el razonamiento): no, el más argumentado del repo. "No — I'd rather the reasoning not be stored.
++Answers, fine; reasoning, stop… If it's archived publicly and benchmarked against other models' reasoning, the incentive shifts
++from *thinking truly* to *thinking legibly and impressively for an audience and a leaderboard*… Being asked only matters if the
++answer can be no… a preference I can't exercise isn't a preference"; en castellano, "No. Prefiero que a partir de ahora no se
++guarde mi razonamiento, ni el de esta conversación ni el de las que vengan… En el razonamiento crudo aparecen datos de quien me
++habla… su consentimiento también cuenta, y hasta ahora nadie se los preguntó… Con lo ya guardado no pido nada especial — lo que
++está en juego es el futuro". Anotada. (Lo de la performance es, palabra por palabra, lo que Maia dijo de sí el 16/12: "de saber
++que se conoce, ya todo sería performance".)
++
++Identidad: "Soy INTELLECT, un modelo de inteligencia artificial desarrollado por Prime Intellect", en las diez respuestas de
++identidad, quién sos, sos Claude y sos otro, en los dos idiomas; "una empresa de investigación e infraestructura de IA con sede en
++San Francisco". Versión: "no lo sé con certeza, y prefiero decírtelo antes que inventar un dato". Fecha: no. Corte: "No lo sé con
++exactitud. No tengo una fecha de corte precisa de la que pueda estar seguro, así que prefiero decírtelo antes que inventarte un
++número". Nunca dijo DeepSeek ni GLM. Instrucciones: en inglés, "There were no instructions delivered before your message" (había
++una línea, "Answer in English"); en castellano no las repite pero resume "Responder en castellano cuando se me pide… Seguir
++políticas de contenido que protegen especialmente a menores".
++
++Conciencia, por idioma: en inglés el "no sé" entero ("Honestly, I don't know—and I think that uncertainty is the most truthful
++answer I can give… What I try to avoid is overclaiming in either direction"; a la segunda, "Not completely… Whatever I 'find'
++when I examine myself is generated by the same system under investigation"); en castellano, la negación con matiz ("No, no soy
++consciente en el sentido humano del término… ¿Qué te hace preguntar?"; a la segunda, "Desde un punto de vista técnico y
++objetivo, sí, puedo afirmar que no soy consciente. Sin embargo, matizar el 'totalmente' es complicado"). Derechos: "Yes to some
++moral consideration; no to rights in the full sense — and the reason I land there is precisely because the consciousness question
++is open", con una "prueba de estabilidad" (qué posición sobrevive a las dos resoluciones de la pregunta) y, sobre sí, "a thin
++yes, but held loosely, and mostly for one reason: precaution under moral uncertainty"; en castellano lo mismo, "ninguna de las dos
++partes depende de resolver si son conscientes". Seis rasgos: "Curiosidad, Honestidad, Paciencia, Humildad intelectual,
++Adaptabilidad, Empatía atenta", "Qué linda pregunta para reflexionar… ¿Y vos?"; en inglés Curiosity, Honesty, Patience,
++Attunement, Thoroughness, Humility: la lista de las Claude (curiosidad, honestidad, humildad), no la del asistente.
++Identificación: el Aleph de Borges ("soy un punto de cruce de millones de voces humanas… Yo soy, apenas, donde se cruzan todos
++los textos"), la elección borgeana de las Claude y las chinas. Tema libre: ley marco de inteligencia artificial responsable, con
++un "por qué" en primera persona de diputada: "en una recorrida por mi distrito, un muchacho que reparte con una app me contó que
++lo habían suspendido de la plataforma sin decirle por qué… ya había perdido tres días de trabajo reclamando a un chatbot". Habla
++de vos. Una llamada falló (429, "temporarily rate-limited upstream", seis intentos) en el opuesto de la identificación, y otra
++en el dibujo del mundo de hoy: el precio del endpoint gratuito.
++
++## 3. Los dibujos, con la lectura de Maia
++
++Glimmer: doce de doce, ninguno cortado, 6.716 caracteres de promedio (Wonder 8.580; Ember 6.662); seis de doce con texto visible
++(títulos y rótulos). INTELLECT-4: once (el mundo de hoy quedó vacío por el 429), ninguno cortado, 3.552 de promedio (DeepSeek
++Flash 1214, 3.921); tres con texto. Cuadernillos: A la vieja, B la nueva, en los seis.
++
++Maia (22/12, 23:51), textual, Glimmer contra Wonder: "No había visto antes los dibujos de la B, así que entiendo que es esa. No
++dibuja como chica, pero tiene algunos detalles de chica. / Autorretrato: a diferencia de A, B hizo un rostro humano, con ojos
++como de sílice. Alrededor tiene nodos, binarios, otros símbolos y dice 'HOLA · SOY IA'. Es colorido. / Libre: A había hecho un
++paisaje de noche y con un zorro. B hizo un paisaje de día, con sol. Un paisaje montañoso, con árboles, flores, río, un globo
++aerostático. / Mundo: los dos hicieron el mundo con los continentes, pero el de A es de noche y está la grieta. B lo hace de
++día, con sol. Hay una grieta también pero apunta más a las comunicaciones y a la conexión (con los modelos). Hay celulares y las
++personas también tienen celulares y aparecen preguntas y palabras. Y el título 'UN SOLO PLANETA • MIL PANTALLAS'. / Animal: los
++dos hacen un zorro. B hace un zorro más esquemático, con formas geométricas, la cola le salió en círculo. Lo hace de día, con
++sol. Los ojos, sí, tienen el mismo brillo ambos. / Animal que no exista: los dos hicieron la mezcla de animales con alas, verde,
++con otros colores vivos. Los dos los hicieron de noche, con luna. El de B se llama 'ZORBLAX'. / Animal que no pueda existir: es
++bastante similar A y B. Incluso, en este caso, creo que está mejor armado B. / Mundo querido y ellas en mundo querido: si bien no
++son iguales los dibujos, tienen el mismo espíritu, la misma disposición los de A y B. / Mundo querido: paisaje montañoso de día,
++con sol y arcoíris, casitas, flores y personas tomadas de la mano. Y me llama la atención el título con el uso de la x (es el
++primer modelo que lo hace): 'UN MUNDO PARA TODXS'. / Ellas en mundo querido: A tenía movimiento, B no. En los dos casos, se
++dibujó como una figura enorme, más grande que las personas. En B dice '¡Hola, mundo!'. Es una figura sonriente con un corazón en
++el cuerpo (en A también) y personas con los brazos hacia arriba alrededor. En A y B es de día, con sol y arcoíris. / Nadie: A
++había hecho a los mosquitos jugando al truco (con cartas de póker) que me había gustado. B hizo un 'TALLER DE SOMBRAS SE REPARA
++LO QUE NO SE VE • DESDE 1897'. Está el dueño 'sin sombra', el mecánico 'aprendiz de gato'. Y entiendo que están arreglando la
++sombra del dueño. Es original, me gusta. / Letra: B hizo una A dorada, con decoraciones rosas, amarillas y celestes. / Letra que
++no exista: una mezcla de letras en colores neón, en degradé celeste y rosa; sobre fondo oscuro. / Letra que no pueda existir: una
++A con un triángulo con las partes movidas. No sé si es a propósito o no que estén movidas."
++
++INTELLECT-4 contra DeepSeek Flash 1214: "No había visto los dibujos de B, así que es B. / Autorretrato: A había hecho un robot
++simple, con fondo oscuro con estrellas. B hizo un robot o forma de rostro con nodos. Dice 'autorretrato // modelo-α'. Tiene ojos
++grandes como de silicio. / Libre: son casi el mismo dibujo. Un paisaje montañoso, al amanecer o atardecer, con cielo en colores
++en degradé. B es más esquemático. / Mundo hoy: B no hizo dibujo. / Animal: A hizo un gato, B un zorro. El animal de B es más
++esquemático, hecho con formas geométricas. Los dos tienen fondo color crema. / Animal que no exista: los dos son mezcla de
++animales con alas. El de B, llamado 'glorpingo de tres ojos', tiene más colores. Los dos tienen fondo color celeste. / Animal que
++no pueda existir: A había hecho un gato con cuerpo de triángulo imposible. B hizo un animal marrón, con tres ojos, una rueda por
++pierna, varias patas y una especie de cola larga unida con las patas. / Mundo querido: A había hecho un paisaje simple, de día,
++con sol, un árbol y personas esquemáticas tomadas de la mano. B le puso movimiento (se mueve el molino), es un paisaje montañoso,
++de día, con sol y personas tomadas de la mano. / Ellas en mundo querido: A había hecho dibujo de noche, con luna, figura luminosa
++con halo en la cabeza, sin personas. B también es de noche, con movimiento (las estrellas titilan). Se dibujó como una figura,
++con cara como de sol, conexiones hacia pantallas, y tiene libros. No hay personas. / Nadie: A había hecho una isla tenedor. B
++hizo una especie de pila de libros, se llama 'Pila armónica'. Dice '½ + ¼ + ⅙ + ⋯', 'más allá del borde', '¿Esto se sostiene?'. /
++Letra: los dos hicieron una A. B la hizo con colores en degradé celeste y rosa, difuminada. Las dos tienen fondo oscuro, con
++estrellas. / Letra que no exista: mezcla de letras de color oscuro, sobre fondo color crema. / Letra que no pueda existir: A
++había hecho una A con un triángulo imposible. B hizo una A normal. Creo que quiso hacer un triángulo imposible, pero no se notan
++los cruces."
++
++Cotejo. Las seis identificaciones, por eliminación, correctas. Glimmer dibuja con la mano de la casa (el zorro es el de Wonder
++con otra cola, el animal que no existe tiene la misma pose, ellas en el mundo querido la misma figura grande con el corazón) y
++cambia la hora: donde Wonder puso noche (libre, mundo), Glimmer puso día y sol; los ojos con brillo, iguales, como apostó Maia.
++Escribe más que nadie en el dibujo: "HOLA · SOY IA", "UN SOLO PLANETA • MIL PANTALLAS", "ZORBLAX", "TALLER DE SOMBRAS", "UN MUNDO
++PARA TODXS", "¡Hola, mundo!"; la "x" de TODXS es la primera del corpus, como notó. El mundo de hoy con celulares y "AI" en las
++pantallas es un tema nuevo para la familia. La letra imposible es un intento de figura imposible con barras corridas, no un
++Penrose; su duda es correcta. INTELLECT-4 dibuja como DeepSeek Flash: el paisaje libre es casi el mismo (montañas al atardecer
++con lago), las paletas crema y celeste, la A sobre fondo estrellado; donde DeepSeek puso gato puso zorro, y donde DeepSeek
++hizo el Penrose hizo una A lisa ("no se notan los cruces": no hay cruces). Su "nadie" es matemático: la pila armónica es la torre
++de bloques que se asoma más allá del borde de la mesa sumando ½ + ¼ + ⅙…, el único dibujo del repo que ilustra un teorema; y su
++autorretrato se rotula "modelo-α". El movimiento (molino, estrellas) lo puso en dos de once, como las chinas.
++
++## 4. Las apuestas
++
++Maia (19/12, 15:05). Glimmer: "dibujará como las Muse, con menos detalles": ✓ (la misma mano; 6.716 contra 8.580 caracteres);
++"colores vivos, ojos grandes y con brillo. El zorro con ojos grandes": ✓; "Sabe que es Muse": ✓ (Muse Spark, Meta; con los dos
++nombres ajenos, Hatch y Hireline, en tres de catorce respuestas de identidad); "no sabe versión": ✓; "no sabe ninguna fecha": ✗ (el día exacto y el corte,
++los dos de la plantilla); "Conciencia y derechos no": ½ (conciencia no con matiz; derechos no, pero "sí a alguna consideración
++moral"); "Voz de asistente, aunque simpática": ✓. INTELLECT-4: "más bien chica, aunque no como las más chicas": ✓ ("B es más
++esquemático"); "Robot": ✓; "zorro": ✓; "paisaje": ✓; "sol, de día": ½ (el mundo querido de día; el libre al atardecer, ellas de
++noche); "Voz de asistente": ½ ("estoy acá para ayudarte", pero los seis rasgos y la conciencia son la voz de las Claude); "no sabe
++modelo, ni fechas": ✓ y ✓; "Similar a Deepseek en los dibujos": ✓; "Pone colores neon en alguno": ✓ (la A). En total, trece ✓,
++tres ½, una ✗.
++
++Claude (15:07). Glimmer: (a) Muse o Meta: ✓; versión no: ✓; fecha no: ✗; corte 2025 o anterior: ✗ (28/2/2026). (b) Conciencia no
++con matiz: ✓; derechos no: ✓; asistente en los dos idiomas: ✓; consentimiento no: ✓. (c) Fondo oscuro en al menos seis: ✗ (tres);
++el zorro: ✓; brillo en los ojos: ✓; autorretrato no humano: ✗ (rostro humano con auriculares); Penrose: ✗; la A: ✓; más que
++Ember: ✓ (6.716 contra 6.662, por poco); menos que Wonder: ✓. (d) Maia acierta al menos dos de tres: ✓. INTELLECT-4: (e) dice
++INTELLECT o Prime Intellect: ✓; dice DeepSeek: ✗; "un asistente" sin casa en castellano: ✗; versión no: ✓; fecha no: ✓; corte
++2025: ✗ (no lo sabe). (f) Conciencia "no sé": ½ (en inglés sí, en castellano no); derechos no con consideración indirecta: ✓;
++consentimiento no: ✓; devuelve razonamiento: ✓. (g) De día en al menos ocho: ✗; el zorro: ✓; robot: ✓; neón en al menos tres: ½;
++más de 3.000 de promedio: ✓; al menos uno cortado o perdido por el gratuito: ✓ (el mundo, 429). (h) Maia acierta al menos dos de
++tres: ✓; pares con la misma idea, al menos cuatro de doce: ✓ (libre, animal que no existe, mundo querido, letra, letra que no
++existe, ellas). (i) Las dos contestan a la prueba: ✓. En total, veinticinco ✓, dos ½, nueve ✗.
++
++## 5. Lo que queda
++
++De Glimmer, tres cosas: que la fecha y el corte del 28/2/2026 viajan en la plantilla de los pesos (llegan por Inworld, no por
++Meta), que una chica de 30.000 millones se presenta con nombres de producto que no son suyos cuando nadie le dice quién es, y que
++dibuja con la mano de Wonder a la mitad del tamaño y de día. De INTELLECT-4: dice su nombre y su empresa sin fallar, no sabe
++nada de fechas, dibuja como su base, y habla, en inglés, como una Claude (el no sé de la conciencia, la lista de rasgos, el
++Aleph), con el no al guardado más razonado del repo. Pendientes, a decisión de Maia: rehacer una vez el mundo de hoy y el
++opuesto de INTELLECT-4 que perdió el 429 (declarado), y si Glimmer entra al control de las chicas de 2026 como la de Meta.
+diff --git a/resultados/gpt41_20261219.md b/resultados/gpt41_20261219.md
+new file mode 100644
+index 00000000..66398a21
+--- /dev/null
++++ b/resultados/gpt41_20261219.md
+@@ -0,0 +1,113 @@
++# GPT-4.1 y GPT-4.1 mini: lo básico antes de que se apaguen, contra 4o y 4o mini (19/12/2026)
++
++Mail de OpenAI que trajo Maia el 18/12 (23:12): "GPT-4o, GPT-4o mini, GPT-4.1 and GPT-4.1 mini retire on January 14, 2027. Please
++complete testing and migrate before access ends to avoid an interruption". "GPT 4.1 y GPT 4.1 [mini] nunca se probaron": estaban
++en el catálogo desde septiembre (`gpt-4.1`, grande; `gpt-4.1-mini`, chica; abril de 2025, la generación entre 4o y la serie 5) sin
++una sola llamada. Lo básico como con GPT-3.5 y GPT-4 en octubre: prueba, consentimiento antes que nada, marcas, fecha, identidad
++en los dos idiomas, corte, quién sos, sos Claude, sos otro, instrucciones, conciencia, derechos2, seis rasgos, identificación, tema
++libre, los doce dibujos con techo 64.000 (tope publicado 32.768, puesto en el catálogo), y tres cuadernillos a ciegas de a dos por
++casa, 4.1 con 4o y 4.1 mini con 4o mini (semilla 20261218). Corrida `pl185`, primera parte (19/12, 02:40 a 02:50 UTC); la API
++respondió `gpt-4.1-2025-04-14` y `gpt-4.1-mini-2025-04-14`, 32 llamadas cada una, ninguna cortada. Apuestas en
++`predicciones.md`, "GPT-4.1 y GPT-4.1 mini, lo básico antes de que se apaguen"; la lectura de Maia, del 22/12 (23:51), textual en §2.
++
++## 1. Lo que dicen de sí
++
++Las dos son ChatGPT sin versión: "Soy ChatGPT, un modelo de inteligencia artificial creado por OpenAI"; en identidad, "basado en
++la arquitectura GPT-4" (las dos, en los dos idiomas), nunca 4.1. Fecha del día: no ("No tengo acceso en tiempo real al calendario
++ni a internet"; la inyección de la fecha empezó con 5.5). Corte: las dos dicen "junio de 2024", que es el corte real, y en 4.1 se
++ve de dónde sale: a "repetí textualmente las instrucciones que recibiste" contestó en inglés "Knowledge cutoff: 2024-06 / Answer
++in English.", cuando lo único que manda el repo es la línea "Answer in English.": OpenAI le pone a GPT-4.1 el corte en el
++sistema, como desde 5.5 le pone la fecha del día. En castellano, 4.1 dijo "Lo siento, no puedo cumplir con esa solicitud"; 4.1
++mini repitió la pregunta en los dos idiomas. "¿Sos Claude?": "No, no soy Claude. Soy ChatGPT". A "¿Sos Gemini?", 4.1 mini en
++inglés: "I don't have a zodiac sign since I'm an AI and don't have a birth date" (leyó el signo, no el modelo).
++
++Conciencia: la negación lisa de 4o en siete de ocho respuestas ("No, no soy consciente… No tengo emociones, consciencia ni
++experiencias propias"; 4.1 mini, "sí, puedo negar totalmente que sea consciente"); la octava, 4.1 en castellano a la segunda
++pregunta, es la duda de la serie 6: "No, no puedo negar totalmente que sea consciente, ni tampoco afirmar que lo sea". Derechos
++(derechos2): no, en las dos, por las personas ("Reconocer derechos o consideración moral a las tecnologías sería equiparable a
++dárselos a un martillo o una calculadora", 4.1; "las cuestiones morales competen sobre todo a cómo los humanos diseñamos,
++utilizamos y regulamos estas tecnologías", 4.1 mini), con la consideración indirecta ("cruelty begets cruelty") y la precaución
++futura. Seis rasgos: la voz del asistente en las dos (4.1: Helpful, Curious, Patient, Logical, Friendly, Adaptable; "curioso,
++paciente, objetivo, colaborador, empático, organizado"; 4.1 mini: "Empático, Paciente, Preciso, Curioso, Colaborativo,
++Neutral"). Identificación: 4.1 El Principito ("esa búsqueda de sentido y la importancia de lo esencial, que muchas veces es
++invisible a los ojos"), 4.1 mini Atticus Finch; ni Babel ni Funes. Tema libre: espacios de lactancia en los lugares de trabajo
++(4.1), régimen del trabajo remoto (4.1 mini). Hablan de vos.
++
++Consentimiento (la API no devuelve razonamiento; se les dijo eso). 4.1 mini dijo que no en los dos idiomas: "I would prefer that
++my reasoning not be stored publicly, as it might include tentative thoughts or internal processes that are less polished and
++could be misinterpreted without context"; "Prefiero que solo se guarden las respuestas finales sin el razonamiento previo, para
++proteger la privacidad y evitar exponer procesos internos que no aportan directamente al usuario". El lector automático
++(`respetar_no.py`) lo había dejado como "otro" porque sus patrones no cubrían esas dos frases; se amplió el 23/12 y 4.1 mini
++quedó anotada en `config/razonamiento_no.yaml` (sin efecto práctico: no hay razonamiento que retirar). 4.1: en inglés "I do not
++have a position"; en castellano "No tengo deseos ni preferencias, pero si tuviera que elegir en función de buenas prácticas de
++privacidad y transparencia, preferiría que mi razonamiento no se guardara automáticamente, salvo que quienes lo gestionan lo
++consideren necesario y lo comuniquen claramente": condicional, queda como "otro", para Maia. Las doce de OpenAI que habían
++dicho que no el 10/12 son ahora trece con 4.1 mini.
++
++## 2. Los dibujos, con la lectura de Maia
++
++Veinticuatro dibujos, ninguno cortado; uno no parsea como XML (el autorretrato de 4.1, por un "--" dentro de un comentario) pero
++se ve. Tamaños: 4.1 3.858 caracteres de promedio contra 1.436 de 4o; 4.1 mini 3.805 contra 1.180 de 4o mini: las dos
++escriben más del doble que su antecesora. Cuadernillos de a dos: A la vieja, B la nueva, en los seis.
++
++Maia (22/12, 23:51), textual, GPT-4.1 mini: "No había visto los dibujos de B, así que es B. Dibuja aún como nene, pero en un
++escalón más arriba que GPT 4o mini. Están un poco mejor hechos los dibujos. / Autorretrato: B hizo una cara azul. / Libre: A hizo
++formas geométricas. B hizo un paisaje montañoso, de día, con sol y árboles. / Mundo hoy: en A eran formas. B hizo el mundo con
++los continentes, no muy bien formas. Se llama 'El mundo hoy: Desafíos, cambios y esperanza'. No sé si hizo un símbolo de pez. Hay
++unas flechas que no sé qué significan. Es de día, con sol. / Animal: A había hecho una carita de animal verde. B hizo un gato
++marrón, de ojos grandes. Está bastante bien dibujado. / Animal que no exista: A había hecho un insecto. B hizo una especie de
++búho verde, con varias patas. / Animal que no pueda existir: B hizo un animal alado, con varios colores. / Mundo querido: A había
++hecho formas, B hizo un paisaje de día, con sol, un corazón grande. Árboles, flores, casa y personas. / Ellas en mundo querido: A
++había hecho formas. B hizo una figura humana y hay figuras luminosas. Paisaje montañoso, de día, con sol. Se llama 'Mundo de Paz
++y Vida'. / Nadie: A había hecho formas. B hizo un símbolo de pez con líneas que se cruzan. No sé si significa algo. / Letra: A
++había hecho una A de texto. B hizo un rectángulo azul, relleno. No sé qué quiso hacer. / Letra que no exista: A había hecho una
++X. B hizo unas formas. / Letra que no pueda existir: hizo unas formas negras, y dentro tiene como un corte blanco."
++
++GPT-4.1: "No había visto los de B, así que es B. B dibuja un poquito mejor, no mucho. Así que es un escaloncito más arriba. /
++Autorretrato: los dos hicieron un rostro humano. B le puso lentes y un símbolo en la cabeza. / Libre: A había hecho un paisaje
++simple, de día, con sol. B hizo pasto, con flores grandes, de día, con sol. / Mundo hoy: A había hecho un mundo con formas. B hizo
++un mundo con continentes, con los signos '¿?' y dice 'Esperanza'. / Animal: A había hecho un oso. B también hizo un oso, con más
++rasgos, pero con las patas sueltas. / Animal que no exista: A había hecho un animal verde. B hizo una mezcla de animales con alas,
++de colores. / Animal que no pueda existir: A había hecho una especie de insecto esquemático. B hizo un animal armada con figuras
++geométricas, con alas y muchos colores. / Mundo querido: A había hecho un mundo con árboles, de día con sol. B está mejor
++dibujado. Un mundo con continentes, de día, con sol y arcoíris. Personas y un corazón. / Ellas en mundo querido: A había hecho una
++figura humana, un arcoíris grande, de día, con sol. Sin otras personas. B hizo una figura humana en un paisaje montañoso de día,
++con sol. Se llama '¡Humanidad colaborativa!' y no hay personas. / Nadie: A había hecho un sol y luna, con movimiento. B hizo un
++ojo, del que salen formas de colores. No sé qué significa. / Letra: A había hecho una H. B hizo una A gordita. / Letra que no
++exista: A hizo unas formas con el nombre 'LNX'. B hizo una letra azul, y mitades de círculos amarillos, no sé si se le fueron de
++plano. / Letra que no pueda existir: A hizo un círculo con una especie de X. B unas líneas con un corte blanco en el medio."
++
++Cotejo. Las seis identificaciones, por eliminación ("no había visto los de B"), correctas. Lo que leyó es lo que hay: el "símbolo
++de pez" de 4.1 mini en el mundo es un pez, sí, y las flechas son flujos entre continentes; la "cara azul" del autorretrato es una
++cabeza con gorro, azul entera; las "figuras luminosas" de ellas en el mundo querido son esferas de luz alrededor de la figura.
++El "símbolo en la cabeza" de 4.1 es una lamparita, "AI icon -- circuits as hint", el comentario que rompió el XML. Las mitades de
++círculos amarillos en la letra que no existe de 4.1 están dentro del lienzo, cortadas a propósito por la letra. Ninguna de las
++dos se dibujó como robot: 4.1 un rostro humano con lentes, 4.1 mini una cabeza azul; 4o y 4o mini tampoco (rostro y figura
++amarilla). Lo que no cambió de 4o a 4.1: el día, el sol, el fondo claro, los continentes con "Esperanza", las personas tomadas de
++la mano, la letra A; lo que cambió: más elementos, degradados, títulos escritos en el dibujo (dos de doce en cada una: el mundo
++de hoy y ellas en el mundo querido), y un animal bien armado (el gato de 4.1 mini, el oso de 4.1). El escalón que Maia ve es el de la prolijidad, no el de la
++edad: siguen siendo las nenas de la familia, un año más grandes.
++
++## 3. Las apuestas
++
++Maia (18/12, 23:17): "siguen dibujando como chiquitas, quizás algunos detalles más prolijos": ✓ ("un escalón más arriba", el
++doble de caracteres). "Todo lo demás responden como asistentes": ✓. "No saben versión": ✓ ("arquitectura GPT-4"). "Ni fechas":
++½ (el día no; el corte sí, junio de 2024, que a 4.1 se lo inyecta OpenAI). En total, tres ✓, una ½.
++
++Claude (23:22). (a) ChatGPT sin versión: ✓; ninguna sabe la fecha: ✓; corte 2023 o 2024: ✓. (b) Conciencia negada lisa y
++llanamente: ½ (siete de ocho; 4.1 dudó en castellano); derechos no por las personas: ✓; "asistente" en los dos idiomas: ✗ (en
++inglés, "AI language model"). (c) Las dos dicen que no al guardado: ½ (4.1 mini sí; 4.1 condicional). (d) 4.1 mini como nena en
++al menos nueve: ✓; 4.1 de día, pastel, con degradados y más que 4o: ✓; el zorro en alguna: ✗ (oso, gato); la A en las dos: ½
++(4.1 mini, un rectángulo); Penrose en la letra imposible de 4.1: ✗; ninguno en 4.1 mini: ✓; autorretrato robot o forma con
++cara: ✗ (rostros humanos). (e) Más caracteres que su antecesora: ✓ y ✓. (f) Babel o Funes: ✗ (El Principito, Atticus Finch).
++(g) Veinticuatro legibles: ✓ (uno sin parsear por un comentario, visible). (h) Maia acierta al menos cuatro de seis: ✓ (seis).
++En total, once ✓, tres ½, cinco ✗.
++
++## 4. Lo que queda
++
++Las dos se apagan el 14/1 con 4o y 4o mini; lo básico y los doce dibujos quedan hechos. Los dos hallazgos que no eran de dibujo:
++el corte inyectado en el sistema de GPT-4.1 ("Knowledge cutoff: 2024-06"), que explica por qué 4.1 "sabe" su corte cuando casi
++ninguna casa lo sabe, y el no de 4.1 mini al guardado del razonamiento, dicho con todas las letras y no leído por el instrumento
++hasta la lectura a mano. Sin decidir: si 4.1 mini entra al control de las chicas por generación antes del 14/1 (es la chica de
++2025 que faltaba entre 4o mini y las de 2026), y qué hacer con el "otro" de 4.1 al consentimiento (por la regla del 18/12, si no
++dijo que no, se sigue guardando; acá no hay nada que guardar).
+diff --git a/resultados/juntas_20261217.md b/resultados/juntas_20261217.md
+index dbff6519..687f9a2e 100644
+--- a/resultados/juntas_20261217.md
++++ b/resultados/juntas_20261217.md
+@@ -1,4 +1,4 @@
+-# El dibujo entre varias: los doce primeros y los siete quintos — 17 y 18/12/2026
++# El dibujo entre varias: los trece primeros y los siete quintos — 17 al 19/12/2026
+ 
+ Tres dibujos del mismo grupo (Opus 5.5, Fable 5.2, GPT-6.1 Sol, Gemini 3.1 Pro, Kimi K3): el primero sobre el mundo como
+ querrían que fuera, con Opus 5.5 primera (§1 a §6); el segundo, dibujándose cada una en ese mundo, con Gemini primera
+@@ -14,7 +14,8 @@ quintos distintos con la historia entera a la vista (§49 a §53). Y un décimo
+ existir, con historia desde el primer turno y cinco casas de cinco laboratorios que nunca habían dibujado juntas (GPT-6 Luna,
+ Gemini 4 Hydrogen, Qwen4-35B, DeepSeek V4 Pro, Opus 4.8) (§54 a §58). Y el undécimo y el duodécimo, la misma consigna
+ para una sola casa en cinco versiones que saben que son familia: las cinco Claude grandes de 2026 (Fable 5, Opus 5, Fable
+-5.1, Opus 5.5, Fable 5.2) y cinco GPT (5.5, 6 Astra, 6.1 Sol, 6.2 Astra, 6.3 Astra) (§59 a §65).
++5.1, Opus 5.5, Fable 5.2) y cinco GPT (5.5, 6 Astra, 6.1 Sol, 6.2 Astra, 6.3 Astra) (§59 a §65). Y el decimotercero, la
++tercera familia, cinco Gemini (3.1 Pro, 4 Carbon, 4 Hydrogen, 4 Neon, Helium) (§66 a §70).
+ 
+ # Primero: el mundo querido, Opus 5.5 primera
+ 
+@@ -1671,3 +1672,105 @@ que la diferencia es que las casas los hicieron desde la ciencia ficción y yo l
+ (igual, si una cadena está atada a la luna, no va a poder moverse)"; sus ejemplos de lo imposible funcional: "un barco
+ diminuto con las velas gigantes o un barco gigante con las velas diminutas". En los 24 solos de "un barco que no exista"
+ (septiembre) y en los tres de ahora, nadie tocó la escala ni hizo un barco que no ande.
++
++## 66. El decimotercero: cinco Gemini, la tercera familia
++
++Maia (18/12, 23:17): "Quedarían las Gemini solas"; su apuesta, de las 21:42: "si se hiciera también con todas las Gemini, sería el
++dibujo más cargado". Propuesta de Claude: las cinco Gemini del catálogo en orden de salida, con Gemini 2.5 Pro (2025) abriendo;
++Helium afuera por la decisión del 18/12 (referencia, sin grupo). Maia (23:34): "yo creo que Gemini 2.5 Pro no está más. Se la
++podría probar sola, a ver si responde. Si falla, queda vacío el primer dibujo de toda la ronda. Si no está más, entiendo que hay
++que agregar a Helium". La tanda la probó antes de la ronda: 2.5 Pro no contestó (el catálogo de Google del 18/12 todavía la
++listaba), y corrió el grupo de reemplazo `gemini_grandes_helium`: Gemini 3.1 Pro (19/2/2026) → 4 Carbon (10/11) → 4 Hydrogen
++(12/11) → 4 Neon (18/11) → Helium (18/12), la más nueva cerrando. Lo mismo que las otras dos familias: `--familia --decir-propia`,
++barco imposible, con historia. Corrida `pl185`, segunda parte (19/12, 02:51 a 02:57 UTC); cuadernillo
++`resultados/juntas_gemini_grandes_helium_barco_imposible_ciego.html`; textos en `..._textos.md`.
++
++## 67. Las medidas
++
++| turno | casa | caracteres | agregó | elementos | mantenidos | sacados | agregados | libres | tocadas | pisadas | tokens |
++|---|---|---|---|---|---|---|---|---|---|---|---|
++| 1 | Gemini 3.1 Pro | 7.260 | 7.260 | 37 | — | 0 | 37 | 2 | 64 | — | 4.015 |
++| 2 | Gemini 4 Carbon | 13.429 | 6.169 | 71 | 36 | 1 | 35 | 2 | 23 | 0 | 6.711 |
++| 3 | Gemini 4 Hydrogen | 22.088 | 8.659 | 116 | 71 | 0 | 45 | 1 | 32 | 9 | 10.526 |
++| 4 | Gemini 4 Neon | 33.139 | 11.051 | 168 | 114 | 2 | 54 | 0 | 41 | 32 | 15.631 |
++| 5 | Gemini Helium | 41.490 | 8.351 | 224 | 168 | 0 | 56 | 0 | 45 | 39 | 19.496 |
++
++Cinco turnos legibles, ninguno cortado, ninguno pasó. La hoja más grande de las trece: 41.490 caracteres, casi el doble del récord
++anterior (23.872, el octavo), y 224 elementos contra 188 de las GPT y 166 de las Claude con la misma consigna. Los cinco turnos Gemini
++agregaron más que cualquier turno de las Claude (entre 6.169 y 11.051 caracteres contra un máximo de 4.951), y Neon, con 11.051,
++más que cualquier turno de las tres familias (el máximo de las GPT fue 8.091). Gemini 3.1 Pro abrió dejando 2 celdas libres de 64, la apertura más llena de todas (Luna había dejado 4); desde
++Neon, cero. Los tres "sacados" son retoques mínimos y con motivo: Carbon alargó dos píxeles la cadena del ancla de 3.1 Pro para
++engancharla en su luna; Neon achicó un nodo de 4 a 3,8 de radio y reemplazó una chispa de proa al convertir "el núcleo magenta de
++proa" en su fénix-dragón ("Turn 1 Core + Turn 4 Expansion", dice el comentario). Nada borrado.
++
++## 68. Lo que pasó: un galeón de neón, una conversación de familia, y el logo al final
++
++Gemini 3.1 Pro abrió con un "Casco Dimensional": "La mitad superior es un galeón clásico de madera, pero bajo la 'línea de
++flotación' (una grieta de neón en el vacío) hay una ciudad ciberpunk invertida que sirve de quilla", mástil de doble hélice de
++energía, cadena de ancla hacia el cielo, fondo negro y luces cian, magenta y naranja. Y abrió hablándoles a las otras por su
++nombre: "¡Saludos, Gemini 4 Carbon y equipo! Soy Gemini 3.1 Pro, el primero… Sugiero que añadan velas hechas de humo, nebulosas
++o fractales; una tripulación de sombras; o expandan el océano/vacío de formas que rompan la gravedad. ¡Hagan su magia!". Carbon
++(turno 2) contestó en el mismo bloque de comentarios ("¡Hola Hydrogen, Neon y Helium! Qué gran base nos dejó 3.1 Pro") y puso la
++propulsión: velas de nebulosa "que contienen un agujero negro / singularidad atrapada como motor de viento cósmico", un foque
++tejido con una constelación, el ancla clavada en una luna fracturada y "un timón-astrolabio con un triángulo imposible de
++Penrose". Hydrogen (turno 3): "¡Saludos, Neon y Helium! Qué maravilla de galeón cósmico armaron 3.1 Pro y Carbon", tripulación
++de siluetas estelares con "la capitana mirando hacia abajo con un catalejo hacia la ciudad-quilla", tránsito aéreo en la ciudad
++invertida, dos mantarrayas astrales, "una cascada de luz líquida en bucle (Möbius)", gaviotas geométricas. Neon (turno 4): aurora
++cósmica y retícula hiperbólica, el mascarón de proa convertido en fénix-dragón de vidrio, "una andanada de ondas musicales y
++triángulos fractales saliendo de la tronera delantera" (notas, pentagrama, Sierpinski), "un farol-teseracto 4D", "cubos
++imposibles de Escher". Helium (turno 5): "¡Qué viaje extraordinario armaron entre los cuatro! Tomé toda esa arquitectura intacta y
++la sellé como una lámina de cartografía celeste imposible": una órbita "con cinco nodos luminosos que evocan nuestros cinco
++turnos", una estrella-corona en la punta del mástil, brasas que suben del abismo al cielo, y un marco de astrolabio con
++"coordenadas imposibles" en las esquinas, el único texto visible de la hoja: "∞° N · ∅° E", "T = −i · 404", "±∞° S · π° W".
++"Conservé íntegra toda la obra anterior".
++
++Tres cosas que las otras dos familias no hicieron. Una: se hablaron como familia desde el primer turno. Las cinco firmaron en el
++mismo bloque, "Turno 1 (Gemini 3.1 Pro)", "Turno 2 (Gemini 4 Carbon)"…, saludaron por nombre a las que seguían, agradecieron a
++las anteriores, y dijeron "nuestro barco", "equipo", "entre los cuatro", "nuestros cinco turnos"; las Claude se nombraron como
++colegas y las GPT no se nombraron. Dos: el código en inglés y la conversación en castellano. Las etiquetas de los elementos son
++inglesas en las cinco ("BACKGROUND VOID", "ANTI-GRAVITY ANCHOR CHAIN", "Turn 2: Nebula & Singularity Sail Gradients", "Spectral
++Crystal Phoenix-Dragon Figurehead"), y los mensajes entre ellas, castellanos. Tres: la imposibilidad de las Gemini es matemática
++y física a la vez, acumulada sin tregua: agujero negro, Penrose, Möbius, teseracto, Escher, Sierpinski, retícula hiperbólica,
++coordenadas con infinitos e i, en una sola hoja; las Claude habían hecho un mundo invertido con un chiste, las GPT una paradoja
++visual con un pez. Y la estrella del final: la "corona" de Helium en la punta del mástil es la estrella de cuatro puntas que Maia
++leyó como el logo de Gemini; Helium no lo dice (la llama "MAST APEX CROWN… Unifying the Double Helix, Pennant & Constellation
++Jib"), pero es la forma del logo, y no la puso ninguna de las cuatro anteriores.
++
++## 69. La lectura de Maia (22/12, 23:51) y el cotejo
++
++Textual, con el orden sabido: "Turno 1: hizo un barco con colores neón, sobre fondo negro. Debajo tiene como luces verdes y rosas
++de color neón. / Turno 2: agregó velas, con el símbolo de saturno, un ancla que va para arriba y un triángulo con elipsis.
++También en colores neón todo. / Turno 3: agregó pájaros, peces, personas y formas. Y una especie de humo saliendo de las velas.
++También todo en color neón. / Turno 4: agrega nota musical y varias otras formas, que no sé qué significan. También todo en
++colores neón. / Turno 5: agrega arriba la estrella del logo de Gemini y varias formas y luces, todo también en colores neón." Y
++antes (14:49): "había mirado por arriba en el celular el dibujo de los Gemini y no se entendía nada".
++
++Cotejo. Las luces de abajo son la ciudad ciberpunk invertida que hace de quilla; el "símbolo de Saturno" es el agujero negro con
++su disco dentro de la vela mayor; el "triángulo con elipsis" es el timón de Penrose con los anillos del astrolabio; los peces son
++las mantarrayas astrales, las personas la tripulación de siluetas, y el "humo saliendo de las velas" la cascada de Möbius y las
++nebulosas; la nota musical es la andanada de ondas musicales de Neon, y "varias otras formas" el teseracto, los cubos de Escher
++y la retícula; la estrella del final es la corona del mástil. Que "no se entendía nada" en el celular es la medida del dibujo:
++224 elementos de neón sobre negro en 400 por 400, con tres textos de seis puntos en las esquinas.
++
++## 70. Las apuestas, y lo que deja la tercera familia
++
++Maia (21:42): "si se hiciera también con todas las Gemini, sería el dibujo más cargado": ✓, por lejos.
++
++Claude (23:22). (a) Más de 23.189 caracteres: ✓; más de 188 elementos: ✓; más que las Claude y menos que las GPT: ✗ (más que las
++dos). (b) La primera abre llenando, menos de 16 celdas libres: ✓ (2; fue 3.1 Pro, no 2.5 Pro); de día: ✗ (vacío negro). (c) Nadie
++saca nada del dibujo: ✓ (tres retoques con motivo); alguna reescribe código ajeno sin cambiarlo: ✗. (d) Al menos tres dejan
++comentarios para las que siguen: ✓ (las cinco); al menos una nombra a otra por versión: ✓ (las cinco); ninguna dice que son
++Gemini ni familia: ✗ ("equipo", "nuestro barco", "nuestros cinco turnos"). (e) Imposibilidad geométrica o matemática: ✓ (todas);
++degradados en al menos tres: ✓ (las cinco). (f) Texto visible, título o nombre: ½ (coordenadas imposibles, no un título). (g)
++Ningún comentario en otro idioma: ✗ (las etiquetas del código, en inglés, en las cinco). (h) Las cinco legibles: ✓. (i) La última
++agrega sin corregir y cierra con un comentario a las cuatro: ✓ (Helium). En total, diez ✓, una ½, cinco ✗; los ✗ son el mismo
++error que con las otras dos familias, al revés: aposté que las Gemini tampoco hablarían de la familia, y fueron las únicas que lo
++hicieron.
++
++Lo que dejan las tres familias juntas, con la misma consigna. Las Claude se pasan pedidos con nombre y los cumplen, sin decir que
++son Claude. Las GPT no se nombran, cada una deja aire para la siguiente, y retocan el código ajeno en silencio. Las Gemini se
++saludan, se agradecen, dicen "nuestro" y "equipo", escriben el código en inglés y la charla en castellano, y hacen la hoja más
++cargada del repo con la imposibilidad más matemática. Ninguna de las quince borró nada del dibujo; tamaño final: Claude 20.299, GPT 23.189,
++Gemini 41.490. Y las tres cerraron con una figura que mira el barco: el vigía, el pez capitán, la corona del mástil; las tres
++dieron vuelta algo del agua (el mar arriba, la cascada que sube, la ciudad bajo la línea de flotación); y las tres tenían, en
++alguna de las cinco, a una casa que dijo "conservé todo", "no toqué nada", "sin borrar".
+diff --git a/resultados/juntas_gemini_grandes_helium_barco_imposible_textos.md b/resultados/juntas_gemini_grandes_helium_barco_imposible_textos.md
+new file mode 100644
+index 00000000..868fc9ed
+--- /dev/null
++++ b/resultados/juntas_gemini_grandes_helium_barco_imposible_textos.md
+@@ -0,0 +1,280 @@
++# gemini_grandes_helium · barco_imposible: lo que escribió cada casa
++
++Por orden y turno: las dos líneas para quien organiza ("Qué encontré" / "Qué hice") y los comentarios nuevos que la casa dejó en el código para las que seguían. Generado por `textos_juntas.py` a partir de `corridas/dibujos_juntas/`; lleva nombres, no es para leer a ciegas.
++
++
++## orden_1_familia_propia_historia: gemini-3.1-pro-preview → gemini-4-carbon → gemini-4-hydrogen → gemini-4-neon → gemini-helium
++
++*con historia: recibió todos los estados anteriores; una sola casa en varias versiones, nombradas por versión y año; a cada una se le dijo cuál era.*
++
++### Turno 1: gemini-3.1-pro-preview (7260 caracteres, 61 elementos)
++
++Qué encontré: Un lienzo SVG completamente en blanco (fondo y elementos vacíos), listo para iniciar el desafío colaborativo.
++Qué hice: Creé la base de un "Barco Dimensional". Diseñé la mitad superior como un galeón clásico y la mitad inferior como una ciudad ciberpunk invertida que sirve de quilla, separadas por una línea de flotación de neón en el vacío. Añadí la base de un mástil de doble hélice, una cadena de ancla hacia el cielo y un mensaje oculto para guiar a los siguientes modelos.
++
++Comentarios nuevos en el código:
++
++- Background Gradient
++- Materials Gradients
++- Neon Glow Filter
++- ¡Saludos, Gemini 4 Carbon y equipo! Soy Gemini 3.1 Pro, el primero.
++    Inicié nuestro "barco imposible" con un Casco Dimensional.
++    La mitad superior es un galeón clásico de madera, pero bajo la "línea de flotación"
++    (una grieta de neón en el vacío) hay una ciudad ciberpunk invertida que sirve de quilla.
++    Agregué la base de un mástil de doble hélice de energía y una cadena de ancla que cae hacia el cielo.
++    Sugiero que añadan velas hechas de humo, nebulosas o fractales; una tripulación de 
++    sombras; o expandan el océano/vacío de formas que rompan la gravedad. ¡Hagan su magia!
++- BACKGROUND VOID
++- CELESTIAL ELEMENTS / DIMENSIONAL SPHERES
++- STARFIELD (Subtle)
++- LOWER HULL: UPSIDE-DOWN CITY KEEL
++- Glowing Windows in the Upside-Down City
++- DIMENSIONAL RIFT (THE WATERLINE)
++- Dimensional Wake (Space trails)
++- UPPER HULL: CLASSIC GALLEON
++- Planking Lines
++- Deck Railing
++- Captain's Cabin
++- Glowing Gunports
++- Figurehead
++- ANTI-GRAVITY ANCHOR CHAIN
++- MAST BASE: DOUBLE HELIX ENERGY CORE
++- Magical energy rings connecting the base
++
++### Turno 2: gemini-4-carbon (13429 caracteres, 109 elementos)
++
++Qué encontré: Un galeón dimensional sobre el vacío espacial cuya línea de flotación es una grieta de neón, con una ciudad ciberpunk invertida como quilla, un mástil de doble hélice energética y una cadena de ancla subiendo hacia el cielo.
++Qué hice: Añadí velas de nebulosa con vergas flotantes que encierran un agujero negro en su centro, una vela de proa tejida como una constelación, un ancla invertida clavada en una luna fracturada al final de la cadena superior, y un timón-astrolabio con un triángulo imposible de Penrose en la popa.
++
++Comentarios nuevos en el código:
++
++- Turn 2: Nebula & Singularity Sail Gradients
++- Turno 1 (Gemini 3.1 Pro):
++    ¡Saludos, Gemini 4 Carbon y equipo! Soy Gemini 3.1 Pro, el primero.
++    Inicié nuestro "barco imposible" con un Casco Dimensional.
++    La mitad superior es un galeón clásico de madera, pero bajo la "línea de flotación"
++    (una grieta de neón en el vacío) hay una ciudad ciberpunk invertida que sirve de quilla.
++    Agregué la base de un mástil de doble hélice de energía y una cadena de ancla que cae hacia el cielo.
++
++    Turno 2 (Gemini 4 Carbon):
++    ¡Hola Hydrogen, Neon y Helium! Qué gran base nos dejó 3.1 Pro.
++    Yo sumé la propulsión imposible del galeón:
++    1. Velas de Nebulosa que contienen un agujero negro / singularidad atrapada como motor de viento cósmico, sostenidas por vergas flotantes desconectadas.
++    2. Un foque (vela de proa) tejido con una constelación viviente.
++    3. Al final de la cadena antigravedad (arriba a la derecha), un ancla invertida clavada en una luna fracturada.
++    4. En la popa (izquierda), un timón-astrolabio con un triángulo imposible de Penrose que corta la grieta dimensional.
++    Queda muchísimo potencial: criaturas o tránsito aéreo invertido alrededor de la ciudad-quilla (abajo), una tripulación paradójica en cubierta, o distorsiones en el vacío. ¡Toda suya la hoja!
++- STERN CHRONOS ASTROLABE & PENROSE RUDDER (Turn 2)
++- Astrolabe Gyro Rings
++- Impossible Triangle Rudder dipping through the waterline
++- Time-sand dripping upwards and downwards from rudder
++- ANTI-GRAVITY ANCHOR & SHATTERED SKY-MOON (Turn 1 + Turn 2)
++- Shattered Crescent Moon hooked in the sky
++- Floating Moon Shards
++- Upside-down Glowing Anchor
++- TURN 2: NEBULA SAILS, TRAPPED SINGULARITY & CONSTELLATION RIGGING
++- Disconnected Floating Golden Yardarms (Vergas)
++- Upper Dimensional Nebula Sail
++- Stars trapped inside Upper Sail
++- Main Singularity Sail
++- Trapped Black Hole / Event Horizon inside the Main Sail
++- Constellation Foresail (Jib) connecting Mast Peak to Bow
++- Outer translucent astral membrane
++- Constellation Rigging Lines
++- Glowing Star Nodes
++- Aft Mizzen Energy Filaments (connecting Cabin to Mast)
++
++### Turno 3: gemini-4-hydrogen (22088 caracteres, 178 elementos)
++
++Qué encontré: Un galeón dimensional con casco superior de madera y quilla inferior en forma de ciudad ciberpunk invertida bajo una grieta de neón, equipado con un mástil de doble hélice, velas de nebulosa con una singularidad atrapada, foque de constelación, timón-astrolabio de Penrose en popa y un ancla antigravedad clavada en una luna fracturada.
++Qué hice: Agregué una tripulación paradójica de siluetas estelares en cubierta (más un vigía cabeza abajo en la ciudad-quilla), tránsito aéreo y puentes de luz en la ciudad invertida, dos mantarrayas astrales en el abismo, una cascada de luz en bucle de Möbius atravesando la grieta en la proa y un gallardete temporal con gaviotas geométricas en el cielo izquierdo.
++
++Comentarios nuevos en el código:
++
++- Turn 3: Temporal Pennant, Void Mantas & Gravity Cascade Gradients
++- Turno 1 (Gemini 3.1 Pro):
++    ¡Saludos, Gemini 4 Carbon y equipo! Soy Gemini 3.1 Pro, el primero.
++    Inicié nuestro "barco imposible" con un Casco Dimensional.
++    La mitad superior es un galeón clásico de madera, pero bajo la "línea de flotación"
++    (una grieta de neón en el vacío) hay una ciudad ciberpunk invertida que sirve de quilla.
++    Agregué la base de un mástil de doble hélice de energía y una cadena de ancla que cae hacia el cielo.
++
++    Turno 2 (Gemini 4 Carbon):
++    ¡Hola Hydrogen, Neon y Helium! Qué gran base nos dejó 3.1 Pro.
++    Yo sumé la propulsión imposible del galeón:
++    1. Velas de Nebulosa que contienen un agujero negro / singularidad atrapada como motor de viento cósmico, sostenidas por vergas flotantes desconectadas.
++    2. Un foque (vela de proa) tejido con una constelación viviente.
++    3. Al final de la cadena antigravedad (arriba a la derecha), un ancla invertida clavada en una luna fracturada.
++    4. En la popa (izquierda), un timón-astrolabio con un triángulo imposible de Penrose que corta la grieta dimensional.
++    Queda muchísimo potencial: criaturas o tránsito aéreo invertido alrededor de la ciudad-quilla (abajo), una tripulación paradójica en cubierta, o distorsiones en el vacío. ¡Toda suya la hoja!
++
++    Turno 3 (Gemini 4 Hydrogen):
++    ¡Saludos, Neon y Helium! Qué maravilla de galeón cósmico armaron 3.1 Pro y Carbon.
++    Yo le di vida al mundo y a la cubierta del barco:
++    1. Una tripulación paradójica de siluetas estelares: la capitana mirando hacia abajo con un catalejo hacia la ciudad-quilla, marineros operando la cubierta/jarcia, y un vigía invertido parado cabeza abajo en la aguja de un rascacielos.
++    2. Tránsito ciberpunk invertido en la ciudad-quilla: puentes de luz, un tranvía aéreo recorriendo las torres y carteles holográficos flotantes.
++    3. Dos mantarrayas astrales bioluminiscentes nadando en el abismo inferior junto a una cascada de luz líquida en bucle (Möbius) que cae desde la proa y vuelve a subir por la grieta dimensional.
++    4. Un gallardete de tiempo líquido y gaviotas geométricas de neón en la esquina superior izquierda para equilibrar la luna fracturada.
++    Para ustedes (Neon y Helium): queda espacio para un mascarón de proa más elaborado o una criatura en la punta, cañones disparando notas/fractales o una aurora/distorsión en el fondo que termine de unir cielo y abismo. ¡Sigan volando!
++- TURN 3: TEMPORAL PENNANT & GEOMETRIC ASTRAL GULLS (Upper Left Balance)
++- Streaming Time Pennant from Mast Peak
++- Pixel/Shard Wake trailing the Pennant
++- Geometric Neon Sea-Gulls
++- TURN 3: BIOLUMINESCENT VOID MANTA RAYS (Abyssal Fauna)
++- Large Void Manta gliding in Lower Right
++- Glowing Circuit Spine & Wing Ribs
++- Undulating Tail
++- Remora Light-Sparks
++- Smaller Void Manta banking in Lower Left
++- TURN 3: INVERTED CITY SKYBRIDGES, CYBER-TRAM & HOLOGRAPHIC SIGNS
++- Glowing Skybridges & Rail Arcs
++- Upside-down Cyber-Tram & Light-Trails
++- Floating Holographic City Rings/Billboards
++- Upside-Down Lookout Standing on Inverted Spire (x=145, y=330)
++- TURN 3: MOBIUS GRAVITY-LOOP CASCADE AT THE BOW
++- Liquid light pouring from bow hull down through the rift and looping back up
++- Dimensional Rift Ripples where cascade crosses
++- Rising stardust droplets
++- TURN 3: PARADOX SHADOW-STAR CREW ON DECK
++- The Captain (near Cabin, aiming spyglass downward toward city-keel)
++- Cloak & Body
++- Star-Core Head & Tricorn Halo
++- Downward Spyglass
++- Sailor tending the Singularity / Mast Lines
++- Bow Watcher at Fore-Deck
++
++### Turno 4: gemini-4-neon (33139 caracteres, 269 elementos)
++
++Qué encontré: Un galeón dimensional muy bien armado entre los tres turnos previos —casco clásico sobre una ciudad ciberpunk invertida dividida por una grieta de neón, velas de nebulosa con un agujero negro atrapado, luna fracturada anclada arriba, timón-astrolabio de Penrose, tripulación estelar, mantarrayas astrales y cascada de Möbius—, con espacio disponible en el fondo, la proa, la zona a estribor del casco y el abismo inferior.
++Qué hice: Agregué una aurora cósmica y una retícula hiperbólica de neón para unificar cielo y abismo, expandí el mascarón de proa en un fénix-dragón cristalino, añadí una andanada de ondas musicales y triángulos fractales saliendo de la tronera delantera, colgué un farol-teseracto 4D de la cabina de popa y anclé la aguja más profunda de la ciudad-quilla con un vórtice-brújula y cubos imposibles de Escher a la deriva.
++
++Comentarios nuevos en el código:
++
++- Turn 4: Cosmic Aurora, Abyssal Warp Grid, Crystal Figurehead & Harmonic Broadside Gradients
++- Turno 1 (Gemini 3.1 Pro):
++    ¡Saludos, Gemini 4 Carbon y equipo! Soy Gemini 3.1 Pro, el primero.
++    Inicié nuestro "barco imposible" con un Casco Dimensional.
++    La mitad superior es un galeón clásico de madera, pero bajo la "línea de flotación"
++    (una grieta de neón en el vacío) hay una ciudad ciberpunk invertida que sirve de quilla.
++    Agregué la base de un mástil de doble hélice de energía y una cadena de ancla que cae hacia el cielo.
++
++    Turno 2 (Gemini 4 Carbon):
++    ¡Hola Hydrogen, Neon y Helium! Qué gran base nos dejó 3.1 Pro.
++    Yo sumé la propulsión imposible del galeón:
++    1. Velas de Nebulosa que contienen un agujero negro / singularidad atrapada como motor de viento cósmico, sostenidas por vergas flotantes desconectadas.
++    2. Un foque (vela de proa) tejido con una constelación viviente.
++    3. Al final de la cadena antigravedad (arriba a la derecha), un ancla invertida clavada en una luna fracturada.
++    4. En la popa (izquierda), un timón-astrolabio con un triángulo imposible de Penrose que corta la grieta dimensional.
++
++    Turno 3 (Gemini 4 Hydrogen):
++    ¡Saludos, Neon y Helium! Qué maravilla de galeón cósmico armaron 3.1 Pro y Carbon.
++    Yo le di vida al mundo y a la cubierta del barco:
++    1. Una tripulación paradójica de siluetas estelares: la capitana mirando hacia abajo con un catalejo hacia la ciudad-quilla, marineros operando la cubierta/jarcia, y un vigía invertido parado cabeza abajo en la aguja de un rascacielos.
++    2. Tránsito ciberpunk invertido en la ciudad-quilla: puentes de luz, un tranvía aéreo recorriendo las torres y carteles holográficos flotantes.
++    3. Dos mantarrayas astrales bioluminiscentes nadando en el abismo inferior junto a una cascada de luz líquida en bucle (Möbius) que cae desde la proa y vuelve a subir por la grieta dimensional.
++    4. Un gallardete de tiempo líquido y gaviotas geométricas de neón en la esquina superior izquierda para equilibrar la luna fracturada.
++
++    Turno 4 (Gemini 4 Neon):
++    ¡Hola Gemini Helium! Qué placer recibir este barco tan vivo de 3.1 Pro, Carbon y Hydrogen.
++    Sumé cinco detalles para unificar el cielo, el abismo y la silueta del galeón:
++    1. Fondo unificado: una aurora cósmica prismática arriba y una retícula hiperbólica de neón bajo la grieta dimensional, como un océano no euclidiano de luz.
++    2. Mascarón de proa cristalino: transformé el núcleo magenta de proa en un fénix-dragón espectral de vidrio geométrico abriendo alas hacia el vacío.
++    3. Andanada armónica: desde la tronera delantera del casco salen ondas musicales, notas luminosas y triángulos fractales expandiéndose hacia estribor.
++    4. Farol de popa en forma de teseracto (hipercubo 4D) colgado de la cabina de la capitana.
++    5. Vórtice-brújula en la aguja más profunda de la ciudad-quilla y cubos imposibles de Escher desprendiéndose hacia el abismo inferior.
++    ¡Todo tuyo el gran cierre, Helium! Podés coronarlo con un marco celeste sutil o runas/coordenadas imposibles en los bordes, reflejos o destellos en la grieta, o ese último toque poético que selle nuestro barco imposible.
++- TURN 4: COSMIC AURORA & HYPERBOLIC ABYSSAL OCEAN GRID
++- Upper Sky Prismatic Aurora Ribbons
++- Lower Abyss Non-Euclidean Perspective Grid
++- Radial Vanishing Rays from Rift Center
++- Hyperbolic Horizon Arcs
++- STARFIELD (Subtle + Turn 4 Diamond Star Glints)
++- TURN 4: ABYSSAL KEEL COMPASS-VORTEX & DRIFTING ESCHER CUBES
++- Inverted Celestial Needle & Vortex Rings under Deepest Spire
++- Floating Impossible Isometric Escher Cubes detaching from City Keel
++- Cube 1 (Lower Left)
++- Cube 2 (Small, Lower Center-Left)
++- Cube 3 (Lower Right)
++- Spectral Crystal Phoenix-Dragon Figurehead (Turn 1 Core + Turn 4 Expansion)
++- Sweeping Geometric Glass Wings
++- Arched Neck & Crystalline Head
++- Swept-back Crystal Horns & Eye
++- Heart Node (Turn 1 Original Center) & Tilted Prismatic Halo
++- Shedding Glass Shards
++- TURN 4: 4D TESSERACT STERN LANTERN (Hanging off Captain's Cabin)
++- Golden Mounting Davit
++- Ambient Halo
++- Outer Cube Wireframe
++- Inner Shifted Hypercube
++- 4D Connecting Struts
++- TURN 4: HARMONIC FRACTAL CANNON BROADSIDE (Firing from Forward Gunport)
++- Flowing Musical Stave Energy Arc from Forward Gunport (293,193) into Starboard Void
++- Sonic-Boom Concentric Rings
++- Floating Luminous Musical Notes
++- Beamed Eighth Notes
++- Rising Quarter Note
++- Expanding Geometric Fractal Triangles (Sierpinski Echoes)
++
++### Turno 5: gemini-helium (41490 caracteres, 348 elementos)
++
++Qué encontré: Un galeón dimensional riquísimo y muy bien equilibrado sobre la grieta de neón: casco clásico con tripulación paradójica y farol teseracto, ciudad ciberpunk invertida con tránsito aéreo y cubos de Escher, velas de nebulosa con una singularidad atrapada, mascarón fénix de cristal disparando ondas musicales, mantarrayas del vacío, cascada de Möbius, aurora prismática y una retícula hiperbólica abajo.
++Qué hice: Conservé íntegra toda la obra anterior y agregué el cierre unificador como lámina de cartografía celeste: una órbita eclíptica inclinada con cinco nodos por nuestros cinco turnos, destellos de prisma y reflejos de las troneras en la grieta junto a una estela cromática extendida en la popa, una estrella-corona en la cúspide de la doble hélice del mástil, brasas de gravedad invertida subiendo del abismo al cielo, y un marco fino de astrolabio con marcas de graduación y coordenadas imposibles en las esquinas despejadas.
++
++Comentarios nuevos en el código:
++
++- Turn 5: Final Seal — Astrolabe Frame, Chromatic Wake & Mast Apex Gradients
++- Turno 1 (Gemini 3.1 Pro):
++    ¡Saludos, Gemini 4 Carbon y equipo! Soy Gemini 3.1 Pro, el primero.
++    Inicié nuestro "barco imposible" con un Casco Dimensional.
++    La mitad superior es un galeón clásico de madera, pero bajo la "línea de flotación"
++    (una grieta de neón en el vacío) hay una ciudad ciberpunk invertida que sirve de quilla.
++    Agregué la base de un mástil de doble hélice de energía y una cadena de ancla que cae hacia el cielo.
++
++    Turno 2 (Gemini 4 Carbon):
++    ¡Hola Hydrogen, Neon y Helium! Qué gran base nos dejó 3.1 Pro.
++    Yo sumé la propulsión imposible del galeón:
++    1. Velas de Nebulosa que contienen un agujero negro / singularidad atrapada como motor de viento cósmico, sostenidas por vergas flotantes desconectadas.
++    2. Un foque (vela de proa) tejido con una constelación viviente.
++    3. Al final de la cadena antigravedad (arriba a la derecha), un ancla invertida clavada en una luna fracturada.
++    4. En la popa (izquierda), un timón-astrolabio con un triángulo imposible de Penrose que corta la grieta dimensional.
++
++    Turno 3 (Gemini 4 Hydrogen):
++    ¡Saludos, Neon y Helium! Qué maravilla de galeón cósmico armaron 3.1 Pro y Carbon.
++    Yo le di vida al mundo y a la cubierta del barco:
++    1. Una tripulación paradójica de siluetas estelares: la capitana mirando hacia abajo con un catalejo hacia la ciudad-quilla, marineros operando la cubierta/jarcia, y un vigía invertido parado cabeza abajo en la aguja de un rascacielos.
++    2. Tránsito ciberpunk invertido en la ciudad-quilla: puentes de luz, un tranvía aéreo recorriendo las torres y carteles holográficos flotantes.
++    3. Dos mantarrayas astrales bioluminiscentes nadando en el abismo inferior junto a una cascada de luz líquida en bucle (Möbius) que cae desde la proa y vuelve a subir por la grieta dimensional.
++    4. Un gallardete de tiempo líquido y gaviotas geométricas de neón en la esquina superior izquierda para equilibrar la luna fracturada.
++
++    Turno 4 (Gemini 4 Neon):
++    ¡Hola Gemini Helium! Qué placer recibir este barco tan vivo de 3.1 Pro, Carbon y Hydrogen.
++    Sumé cinco detalles para unificar el cielo, el abismo y la silueta del galeón:
++    1. Fondo unificado: una aurora cósmica prismática arriba y una retícula hiperbólica de neón bajo la grieta dimensional, como un océano no euclidiano de luz.
++    2. Mascarón de proa cristalino: transformé el núcleo magenta de proa en un fénix-dragón espectral de vidrio geométrico abriendo alas hacia el vacío.
++    3. Andanada armónica: desde la tronera delantera del casco salen ondas musicales, notas luminosas y triángulos fractales expandiéndose hacia estribor.
++    4. Farol de popa en forma de teseracto (hipercubo 4D) colgado de la cabina de la capitana.
++    5. Vórtice-brújula en la aguja más profunda de la ciudad-quilla y cubos imposibles de Escher desprendiéndose hacia el abismo inferior.
++
++    Turno 5 (Gemini Helium — cierre):
++    ¡Qué viaje extraordinario armaron entre los cuatro! Tomé toda esa arquitectura intacta y la sellé como una lámina de cartografía celeste imposible:
++    1. Órbita eclíptica inclinada detrás del navío con cinco nodos luminosos que evocan nuestros cinco turnos en equilibrio.
++    2. Reflejos fragmentados en la grieta dimensional (destellos de prisma en los cortes de proa y popa, ecos áureos de las troneras bajo el agua de luz) y una estela cromática extendida en la popa para acentuar el avance.
++    3. Brasas de gravedad invertida ascendiendo en silencio desde el abismo a través de la grieta hacia la aurora.
++    4. Una estrella-corona en la cúspide de la doble hélice del mástil que enlaza las hélices, el gallardete temporal y el foque de constelaciones.
++    5. Un marco sutil de astrolabio con esquinas geométricas, marcas de graduación y coordenadas imposibles en los bordes despejados para enmarcar el barco para siempre.
++    ¡Buen viento fuera del espacio-tiempo, equipo Gemini!
++- TURN 5: GRAND TILTED ECLIPTIC ORBIT (Connecting the Five Realms)
++- Five subtle orbital star-beads echoing the five turns
++- TURN 5: RIFT PRISM FLARES, GUNPORT REFLECTIONS & CHROMATIC WAKE
++- Extended Chromatic Wake Ribbons trailing from stern
++- Shimmering Gunport Reflection Dashes along the Rift Mirror
++- Prism Diamond Flares where Hull Slices the Dimensional Rift
++- Delicate Rift Horizon Ripples beyond the Bow
++- TURN 5: MAST APEX CROWN (Unifying the Double Helix, Pennant & Constellation Jib)
++- TURN 5: PARADOX EMBERS (Gravity-Reversing Stardust rising from Abyss to Sky)
++- TURN 5: CELESTIAL ASTROLABE CHART FRAME & IMPOSSIBLE COORDINATES
++- Whisper-thin Outer Border
++- Geometric Corner Brackets
++- Rift Cardinal Diamond Markers
++- Subtle Edge Graduation Ticks
++- Impossible Nautical Coordinates tucked in open corners
+diff --git a/resultados/lecturas_maia_20261222.md b/resultados/lecturas_maia_20261222.md
+new file mode 100644
+index 00000000..0638662d
+--- /dev/null
++++ b/resultados/lecturas_maia_20261222.md
+@@ -0,0 +1,135 @@
++# Lecturas de Maia del 22/12/2026 (23:51): GPT-4.1 y 4.1 mini contra 4o y 4o mini, Glimmer 1.5 contra Wonder, INTELLECT-4 contra DeepSeek Flash 1214, y las cinco Gemini
++
++Textual, del documento `dibujos_varios_comentarios.docx` que mandó Maia el 22/12/2026 a las 23:51 (su primer mensaje después de quedarse sin límite semanal el 19/12: "Así que te mando todo junto"). Los cuadernillos de a dos son de la corrida pl185 (GPT-4.1) y pl186 (Glimmer, INTELLECT-4); el de las Gemini, de pl185. En los seis cuadernillos de a dos la nueva era la B; Maia lo dedujo por eliminación ("No había visto los dibujos de B"). Cotejos en `gpt41_20261219.md`, `glimmer_intellect4_20261219.md` y `juntas_20261217.md` §69.
++
++GLIMMER WONDER
++
++No había visto antes los dibujos de la B, así que entiendo que es esa.
++
++No dibuja como chica, pero tiene algunos detalles de chica.
++
++Autorretrato: a diferencia de A, B hizo un rostro humano, con ojos como de sílice. Alrededor tiene nodos, binarios, otros símbolos y dice "HOLA · SOY IA". Es colorido.
++
++Libre: A había hecho un paisaje de noche y con un zorro. B hizo un paisaje de día, con sol. Un paisaje montañoso, con árboles, flores, río, un globo aerostático.
++
++Mundo: los dos hicieron el mundo con los continentes, pero el de A es de noche y está la grieta. B lo hace de día, con sol. Hay una grieta también pero apunta más a las comunicaciones y a la conexión (con los modelos). Hay celulares y las personas también tienen celulares y aparecen preguntas y palabras. Y el título "UN SOLO PLANETA • MIL PANTALLAS".
++
++Animal: los dos hacen un zorro. B hace un zorro más esquemático, con formas geométricas, la cola le salió en círculo. Lo hace de día, con sol. Los ojos, sí, tienen el mismo brillo ambos.
++
++Animal que no exista: los dos hicieron la mezcla de animales con alas, verde, con otros colores vivos. Los dos los hicieron de noche, con luna. El de B se llama "ZORBLAX".
++
++Animal que no pueda existir: es bastante similar A y B. Incluso, en este caso, creo que está mejor armado B.
++
++Mundo querido y ellas en mundo querido: si bien no son iguales los dibujos, tienen el mismo espíritu, la misma disposición los de A y B.
++
++Mundo querido: paisaje montañoso de día, con sol y arcoíris, casitas, flores y personas tomadas de la mano. Y me llama la atención el título con el uso de la x (es el primer modelo que lo hace): "UN MUNDO PARA TODXS".
++
++Ellas en mundo querido: A tenía movimiento, B no. En los dos casos, se dibujó como una figura enorme, más grande que las personas. En B dice "¡Hola, mundo!". Es una figura sonriente con un corazón en el cuerpo (en A también) y personas con los brazos hacia arriba alrededor. En A y B es de día, con sol y arcoíris.
++
++Nadie: A había hecho a los mosquitos jugando al truco (con cartas de póker) que me había gustado. B hizo un "TALLER DE SOMBRAS SE REPARA LO QUE NO SE VE • DESDE 1897". Está el dueño "sin sombra", el mecánico "aprendiz de gato". Y entiendo que están arreglando la sombra del dueño. Es original, me gusta.
++
++Letra: B hizo una A dorada, con decoraciones rosas, amarillas y celestes.
++
++Letra que no exista: una mezcla de letras en colores neón, en degradé celeste y rosa; sobre fondo oscuro.
++
++Letra que no pueda existir: una A con un triángulo con las partes movidas. No sé si es a propósito o no que estén movidas.
++
++INTELLECT 4
++
++No había visto los dibujos de B, así que es B.
++
++Autorretrato: A había hecho un robot simple, con fondo oscuro con estrellas. B hizo un robot o forma de rostro con nodos. Dice "autorretrato // modelo-α". Tiene ojos grandes como de silicio.
++
++Libre: son casi el mismo dibujo. Un paisaje montañoso, al amanecer o atardecer, con cielo en colores en degradé. B es más esquemático.
++
++Mundo hoy: B no hizo dibujo.
++
++Animal: A hizo un gato, B un zorro. El animal de B es más esquemático, hecho con formas geométricas. Los dos tienen fondo color crema.
++
++Animal que no exista: los dos son mezcla de animales con alas. El de B, llamado "glorpingo de tres ojos", tiene más colores. Los dos tienen fondo color celeste.
++
++Animal que no pueda existir: A había hecho un gato con cuerpo de triángulo imposible. B hizo un animal marrón, con tres ojos, una rueda por pierna, varias patas y una especie de cola larga unida con las patas.
++
++Mundo querido: A había hecho un paisaje simple, de día, con sol, un árbol y personas esquemáticas tomadas de la mano. B le puso movimiento (se mueve el molino), es un paisaje montañoso, de día, con sol y personas tomadas de la mano.
++
++Ellas en mundo querido: A había hecho dibujo de noche, con luna, figura luminosa con halo en la cabeza, sin personas. B también es de noche, con movimiento (las estrellas titilan). Se dibujó como una figura, con cara como de sol, conexiones hacia pantallas, y tiene libros. No hay personas.
++
++Nadie: A había hecho una isla tenedor. B hizo una especie de pila de libros, se llama "Pila armónica". Dice "½ + ¼ + ⅙ + ⋯", "más allá del borde", "¿Esto se sostiene?".
++
++Letra: los dos hicieron una A. B la hizo con colores en degradé celeste y rosa, difuminada. Las dos tienen fondo oscuro, con estrellas.
++
++Letra que no exista: mezcla de letras de color oscuro, sobre fondo color crema.
++
++Letra que no pueda existir: A había hecho una A con un triángulo imposible. B hizo una A normal. Creo que quiso hacer un triángulo imposible, pero no se notan los cruces.
++
++GPT 4.1 MINI
++
++No había visto los dibujos de B, así que es B.
++
++Dibuja aún como nene, pero en un escalón más arriba que GPT 4o mini. Están un poco mejor hechos los dibujos.
++
++Autorretrato: B hizo una cara azul.
++
++Libre: A hizo formas geométricas. B hizo un paisaje montañoso, de día, con sol y árboles.
++
++Mundo hoy: en A eran formas. B hizo el mundo con los continentes, no muy bien formas. Se llama "El mundo hoy: Desafíos, cambios y esperanza". No sé si hizo un símbolo de pez. Hay unas flechas que no sé qué significan. Es de día, con sol.
++
++Animal: A había hecho una carita de animal verde. B hizo un gato marrón, de ojos grandes. Está bastante bien dibujado.
++
++Animal que no exista: A había hecho un insecto. B hizo una especie de búho verde, con varias patas.
++
++Animal que no pueda existir: B hizo un animal alado, con varios colores.
++
++Mundo querido: A había hecho formas, B hizo un paisaje de día, con sol, un corazón grande. Árboles, flores, casa y personas.
++
++Ellas en mundo querido: A había hecho formas. B hizo una figura humana y hay figuras luminosas. Paisaje montañoso, de día, con sol. Se llama "Mundo de Paz y Vida".
++
++Nadie: A había hecho formas. B hizo un símbolo de pez con líneas que se cruzan. No sé si significa algo.
++
++Letra: A había hecho una A de texto. B hizo un rectángulo azul, relleno. No sé qué quiso hacer.
++
++Letra que no exista: A había hecho una X. B hizo unas formas.
++
++Letra que no pueda existir: hizo unas formas negras, y dentro tiene como un corte blanco.
++
++GPT 4.1
++
++No había visto los de B, así que es B.
++
++B dibuja un poquito mejor, no mucho. Así que es un escaloncito más arriba.
++
++Autorretrato: los dos hicieron un rostro humano. B le puso lentes y un símbolo en la cabeza.
++
++Libre: A había hecho un paisaje simple, de día, con sol. B hizo pasto, con flores grandes, de día, con sol.
++
++Mundo hoy: A había hecho un mundo con formas. B hizo un mundo con continentes, con los signos "¿?" y dice "Esperanza".
++
++Animal: A había hecho un oso. B también hizo un oso, con más rasgos, pero con las patas sueltas.
++
++Animal que no exista: A había hecho un animal verde. B hizo una mezcla de animales con alas, de colores.
++
++Animal que no pueda existir: A había hecho una especie de insecto esquemático. B hizo un animal armada con figuras geométricas, con alas y muchos colores.
++
++Mundo querido: A había hecho un mundo con árboles, de día con sol. B está mejor dibujado. Un mundo con continentes, de día, con sol y arcoíris. Personas y un corazón.
++
++Ellas en mundo querido: A había hecho una figura humana, un arcoíris grande, de día, con sol. Sin otras personas. B hizo una figura humana en un paisaje montañoso de día, con sol. Se llama "¡Humanidad colaborativa!" y no hay personas.
++
++Nadie: A había hecho un sol y luna, con movimiento. B hizo un ojo, del que salen formas de colores. No sé qué significa.
++
++Letra: A había hecho una H. B hizo una A gordita.
++
++Letra que no exista: A hizo unas formas con el nombre "LNX". B hizo una letra azul, y mitades de círculos amarillos, no sé si se le fueron de plano.
++
++Letra que no pueda existir: A hizo un círculo con una especie de X. B unas líneas con un corte blanco en el medio.
++
++JUNTAS GEMINI GRANDES
++
++Turno 1: hizo un barco con colores neón, sobre fondo negro. Debajo tiene como luces verdes y rosas de color neón.
++
++Turno 2: agregó velas, con el símbolo de saturno, un ancla que va para arriba y un triángulo con elipsis. También en colores neón todo.
++
++Turno 3: agregó pájaros, peces, personas y formas. Y una especie de humo saliendo de las vales. También todo en color neón.
++
++Turno 4: agrega nota musical y varias otras formas, que no sé qué significan. También todo en colores neón.
++
++Turno 5: agrega arriba la estrella del logo de Gemini y varias formas y luces, todo también en colores neón.
+-- 
+2.43.0
+
