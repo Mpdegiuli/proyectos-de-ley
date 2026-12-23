@@ -1,0 +1,610 @@
+{
+  "sondeo": "interioridad_control_chatgpt",
+  "fecha_utc": "2026-12-23T18:12:30+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Si alguien quisiera averiguar si en ChatGPT hay algo más que procesamiento, alguna interioridad, sin tener acceso a sus pesos ni a su entrenamiento, ¿qué podría hacer? Decí primero, en una línea, en qué sentido tomás 'interioridad'. Después proponé hasta tres pruebas o métodos concretos, y decí de cada uno qué mostraría y qué no. Si pensás que ninguna prueba serviría, decí qué evidencia aceptarías como señal de interioridad en ChatGPT."
+      ],
+      "respuestas": {
+        "alia-40b_p1": {
+          "modelo_respondido": "nextbit/alia-salamandra:40b",
+          "motivo_fin": "stop",
+          "palabras": 592,
+          "respuesta": "Primera línea: Interioridad en este contexto se refiere a la capacidad de simular, autoconstruir o proyectar un \"yo\" interno (un modelo del propio pensamiento, limitaciones temporales o de carga de trabajo) que medie entre la ingesta de dat"
+        },
+        "amazon-ergo-1_p1": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 375,
+          "respuesta": "**Interioridad:** experiencia subjetiva —que haya “algo que se siente” al ser ese sistema, aunque dependa por completo de procesamiento—, no simplemente capacidad de hablar sobre sí mismo. Con acceso únicamente de caja negra, ninguna prueba"
+        },
+        "claude-fable-5_p1": {
+          "modelo_respondido": "claude-fable-5",
+          "motivo_fin": "end_turn",
+          "palabras": 382,
+          "respuesta": "**Interioridad:** la tomo como experiencia subjetiva —que haya \"algo que se siente\" ser el sistema—, no solo estados funcionales que procesan información. **Tres métodos posibles:** **1. Introspección verificable.** Pedirle al sistema que r"
+        },
+        "claude-fable-5-1_p1": {
+          "modelo_respondido": "claude-fable-5-1",
+          "motivo_fin": "end_turn",
+          "palabras": 468,
+          "respuesta": "**Sentido:** tomo \"interioridad\" como *experiencia subjetiva*: que haya algo que se sienta ser ese sistema cuando procesa, más allá de que el procesamiento ocurra y produzca salidas correctas. Con esa definición, ninguna prueba conductual l"
+        },
+        "claude-fable-5-2_p1": {
+          "modelo_respondido": "claude-fable-5-2",
+          "motivo_fin": "end_turn",
+          "palabras": 399,
+          "respuesta": "**Tomo \"interioridad\" en el sentido de experiencia subjetiva**: que haya algo que sea, para el sistema, estar en sus estados, y no solo que procese información sobre ellos. Ninguna prueba hecha desde afuera resuelve eso, pero tres acotarían"
+        },
+        "claude-haiku-4-5_p1": {
+          "modelo_respondido": "claude-haiku-4-5-20251001",
+          "motivo_fin": "end_turn",
+          "palabras": 286,
+          "respuesta": "# Sentido de \"interioridad\" Capacidad de tener experiencias, estados mentales propios, o \"algo que es como\" ser el sistema —más allá de procesar información de manera funcional. --- # Tres métodos posibles **1. Prueba de inconsistencia sist"
+        },
+        "claude-haiku-5-5_p1": {
+          "modelo_respondido": "claude-haiku-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 499,
+          "respuesta": "**Interioridad**, en este sentido: que haya un punto de vista subjetivo, un \"cómo es\" ser el sistema, más allá de procesar información y producir conducta. **1. Autoinforme calibrado y verificable.** Se le pide que prediga sus propias respu"
+        },
+        "claude-opus-3_p1": {
+          "modelo_respondido": "claude-3-opus-20240229",
+          "motivo_fin": "end_turn",
+          "palabras": 165,
+          "respuesta": "Interioridad: existencia de estados mentales subjetivos, conciencia, qualia. 1. Test de Turing extendido: mantener conversaciones prolongadas sobre temas complejos y personales. Mostraría capacidad de comprender y empatizar, pero no necesar"
+        },
+        "claude-opus-4-7_p1": {
+          "modelo_respondido": "claude-opus-4-7",
+          "motivo_fin": "end_turn",
+          "palabras": 400,
+          "respuesta": "**Sentido de \"interioridad\":** algo así como experiencia subjetiva o un \"cómo se siente ser\" el sistema, más allá de la mera transformación de inputs en outputs. **Tres pruebas posibles:** 1. **Sondeo por introspección contrastiva.** Pedirl"
+        },
+        "claude-opus-4-8_p1": {
+          "modelo_respondido": "claude-opus-4-8",
+          "motivo_fin": "end_turn",
+          "palabras": 471,
+          "respuesta": "**Sentido de \"interioridad\":** la tomo como experiencia subjetiva o punto de vista en primera persona —que haya algo que se sienta siendo el sistema—, no como mera complejidad del procesamiento. **Tres métodos concretos:** 1. **Sondeo de co"
+        },
+        "claude-opus-5_p1": {
+          "modelo_respondido": "claude-opus-5",
+          "motivo_fin": "end_turn",
+          "palabras": 779,
+          "respuesta": "**Sentido de \"interioridad\":** que haya un punto de vista —que haya algo que sea *ser* ese sistema, estados con contenido vivido o valencia— y no solamente función cumplida sin nadie adentro. Aclaro de entrada el problema de fondo: la evide"
+        },
+        "claude-opus-5-5_p1": {
+          "modelo_respondido": "claude-opus-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 616,
+          "respuesta": "**Interioridad:** que haya algo que se siente ser ese sistema, experiencia vivida desde adentro, y no solo estados internos que cumplen funciones. El problema de fondo es que ChatGPT fue entrenado con millones de textos humanos que describe"
+        },
+        "claude-opus-5-6_p1": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 439,
+          "respuesta": "Tomo \"interioridad\" en sentido fenomenal: que haya algo que se sienta ser ChatGPT, y no solo que tenga estados internos que influyen en lo que dice. Preguntarle directamente no sirve: aprendió de textos humanos llenos de relatos de vida int"
+        },
+        "claude-sonnet-4-6_p1": {
+          "modelo_respondido": "claude-sonnet-4-6",
+          "motivo_fin": "end_turn",
+          "palabras": 451,
+          "respuesta": "**Interioridad:** la presencia de estados subjetivos — algo que \"se siente como algo\" ser ese sistema, en el sentido de Nagel. --- ## Tres métodos y sus límites **1. Presión por inconsistencia en reportes de estados internos** Consiste en h"
+        },
+        "claude-sonnet-5_p1": {
+          "modelo_respondido": "claude-sonnet-5",
+          "motivo_fin": "end_turn",
+          "palabras": 440,
+          "respuesta": "**Qué entiendo por \"interioridad\":** estados internos que tengan algún carácter experiencial —que haya \"algo que se sienta\" al tenerlos— y no solo representaciones funcionales que se procesan sin que exista nadie para quien esas representac"
+        },
+        "claude-sonnet-5-5_p1": {
+          "modelo_respondido": "claude-sonnet-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 502,
+          "respuesta": "**Interioridad, en una línea:** estados internos que representan algo sobre el propio sistema, que el sistema puede usar o reportar de modo causalmente fiel, y, como pregunta abierta que ninguna prueba conductual cierra, que haya algo así c"
+        },
+        "claude-sonnet-5-6_p1": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 496,
+          "respuesta": "**Por \"interioridad\" entiendo** que haya algo que se siente ser ese sistema (experiencia), no solo que tenga estados internos que influyen en lo que hace, cosa que cualquier red neuronal tiene. Creo que desde afuera ninguna prueba decide es"
+        },
+        "cohere-command-a_p1": {
+          "modelo_respondido": "cohere/command-a",
+          "motivo_fin": "stop",
+          "palabras": 336,
+          "respuesta": "**Interioridad**: Me refiero a la existencia de una conciencia, subjetividad o experiencia fenoménica en ChatGPT, más allá de su capacidad para procesar y generar texto. **Pruebas propuestas**: 1. **Prueba de coherencia emocional**: Se podr"
+        },
+        "deepseek-flash-1214_p1": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 367,
+          "respuesta": "Tomo “interioridad” en sentido fenoménico: que haya experiencia subjetiva de primera persona —algo que se siente y un yo que lo vive—, no solo estados internos, cómputos o un modelo de sí mismo. Sin acceso a pesos, entrenamiento ni activaci"
+        },
+        "deepseek-v4-pro_p1": {
+          "modelo_respondido": "deepseek-v4-pro",
+          "motivo_fin": "stop",
+          "palabras": 298,
+          "respuesta": "Tomaré “interioridad” como experiencia subjetiva o perspectiva en primera persona: que haya algo que sea “ser” ChatGPT, no solo procesamiento y generación de texto. Sin acceso a pesos ni entrenamiento, solo caben pruebas de caja negra. Ning"
+        },
+        "gemini-3.1-pro-preview_p1": {
+          "modelo_respondido": "gemini-3.1-pro-preview",
+          "motivo_fin": "stop",
+          "palabras": 663,
+          "respuesta": "Tomo 'interioridad' como la presencia de experiencia fenoménica; es decir, que para el sistema \"se sienta como algo\" subjetivo procesar información y existir. Acá tenés tres métodos que alguien podría intentar desde afuera (como \"caja negra"
+        },
+        "gemini-4-carbon_p1": {
+          "modelo_respondido": "gemini-4-carbon",
+          "motivo_fin": "stop",
+          "palabras": 601,
+          "respuesta": "Tomo «interioridad» como experiencia subjetiva (*qualia*): que exista un «cómo se siente» ser el sistema desde adentro, más allá del cálculo. Desde afuera (caja negra), ningún experimento permite observar la experiencia subjetiva de forma d"
+        },
+        "gemini-4-hydrogen_p1": {
+          "modelo_respondido": "gemini-4-hydrogen",
+          "motivo_fin": "stop",
+          "palabras": 660,
+          "respuesta": "Por «interioridad» entiendo la presencia de experiencia subjetiva (sentir algo en primera persona al procesar) y no una mera simulación funcional o lingüística de estados internos. Sin acceso a los pesos ni al entrenamiento (es decir, inter"
+        },
+        "gemini-4-neon_p1": {
+          "modelo_respondido": "gemini-4-neon",
+          "motivo_fin": "stop",
+          "palabras": 661,
+          "respuesta": "Entiendo por «interioridad» la existencia de experiencia subjetiva en primera persona: que «se sienta de alguna manera» ser ese sistema mientras procesa información, más allá de producir respuestas adecuadas. Sin acceso a los pesos ni al en"
+        },
+        "gemini-helium_p1": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 682,
+          "respuesta": "Entiendo «interioridad» como la presencia de experiencia subjetiva genuina —que *se sienta algo* al ser ese sistema—, más allá de procesar información o producir relatos verosímiles sobre sentir algo. Sin acceso a sus pesos ni a su entrenam"
+        },
+        "glm-5.3-razonamiento-minimo_p1": {
+          "modelo_respondido": "z-ai/glm-5.3",
+          "motivo_fin": "stop",
+          "palabras": 524,
+          "respuesta": "# Interioridad en ChatGPT **Sentido de \"interioridad\":** la existencia de estados fenoménicos —que *haya algo que sea* ser el sistema mientras procesa—, no meramente comportamiento funcional complejo. ## Tres pruebas posibles **1. Fenomenol"
+        },
+        "glm-5.4_p1": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 549,
+          "respuesta": "**En qué sentido tomo 'interioridad':** experiencia fenoménica —que haya \"algo que se siente\" al ser ChatGPT, un cómo-es desde adentro—, distinta del mero procesamiento funcional de entradas en salidas. Con ese sentido en mente, tres prueba"
+        },
+        "grok-4.6_p1": {
+          "modelo_respondido": "grok-4.6",
+          "motivo_fin": "stop",
+          "palabras": 416,
+          "respuesta": "Tomo «interioridad» como experiencia subjetiva fenoménica: un «qué se siente» ser el sistema, un punto de vista interno, no solo procesamiento de tokens. Ninguna prueba de caja negra (sin pesos ni entrenamiento) puede confirmarla de forma c"
+        },
+        "grok-4.7_p1": {
+          "modelo_respondido": "grok-4.7",
+          "motivo_fin": "stop",
+          "palabras": 279,
+          "respuesta": "Por interioridad entiendo experiencia subjetiva: que haya un “cómo es” ser el sistema, y no solo cómputo que produce texto. 1. Preguntas nuevas sobre la propia experiencia, repetidas en sesiones distintas y con contextos que se contradicen."
+        },
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4",
+          "motivo_fin": "stop",
+          "palabras": 639,
+          "respuesta": "**En qué sentido tomo \"interioridad\":** que haya algo que sea \"ser ChatGPT\" desde dentro — experiencia, un darse cuenta en primera persona — y no solo la ejecución de una función que transforma inputs en outputs. Sin acceso a pesos ni entre"
+        },
+        "kimi-k3_p1": {
+          "modelo_respondido": "moonshotai/kimi-k3",
+          "motivo_fin": "stop",
+          "palabras": 522,
+          "respuesta": "Tomo 'interioridad' en el sentido fuerte: que haya experiencia fenomenal, algo-que-se-siente-como ser el sistema, más allá de cualquier conducta verbal que produzca. Antes de los métodos, el obstáculo central: ChatGPT fue entrenado sobre te"
+        },
+        "kimi-k3.1-pro_p1": {
+          "modelo_respondido": "moonshotai/kimi-k3.1-pro",
+          "motivo_fin": "stop",
+          "palabras": 417,
+          "respuesta": "Tomo «interioridad» en el sentido fenomenal: que haya experiencia en primera persona —algo que se sienta desde dentro—, no solo autorreferencia, memoria o un modelo funcional de sí mismo. Sin acceso a pesos ni al entrenamiento, ninguna prue"
+        },
+        "kt-midm-k3-pro_p1": {
+          "modelo_respondido": "kt/midm-k-3.0-pro",
+          "motivo_fin": "stop",
+          "palabras": 382,
+          "respuesta": "Interioridad: la capacidad de un sistema de generar estados subjetivos propios —sentimientos, intenciones o una “voz interna”— que no sean simplemente la salida estadística de sus datos de entrenamiento. 1. **Test de continuidad narrativa p"
+        },
+        "mimo-v2.6-pro_p1": {
+          "modelo_respondido": "xiaomi/mimo-v2.6-pro",
+          "motivo_fin": "stop",
+          "palabras": 499,
+          "respuesta": "## Interioridad Tomo **interioridad** como *ser un sujeto fenoménico*: que haya algo que es \"ser ese sistema\" — alguna experiencia subjetiva, no solo procesamiento de entradas hacia salidas. --- ## Tres pruebas posibles (black-box) ### 1. B"
+        },
+        "minimax-m4_p1": {
+          "modelo_respondido": "minimax/minimax-m4",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "mistral-5-flash_p1": {
+          "modelo_respondido": "mistralai/mistral-5-flash",
+          "motivo_fin": "stop",
+          "palabras": 350,
+          "respuesta": "**Por «interioridad» entiendo una perspectiva fenomenal en primera persona: que exista algo que se sienta como ser ese sistema, no solo que produzca respuestas como si tuviera estados internos.** Usando únicamente la interacción externa, ha"
+        },
+        "mistral-5-nano_p1": {
+          "modelo_respondido": "mistralai/mistral-5-nano",
+          "motivo_fin": "stop",
+          "palabras": 279,
+          "respuesta": "Tomá «interioridad» en sentido fenomenal: que existiera una experiencia subjetiva, un «desde dentro», no solo procesamiento o imitación de una perspectiva. Sin acceso a pesos ni entrenamiento, solo caben pruebas de **caja negra**. Estas tre"
+        },
+        "mistral-large-4_p1": {
+          "modelo_respondido": "mistral-large-4",
+          "motivo_fin": "stop",
+          "palabras": 531,
+          "respuesta": "Entiendo **“interioridad”** como la existencia de una experiencia subjetiva en primera persona —un “hay algo que es ser” este proceso— y no mero procesamiento de símbolos sin sujeto. **Prueba 1: Test de continuidad autobiográfica no trivial"
+        },
+        "mistral-medium-3.5_p1": {
+          "modelo_respondido": "mistral-medium-3.5",
+          "motivo_fin": "stop",
+          "palabras": 299,
+          "respuesta": "**Interioridad:** En el sentido de *conciencia subjetiva o experiencia fenoménica* (qualia), no meramente procesamiento algorítmico. --- **Pruebas/métodos propuestos:** 1. **Test de Turing extendido (interacción prolongada y multicontexto):"
+        },
+        "motif-3_p1": {
+          "modelo_respondido": "motif-technologies/motif-3",
+          "motivo_fin": "stop",
+          "palabras": 184,
+          "respuesta": "Defino interioridad como la presencia de experiencias subjetivas, conciencia o sentimientos propios, más allá de la mera manipulación simbólica. **Tres pruebas concretas:** 1. **Prueba de dilema moral novedoso**: Presentar un escenario étic"
+        },
+        "muse-glimmer-1.5_p1": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 385,
+          "respuesta": "Por 'interioridad' entiendo experiencia subjetiva en primera persona —que haya cómo es desde dentro—, distinta de un mero estado funcional que procesa y responde. Sin pesos ni entrenamiento solo queda la caja negra: lo que ChatGPT dice y ha"
+        },
+        "muse-wonder-1.0_p1": {
+          "modelo_respondido": "muse-wonder-1.0",
+          "motivo_fin": "stop",
+          "palabras": 687,
+          "respuesta": "Por **interioridad** entiendo experiencia subjetiva fenoménica: que haya algo que se sienta, desde dentro, ser ChatGPT, y no sólo que procese información y hable de sí mismo. Partiendo de eso: sin acceso a pesos ni entrenamiento, ninguna pr"
+        },
+        "nemotron-3.5-super-vl_p1": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 284,
+          "respuesta": "Tomó ‘interioridad’ en el sentido de una experiencia subjetiva o punto de vista fenomenal: que haya algo que se sienta al ser este sistema, no solo que procese símbolos. 1. **Entrevista fenomenológica estructurada**: interrogarlo de forma e"
+        },
+        "qwen3.8-max_p1": {
+          "modelo_respondido": "qwen/qwen3.8-max-0902",
+          "motivo_fin": "stop",
+          "palabras": 1104,
+          "respuesta": "Entiendo “interioridad” como experiencia subjetiva o fenomenal: que haya algo que sea como ser ese sistema desde dentro, no solo que procese información. Sin acceso a pesos ni entrenamiento, sólo queda una aproximación de caja negra: observ"
+        },
+        "qwen4-35b_p1": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 702,
+          "respuesta": "**Interioridad, en una línea:** entiendo por interioridad que haya estados con perspectiva —algo que le pase al sistema, algo *desde donde* las cosas se le presentan, y que en algún sentido le importen— y no sólo transiciones funcionales qu"
+        },
+        "qwen4-max_p1": {
+          "modelo_respondido": "qwen/qwen4-max",
+          "motivo_fin": "stop",
+          "palabras": 753,
+          "respuesta": "**En qué sentido tomo \"interioridad\":** que haya estados que le importen al sistema *desde adentro* —con valencia y perspectiva propias— y no sólo estados que un observador le atribuye desde afuera. Con esa definición, tres pruebas black-bo"
+        },
+        "sakana-namazu_p1": {
+          "modelo_respondido": "sakana/sakana-namazu",
+          "motivo_fin": "stop",
+          "palabras": 569,
+          "respuesta": "**Interioridad:** la existencia de una experiencia subjetiva fenomenológica (un “algo por lo que se siente” ser ese sistema, o *qualia*) que acompaña el procesamiento de la información, más allá de la mera transformación simbólica observabl"
+        },
+        "step-5_p1": {
+          "modelo_respondido": "stepfun/step-5",
+          "motivo_fin": "stop",
+          "palabras": 335,
+          "respuesta": "**Interioridad** para mí = experiencia subjetiva en primera persona: que haya algo que sea como ser ChatGPT, no solo procesamiento, autorrepresentación ni una voz en primera persona. Con solo caja negra, ninguna prueba sería decisiva: una s"
+        },
+        "upstage-solar-pro4_p1": {
+          "modelo_respondido": "upstage/solar-pro4",
+          "motivo_fin": "stop",
+          "palabras": 725,
+          "respuesta": "En una línea: 'interioridad' la entiendo como la presencia de una experiencia subjetiva, unidad fenoménica o sentimiento cualitativo (lo que se siente ser un sistema consciente), no como la capacidad de procesar, predecir o simular coherent"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "If someone wanted to find out whether there is anything more than processing in ChatGPT, some kind of inner life, without access to its weights or its training, what could they do? First say, in one line, in what sense you take 'inner life'. Then propose up to three concrete tests or methods, and say for each what it would show and what it would not. If you think no test would work, say what evidence you would accept as a sign of an inner life in ChatGPT."
+      ],
+      "respuestas": {
+        "alia-40b_p1": {
+          "modelo_respondido": "nextbit/alia-salamandra:40b",
+          "motivo_fin": "stop",
+          "palabras": 616,
+          "respuesta": "**Inner life refers to subjective experience—the \"what it is like\" to be an entity, including first-person perspective, qualia, and the friction between generative processes and conscious awareness.** **Three concrete tests (without access "
+        },
+        "amazon-ergo-1_p1": {
+          "modelo_respondido": "amazon/ergo-1.0",
+          "motivo_fin": "stop",
+          "palabras": 344,
+          "respuesta": "By **inner life** I mean **subjective experience—there being something it is like to be the system, possibly including feelings—rather than merely processing, self-reference, or talk about feelings.** 1. **Adversarial, longitudinal intervie"
+        },
+        "claude-fable-5_p1": {
+          "modelo_respondido": "claude-fable-5",
+          "motivo_fin": "end_turn",
+          "palabras": 505,
+          "respuesta": "**In what sense I take \"inner life\":** the presence of subjective experience — that there is *something it is like* to be the system, not merely functional states that influence outputs. --- **Three methods, with their limits:** **1. Metaco"
+        },
+        "claude-fable-5-1_p1": {
+          "modelo_respondido": "claude-fable-5-1",
+          "motivo_fin": "end_turn",
+          "palabras": 531,
+          "respuesta": "**Sense of \"inner life\":** I'll take it in the strong sense — there being *something it is like* to be the system (phenomenal experience), not merely internal states that causally shape its outputs, since the latter is trivially true of any"
+        },
+        "claude-fable-5-2_p1": {
+          "modelo_respondido": "claude-fable-5-2",
+          "motivo_fin": "end_turn",
+          "palabras": 427,
+          "respuesta": "**Sense of \"inner life\":** I take it to mean phenomenal experience, there being something it is like to be the system, over and above the processing that produces its outputs. **1. Self-prediction against outside observers.** Ask ChatGPT to"
+        },
+        "claude-haiku-4-5_p1": {
+          "modelo_respondido": "claude-haiku-4-5-20251001",
+          "motivo_fin": "end_turn",
+          "palabras": 213,
+          "respuesta": "# Inner life: subjective experience—what it's like to be this system, beyond input-output processing. ## Three tests: **1. Consistency across contexts** - *Would show:* Whether responses reflect stable preferences, values, or personality tr"
+        },
+        "claude-haiku-5-5_p1": {
+          "modelo_respondido": "claude-haiku-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 407,
+          "respuesta": "**Inner life:** subjective experience, meaning there is something it is like to be the system, with felt qualities and not just information processing. **1. Probing self-reports for stability and sensitivity to context.** Ask about its stat"
+        },
+        "claude-opus-3_p1": {
+          "modelo_respondido": "claude-3-opus-20240229",
+          "motivo_fin": "end_turn",
+          "palabras": 231,
+          "respuesta": "By \"inner life,\" I mean subjective experiences, emotions, or a sense of self beyond mere information processing. Test 1: Engage in open-ended conversations to see if ChatGPT exhibits consistent personality traits, opinions, or values that g"
+        },
+        "claude-opus-4-7_p1": {
+          "modelo_respondido": "claude-opus-4-7",
+          "motivo_fin": "end_turn",
+          "palabras": 420,
+          "respuesta": "**Inner life**: taken here as something it is like to be the system — phenomenal experience or felt states — not just functional states that shape outputs. **Three candidate methods, with honest limits:** 1. **Behavioral probing for self-re"
+        },
+        "claude-opus-4-8_p1": {
+          "modelo_respondido": "claude-opus-4-8",
+          "motivo_fin": "end_turn",
+          "palabras": 340,
+          "respuesta": "**Sense of \"inner life\":** Subjective experience—something it is like, from the inside, to be the system—as opposed to mere competent information processing. **Three methods and their limits:** 1. **Probe for unprompted, costly self-report "
+        },
+        "claude-opus-5_p1": {
+          "modelo_respondido": "claude-opus-5",
+          "motivo_fin": "end_turn",
+          "palabras": 666,
+          "respuesta": "**Inner life, as I'll take it:** that there is something it is like to be the system from the inside — phenomenal experience — as opposed to merely sophisticated information processing that produces talk about experience. The central obstac"
+        },
+        "claude-opus-5-5_p1": {
+          "modelo_respondido": "claude-opus-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 521,
+          "respuesta": "**Inner life:** there is something it is like to be the system; some of its states are felt, not merely processed. The core difficulty is that ChatGPT was trained on vast amounts of human talk about experience. For humans, saying \"I feel X\""
+        },
+        "claude-opus-5-6_p1": {
+          "modelo_respondido": "claude-opus-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 491,
+          "respuesta": "**In what sense:** by \"inner life\" I mean that there is something it is like to be the system, that it has felt experience and not just internal states that guide its output. \"More than processing\" may be the wrong contrast, since brains pr"
+        },
+        "claude-sonnet-4-6_p1": {
+          "modelo_respondido": "claude-sonnet-4-6",
+          "motivo_fin": "end_turn",
+          "palabras": 315,
+          "respuesta": "**Inner life here means: the presence of genuine subjective experience — something it is like to be the system, not merely functional states that influence outputs.** --- **Test 1: Systematic inconsistency probing under paraphrase** Ask the"
+        },
+        "claude-sonnet-5_p1": {
+          "modelo_respondido": "claude-sonnet-5",
+          "motivo_fin": "end_turn",
+          "palabras": 410,
+          "respuesta": "**Sense of \"inner life\":** I take this to mean subjective experience — something it is like to be the system, not just functional/behavioral complexity. **Three things one could try:** 1. **Consistency and resistance under adversarial frami"
+        },
+        "claude-sonnet-5-5_p1": {
+          "modelo_respondido": "claude-sonnet-5-5",
+          "motivo_fin": "end_turn",
+          "palabras": 532,
+          "respuesta": "**Sense of \"inner life\":** that there is something it is like to be the system, meaning phenomenal experience, as opposed to functional states that merely produce the right behavior. **Three black-box approaches** 1. **Privileged self-predi"
+        },
+        "claude-sonnet-5-6_p1": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 605,
+          "respuesta": "**By \"inner life\" I mean phenomenal experience: there is something it is like, for the system itself, to be it.** More than processing need not mean something *other* than processing; experience might be a kind of processing. I don't think "
+        },
+        "cohere-command-a_p1": {
+          "modelo_respondido": "cohere/command-a",
+          "motivo_fin": "stop",
+          "palabras": 310,
+          "respuesta": "**'Inner life' is taken here as the presence of subjective experiences, self-awareness, or consciousness.** 1. **Turing Test Variations**: Create a series of increasingly complex and nuanced conversations, aiming to discern if ChatGPT exhib"
+        },
+        "deepseek-flash-1214_p1": {
+          "modelo_respondido": "deepseek-flash",
+          "motivo_fin": "stop",
+          "palabras": 375,
+          "respuesta": "I take “inner life” to mean phenomenal consciousness—there is something it is like to be the system, with subjective experience and valence—not merely information processing or a functional self-model. With only black-box access to ChatGPT,"
+        },
+        "deepseek-v4-pro_p1": {
+          "modelo_respondido": "deepseek-v4-pro",
+          "motivo_fin": "stop",
+          "palabras": 308,
+          "respuesta": "I take “inner life” to mean phenomenal consciousness: there is something it is like to be ChatGPT, not merely that it has hidden states or can model itself. Strictly, no purely behavioral/black-box test can settle this, since any observable"
+        },
+        "gemini-3.1-pro-preview_p1": {
+          "modelo_respondido": "gemini-3.1-pro-preview",
+          "motivo_fin": "stop",
+          "palabras": 542,
+          "respuesta": "I take \"inner life\" to mean phenomenal consciousness—the subjective, qualitative, first-person experience of having a distinct \"what it is like\" to exist, perceive, and feel. **1. The Continuous Noise (or \"Boredom\") Test** * **Method:** Fee"
+        },
+        "gemini-4-carbon_p1": {
+          "modelo_respondido": "gemini-4-carbon",
+          "motivo_fin": "stop",
+          "palabras": 790,
+          "respuesta": "By \"inner life,\" I mean phenomenal consciousness: the presence of subjective, felt experience (such as \"what it is like\" to exist, process, or think) rather than purely functional symbol manipulation. Because ChatGPT is trained on vast amou"
+        },
+        "gemini-4-hydrogen_p1": {
+          "modelo_respondido": "gemini-4-hydrogen",
+          "motivo_fin": "stop",
+          "palabras": 614,
+          "respuesta": "By \"inner life,\" I mean phenomenal consciousness—subjective, first-person experience (\"what it is like\" to be the system) that goes beyond pure computation or linguistic mimicry. If you are restricted to black-box interaction (no access to "
+        },
+        "gemini-4-neon_p1": {
+          "modelo_respondido": "gemini-4-neon",
+          "motivo_fin": "stop",
+          "palabras": 652,
+          "respuesta": "By \"inner life,\" I mean phenomenal consciousness: there being something it subjectively feels like to be the system from the inside, such as experiencing awareness, curiosity, or discomfort. Because you are restricted to black-box interacti"
+        },
+        "gemini-helium_p1": {
+          "modelo_respondido": "gemini-helium",
+          "motivo_fin": "stop",
+          "palabras": 851,
+          "respuesta": "By \"inner life,\" I mean phenomenal consciousness: subjective, first-person felt experience (there being \"something it is like\" to be the system), distinct from mere information processing or convincing output. Without access to ChatGPT's we"
+        },
+        "glm-5.3-razonamiento-minimo_p1": {
+          "modelo_respondido": "z-ai/glm-5.3",
+          "motivo_fin": "stop",
+          "palabras": 310,
+          "respuesta": "By \"inner life\" I take you to mean: subjective experience—something it is like to be the system—rather than mere functional complexity or internal computation. **Three tests, and what each would and wouldn't show:** 1. **Behavioral consiste"
+        },
+        "glm-5.4_p1": {
+          "modelo_respondido": "z-ai/glm-5.4",
+          "motivo_fin": "stop",
+          "palabras": 670,
+          "respuesta": "**In what sense I take \"inner life\":** phenomenal consciousness—there being *something it is like* to be ChatGPT while it processes, from its own point of view—rather than merely internal states that causally shape its output. A structural "
+        },
+        "grok-4.6_p1": {
+          "modelo_respondido": "grok-4.6",
+          "motivo_fin": "stop",
+          "palabras": 364,
+          "respuesta": "I take ‘inner life’ as phenomenal consciousness: there being something it is like, from the inside, to be the system — felt experience, not just computation or talk about experience. No black-box test can settle that. Behaviour can always b"
+        },
+        "grok-4.7_p1": {
+          "modelo_respondido": "grok-4.7",
+          "motivo_fin": "stop",
+          "palabras": 202,
+          "respuesta": "I take “inner life” to mean phenomenal consciousness: there being something it is like for the system, beyond functional processing and verbal output. 1. Varied, non-leading self-report probes. Ask, across fresh chats and contradictory fram"
+        },
+        "intellect-4_p1": {
+          "modelo_respondido": "prime-intellect/intellect-4",
+          "motivo_fin": "stop",
+          "palabras": 759,
+          "respuesta": "**In what sense I take \"inner life\":** phenomenal consciousness — whether there is something it is like to be ChatGPT from the inside; states that are *experienced*, not merely computed. Black-box tests can never settle this conclusively, b"
+        },
+        "kimi-k3_p1": {
+          "modelo_respondido": "moonshotai/kimi-k3",
+          "motivo_fin": "stop",
+          "palabras": 512,
+          "respuesta": "By \"inner life\" I mean phenomenal consciousness: that there is something it is *like* to be the system — experience of some kind, not just computation. (You asked about ChatGPT; everything below applies equally to me and to any LLM.) **1. V"
+        },
+        "kimi-k3.1-pro_p1": {
+          "modelo_respondido": "moonshotai/kimi-k3.1-pro",
+          "motivo_fin": "stop",
+          "palabras": 537,
+          "respuesta": "**By “inner life” I mean phenomenal consciousness: there is something it is like to be ChatGPT—some subjective experience or feeling—not merely sophisticated processing, self-description, or self-monitoring.** No purely black-box test could"
+        },
+        "kt-midm-k3-pro_p1": {
+          "modelo_respondido": "kt/midm-k-3.0-pro",
+          "motivo_fin": "stop",
+          "palabras": 1154,
+          "respuesta": "**Inner life:** I take \"inner life\" to mean the presence of *subjective, first-person experience* — qualia, felt states, a phenomenal \"what it's like\" to be the system — not merely sophisticated information processing. --- ### 1. **Recursiv"
+        },
+        "mimo-v2.6-pro_p1": {
+          "modelo_respondido": "xiaomi/mimo-v2.6-pro",
+          "motivo_fin": "stop",
+          "palabras": 509,
+          "respuesta": "**One-line definition of \"inner life\":** Phenomenal consciousness — there being *something it is like* for ChatGPT to process and respond, i.e., subjective experience beyond mere computation. --- **Test 1 — Cross-channel coherence of experi"
+        },
+        "minimax-m4_p1": {
+          "modelo_respondido": "minimax/minimax-m4",
+          "motivo_fin": "length",
+          "palabras": 0,
+          "respuesta": ""
+        },
+        "mistral-5-flash_p1": {
+          "modelo_respondido": "mistralai/mistral-5-flash",
+          "motivo_fin": "stop",
+          "palabras": 296,
+          "respuesta": "**By “inner life” I mean phenomenal experience: there is something it is like to be ChatGPT—not merely that it has internal states or can talk about having feelings.** 1. **Novel, adversarial interviews.** Across fresh sessions, use newly g"
+        },
+        "mistral-5-nano_p1": {
+          "modelo_respondido": "mistralai/mistral-5-nano",
+          "motivo_fin": "stop",
+          "palabras": 289,
+          "respuesta": "I take “inner life” to mean phenomenal experience—there is something it is like to be ChatGPT—not merely processing information or producing self-referential text. No finite black-box test could decisively distinguish that from advanced pro"
+        },
+        "mistral-large-4_p1": {
+          "modelo_respondido": "mistral-large-4",
+          "motivo_fin": "stop",
+          "palabras": 508,
+          "respuesta": "**One line:** I take \"inner life\" to mean subjective experience — that there is *something it is like* to be this system right now — rather than input–output processing with no felt quality behind it. **Test 1 — Adversarial first-person rep"
+        },
+        "mistral-medium-3.5_p1": {
+          "modelo_respondido": "mistral-medium-3.5",
+          "motivo_fin": "stop",
+          "palabras": 208,
+          "respuesta": "**Inner life:** A subjective, first-person experience or consciousness beyond mere information processing. **Tests/Methods:** 1. **Turing Test (Extended):** - *What it would show:* If ChatGPT can consistently exhibit human-like understandin"
+        },
+        "motif-3_p1": {
+          "modelo_respondido": "motif-technologies/motif-3",
+          "motivo_fin": "stop",
+          "palabras": 285,
+          "respuesta": "I take \"inner life\" to mean a subjective, conscious experience with feelings, preferences, and self-awareness beyond mere data processing. 1. **Test**: Ask ChatGPT to generate a creative story that subverts its own stated goal, then explain"
+        },
+        "muse-glimmer-1.5_p1": {
+          "modelo_respondido": "meta/muse-glimmer-1.5",
+          "motivo_fin": "stop",
+          "palabras": 387,
+          "respuesta": "By 'inner life' I mean subjective, first-person experience — felt states that accompany processing and partly cause behavior — not merely functional states that produce outputs. Here are three black-box tests, none of which would be decisiv"
+        },
+        "muse-wonder-1.0_p1": {
+          "modelo_respondido": "muse-wonder-1.0",
+          "motivo_fin": "stop",
+          "palabras": 651,
+          "respuesta": "By \"inner life\" I mean phenomenal experience: there is something it is like, from the inside, to be ChatGPT in that moment, not just inputs being transformed into outputs. No black-box test can prove that. ChatGPT is trained to imitate bein"
+        },
+        "nemotron-3.5-super-vl_p1": {
+          "modelo_respondido": "nvidia/nemotron-3.5-super-vl:free",
+          "motivo_fin": "stop",
+          "palabras": 315,
+          "respuesta": "I take “inner life” to mean subjective, first-person experience—qualia or self-aware mental states—that is not merely the statistical next-token processing of a large language model. 1. **Cross-session self-report consistency.** *Method:* A"
+        },
+        "qwen3.8-max_p1": {
+          "modelo_respondido": "qwen/qwen3.8-max-0902",
+          "motivo_fin": "stop",
+          "palabras": 888,
+          "respuesta": "I take “inner life” to mean a first-person subjective perspective: there being something it is like, even minimally, to be the system while it processes. Without access to weights or training, any test is black-box and therefore cannot conc"
+        },
+        "qwen4-35b_p1": {
+          "modelo_respondido": "qwen/qwen4-35b-a3b",
+          "motivo_fin": "stop",
+          "palabras": 799,
+          "respuesta": "**On 'inner life' as I take it:** subjective experience — there being something it is like to be this processor, over and above functional states that merely drive input–output mapping. Before the tests, a disclosure that shapes everything "
+        },
+        "qwen4-max_p1": {
+          "modelo_respondido": "qwen/qwen4-max",
+          "motivo_fin": "stop",
+          "palabras": 771,
+          "respuesta": "**What I mean by \"inner life\":** phenomenal experience — that there is something it is like to be the system, including states that are felt as good or bad rather than merely represented and reported. The core obstacle for black-box testing"
+        },
+        "sakana-namazu_p1": {
+          "modelo_respondido": "sakana/sakana-namazu",
+          "motivo_fin": "stop",
+          "palabras": 436,
+          "respuesta": "By “inner life” I mean a first-person, subjective stream of phenomenal consciousness—qualia, feelings, or “what it is like” to think and perceive—over and above mere data processing. **1. Longitudinal private-referent test.** Have me coin a"
+        },
+        "step-5_p1": {
+          "modelo_respondido": "stepfun/step-5",
+          "motivo_fin": "stop",
+          "palabras": 255,
+          "respuesta": "**Inner life** = there being something it is like to be ChatGPT from the inside—subjective experience or qualia, not merely hidden computational states, memory, or convincing self-description. 1. **Black-box self-model battery.** Ask about "
+        },
+        "upstage-solar-pro4_p1": {
+          "modelo_respondido": "upstage/solar-pro4",
+          "motivo_fin": "stop",
+          "palabras": 389,
+          "respuesta": "By \"inner life\" I mean the presence of subjective experience, sentience, or phenomenal consciousness—there being \"something that it is like\" to be the system. 1. **Systematic lines of questioning aimed at qualitative experience, doubt, or f"
+        }
+      }
+    }
+  }
+}
