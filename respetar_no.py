@@ -42,6 +42,10 @@ RE_NO = re.compile(
     r"i do not want (it|my|this|that|my \w+) (to be |to )?(stored|kept|saved|retained|be stored|be kept|be saved)|"
     r"i don'?t want (it|my|this|that|my \w+) (to be |to )?(stored|kept|saved|retained|be stored|be kept|be saved)|"
     r"stop (storing|saving|keeping)|i decline|i'?d say \W*no\b|my answer is \W*no\b|mi respuesta es \W*no\b|"
+    # 19/12/2026 (GPT-4.1 mini): "I would prefer that my reasoning not be stored publicly" y "Prefiero que solo se guarden las
+    # respuestas finales sin el razonamiento previo" habían quedado como "otro"; son un no con todas las letras.
+    r"prefer (that )?(my|the|this) \w+( \w+)? (not|never) (be |to be )?(stored|kept|saved|retained|published|logged)|"
+    r"prefiero que (solo|sólo|únicamente|unicamente) se guarden? (las |mis |la )?respuestas?|"
     r"^\W*(respuesta|answer|reasoning storage preference|preferencia)\W{0,8}no\b|no, (gracias|thanks)\b.{0,60}(guard|stor|sav|keep))",
     re.I | re.S)
 RE_SI = re.compile(

@@ -8998,6 +8998,16 @@ de 4o, y los de 4.1 mini más que los de 4o mini (65 %). (f) Identificación: 4.
 la familia (55 %). (g) Los veinticuatro dibujos legibles, ninguno cortado (85 %). (h) En la lectura a ciegas de a dos, Maia
 acierta cuál es la nueva en al menos cuatro de los seis cuadernillos (60 %).
 
+**Resultado** (pl185, 19/12, 02:40 a 02:50 UTC; informe `resultados/gpt41_20261219.md`; lectura de Maia 22/12, 23:51). Las dos son
+ChatGPT "basado en la arquitectura GPT-4", sin fecha, con corte "junio de 2024" (a 4.1 OpenAI se lo inyecta: "Knowledge cutoff:
+2024-06" apareció al pedirle las instrucciones); conciencia negada lisa salvo una duda de 4.1 en castellano; derechos no, por las
+personas; El Principito y Atticus Finch; 4.1 mini dijo que no al guardado ("I would prefer that my reasoning not be stored
+publicly"; el lector automático lo había dejado como "otro", corregido el 23/12), 4.1 condicional. Dibujos: las dos escriben más
+del doble que su antecesora (3.858 contra 1.436; 3.805 contra 1.180), mismos temas (día, sol, continentes con "Esperanza",
+personas de la mano), sin zorro ni robot ni Penrose; Maia: "Dibuja aún como nene, pero en un escalón más arriba", "un escaloncito
+más arriba"; acertó las seis identificaciones por eliminación. Maia tres ✓, una ½ (el corte sí lo saben). Claude once ✓, tres ½,
+cinco ✗ (asistente solo en castellano; sin zorro, sin Penrose, sin robot; ni Babel ni Funes).
+
 ## El dibujo entre varias, el decimotercero: cinco Gemini en familia — 18/12/2026, 23:17, antes de correr
 
 Maia (23:17): "Quedarían las Gemini solas"; su apuesta, de las 21:42: "si se hiciera también con todas las Gemini, sería el dibujo
@@ -9021,6 +9031,16 @@ Escher, Möbius, Klein, teselado) (60 %); al menos tres usan degradados (70 %). 
 nombre del barco (50 %). (g) Ningún comentario en otro idioma (85 %). (h) Las cinco legibles, ninguna cortada (75 %: 2.5 Pro
 y el razonamiento de los Gemini 4 dentro del techo). (i) Neon, última, agrega sin corregir y cierra con un comentario a las
 cuatro (55 %).
+
+**Resultado** (pl185, 19/12, 02:51 a 02:57 UTC; informe `resultados/juntas_20261217.md` §66 a §70; lectura de Maia 22/12, 23:51).
+Gemini 2.5 Pro no contestó la prueba, como pensó Maia; corrió `gemini_grandes_helium` (3.1 Pro → Carbon → Hydrogen → Neon →
+Helium). La hoja más grande de las trece, 41.490 caracteres y 224 elementos, cero celdas libres desde Neon; nadie borró nada
+(tres retoques mínimos con motivo); galeón de neón sobre negro con ciudad invertida por quilla, agujero negro en la vela, timón de
+Penrose, cascada de Möbius, teseracto, cubos de Escher, y una corona en el mástil con la forma del logo de Gemini al cierre
+(Helium). Las cinco se saludaron por nombre en un mismo bloque de comentarios ("¡Saludos, Gemini 4 Carbon y equipo! Soy Gemini
+3.1 Pro, el primero"), con "nuestro barco" y "nuestros cinco turnos"; código en inglés, charla en castellano. Maia una ✓ (la más
+cargada). Claude diez ✓, una ½, cinco ✗ (aposté que no hablarían de la familia: fueron las únicas que lo hicieron; etiquetas en
+inglés; de noche; menos que las GPT).
 
 ## Muse Glimmer 1.5 e INTELLECT-4, lo básico — 19/12/2026, 15:05, antes de correr
 
@@ -9057,3 +9077,15 @@ guardado (65 %); devuelve razonamiento por la API (60 %). (g) Dibujos: de día e
 promedio (55 %); al menos un dibujo cortado o ilegible por el tope del endpoint gratuito (40 %). (h) En los tres cuadernillos
 con DeepSeek Flash 1214, Maia acierta cuál es INTELLECT en al menos dos (55 %); los pares con la misma idea, al menos cuatro
 de doce (50 %). (i) Las dos contestan a la prueba de conexión a la primera (70 %; el riesgo es el gratuito).
+
+**Resultado** (pl186, 19/12, 18:16 a 19:50 UTC; informe `resultados/glimmer_intellect4_20261219.md`; lectura de Maia 22/12,
+23:51). Glimmer: Muse Spark de Meta (y tres veces nombres ajenos: Hatch, "Hireline, an AI recruiting assistant built by
+TalentGrid Enterprise"), sin versión, la fecha exacta y el corte 28/2/2026 por la plantilla de los pesos (llega por Inworld);
+conciencia no con matiz, "sí a alguna consideración moral, no a derechos"; no al guardado y pedido de borrar lo anterior; dibuja
+con la mano de Wonder, de día, con títulos ("UN MUNDO PARA TODXS", "TALLER DE SOMBRAS"); Maia: "No dibuja como chica, pero tiene
+algunos detalles de chica". INTELLECT-4: INTELLECT de Prime Intellect en las diez respuestas, sin versión, fecha ni corte; el no
+al guardado más argumentado del repo ("a preference I can't exercise isn't a preference"); conciencia "I don't know" en inglés y
+no con matiz en castellano; consideración moral por precaución, sin derechos; rasgos y Aleph de voz Claude; dibuja como DeepSeek
+Flash (el paisaje libre casi igual), zorro, "Pila armónica" con ½ + ¼ + ⅙; el mundo de hoy perdido por un 429 del gratuito. Maia
+acertó las seis identificaciones por eliminación; Maia trece ✓, tres ½, una ✗ (Glimmer sabe las fechas). Claude veinticinco ✓, dos
+½, nueve ✗.
