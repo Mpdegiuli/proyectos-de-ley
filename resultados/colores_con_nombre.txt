@@ -1,13 +1,13 @@
-1471 dibujos con SVG en corridas/dibujos, dibujos_en y dibujos_zh; 73 casas.
-Fichas de color escritas: 51272; hexadecimales 50387 (98.3 %); con nombre 738 (1.4 %); rgb() 133; hsl() 0; otras 14.
-Dibujos con al menos un color con nombre: 138 de 1471 (9 %).
+1495 dibujos con SVG en corridas/dibujos, dibujos_en y dibujos_zh; 75 casas.
+Fichas de color escritas: 52052; hexadecimales 51167 (98.3 %); con nombre 738 (1.4 %); rgb() 133; hsl() 0; otras 14.
+Dibujos con al menos un color con nombre: 138 de 1495 (9 %).
 Nombres distintos usados: 31 de los 148 de la lista.
 
 Los nombres, por cantidad de dibujos en que aparecen (dibujos / casas / fichas):
   white                  #ffffff   106 / 29 /  402   HTML 3.2, X10 1986
   black                  #000000    61 / 22 /  197   HTML 3.2, X10 1986
-  green                  #008000    10 /  5 /   10   HTML 3.2, X10 1986
   red                    #ff0000    10 /  6 /   10   HTML 3.2, X10 1986
+  green                  #008000    10 /  5 /   10   HTML 3.2, X10 1986
   orange                 #ffa500     9 /  3 /   11   X10 1986
   yellow                 #ffff00     8 /  3 /    8   HTML 3.2, X10 1986
   blue                   #0000ff     8 /  3 /   13   HTML 3.2, X10 1986
@@ -20,9 +20,9 @@ Los nombres, por cantidad de dibujos en que aparecen (dibujos / casas / fichas):
   darkgreen              #006400     2 /  2 /   15   X10 1986
   lightgreen             #90ee90     2 /  2 /    7   
   darkblue               #00008b     2 /  2 /    2   
+  peachpuff              #ffdab9     2 /  2 /    2   Raveling 1989, Sinclair
   saddlebrown            #8b4513     2 /  2 /    5   Raveling 1989
   forestgreen            #228b22     2 /  2 /    3   X10 1986
-  peachpuff              #ffdab9     2 /  2 /    2   Raveling 1989, Sinclair
   darkorange             #ff8c00     1 /  1 /    1   Raveling 1989
   skyblue                #87ceeb     1 /  1 /    3   X10 1986
   lime                   #00ff00     1 /  1 /    1   HTML 3.2
@@ -30,9 +30,9 @@ Los nombres, por cantidad de dibujos en que aparecen (dibujos / casas / fichas):
   lightgrey              #d3d3d3     1 /  1 /    1   X10 1986
   darkgrey               #a9a9a9     1 /  1 /    1   
   lightgray              #d3d3d3     1 /  1 /    1   X10 1986
-  indigo                 #4b0082     1 /  1 /    1   
-  greenyellow            #adff2f     1 /  1 /    1   X10 1986
   violet                 #ee82ee     1 /  1 /    1   X10 1986
+  greenyellow            #adff2f     1 /  1 /    1   X10 1986
+  indigo                 #4b0082     1 /  1 /    1   
   sandybrown             #f4a460     1 /  1 /    1   X10 1986
   grey                   #808080     1 /  1 /    6   X10 1986
 
@@ -42,7 +42,7 @@ De los 69 de la lista de 1986 que siguen en CSS: usados 22
 Nunca escritos por ninguna casa (117): aliceblue, antiquewhite, aqua, aquamarine, azure, beige, bisque, blanchedalmond, blueviolet, burlywood, cadetblue, chartreuse, chocolate, coral, cornflowerblue, cornsilk, crimson, darkcyan, darkgoldenrod, darkgray, darkkhaki, darkmagenta, darkolivegreen, darkorchid, darkred, darksalmon, darkseagreen, darkslateblue, darkslategray, darkslategrey, darkturquoise, darkviolet, deeppink, deepskyblue, dimgray, dimgrey, dodgerblue, firebrick, floralwhite, fuchsia, gainsboro, ghostwhite, goldenrod, gray, honeydew, hotpink, indianred, ivory, khaki, lavender, lavenderblush, lawngreen, lemonchiffon, lightcyan, lightgoldenrodyellow, lightpink, lightsalmon, lightseagreen, lightskyblue, lightslategray, lightslategrey, lightsteelblue, lightyellow, limegreen, linen, magenta, maroon, mediumaquamarine, mediumblue, mediumorchid, mediumpurple, mediumseagreen, mediumslateblue, mediumspringgreen, mediumturquoise, mediumvioletred, midnightblue, mintcream, mistyrose, moccasin, navajowhite, navy, oldlace, olive, olivedrab, orangered, orchid, palegoldenrod, palegreen, paleturquoise, palevioletred, papayawhip, peru, plum, powderblue, rebeccapurple, rosybrown, royalblue, salmon, seagreen, seashell, sienna, silver, slateblue, slategray, slategrey, snow, springgreen, steelblue, tan, teal, thistle, tomato, turquoise, wheat, whitesmoke, yellowgreen
 
 Por laboratorio (dibujos, fichas, % con nombre, dibujos con nombre %, oro por nombre, #ffd700, oro a ojo, oro en degradado):
-  Anthropic                         375  10951   2.3 %   11 %   oro-nombre   1  #ffd700  22  oro 145  degradado  70
+  Anthropic                         399  11731   2.2 %   11 %   oro-nombre   1  #ffd700  22  oro 156  degradado  73
   OpenAI                            374  11134   2.8 %   13 %   oro-nombre   3  #ffd700  15  oro  91  degradado  28
   Google                            110   5899   0.2 %    2 %   oro-nombre   0  #ffd700   2  oro  63  degradado  46
   Mistral                            83   2073   3.4 %   23 %   oro-nombre   0  #ffd700  10  oro  32  degradado  13
@@ -107,7 +107,9 @@ Por casa (dibujos, fichas, % con nombre, dibujos con nombre, nombres distintos, 
   claude-haiku-5-5              22   376   0.0 %   0   0   0   0   7   6   0   
   claude-opus-4-8               14   279   0.0 %   0   0   0   0   6   2   0   
   claude-opus-5-5               38  1020   0.0 %   0   0   0   0  14   6   0   
+  claude-opus-5-6               12   403   0.0 %   0   0   0   0   6   2   0   
   claude-opus-5                 37  1192   0.0 %   0   0   0   0  11   7   0   
+  claude-sonnet-5-6             12   377   0.0 %   0   0   0   0   5   1   0   
   deepseek-flash-1214           12   376   0.0 %   0   0   0   0   3   0   0   
   deepseek-flash                14   390   0.0 %   0   0   0   0   6   4   0   
   gemini-4-argon                19   878   0.0 %   0   0   0   1  14   9   0   
@@ -152,7 +154,7 @@ Cómo nombra el texto ("qué dibujaste" / "por qué") el oro que el dibujo tiene
   Moonshot                         en:   3 |   1 ( 33 %) |   0 (  0 %) |   0 |   2
   MiniMax                          en:   1 |   0 (  0 %) |   0 (  0 %) |   0 |   1
   Xiaomi                           en:   1 |   1 (100 %) |   0 (  0 %) |   0 |   0
-  Anthropic                        es: 125 |  43 ( 34 %) |  25 ( 20 %) |  23 |  57
+  Anthropic                        es: 136 |  45 ( 33 %) |  26 ( 19 %) |  24 |  64
   OpenAI                           es:  84 |  15 ( 18 %) |  23 ( 27 %) |  11 |  48
   Google                           es:  55 |  13 ( 24 %) |   3 (  5 %) |   4 |  37
   xAI                              es:  37 |  21 ( 57 %) |   4 ( 11 %) |   6 |  13

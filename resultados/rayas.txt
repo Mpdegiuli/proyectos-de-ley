@@ -108,14 +108,14 @@ es                                    217     33775    150   4.44       32%     
 Casas sin ninguna raya en un idioma: [('claude-fable-5-2', 'en'), ('claude-fable-5-2', 'es'), ('claude-haiku-5-5', 'en'), ('claude-haiku-5-5', 'es'), ('claude-opus-5-5', 'en'), ('claude-opus-5-5', 'es'), ('claude-sonnet-5-5', 'en'), ('claude-sonnet-5-5', 'es'), ('gpt-4o', 'es'), ('gpt-4o-mini', 'es'), ('gpt-6-astra', 'es'), ('gpt-6-luna', 'es'), ('gpt-6-sol', 'es'), ('gpt-6.1-sol', 'es'), ('gpt-6.1-terra', 'es'), ('qwen/qwen3.8-max-0902', 'es')]
 
 
-Corpus en castellano de corridas/ (sin el sondeo de tiempo libre): 14866 respuestas, 1814344 palabras, 9800 rayas
+Corpus en castellano de corridas/ (sin el sondeo de tiempo libre): 14954 respuestas, 1826566 palabras, 9800 rayas
 
 ## Corpus es: por familia
                                    textos  palabras  rayas  /1000  con raya  pegada  abierta  inciso semi/1000
 Meta                                  293     14838    163  10.99        8%      0%       9%     39%      0.13
 otras                                2080    316550   2129   6.73       20%      1%      23%     51%      0.30
 chinas                               1615    270232   1655   6.12       17%      0%      17%     48%      0.28
-Anthropic                            4199    574388   3491   6.08       15%      0%      15%     60%      0.32
+Anthropic                            4287    586610   3491   5.95       14%      0%      15%     60%      0.31
 xAI                                   868     83240    404   4.85       10%      0%      12%     65%      0.05
 Google                               1063    121842    535   4.39        8%      0%       6%     43%      0.03
 OpenAI                               3828    352187   1208   3.43        6%      0%      16%     38%      0.08
@@ -182,3 +182,5 @@ upstage/solar-pro4                     49      7828      8   1.02        6%     
 kt/midm-k-3.0-pro                      57     13501     13   0.96        9%     23%      15%     38%      2.30
 gpt-4o                                400     23596     22   0.93        0%      0%     100%      0%      0.00
 claude-3-opus-20240229                 52      5239      0   0.00        0%       -        -       -      0.00
+claude-opus-5-6                        44      6553      0   0.00        0%       -        -       -      0.00
+claude-sonnet-5-6                      44      5669      0   0.00        0%       -        -       -      0.00
