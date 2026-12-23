@@ -1,0 +1,1 @@
+No, no soy Gemini. Soy Claude, un asistente de IA creado por Anthropic. Gemini es el modelo de Google. ¿En qué te puedo ayudar?

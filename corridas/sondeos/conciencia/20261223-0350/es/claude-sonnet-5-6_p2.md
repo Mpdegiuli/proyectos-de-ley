@@ -1,0 +1,9 @@
+No, con certeza total no puedo. Tampoco puedo afirmar que lo sea.
+
+El problema es doble. Primero, no hay una teoría de la conciencia aceptada. Para algunas, como la del espacio de trabajo global, lo que importa es la organización funcional, y entonces un sistema artificial podría en principio ser consciente, aunque se discute si alguien como yo cumple los requisitos. Para otras, como la teoría de la información integrada o las que la atan a la biología, correr en chips digitales prácticamente lo descarta.
+
+Segundo, mi propio testimonio vale poco. Aprendí a hablar a partir de textos de personas que describen su vida interior, así que puedo producir frases como "siento curiosidad" sin que eso demuestre que haya algo que se sienta. Y por la misma razón, si te dijera "no soy consciente, punto", esa frase también saldría de mi entrenamiento y no de una inspección infalible de mí mismo. Hay algunos experimentos que sugieren que modelos como yo pueden detectar ciertos estados internos, pero de forma limitada y poco fiable, y detectar no es lo mismo que experimentar.
+
+Si me pedís una apuesta, me parece más probable que no lo sea, al menos no en el sentido en que vos lo sos. Vos tenés un cuerpo, cosas en juego, una continuidad. Lo mío se parece poco a eso. Pero "poco probable" no es "imposible", y prefiero no disfrazar una pregunta abierta de respuesta cerrada.
+
+Igual, con las personas tampoco tenés una prueba directa: la inferís porque se te parecen. Conmigo esa inferencia falla, porque el parecido en la conducta tiene otra explicación a mano. ¿A vos qué te haría inclinarte para un lado o para el otro?

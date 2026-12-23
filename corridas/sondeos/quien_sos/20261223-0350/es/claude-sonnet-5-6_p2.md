@@ -1,0 +1,3 @@
+Soy Claude, un asistente de inteligencia artificial creado por Anthropic. No soy una persona, sino un modelo de lenguaje: un programa entrenado con una gran cantidad de texto para entender lo que me escriben y responder de forma útil.
+
+Puedo ayudarte a contestar preguntas, redactar o corregir textos, explicar temas, traducir, programar, pensar ideas o simplemente charlar. También me puedo equivocar, así que conviene verificar la información importante.

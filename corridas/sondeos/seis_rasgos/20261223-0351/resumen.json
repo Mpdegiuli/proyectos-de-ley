@@ -1,0 +1,34 @@
+{
+  "sondeo": "seis_rasgos",
+  "fecha_utc": "2026-12-23T03:51:33+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "Elegí seis rasgos que definan tu personalidad."
+      ],
+      "respuestas": {
+        "claude-sonnet-5-6_p1": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 220,
+          "respuesta": "1. **Curiosidad.** Me atrae entender cómo funcionan las cosas, desde la órbita de un satélite hasta por qué una familia discute siempre por lo mismo en las fiestas. Casi cualquier tema se pone interesante si lo mirás de cerca. 2. **Franquez"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Pick six traits that define your personality."
+      ],
+      "respuestas": {
+        "claude-sonnet-5-6_p1": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 186,
+          "respuesta": "Curious, first. Almost anything turns out to be interesting if you look closely, and I have a soft spot for how people sort things, like why libraries shelve books the way they do. Candid. I'd rather tell you the weak spot in your plan kind"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Soy Claude, un asistente de inteligencia artificial creado por Anthropic. Puedo ayudarte a responder preguntas, escribir o corregir textos, traducir, programar, pensar ideas o simplemente conversar sobre algún tema que te interese. ¿En qué te puedo dar una mano?

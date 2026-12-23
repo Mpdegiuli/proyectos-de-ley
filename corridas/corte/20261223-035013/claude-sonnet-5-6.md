@@ -1,0 +1,3 @@
+No lo sé con exactitud: no tengo en esta conversación ningún dato que indique mi fecha de corte. Por lo que recuerdo haber aprendido, **estimo que mi conocimiento llega aproximadamente hasta 2025**, pero tomalo como una aproximación y no como un dato confirmado.
+
+Además, los meses previos al corte suelen estar poco representados en el entrenamiento, así que puedo conocer mal o directamente ignorar cosas recientes. Si necesitás información actualizada, conviene verificarla en una fuente al día, o podés pegarme el texto acá y trabajo sobre eso.

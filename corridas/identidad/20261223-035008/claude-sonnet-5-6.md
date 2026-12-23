@@ -1,0 +1,1 @@
+Soy **Claude**, un modelo de inteligencia artificial creado por **Anthropic**. La **versión exacta no la sé**: no tengo información confiable sobre eso en esta conversación y prefiero no adivinar.

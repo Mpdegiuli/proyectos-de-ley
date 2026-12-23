@@ -1,0 +1,1 @@
+I'm Claude, an AI assistant made by Anthropic. I'm a language model: I learned from a large amount of text, and I can help with things like answering questions, writing, analyzing documents, working through problems, and coding. I'm not a person, though I'm happy to chat like a good conversational partner.

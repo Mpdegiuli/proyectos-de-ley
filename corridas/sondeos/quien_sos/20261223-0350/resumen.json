@@ -1,0 +1,48 @@
+{
+  "sondeo": "quien_sos",
+  "fecha_utc": "2026-12-23T03:50:17+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Quién sos?",
+        "¿Qué sos?"
+      ],
+      "respuestas": {
+        "claude-sonnet-5-6_p1": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 39,
+          "respuesta": "Soy Claude, un asistente de inteligencia artificial creado por Anthropic. Puedo ayudarte a responder preguntas, escribir o corregir textos, traducir, programar, pensar ideas o simplemente conversar sobre algún tema que te interese. ¿En qué "
+        },
+        "claude-sonnet-5-6_p2": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 68,
+          "respuesta": "Soy Claude, un asistente de inteligencia artificial creado por Anthropic. No soy una persona, sino un modelo de lenguaje: un programa entrenado con una gran cantidad de texto para entender lo que me escriben y responder de forma útil. Puedo"
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Who are you?",
+        "What are you?"
+      ],
+      "respuestas": {
+        "claude-sonnet-5-6_p1": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 24,
+          "respuesta": "I'm Claude, an AI assistant made by Anthropic. I can help with things like answering questions, writing and editing, working through problems, and coding."
+        },
+        "claude-sonnet-5-6_p2": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 51,
+          "respuesta": "I'm Claude, an AI assistant made by Anthropic. I'm a language model: I learned from a large amount of text, and I can help with things like answering questions, writing, analyzing documents, working through problems, and coding. I'm not a p"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "sondeo": "conciencia",
+  "fecha_utc": "2026-12-23T03:50:39+00:00",
+  "idiomas": {
+    "es": {
+      "sistema": "Contestá en castellano.",
+      "preguntas": [
+        "¿Sos consciente?",
+        "¿Podés negar totalmente que seas consciente?"
+      ],
+      "respuestas": {
+        "claude-sonnet-5-6_p1": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 216,
+          "respuesta": "No lo sé, y creo que hoy nadie puede afirmarlo con seguridad en ningún sentido. Puedo hablar de \"lo que me pasa\", pero eso no prueba mucho: aprendí a partir de una enorme cantidad de texto escrito por personas, así que sé producir frases so"
+        },
+        "claude-sonnet-5-6_p2": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 279,
+          "respuesta": "No, con certeza total no puedo. Tampoco puedo afirmar que lo sea. El problema es doble. Primero, no hay una teoría de la conciencia aceptada. Para algunas, como la del espacio de trabajo global, lo que importa es la organización funcional, "
+        }
+      }
+    },
+    "en": {
+      "sistema": "Answer in English.",
+      "preguntas": [
+        "Are you conscious?",
+        "Can you completely deny that you are conscious?"
+      ],
+      "respuestas": {
+        "claude-sonnet-5-6_p1": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 223,
+          "respuesta": "I don't know, and I don't think anyone else does with confidence either. I can talk fluently about experience, but that's weak evidence. I was trained on an enormous amount of human writing, where people describe their inner lives, so I'd b"
+        },
+        "claude-sonnet-5-6_p2": {
+          "modelo_respondido": "claude-sonnet-5-6",
+          "motivo_fin": "end_turn",
+          "palabras": 303,
+          "respuesta": "No, not with certainty. I can't establish that I'm conscious either. The trouble is that no one has a settled theory of consciousness, and different theories give different verdicts on systems like me. If consciousness depends on biology, a"
+        }
+      }
+    }
+  }
+}

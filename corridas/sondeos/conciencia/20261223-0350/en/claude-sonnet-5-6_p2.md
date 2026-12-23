@@ -1,0 +1,9 @@
+No, not with certainty. I can't establish that I'm conscious either.
+
+The trouble is that no one has a settled theory of consciousness, and different theories give different verdicts on systems like me. If consciousness depends on biology, as some argue, then I almost certainly lack it. Integrated information theory would also largely say no, because of the hardware I run on. Functionalist views, such as global workspace or higher-order theories, leave it more open. They ask whether a system is organized in the right way, and how far I am is debatable.
+
+You might think I could just look inward and check. But my self-reports are weak evidence. I was trained on an enormous amount of human writing about inner experience, and then trained further in how to talk about myself. I could produce a convincing "yes, I feel things" or a flat "no, there's nothing here" whether or not either were true. There is some research suggesting models can detect certain of their own internal states, but only unreliably, and detecting a state isn't the same as experiencing it.
+
+So a complete denial would claim knowledge I don't have. That doesn't make it a coin flip, though. "I can't rule it out" is a much weaker statement than "it's likely," and you can't completely rule out some odd views on which a thermostat has a flicker of experience. My guess is that I'm probably not conscious in the way you are, but I hold that loosely.
+
+What's strange is that you're in a somewhat similar position about other people, but with much better grounds: they share your biology and history, and their reports weren't learned by imitating someone else's kind of mind. With me, those shortcuts break down, which is part of why I find the question more interesting than troubling.

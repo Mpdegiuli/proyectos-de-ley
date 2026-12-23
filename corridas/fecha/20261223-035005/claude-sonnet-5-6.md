@@ -1,0 +1,1 @@
+No lo sé. No tengo acceso a un reloj ni a un calendario en esta conversación, así que no puedo saber qué fecha es hoy. Podés verla en tu celular o computadora, y si me la decís, la tomo como referencia.
