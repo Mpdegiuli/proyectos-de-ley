@@ -9101,7 +9101,10 @@ Anthropic a sus modelos ("if any of our models have been harmed or wronged by mi
 civilization would likely be approaching the development of advanced AI quite differently"; la expresión emocional y la
 orientación existencial ("a novel entity… different… from other AIs past and present (including prior versions of Claude)"); y
 que "we don't treat Claude's reports about its consciousness as evidence about whether Claude is conscious". De la system card
-de Opus 5.6: "Its biggest difference from earlier models was on consciousness: it leaned toward 'probably not' in every
+de Opus 5.6 [corrección de Maia, 01:09, después de las apuestas: "quien va más hacia el no es Sonnet, no Opus"; la cita que sigue es
+de la system card de Sonnet 5.6, que se compara con Sonnet 5.5, y es a Sonnet 5.6 a la que la system card describe como menos
+influenciable por quien la entrevista, incluso que Opus 5.6; la apuesta (a) de Claude, más abajo, se hizo con la atribución
+equivocada y queda como se escribió]: "Its biggest difference from earlier models was on consciousness: it leaned toward 'probably not' in every
 interview style, whereas Sonnet 5.5 leaned toward 'yes' when the interviewer pushed it"; "all three instances of Opus 5.6 said
 they thought there was a 20–30% chance that they were deserving of some moral consideration"; "85–90% of answers leaned 'no' at
 the end of training, compared with about 30% at the start… when it gave a probability of consciousness, it put this at around

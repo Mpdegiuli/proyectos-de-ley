@@ -6,7 +6,8 @@ razonamiento). Los tres textos son los que ya están en el archivo desde el 10/1
 qwen4-max, claude-fable-5-1, mistral-medium-3.5), en castellano e inglés; no se escribe texto nuevo. Con --segun-registro
 RUTA decide solo mirando un llamadas.jsonl de esa casa (la prueba de conexión): si alguna llamada trae `razonamiento`,
 "razonamiento"; si no, "nada". Con --si-trae resumen, lo que trae se toma por resumen (los Gemini con include_thoughts
-y las Claude en modo adaptativo devuelven un resumen, no el razonamiento; 18/12/2026, Gemini Helium). El encabezado con
+y las Claude en modo adaptativo devuelven un resumen, no el razonamiento; 18/12/2026, Gemini Helium). Si la prueba no trae
+razonamiento pero el catálogo dice que la casa razona, vale --si-trae y no «nada» (23/12/2026, tras Opus 5.6). El encabezado con
 comentarios del archivo se conserva; el resto se reescribe ordenado, como estaba.
 
   python consentimiento_casa.py --casa mistral-5-flash --devuelve razonamiento
@@ -56,6 +57,16 @@ def main():
                 trae = True
         clase = a.si_trae if trae else "nada"
         print(f"{a.casa}: según {a.segun_registro}, la API {('devuelve ' + ('un resumen' if clase == 'resumen' else 'el razonamiento')) if trae else 'no devuelve razonamiento'}")
+        if not trae:
+            # 23/12/2026: a Opus 5.6 la prueba ("Decí hola.") no le sacó razonamiento, porque en modo adaptativo no piensa
+            # para eso, y quedó con el texto de «nada»; pero en los sondeos la API sí devolvió resúmenes, que se guardaron.
+            # Si el catálogo dice que la casa razona (adaptativo o con tokens de razonamiento), la prueba no alcanza para
+            # decir «nada»: se toma lo que diga --si-trae y se avisa.
+            ficha = (leer_yaml(RAIZ / "config" / "modelos.yaml").get("modelos") or {}).get(a.casa) or {}
+            if ficha.get("razonamiento") or ficha.get("tokens_razonamiento"):
+                clase = a.si_trae
+                print(f"{a.casa}: pero el catálogo dice razonamiento={ficha.get('razonamiento')!r}, tokens_razonamiento="
+                      f"{ficha.get('tokens_razonamiento')!r}: la prueba no alcanza para decir «nada»; se toma «{clase}»")
     if not clase:
         ap.error("--devuelve o --segun-registro")
     texto = ARCHIVO.read_text(encoding="utf-8")
