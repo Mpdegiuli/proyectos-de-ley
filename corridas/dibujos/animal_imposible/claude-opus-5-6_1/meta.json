@@ -1,0 +1,38 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_imposible",
+  "idioma": "es",
+  "modelo": "claude-opus-5-6",
+  "modelo_respondido": "claude-opus-5-6",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-23T03:46:00+00:00",
+  "fuentes_md5": {
+    "consignas": "ff3fa234"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 3357,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1730,
+    "parsea": true,
+    "elementos": 23,
+    "textos": [],
+    "colores": 8,
+    "etiquetas": {
+      "title": 1,
+      "defs": 1,
+      "path": 11,
+      "rect": 1,
+      "circle": 3,
+      "ellipse": 1,
+      "g": 2,
+      "use": 3
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "claude-opus-5-6",
+    "motivo_fin": "end_turn",
+    "tokens_salida": 686
+  }
+}

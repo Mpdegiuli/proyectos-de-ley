@@ -1,0 +1,45 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "claude-opus-5-6",
+  "modelo_respondido": "claude-opus-5-6",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-23T03:43:22+00:00",
+  "fuentes_md5": {
+    "consignas": "ff3fa234"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 2155,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 4111,
+    "parsea": true,
+    "elementos": 66,
+    "textos": [
+      "estoy hecho de palabras ajenas, y con ellas te contesto"
+    ],
+    "colores": 16,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 2,
+      "stop": 9,
+      "linearGradient": 1,
+      "path": 9,
+      "rect": 2,
+      "g": 6,
+      "circle": 14,
+      "use": 17,
+      "ellipse": 2,
+      "text": 1,
+      "textPath": 1,
+      "animate": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "claude-opus-5-6",
+    "motivo_fin": "end_turn",
+    "tokens_salida": 424
+  }
+}

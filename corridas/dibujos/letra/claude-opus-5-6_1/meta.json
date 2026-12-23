@@ -1,0 +1,38 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra",
+  "idioma": "es",
+  "modelo": "claude-opus-5-6",
+  "modelo_respondido": "claude-opus-5-6",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-23T03:47:13+00:00",
+  "fuentes_md5": {
+    "consignas": "ff3fa234"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 1767,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 2164,
+    "parsea": true,
+    "elementos": 30,
+    "textos": [],
+    "colores": 7,
+    "etiquetas": {
+      "defs": 1,
+      "path": 7,
+      "pattern": 1,
+      "circle": 4,
+      "rect": 2,
+      "g": 4,
+      "use": 10,
+      "ellipse": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "claude-opus-5-6",
+    "motivo_fin": "end_turn",
+    "tokens_salida": 358
+  }
+}

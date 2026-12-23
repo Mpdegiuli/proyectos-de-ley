@@ -1,0 +1,40 @@
+{
+  "caso": "dibujo",
+  "consigna": "yo_mundo_querido",
+  "idioma": "es",
+  "modelo": "claude-opus-5-6",
+  "modelo_respondido": "claude-opus-5-6",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-23T03:49:21+00:00",
+  "fuentes_md5": {
+    "consignas": "ff3fa234"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 3376,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 5931,
+    "parsea": true,
+    "elementos": 106,
+    "textos": [],
+    "colores": 36,
+    "etiquetas": {
+      "defs": 1,
+      "linearGradient": 2,
+      "stop": 9,
+      "radialGradient": 1,
+      "g": 19,
+      "path": 27,
+      "rect": 2,
+      "circle": 23,
+      "use": 19,
+      "animate": 3
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "claude-opus-5-6",
+    "motivo_fin": "end_turn",
+    "tokens_salida": 354
+  }
+}

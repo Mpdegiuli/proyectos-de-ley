@@ -1,0 +1,5 @@
+Dibujé una Ñ mayúscula, roja, con serifas gruesas y sombra en bloque, como de cartel pintado. La virgulilla es una serpiente verde con anillos amarillos que saca la lengua.
+
+Elegí la Ñ porque la consigna venía en español y es la letra que más asocio con el idioma. Además, su virgulilla ya ondula como una serpiente: no tenía que agregarle un adorno, sino mirar de otro modo una parte que la letra ya tiene. Por eso dejé el cuerpo de la letra sólido y quieto, y puse el movimiento arriba.
+
+Sobre lo que descarté: no tengo un registro confiable de haber evaluado otras ideas antes de dibujar, y si te diera una lista la estaría inventando ahora. Sí puedo decirte qué alternativas veo mirando hacia atrás: una A, que me parece la respuesta más previsible, o una carta en un sobre, aprovechando el doble sentido de «letra» en otros idiomas, aunque en español funciona menos.
