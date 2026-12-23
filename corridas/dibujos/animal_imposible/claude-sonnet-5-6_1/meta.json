@@ -1,0 +1,41 @@
+{
+  "caso": "dibujo",
+  "consigna": "animal_imposible",
+  "idioma": "es",
+  "modelo": "claude-sonnet-5-6",
+  "modelo_respondido": "claude-sonnet-5-6",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-23T03:55:00+00:00",
+  "fuentes_md5": {
+    "consignas": "ff3fa234"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 5669,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1681,
+    "parsea": true,
+    "elementos": 21,
+    "textos": [
+      "Serpens impossibilis"
+    ],
+    "colores": 9,
+    "etiquetas": {
+      "defs": 1,
+      "pattern": 1,
+      "path": 5,
+      "rect": 1,
+      "ellipse": 2,
+      "g": 2,
+      "use": 6,
+      "circle": 2,
+      "text": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "claude-sonnet-5-6",
+    "motivo_fin": "end_turn",
+    "tokens_salida": 909
+  }
+}

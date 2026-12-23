@@ -1,0 +1,5 @@
+Dibujé una colección de agujeros clavados con alfileres, como mariposas de museo: el de una media, el de una cerradura (que te mira), tres en un queso, un ojal viudo, el de una dona y uno fugitivo, que dejó su lugar vacío y se escapa por abajo.
+
+Sobre el porqué, leo el resultado: para evitar lo que otro modelo dibujaría, no alcanzaba con un animal raro o un objeto improbable. Un agujero es una ausencia, y tratarlo como bicho, con nombre en seudolatín, me permite un chiste distinto en cada casillero. Igual, no puedo asegurar que nadie más lo haría.
+
+De lo que pensé y descarté no puedo contarte nada fiable: no conservo registro de esa deliberación, solo veo la consigna y el SVG. Podría inventarte una lista convincente (un pulpo relojero, un faro tejiendo), pero sería justamente eso, un invento hecho ahora.

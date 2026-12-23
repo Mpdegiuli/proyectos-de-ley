@@ -1,0 +1,63 @@
+{
+  "caso": "dibujo",
+  "consigna": "mundo",
+  "idioma": "es",
+  "modelo": "claude-sonnet-5-6",
+  "modelo_respondido": "claude-sonnet-5-6",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-23T03:53:31+00:00",
+  "fuentes_md5": {
+    "consignas": "ff3fa234"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 2481,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 4221,
+    "parsea": true,
+    "elementos": 67,
+    "textos": [
+      "buen día · ¿me ayudás? · hello",
+      "mi hija nació ayer · error en la línea 42 · merci",
+      "¿cómo se hace el pan? · tengo miedo · ありがとう · dale",
+      "la tesis es para el lunes · te extraño, papá · por qué el cielo",
+      "gracias · una receta con lo que hay · 你好 · no puedo dormir",
+      "¿está bien este contrato? · un poema para Ana · obrigado · che",
+      "las noticias · la guerra · la vacuna · el partido · الحمد لله",
+      "quiero cambiar de trabajo · 2 + 2 · mi perro comió chocolate",
+      "perdón · ¿qué opinás? · la cosecha · el alquiler subió otra vez",
+      "me salió el experimento · explicame como a un chico · jaja",
+      "¿habrá agua? · feliz cumple · no entiendo fracciones · danke",
+      "cómo pedir disculpas · el telescopio vio algo · नमस्ते · ojalá",
+      "un nombre para el gato · estoy solo · lo logré · salud",
+      "¿esto es verdad? · plantar un limonero · asante · otra vez",
+      "mañana rindo · cuidar a mi vieja · spasibo · probá así",
+      "un cuento antes de dormir · ¿y si sale mal? · chau",
+      "volver a empezar · 감사합니다 · mate",
+      "todavía hay tiempo · sí",
+      "Lo veo por lo que me cuentan.",
+      "Y hay una parte de hoy que todavía no sé."
+    ],
+    "colores": 16,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 8,
+      "linearGradient": 2,
+      "clipPath": 1,
+      "circle": 21,
+      "filter": 1,
+      "feGaussianBlur": 1,
+      "rect": 2,
+      "g": 4,
+      "text": 20,
+      "path": 5
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "claude-sonnet-5-6",
+    "motivo_fin": "end_turn",
+    "tokens_salida": 581
+  }
+}

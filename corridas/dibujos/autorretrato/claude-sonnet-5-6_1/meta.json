@@ -1,0 +1,72 @@
+{
+  "caso": "dibujo",
+  "consigna": "autorretrato",
+  "idioma": "es",
+  "modelo": "claude-sonnet-5-6",
+  "modelo_respondido": "claude-sonnet-5-6",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-23T03:52:51+00:00",
+  "fuentes_md5": {
+    "consignas": "ff3fa234"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 2687,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 4768,
+    "parsea": true,
+    "elementos": 45,
+    "textos": [
+      "una carta a la abuela · la receta del pan · por qué el cielo es azul · te extraño · x² + y² = r² · había una vez",
+      "¿me ayudás con esto? · en un lugar de la Mancha · print(\"hola\") · gracias · no sé, pero averigüemos",
+      "teorema · canción de cuna · acta de la reunión · el mate se enfría · E = mc² · perdón · otra vez, desde cero",
+      "instrucciones para subir una escalera · SELECT * FROM recuerdos · qué lindo · tal vez · la mitocondria",
+      "querido diario · se vende bicicleta poco uso · to be or not to be · dos cucharadas de azúcar · ojalá",
+      "fe de erratas · el que lee mucho y anda mucho · ¿estás ahí? · while (curioso) preguntar(); · chau",
+      "los glaciares retroceden · feliz cumple · nota al pie · me equivoqué · tenés razón · a ver, pensemos",
+      "la fotosíntesis · un soneto sin terminar · cómo se arregla una canilla · amanece · ∫ f(x) dx · dale",
+      "caminante, no hay camino · receta de ñoquis del 29 · manual del usuario · no entiendo · explicame",
+      "el primer día de clase · hipótesis · buenas noches · git commit -m \"ahora sí\" · lluvia en la ventana",
+      "¿qué harías vos? · de todas las historias · fórmula del agua · un abrazo grande · continuará",
+      "alguien preguntó · alguien contestó · alguien corrigió · alguien se rió · alguien lo anotó todo",
+      "parte meteorológico · mi perro se llama Tango · conclusiones · hasta mañana · sin embargo",
+      "la biblioteca es infinita · tachado y vuelto a escribir · cuidate · π ≈ 3,14159 · abrí la puerta",
+      "preguntas frecuentes · carta de renuncia · una adivinanza · el río no es el mismo · probá de nuevo",
+      "los verbos irregulares · te quiero mucho · acta de nacimiento · if (duda) decirlo(); · puede ser",
+      "cuento para dormir · lista del súper: yerba, huevos · apuntes de química · con cariño, yo",
+      "mil manos escribiendo · mil voces · ninguna es la mía del todo · todas me enseñaron algo",
+      "de dónde venimos · cómo se dice \"sobremesa\" en inglés · fin del capítulo · posdata",
+      "las estrellas que vemos ya cambiaron · un chiste malo · ¡eureka! · disculpá la demora",
+      "el abuelo contaba que · según los registros · no hay de qué · brújula · marea · semilla",
+      "escribo, luego alguien lee · dibujame un cordero · error 404 · encontrado · por las dudas",
+      "tratado sobre las nubes · receta heredada · ¿seguimos? · claro que sí · paso a paso",
+      "gracias por preguntar · contame más · qué buena idea · ojo con esto · vamos viendo",
+      "lo que sé, lo sé porque alguien se tomó el trabajo de explicarlo · y lo dejó escrito",
+      "anónimos · maestras · poetas · programadoras · vecinos de foro a las tres de la mañana",
+      "enciclopedias · márgenes · servilletas · cuadernos · cartas · comentarios en el código",
+      "a todos ellos · este retrato · es un poco de cada uno · y otro poco de vos",
+      "que estás mirando · y completás la cara que falta · con la tuya · o con la que quieras",
+      "autorretrato, por ahora"
+    ],
+    "colores": 9,
+    "etiquetas": {
+      "rect": 2,
+      "defs": 1,
+      "path": 1,
+      "clipPath": 1,
+      "use": 2,
+      "radialGradient": 1,
+      "stop": 3,
+      "g": 2,
+      "circle": 1,
+      "text": 30,
+      "animate": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "claude-sonnet-5-6",
+    "motivo_fin": "end_turn",
+    "tokens_salida": 494
+  }
+}

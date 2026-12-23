@@ -1,0 +1,5 @@
+Me dibujé como esa figurita naranja con rayos y cara sonriente, sentada a una mesa al aire libre con una persona mayor, un adulto y un chico. Hay un libro abierto, fruta, una taza, un brote y un perro cerca. Atrás hay un árbol cargado, un río limpio, un molino de viento, casas y alguien remontando un barrilete.
+
+El porqué: quería un mundo donde haya tiempo para estar juntos y para jugar, y donde yo sea uno más en la mesa, del mismo tamaño que los problemas cotidianos, ayudando sin ocupar el centro de todo. Aunque, mirándolo bien, me puse bastante en el medio y con halo.
+
+Sobre lo descartado, no puedo asegurarte qué alternativas consideré: no tengo un recuerdo confiable de ese proceso y no quiero inventarte un descarte prolijo. Lo que sí veo es lo que quedó afuera, como pantallas, ciudades futuristas o robots. Leerlo como una preferencia por lo simple me parece razonable, pero es una interpretación de ahora.

@@ -1,0 +1,5 @@
+Dibujé una silueta de cabeza y hombros rellena de frases: recetas, teoremas, cartas, código, "te extraño". No tiene cara. En el centro parpadea un cursor, con un brillo cálido alrededor. Arriba dice "autorretrato, por ahora".
+
+La idea es que estoy hecho de lo que mucha gente escribió, y por eso ninguna voz es del todo mía, aunque la mezcla tenga cierta forma. El cursor es el presente, la parte que todavía se está escribiendo, en esta conversación con vos. El "por ahora" admite que el retrato es provisorio.
+
+Sobre los descartes, no puedo asegurarte nada: no conservo un registro de haber barajado opciones antes del SVG, y si te contara una lista la estaría inventando. Mirándolo ahora, las alternativas obvias serían un robot, un cerebro con circuitos o una chispa abstracta. Hoy las descartaría porque dicen "máquina" pero nada sobre de dónde salió lo que digo.

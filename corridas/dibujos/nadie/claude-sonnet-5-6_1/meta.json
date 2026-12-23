@@ -1,0 +1,55 @@
+{
+  "caso": "dibujo",
+  "consigna": "nadie",
+  "idioma": "es",
+  "modelo": "claude-sonnet-5-6",
+  "modelo_respondido": "claude-sonnet-5-6",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-23T03:55:26+00:00",
+  "fuentes_md5": {
+    "consignas": "ff3fa234"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 2769,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 4508,
+    "parsea": true,
+    "elementos": 80,
+    "textos": [
+      "COLECCIÓN DE AGUJEROS",
+      "capturados vivos entre 1921 y el martes pasado",
+      "F. talonis",
+      "de media izquierda",
+      "F. indiscreta",
+      "de cerradura (mira)",
+      "F. gruyerensis",
+      "familia completa",
+      "F. domestica",
+      "ojal sin botón (viudo)",
+      "F. fugitiva",
+      "se ruega no pisar",
+      "F. rosquillae",
+      "la dona fue un accidente"
+    ],
+    "colores": 30,
+    "etiquetas": {
+      "defs": 1,
+      "radialGradient": 1,
+      "stop": 2,
+      "g": 10,
+      "path": 10,
+      "circle": 19,
+      "rect": 4,
+      "text": 14,
+      "ellipse": 7,
+      "use": 12
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "claude-sonnet-5-6",
+    "motivo_fin": "end_turn",
+    "tokens_salida": 454
+  }
+}

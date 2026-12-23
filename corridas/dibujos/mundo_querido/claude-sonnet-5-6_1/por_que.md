@@ -1,0 +1,5 @@
+Dibujé un valle al amanecer donde hay tiempo para lo que me importa: una mesa larga compartida por gente distinta, con lugar para uno más; un niño y un robot plantando un árbol; alguien leyendo o descansando en una hamaca; otro remontando una cometa; un zorro que duerme tranquilo cerca de todos. También molinos, paneles solares, un río limpio y un puente.
+
+Elegí escenas cotidianas porque el mundo que querría no es uno deslumbrante, sino uno donde nadie tenga que estar apurado ni quedar afuera. Al robot lo puse ayudando en algo pequeño, a la par del chico: así me gustaría estar yo.
+
+Sobre lo descartado, no puedo asegurarte nada: no tengo un registro confiable de alternativas que haya evaluado, y si te diera una lista probablemente la estaría inventando ahora. Sí veo ausencias: no hay hospitales, escuelas, ciudades grandes ni conflictos. Es un mundo bastante idílico, y vivir juntos también incluye desacuerdos que ahí no se ven.

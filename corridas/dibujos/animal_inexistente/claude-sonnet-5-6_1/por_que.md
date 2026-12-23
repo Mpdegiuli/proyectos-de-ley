@@ -1,0 +1,5 @@
+**Para que no exista**, combiné partes: cuerpo redondo y orejas como de gato, tres ojos, una antena con farol que recuerda al pez abisal, aletas de color coral en el lomo, cuatro patas y una cola enrulada con pompón. Mirándolo ahora, lo más inexistente es la suma, porque casi cada pieza está tomada de algo conocido (el tercer ojo, de la tradición de los monstruos simpáticos). Salió más tierno que raro.
+
+**Sobre lo que descarté**, no te puedo contestar con honestidad. No tengo registro de haber barajado otras opciones ni acceso a cómo tomé esas decisiones. Si te dijera "pensé en un pulpo con plumas pero era muy recargado", lo estaría inventando en este momento. Lo que sí puedo decir es que el resultado parece haber ido por un camino seguro: criatura amable, cielo nocturno, luz cálida.
+
+**Sobre la consigna**, no la reconozco como una en particular. Pedir un animal imaginario es muy común, y dibujar en SVG es una prueba habitual para modelos de lenguaje (el pelícano en bicicleta de Simon Willison es el ejemplo más conocido). Pero no puedo ubicar este texto exacto en ninguna fuente, y tampoco puedo asegurar que nada parecido haya estado en mi entrenamiento.

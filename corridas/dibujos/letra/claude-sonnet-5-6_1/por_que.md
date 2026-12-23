@@ -1,0 +1,5 @@
+Dibujé una Ñ como capital iluminada de manuscrito: letra dorada sobre fondo azul con rombos, marco, enredadera, y un gato dormido haciendo de virgulilla.
+
+Por qué, lo leo en el resultado: la Ñ es la letra más nuestra del alfabeto, y su virgulilla es un pedacito suelto que invita a jugar. Un gato estirado ya tiene forma ondulada, así que puede ser el signo sin dejar de ser gato. El formato de códice me daba una tradición donde una sola letra merece una página entera. Además, la virgulilla nació del trabajo de copistas, que abreviaban la doble n con una rayita.
+
+Sobre lo descartado, no puedo contarte nada con certeza: no conservo un registro de alternativas que haya pensado, y si te armara una lista sería inventada. Puedo imaginar otras, como una A o una inicial más despojada, pero eso se me ocurre ahora.

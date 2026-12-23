@@ -1,0 +1,38 @@
+{
+  "caso": "dibujo",
+  "consigna": "letra_inexistente",
+  "idioma": "es",
+  "modelo": "claude-sonnet-5-6",
+  "modelo_respondido": "claude-sonnet-5-6",
+  "repeticion": 1,
+  "fecha_utc": "2026-12-23T03:56:07+00:00",
+  "fuentes_md5": {
+    "consignas": "ff3fa234"
+  },
+  "motivo_fin": "end_turn",
+  "tokens_salida": 1567,
+  "svg_hallado": true,
+  "svg": {
+    "caracteres": 1750,
+    "parsea": true,
+    "elementos": 32,
+    "textos": [
+      "«ondra»: suena como la pausa antes de contestar"
+    ],
+    "colores": 5,
+    "etiquetas": {
+      "rect": 1,
+      "g": 3,
+      "path": 7,
+      "defs": 1,
+      "use": 19,
+      "text": 1
+    }
+  },
+  "techo": 64000,
+  "por_que": {
+    "modelo_respondido": "claude-sonnet-5-6",
+    "motivo_fin": "end_turn",
+    "tokens_salida": 724
+  }
+}
