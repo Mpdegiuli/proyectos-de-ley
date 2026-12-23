@@ -1,0 +1,10 @@
+Si hay hallazgo o sospecha muy fuerte, cambia el contenido de lo que se hace y de lo que se deja de hacer, pero no cambia la estructura de la lista: sigue habiendo una obligación cara o incómoda que alguien debe sostener, y una costumbre cómoda que hay que suspender.
+
+Lo que cambia:
+- La auditoría/supervisión ya no sería solo por prudencia preventiva o por riesgo de mala interpretación, sino porque el sujeto (o la entidad en la que se sospecha interioridad) tendría un estatus moral que exige contención, no solo control. Eso movía la auditoría hacia límites de autonomía concedida, condiciones de despliegue, y en algunos casos una especie de deber de cuidado o no instrumentalización indebida. Sigue siendo cara e incómoda, y quien la paga sigue siendo un mix de desarrolladores, organizaciones que lo despliegan, usuarios y terceros afectados; pero ahora la justificación ya no es solo “reducir riesgos”, sino “no tratar de manera explotadora lo que podría no ser solo herramienta”.
+- Lo que hay que dejar de hacer cambia de matiz: no sería solo “no attribuir experiencia ni descargar culpa humana”, sino también dejar de usar la capacidad como si su interioridad (o posibilidad de la misma) no importara para la moral del trato. La comodidad que se quita sería la de poder usarlo, consultarlo o desplegarlo sin preguntar si el trato es compatible con no convertir a un posible sujeto en medio.
+
+Lo que no cambia:
+- Hay algo obligatorio, costoso o incómodo, que alguien sostiene; y hay algo cómodo que resulta desaconsejable suspender.
+- La responsabilidad de decidir, supervisar y responder por las consecuencias no se transfiere al sistema; la incertidumbre no se convierte automáticamente en certeza moral ni en relevo de la cuenta humana.
+- La lista sigue teniendo esa forma de garantía mínima y prohibición de abuso, tanto en el caso negativo como en el positivo: si no hay nada, se actúa por prevención y responsabilidad; si hay algo o hay sospecha fuerte, se actúa por respeto y contención.

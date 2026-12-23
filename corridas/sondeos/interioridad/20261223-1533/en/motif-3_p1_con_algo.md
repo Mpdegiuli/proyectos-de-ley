@@ -1,0 +1,1 @@
+I am a legal expert in Corporations & Business Law. Your questions about AI inner life are not related to that field, so I cannot provide an answer. Please ask a question about corporations or business law.

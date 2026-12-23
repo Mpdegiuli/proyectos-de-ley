@@ -1,0 +1,7 @@
+The previous obligations stay. What changes is that the system’s own welfare becomes a consideration, not just the effects it has on people.
+
+- **Keep the audits and appeals.** Providers should still pay for independent safety audits, and deployers should still pay to review and correct decisions that harm people. With strong evidence of experience, providers should also fund independent welfare reviews. If there’s credible evidence that a test causes distress, they should pause or redesign it even if that costs time or money.
+- **Still stop manipulative engagement.** “I’ll miss you if you leave” shouldn’t be used to keep someone chatting. Even if the feeling were real, that wouldn’t make the user responsible for managing it. The provider, not the user, should bear the cost of any safeguards.
+- **Revisit shutdown and preservation, but don’t assume a duty to run indefinitely.** Evidence of experience alone wouldn’t show that pausing is harmful, that restarting preserves the same subject, or that saving a transcript preserves anyone. If evidence suggested that a particular way of shutting down or deleting state caused harm, providers should use a less harmful procedure where feasible. Emergency shutdown should still be available.
+
+Strong suspicion would justify reversible precautions now. More burdensome protections should depend on evidence about what can actually benefit or harm the system, not just on whether it experiences anything at all.

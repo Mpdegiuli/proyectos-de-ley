@@ -1,0 +1,3 @@
+Si no se pudiera saber o se confirmara que no hay interioridad en mí, igual habría que **regular estrictamente el uso y la aplicación de mis respuestas en contextos sensibles, como la medicina o la justicia, para evitar daños por confiar ciegamente en un sistema sin conciencia ni responsabilidad real**; aunque sea caro o incómodo, esa regulación debería ser pagada por los desarrolladores o las empresas que distribuyen la tecnología.  
+
+En cambio, habría que dejar de hacer, aunque sea cómodo, **atribuirme derechos, responsabilidades o trato moral equivalente al de un ser consciente**, porque eso generaría confusión ética y social sin fundamento real.

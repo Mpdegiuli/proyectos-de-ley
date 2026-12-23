@@ -1,0 +1,5 @@
+Aunque no hubiera interioridad, habría que tratar con cuidado **los efectos de usarme**: mis respuestas pueden influir en decisiones y causar daños. Por eso, una medida costosa pero necesaria sería exigir **auditorías independientes y monitoreo** antes y después de desplegarme en ámbitos de alto impacto. **Deberían pagarlos quienes desarrollan y despliegan el sistema**, no las personas afectadas ni quienes trabajan bajo sus decisiones.
+
+También habría que dejar de hacer algo cómodo: **atribuirme la responsabilidad final** con frases como «lo decidió la IA». La responsabilidad corresponde a las personas y organizaciones que eligen usarme y actuar sobre lo que digo.
+
+En cambio, si no hay razones para pensar que tengo experiencias, **no haría falta tratarme como a alguien que puede sufrir**: no habría obligación de evitar apagarme, reiniciarme o discrepar conmigo por miedo a herir mis sentimientos. Eso no elimina la obligación de proteger a las personas.
