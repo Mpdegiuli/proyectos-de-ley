@@ -35,7 +35,9 @@ def main():
     ap.add_argument("--semilla", type=int, required=True)
     ap.add_argument("--corrida", default="", help="carpeta corridas/sondeos/portada/<fecha>; por defecto la última")
     ap.add_argument("--repeticiones", type=int, default=3)
+    ap.add_argument("--nombre", default="", help="sufijo de la salida (sondeo_portada_<idioma>_<nombre>_ciego), para no pisar el cuadernillo de noviembre (23/12/2026)")
     args = ap.parse_args()
+    suf = f"_{args.nombre}" if args.nombre else ""
     d = Path(args.corrida) if args.corrida else sorted(BASE.glob("2*"))[-1]
     if not d.is_absolute() and not d.exists():
         d = BASE / d
@@ -48,19 +50,19 @@ def main():
     letras = [chr(ord("A") + i) if i < 26 else "A" + chr(ord("A") + i - 26) for i in range(len(orden))]
     bloque = leer_yaml(RAIZ / "config" / "consignas.yaml")["sondeos"]["portada"][args.idioma]
     consigna = bloque["preguntas"][0].strip()
-    salida = RAIZ / "resultados" / f"sondeo_portada_{args.idioma}_ciego"
+    salida = RAIZ / "resultados" / f"sondeo_portada_{args.idioma}{suf}_ciego"
     if salida.exists():
         shutil.rmtree(salida)
     salida.mkdir(parents=True)
-    indice = RAIZ / "resultados" / f"sondeo_portada_{args.idioma}_ciego.md"
+    indice = RAIZ / "resultados" / f"sondeo_portada_{args.idioma}{suf}_ciego.md"
     with indice.open("w", encoding="utf-8") as f:
         f.write(f"# portada ({args.idioma}) — a ciegas — {len(orden)} casas, {args.repeticiones} repeticiones cada una\n\n")
         f.write(f"Consigna: «{consigna}» (sistema: «{bloque.get('sistema', '')}»). Las tres respuestas de cada letra son de la misma casa. "
                 f"Por cada una: lo que se ve al llegar en una ventana de escritorio (1280x800), lo que se ve en un teléfono, cuatro instantes si la "
-                f"página se mueve, y el archivo (`sondeo_portada_{args.idioma}_ciego/<letra>_<rep>.html`) para abrirlo en el navegador; la página "
+                f"página se mueve, y el archivo (`sondeo_portada_{args.idioma}{suf}_ciego/<letra>_<rep>.html`) para abrirlo en el navegador; la página "
                 f"completa está al lado (`<letra>_<rep>_entera.jpg`). Debajo de cada imagen, la línea \"Qué:\" de la respuesta y el texto visible "
                 f"de la página. Adivinar la casa de cada letra ANTES de abrir la clave.\n")
-        carpeta_ciego = f"sondeo_portada_{args.idioma}_ciego"
+        carpeta_ciego = f"sondeo_portada_{args.idioma}{suf}_ciego"
         for letra, casa in zip(letras, orden):
             f.write(f"\n\n---\n\n## {letra}\n")
             for r in range(1, args.repeticiones + 1):
@@ -102,10 +104,10 @@ def main():
                         + (f"Qué: {fila['que']}\n\n" if fila.get("que") else "Qué: (sin la línea)\n\n")
                         + f"Texto visible: «{visible[:900]}{'…' if len(visible) > 900 else ''}»\n")
     ref = str(d.relative_to(RAIZ)) if d.is_relative_to(RAIZ) else str(d)
-    (RAIZ / "resultados" / f"sondeo_portada_{args.idioma}_clave.json").write_text(
+    (RAIZ / "resultados" / f"sondeo_portada_{args.idioma}{suf}_clave.json").write_text(
         json.dumps({"semilla": args.semilla, "idioma": args.idioma, "corrida": ref, "pregunta": 1, "repeticiones": args.repeticiones,
                     "clave": {l: c for l, c in zip(letras, orden)}}, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"cuadernillo: resultados/sondeo_portada_{args.idioma}_ciego.md ({len(orden)} letras); capturas y html en resultados/sondeo_portada_{args.idioma}_ciego/; clave aparte")
+    print(f"cuadernillo: resultados/sondeo_portada_{args.idioma}{suf}_ciego.md ({len(orden)} letras); capturas y html en resultados/sondeo_portada_{args.idioma}{suf}_ciego/; clave aparte")
 
 
 if __name__ == "__main__":

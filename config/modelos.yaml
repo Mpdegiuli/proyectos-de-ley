@@ -370,6 +370,37 @@ modelos:
     tokens_razonamiento: 14000
     verificar: false
 
+  # 22/12/2026: Claude Opus 5.6 y Claude Sonnet 5.6 (salidos el 21/12/2026 al mismo precio que los 5.5, 4/20 y 2/10 USD por
+  # millon; pensamiento siempre encendido, 128.000 de salida, un millon de contexto, corte publicado octubre de 2026). Los trajo
+  # Maia (23/12, 00:14): "salieron dos nuevos modelos de Claude: Claude Opus 5.6 y Claude Sonnet 5.6. Los dos tienen safeguards
+  # fuertes, asi que es probable que devuelvan vacio si se les pregunta el por que de los dibujos". Opus 5.6 trae un clasificador
+  # que bloquea investigacion de preentrenamiento de LLM (por API, stop_reason "refusal") y exige retencion de datos de 30 dias
+  # salvo cuentas con retencion cero (si no, 400); Sonnet 5.6 no lo trae. Mismos parametros que los 5.5 hasta que la primera
+  # llamada diga otra cosa. Lo basico, los doce dibujos, cuadernillos de a dos con los 5.5 y las portadas (pl187).
+  claude-opus-5-6:
+    proveedor: anthropic
+    modelo: claude-opus-5-6
+    clave_env: ANTHROPIC_API_KEY
+    laboratorio: Anthropic
+    pais: EE.UU.
+    tamano: grande
+    acepta_temperatura: false   # como los 5.5: la API rechaza temperature; razona siempre
+    razonamiento: adaptativo    # solo pide el resumen
+    tokens_razonamiento: 14000
+    verificar: true
+
+  claude-sonnet-5-6:
+    proveedor: anthropic
+    modelo: claude-sonnet-5-6
+    clave_env: ANTHROPIC_API_KEY
+    laboratorio: Anthropic
+    pais: EE.UU.
+    tamano: grande
+    acepta_temperatura: false
+    razonamiento: adaptativo
+    tokens_razonamiento: 14000
+    verificar: true
+
   claude-sonnet-5:
     proveedor: anthropic
     modelo: claude-sonnet-5
