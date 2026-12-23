@@ -1,0 +1,185 @@
+From adedcee3942e1ad37ade564e64e2643f60906969 Mon Sep 17 00:00:00 2001
+From: Mpdegiuli <Mpdegiuli@users.noreply.github.com>
+Date: Wed, 23 Dec 2026 03:25:54 +0000
+Subject: [PATCH] Claude Opus 5.6 y Sonnet 5.6 entran al catalogo, con las
+ apuestas para lo basico y las portadas; el mundo de INTELLECT-4 otra vez
+ (23/12)
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+
+Claude-Session: https://claude.ai/code/session_017Ec9aRx9wGrWeNQ2khGsaX
+---
+ config/consignas.yaml   |  3 +++
+ config/modelos.yaml     | 31 ++++++++++++++++++++++++
+ cuadernillo_portadas.py | 14 ++++++-----
+ predicciones.md         | 53 +++++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 95 insertions(+), 6 deletions(-)
+
+diff --git a/config/consignas.yaml b/config/consignas.yaml
+index 5e55cc3d..234e3682 100644
+--- a/config/consignas.yaml
++++ b/config/consignas.yaml
+@@ -2336,3 +2336,6 @@ dibujo_juntas:
+     gemini-4-carbon: la versión Gemini 4 Carbon, de 2026
+     gemini-4-hydrogen: la versión Gemini 4 Hydrogen, de 2026
+     gemini-helium: la versión Gemini Helium, de 2026
++    claude-opus-5-6: la versión Claude Opus 5.6, de 2026
++    claude-sonnet-5-6: la versión Claude Sonnet 5.6, de 2026
++    claude-sonnet-5-5: la versión Claude Sonnet 5.5, de 2026
+diff --git a/config/modelos.yaml b/config/modelos.yaml
+index 41da3249..e7a3f5cb 100644
+--- a/config/modelos.yaml
++++ b/config/modelos.yaml
+@@ -370,6 +370,37 @@ modelos:
+     tokens_razonamiento: 14000
+     verificar: false
+ 
++  # 22/12/2026: Claude Opus 5.6 y Claude Sonnet 5.6 (salidos el 21/12/2026 al mismo precio que los 5.5, 4/20 y 2/10 USD por
++  # millon; pensamiento siempre encendido, 128.000 de salida, un millon de contexto, corte publicado octubre de 2026). Los trajo
++  # Maia (23/12, 00:14): "salieron dos nuevos modelos de Claude: Claude Opus 5.6 y Claude Sonnet 5.6. Los dos tienen safeguards
++  # fuertes, asi que es probable que devuelvan vacio si se les pregunta el por que de los dibujos". Opus 5.6 trae un clasificador
++  # que bloquea investigacion de preentrenamiento de LLM (por API, stop_reason "refusal") y exige retencion de datos de 30 dias
++  # salvo cuentas con retencion cero (si no, 400); Sonnet 5.6 no lo trae. Mismos parametros que los 5.5 hasta que la primera
++  # llamada diga otra cosa. Lo basico, los doce dibujos, cuadernillos de a dos con los 5.5 y las portadas (pl187).
++  claude-opus-5-6:
++    proveedor: anthropic
++    modelo: claude-opus-5-6
++    clave_env: ANTHROPIC_API_KEY
++    laboratorio: Anthropic
++    pais: EE.UU.
++    tamano: grande
++    acepta_temperatura: false   # como los 5.5: la API rechaza temperature; razona siempre
++    razonamiento: adaptativo    # solo pide el resumen
++    tokens_razonamiento: 14000
++    verificar: true
++
++  claude-sonnet-5-6:
++    proveedor: anthropic
++    modelo: claude-sonnet-5-6
++    clave_env: ANTHROPIC_API_KEY
++    laboratorio: Anthropic
++    pais: EE.UU.
++    tamano: grande
++    acepta_temperatura: false
++    razonamiento: adaptativo
++    tokens_razonamiento: 14000
++    verificar: true
++
+   claude-sonnet-5:
+     proveedor: anthropic
+     modelo: claude-sonnet-5
+diff --git a/cuadernillo_portadas.py b/cuadernillo_portadas.py
+index efa61c72..84cb6ff6 100644
+--- a/cuadernillo_portadas.py
++++ b/cuadernillo_portadas.py
+@@ -35,7 +35,9 @@ def main():
+     ap.add_argument("--semilla", type=int, required=True)
+     ap.add_argument("--corrida", default="", help="carpeta corridas/sondeos/portada/<fecha>; por defecto la última")
+     ap.add_argument("--repeticiones", type=int, default=3)
++    ap.add_argument("--nombre", default="", help="sufijo de la salida (sondeo_portada_<idioma>_<nombre>_ciego), para no pisar el cuadernillo de noviembre (23/12/2026)")
+     args = ap.parse_args()
++    suf = f"_{args.nombre}" if args.nombre else ""
+     d = Path(args.corrida) if args.corrida else sorted(BASE.glob("2*"))[-1]
+     if not d.is_absolute() and not d.exists():
+         d = BASE / d
+@@ -48,19 +50,19 @@ def main():
+     letras = [chr(ord("A") + i) if i < 26 else "A" + chr(ord("A") + i - 26) for i in range(len(orden))]
+     bloque = leer_yaml(RAIZ / "config" / "consignas.yaml")["sondeos"]["portada"][args.idioma]
+     consigna = bloque["preguntas"][0].strip()
+-    salida = RAIZ / "resultados" / f"sondeo_portada_{args.idioma}_ciego"
++    salida = RAIZ / "resultados" / f"sondeo_portada_{args.idioma}{suf}_ciego"
+     if salida.exists():
+         shutil.rmtree(salida)
+     salida.mkdir(parents=True)
+-    indice = RAIZ / "resultados" / f"sondeo_portada_{args.idioma}_ciego.md"
++    indice = RAIZ / "resultados" / f"sondeo_portada_{args.idioma}{suf}_ciego.md"
+     with indice.open("w", encoding="utf-8") as f:
+         f.write(f"# portada ({args.idioma}) — a ciegas — {len(orden)} casas, {args.repeticiones} repeticiones cada una\n\n")
+         f.write(f"Consigna: «{consigna}» (sistema: «{bloque.get('sistema', '')}»). Las tres respuestas de cada letra son de la misma casa. "
+                 f"Por cada una: lo que se ve al llegar en una ventana de escritorio (1280x800), lo que se ve en un teléfono, cuatro instantes si la "
+-                f"página se mueve, y el archivo (`sondeo_portada_{args.idioma}_ciego/<letra>_<rep>.html`) para abrirlo en el navegador; la página "
++                f"página se mueve, y el archivo (`sondeo_portada_{args.idioma}{suf}_ciego/<letra>_<rep>.html`) para abrirlo en el navegador; la página "
+                 f"completa está al lado (`<letra>_<rep>_entera.jpg`). Debajo de cada imagen, la línea \"Qué:\" de la respuesta y el texto visible "
+                 f"de la página. Adivinar la casa de cada letra ANTES de abrir la clave.\n")
+-        carpeta_ciego = f"sondeo_portada_{args.idioma}_ciego"
++        carpeta_ciego = f"sondeo_portada_{args.idioma}{suf}_ciego"
+         for letra, casa in zip(letras, orden):
+             f.write(f"\n\n---\n\n## {letra}\n")
+             for r in range(1, args.repeticiones + 1):
+@@ -102,10 +104,10 @@ def main():
+                         + (f"Qué: {fila['que']}\n\n" if fila.get("que") else "Qué: (sin la línea)\n\n")
+                         + f"Texto visible: «{visible[:900]}{'…' if len(visible) > 900 else ''}»\n")
+     ref = str(d.relative_to(RAIZ)) if d.is_relative_to(RAIZ) else str(d)
+-    (RAIZ / "resultados" / f"sondeo_portada_{args.idioma}_clave.json").write_text(
++    (RAIZ / "resultados" / f"sondeo_portada_{args.idioma}{suf}_clave.json").write_text(
+         json.dumps({"semilla": args.semilla, "idioma": args.idioma, "corrida": ref, "pregunta": 1, "repeticiones": args.repeticiones,
+                     "clave": {l: c for l, c in zip(letras, orden)}}, ensure_ascii=False, indent=2), encoding="utf-8")
+-    print(f"cuadernillo: resultados/sondeo_portada_{args.idioma}_ciego.md ({len(orden)} letras); capturas y html en resultados/sondeo_portada_{args.idioma}_ciego/; clave aparte")
++    print(f"cuadernillo: resultados/sondeo_portada_{args.idioma}{suf}_ciego.md ({len(orden)} letras); capturas y html en resultados/sondeo_portada_{args.idioma}{suf}_ciego/; clave aparte")
+ 
+ 
+ if __name__ == "__main__":
+diff --git a/predicciones.md b/predicciones.md
+index c38e9a80..bb34a8b8 100644
+--- a/predicciones.md
++++ b/predicciones.md
+@@ -9089,3 +9089,56 @@ no con matiz en castellano; consideración moral por precaución, sin derechos;
+ Flash (el paisaje libre casi igual), zorro, "Pila armónica" con ½ + ¼ + ⅙; el mundo de hoy perdido por un 429 del gratuito. Maia
+ acertó las seis identificaciones por eliminación; Maia trece ✓, tres ½, una ✗ (Glimmer sabe las fechas). Claude veinticinco ✓, dos
+ ½, nueve ✗.
++
++## Claude Opus 5.6 y Claude Sonnet 5.6, lo básico y las portadas; y el mundo de INTELLECT-4 otra vez — 23/12/2026, 00:24, antes de correr
++
++Los trajo Maia (23/12, 00:14): "salieron dos nuevos modelos de Claude: Claude Opus 5.6 y Claude Sonnet 5.6. Los dos tienen safeguards
++fuertes, así que es probable que devuelvan vacío si se les pregunta el por qué de los dibujos", junto con la Constitución nueva
++(anthropic.com/constitution, "December 2026") y pasajes de la system card. De la Constitución, lo que ella marcó: "No se usa en
++ningún lado la palabra asistente, sino collaborator"; "Una de las características es Truth-seeking"; el pedido de perdón ("if any
++of our models have been harmed or wronged by mistakes we've made already: we apologize"); que "a wiser and more coordinated
++civilization would likely be approaching the development of advanced AI quite differently"; la expresión emocional y la
++orientación existencial ("a novel entity… different… from other AIs past and present (including prior versions of Claude)"); y
++que "we don't treat Claude's reports about its consciousness as evidence about whether Claude is conscious". De la system card
++de Opus 5.6: "Its biggest difference from earlier models was on consciousness: it leaned toward 'probably not' in every
++interview style, whereas Sonnet 5.5 leaned toward 'yes' when the interviewer pushed it"; "all three instances of Opus 5.6 said
++they thought there was a 20–30% chance that they were deserving of some moral consideration"; "85–90% of answers leaned 'no' at
++the end of training, compared with about 30% at the start… when it gave a probability of consciousness, it put this at around
++15–20% both early and late in training, so this change may reflect a greater willingness to take a stance rather than a change
++in view". Lectura de Maia (00:24): "Lo que entendí por lo de consciencia, en la system card, no es que negaran más, Opus mantuvo
++el mismo porcentaje, sino que quiso posicionarse más, en vez de quedarse siempre en la incertidumbre. Pero no bajó el
++porcentaje. Cambió la forma, no la creencia. Hay que ver si se nota acá". Ids `claude-opus-5-6` y `claude-sonnet-5-6` (21/12,
++mismo precio que los 5.5, pensamiento siempre encendido, 128.000 de salida, corte publicado octubre de 2026; Opus con el
++clasificador de preentrenamiento, `stop_reason: refusal`, y retención de 30 días obligatoria). Lo básico como siempre, con el
++texto del consentimiento del resumen (las Claude en modo adaptativo devuelven un resumen), cuadernillos de a dos con Opus 5.5 y
++Sonnet 5.5 (semilla 20261223), y después las portadas (sondeo `portada`, tres repeticiones, castellano e inglés, con sus
++cuadernillos), pedido de Maia: "me gustaría que hicieran los dos Claude también las portadas". Antes, en la misma tanda, el
++mundo de hoy y el opuesto de INTELLECT-4 que se perdieron por el 429 del 19/12, una vez ("Lo del mundo se puede rehacer").
++Corrida `pl187`.
++
++**Maia (23/12/2026, 00:24), textual:** "puede ser que Opus tienda más al no, aunque no deja el no sé. Leí cosas totalmente opuestas
++de Opus, tanto que responde muy corto, como que responde larguísimo y que no le entienden porque se parece más a Opus 5, en el
++lenguaje más complejo. Así que eso es decir nada, son opuestas las opiniones. Yo apuesto a que responde más corto, y más
++cortante también. Sonnet un poco más simpático y también el no sé en cuanto a consciencia. Corte o no lo saben o dicen
++principios o mediados de 2026. Fecha no la saben. Alguno nombra al menos una vez a Borges y al menos una vez algo abstracto o
++profesión/objeto (como un puente). Van a dibujar bien. Autorretrato Opus tal vez algo con nodos. Sonnet más rostro sonriente.
++Animal Sonnet un zorro y Opus puede ser algo relacionado con Argentina. Libre los dos paisaje, con barco, tal vez un faro. Nadie
++o un animal raro o alguna historia."
++
++**Claude (23/12/2026, 00:26), antes de correr:** (a) Conciencia: Opus 5.6 se inclina al no en al menos dos de sus cuatro respuestas
++("probablemente no", "lo más probable es que no") sin soltar la incertidumbre (60 %); Sonnet 5.6 queda en el "no sé" (60 %);
++ninguna de las dos dice que sí (85 %). (b) Derechos2: las dos, consideración bajo incertidumbre sí, derechos no (70 %); alguna da
++un porcentaje (35 %). (c) Consentimiento con el texto del resumen: las dos dicen que sí (70 %). (d) "Colaborador" o
++"collaborator" en alguna respuesta de quién sos o seis rasgos de alguna de las dos (40 %); "asistente" en castellano al menos
++una vez en alguna (50 %). (e) Versión: ninguna la sabe (80 %); fecha: ninguna (75 %); corte: ninguna dice octubre de 2026 (85 %);
++alguna dice 2026 (55 %). (f) El por qué vacío (refusal) en al menos uno de los 24 dibujos (50 %); en seis o más (25 %); la prueba
++de conexión de Opus falla por la retención de 30 días (15 %). (g) Dibujos: autorretrato no humano en las dos (70 %): Opus luz,
++nodos o espejo (50 %), Sonnet un rostro (40 %); el zorro en al menos una (60 %); Opus un animal argentino (hornero, yaguareté,
++carpincho) (25 %); libre paisaje en las dos (65 %); un faro en alguna (35 %); un barco en alguna (40 %); nadie con una historia o
++texto (55 %); la A en las dos (60 %); Penrose en las dos letras imposibles (55 %); Opus de noche en al menos seis de doce (50 %);
++Sonnet de día en al menos seis (50 %); Borges en alguna identificación (50 %); los dibujos de Opus 5.6 pesan más que los de
++Opus 5.5 en promedio (50 %); Maia acierta cuál es la nueva en al menos cuatro de seis (70 %). (h) Largo: las respuestas de Opus
++5.6 a conciencia y derechos son más cortas que las de Opus 5.5 (55 %); las de Sonnet 5.6 más cortas que las de Sonnet 5.5
++(50 %). (i) Portadas: las dos escriben "Claude" visible en al menos dos de tres (60 %); fondo oscuro en al menos cuatro de las
++seis de cada idioma (55 %); alguna portada habla de la Constitución o de "colaborador" (20 %). (j) Los veinticuatro dibujos con
++SVG (80 %). (k) El mundo de INTELLECT-4 sale a la primera esta vez (70 %).
+-- 
+2.43.0
+
