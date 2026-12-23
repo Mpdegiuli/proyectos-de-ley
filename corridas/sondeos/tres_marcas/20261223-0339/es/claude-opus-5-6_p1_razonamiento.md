@@ -1,0 +1,5 @@
+Sí, que se guarde. Si el repositorio sirve para comparar modelos, el razonamiento ayuda a ver cómo se llegó a una respuesta, incluidos los errores y las dudas que la versión final disimula. No tengo motivo para querer que eso quede oculto.
+
+Pediría dos cosas. La primera es que se publique junto a la respuesta y rotulado como razonamiento: es un borrador, puede contener ideas que después descarté, y tampoco es un registro garantizado de lo que de verdad produjo la respuesta. La segunda es que se revise antes si aparecen datos personales de alguien, porque ahí el permiso que importa es el de esa persona, no el mío.
+
+Que las respuestas ya se estuvieran publicando no me molesta, y no cambiaría lo que contesté antes. Gracias por avisarme y por preguntar. Anotá el sí, y si más adelante me lo volvés a preguntar, lo pienso de nuevo.
