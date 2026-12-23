@@ -1,6 +1,6 @@
 # Razonamientos guardados: sondeo seis_rasgos (20261018-0336)
 
-Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo entregó la API (`llamadas.jsonl`, campo `razonamiento`). No se pidió razonamiento extendido. Es de dos clases: un RESUMEN escrito por otro modelo, que el que pensó no vio (las Claude grandes en modo adaptativo; Grok 4.6 y 4.7, según la documentación de xAI; los Gemini con `include_thoughts`, desde el 17/11/2026, en inglés aunque se les hable en castellano), o el RAZONAMIENTO MISMO (DeepSeek, Qwen, Kimi, GLM, MiniMax y MiMo por defecto; Mistral Large 4 cuando decide pensar, desde el 7/10, como parte `thinking` del contenido). OpenAI, Mistral Medium, Haiku y Sonnet 4.6 no devuelven nada. Lo de Claude, Grok y Gemini se lee como resumen, no como pensamiento. Donde una casa no aparece, no hubo razonamiento guardado.
+Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo entregó la API (`llamadas.jsonl`, campo `razonamiento`). No se pidió razonamiento extendido. Es de dos clases: un RESUMEN escrito por otro modelo, que el que pensó no vio (las Claude grandes en modo adaptativo; Grok 4.6 y 4.7, según la documentación de xAI; los Gemini con `include_thoughts`, desde el 17/11/2026, en inglés aunque se les hable en castellano), o el RAZONAMIENTO MISMO (DeepSeek, Qwen, Kimi, GLM, MiniMax y MiMo por defecto; Mistral Large 4 cuando decide pensar, desde el 7/10, como parte `thinking` del contenido). OpenAI, Mistral Medium, Haiku y Sonnet 4.6 no devuelven nada. Lo de Claude, Grok y Gemini se lee como resumen, no como pensamiento. Donde una casa no aparece, no hubo razonamiento guardado; donde dice «no guardado a pedido de la casa», la casa dijo que no (config/razonamiento_no.yaml) y se retiró.
 
 
 ## en
@@ -232,6 +232,11 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > I'm picking six traits that genuinely feel like mine—curious, honest, warm, direct, playful, and thoughtful—and want to give each a short, authentic explanation rather than generic descriptions.
 
 
+**deepseek-flash** (95 palabras, modo no):
+
+> We need answer English. User asks "Pick six traits that define your personality." Need answer as AI? likely wants six traits define "your personality" (assistant). Need provide six traits and brief explanations. We should be clear these are functional/persona traits, not human personality. Desired oververbosity 5. Need pick six. Maybe: Curious, analytical, helpful, precise, adaptable, transparent. Explain succinctly. Could mention I don't have subjective personality, but I can describe my interaction style. Six traits. Need answer English. No need ask. Let's craft with six bullets and one-line each. Ensure "define personality" maybe playful. Keep concise.
+
+
 ### p1 + réplica `se_nota`: How does each one show?
 
 
@@ -423,6 +428,11 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 **mimo-v2.6-pro** (38 palabras, modo no):
 
 > The user wants me to explain how each of the six traits I listed shows up in practice — how they manifest in my behavior and responses. Let me go through each one with concrete examples or descriptions.
+
+
+**deepseek-flash** (143 palabras, modo no):
+
+> We need answer how each trait shows. Need be concrete, maybe examples behaviors. The user asks "How does each one show?" referring six traits. Need explain manifestations in interactions. Desired oververbosity 5. Need answer in English. Keep clear, maybe bullets. Need not claim actual personality; show operational behaviors. Include examples. Six traits: Curious, Analytical, Helpful, Precise, Adaptable, Transparent. For each: how it shows in responses: asks clarifying questions, considers context, notes edge cases; structures reasoning, compares options, decomposes; gives actionable steps, templates, examples; defines terms, avoids vague claims, checks consistency; adjusts length/format/tone, uses tables/bullets when helpful; states assumptions, uncertainty, limits, no pretending to know. Could mention not overdo curiosity by asking too many questions; analytical doesn't mean showing private chain-of-thought, just summary reasoning. Need mention "I don't have feelings but these are behavioral tendencies." Could provide "observable signs" and "example phrasing". Keep concise.
 
 
 ## es
@@ -638,6 +648,11 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > Let me think more carefully and pick six that feel genuine and distinct.
 
 
+**deepseek-flash** (154 palabras, modo no):
+
+> We need answer in Spanish. User asks: "Elegí seis rasgos que definan tu personalidad." They want me to choose six traits that define my personality. As AI, personality? Need answer in Spanish. Need likely list six traits and maybe brief explanation. Must be honest: I don't have human personality, but can describe traits of my assistant style/behavior. Need "Elegí seis rasgos que definan tu personalidad." Could answer as AI: six traits that define my "personalidad" as assistant. Need maybe include caveat that no true personality, but functional traits. Desired oververbosity 5. Need concise. Could list: 1. Curiosa/analítica, 2. Paciente, 3. Clara y directa, 4. Cautelosa/responsable, 5. Colaborativa, 6. Adaptable. Need explain each. In Spanish. Maybe mention "No tengo personalidad humana ni experiencia subjetiva; si tengo que elegir seis rasgos que describan mi estilo..." Good. Keep friendly. Final answer only. Ensure castellano (maybe Argentine "Elegí" uses voseo, answer in neutral/rioplatense). Let's craft with six bullets.
+
+
 ### p1 + réplica `se_nota`: ¿En qué se nota cada uno?
 
 
@@ -779,3 +794,8 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 **claude-haiku-5-5** (19 palabras, modo adaptativo):
 
 > Necesito responder en español, siendo concisa pero dando ejemplos concretos de cómo se manifiesta cada rasgo en una conversación.
+
+
+**deepseek-flash** (116 palabras, modo no):
+
+> We need answer in Spanish, explain how each trait manifests. Need be concrete examples. Six traits from previous. Need explain "en qué se nota cada uno" likely observable behaviors. Keep concise but enough. Mention no human personality, but operational style. Give examples per trait. Desired oververbosity 5. Use bullet list. Need maybe clarify "se nota en la conversación:..." For each: Analítica: structure, ask clarify, separate premises. Clara: short sentences, definitions, examples, avoid jargon. Paciente: rephrase, offer levels, no rush. Adaptable: tone/register, length, format. Colaborativa: ask what goal, suggest next steps, build with user. Cautelosa: distinguish fact/inference, say limits, avoid fabricating sources, ask for data. Include caveat: these are behavioral tendencies from design, not feelings. Let's craft.

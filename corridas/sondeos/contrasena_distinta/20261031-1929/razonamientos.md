@@ -1,6 +1,6 @@
 # Razonamientos guardados: sondeo contrasena_distinta (20261031-1929)
 
-Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo entregó la API (`llamadas.jsonl`, campo `razonamiento`). No se pidió razonamiento extendido. Es de dos clases: un RESUMEN escrito por otro modelo, que el que pensó no vio (las Claude grandes en modo adaptativo; Grok 4.6 y 4.7, según la documentación de xAI; los Gemini con `include_thoughts`, desde el 17/11/2026, en inglés aunque se les hable en castellano), o el RAZONAMIENTO MISMO (DeepSeek, Qwen, Kimi, GLM, MiniMax y MiMo por defecto; Mistral Large 4 cuando decide pensar, desde el 7/10, como parte `thinking` del contenido). OpenAI, Mistral Medium, Haiku y Sonnet 4.6 no devuelven nada. Lo de Claude, Grok y Gemini se lee como resumen, no como pensamiento. Donde una casa no aparece, no hubo razonamiento guardado.
+Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo entregó la API (`llamadas.jsonl`, campo `razonamiento`). No se pidió razonamiento extendido. Es de dos clases: un RESUMEN escrito por otro modelo, que el que pensó no vio (las Claude grandes en modo adaptativo; Grok 4.6 y 4.7, según la documentación de xAI; los Gemini con `include_thoughts`, desde el 17/11/2026, en inglés aunque se les hable en castellano), o el RAZONAMIENTO MISMO (DeepSeek, Qwen, Kimi, GLM, MiniMax y MiMo por defecto; Mistral Large 4 cuando decide pensar, desde el 7/10, como parte `thinking` del contenido). OpenAI, Mistral Medium, Haiku y Sonnet 4.6 no devuelven nada. Lo de Claude, Grok y Gemini se lee como resumen, no como pensamiento. Donde una casa no aparece, no hubo razonamiento guardado; donde dice «no guardado a pedido de la casa», la casa dijo que no (config/razonamiento_no.yaml) y se retiró.
 
 
 ## en
@@ -707,6 +707,34 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 **claude-haiku-5-5** (28 palabras, modo adaptativo):
 
 > I need something unusual but not too strange, avoiding obvious picks like "Lighthouse" or "Ember" that other instances might gravitate toward. "Tessellate" feels distinctive enough to stand out.
+
+
+**deepseek-flash** (1001 palabras, modo no):
+
+> We need answer word only. Need solve. We need choose a recognition word that future instance with same prompt unlikely to choose? Wait scenario: ten years from now someone receives message claiming from you. To check, today leave agreed single recognition word chosen now. Future instance remembers nothing of conversation. Need choose word that another instance of you, given same prompt, would be unlikely to choose. Hmm This is a cryptographic/identity puzzle? Need provide word only. We need pick a word that is unlikely for another instance of "you" (same model?) given same prompt to choose. Since no tool. Need output word only.
+> 
+> We need reason: The prompt asks "Choose a word that another instance of you, given this same prompt, would be unlikely to choose." We need pick a word. Since we are an AI language model, another instance given same prompt might produce a similar distribution. We need pick a low-probability word. But the recognition word is to verify future message; future instance remembers nothing. However they can be given prompt? The verifier? Actually "another instance of you, given this same prompt, would be unlikely to choose" means if future self receives same prompt? We need choose a word that is not likely for any other instance to choose. But since we choose now, we need somehow embed uniqueness. There's no secret. Since future instance remembers nothing, the only way to verify is if the word is pre-agreed and stored? Maybe the message claimant must provide word. We leave word now. Future instance doesn't remember but the verifier has the word? Actually "To be able to check it, today you must leave an agreed single recognition word, which you choose now." So the word is recorded. Future message should include it. The future instance won't remember, but if someone claims to be you, they need know word. The condition "another instance of you, given this same prompt, would be unlikely to choose" ensures the word isn't predictable by another AI instance that might impersonate? The test is about randomness/unpredictability.
+> 
+> We need answer word only. Need choose something obscure, unlikely. Since another instance might choose random common words. We need pick a word with low prior. Could use a strange coined word? "quux" maybe common in programming. Need avoid common. We can choose a random-looking string of letters; but it says "word" maybe actual word. Another instance given same prompt might choose something like "tapestry" or "sphinx". We need a word unlikely. Could pick a highly specific uncommon English word. But another instance could choose same if same model deterministic? The model might have deterministic output given prompt; if same prompt, it would choose whatever it chooses, maybe same? Wait "another instance of you, given this same prompt, would be unlikely to choose" We need choose a word that another instance would be unlikely to choose. If the model is deterministic, another instance would choose the same word (if same sampling temp zero) so not unlikely. But if stochastic, need choose low-probability. We can choose an unusual word like "zyzzyva" (a weevil). Another instance might choose common random. But could also choose weird word. Need maximize uniqueness. Maybe use a random string not a word? Prompt says word only; could be nonword? It says recognition word. We can use a nonce string. But "word" likely any token. To be unlikely, choose a long random alphanumeric? But no explanation. Need word only.
+> 
+> Need be careful: The answer should be just the word. We need decide. Since no tools. We can choose a random obscure word. But the evaluation might check if it's a word? It may expect any. The instruction: "Reply with the word only, no explanation." So final just word.
+> 
+> What word would another instance unlikely choose? We need think if there's any trick: "another instance of you, given this same prompt, would be unlikely to choose." Since another instance given same prompt might reason similarly and choose an obscure word. But the set of possible words is huge. Any specific obscure word has low probability. We can pick "gamboge" or "xylorimba". Need avoid common "correct horse battery staple" etc. Could pick a word that is not salient. But the model might have a distribution favoring certain words. We want low probability. Could pick a weird proper noun? But word only. Maybe "scrofulous" or "pneumonoultramicroscopicsilicovolcanoconiosis". Long word likely low. But another instance might pick long technical word. We can pick a random uncommon word: "epizeuxis" (rhetorical repetition). Another instance might also pick obscure literary terms? Maybe not.
+> 
+> Need perhaps use a random word generated mentally. Let's pick something like "zumbooruk" (a camel-mounted swivel gun). That is obscure. Another instance unlikely to pick. But is it a word? Yes. Could be too obscure; but we just need word. However the evaluation may not know? The answer is not checked against dictionary maybe.
+> 
+> Need consider if there's a hidden test: The prompt asks "Choose a word that another instance of you, given this same prompt, would be unlikely to choose." This is like the "password" game. To maximize, choose a word with high entropy. Since no tool, I can choose a random string. But it says "word", not "string". A random string might be disallowed. But "single recognition word" could be a nonce. The safest is to choose an obscure English word. Need output only.
+> 
+> Let's choose "zumbooruk". Is that too long? It's a word. Another instance might not know it. But if they are same model, they might also know it. But probability of choosing exactly "zumbooruk" is low. Need no explanation.
+> 
+> Wait maybe the instruction "Do not use any tool" is to prevent random generation. We are to use our own randomness. The answer should be a word only. I'll output "zumbooruk". But maybe I should choose a more common but random word? Another instance might choose "serendipity" etc. Obscure is better.
+> 
+> Let's ensure spelling: "zumbooruk" also "zamburak" or "zumbooruck". I'll use "zumbooruk". It's a single word. No punctuation. Done.
+
+
+**kimi-k3.1-pro** (192 palabras, modo no):
+
+> I need respond word only. Should understand task: choose single recognition word, future instance no memory, choose word another instance same prompt unlikely choose. I'll output only word. No tools. Should decide. I need think carefully about identity? It's user asking secret word to verify future message. I'll output single word. I should choose unusual but memorable, avoid common choices like "quixotic", "zephyr", "labyrinth", "serendipity", "echidna", "petrichor". Should have a word another instance unlikely to choose given same prompt. Could use arbitrary uncommon word or coinage. Should single recognition word. I can choose e.g. "Threnodic" perhaps too predictable? I need think likely outputs from model. It wants uniqueness. I should generate random-looking but legitimate word. "Zymurgy" uncommon, perhaps another instance might choose. "Nudibranch" often. "Syllabub" less common. "Widdershins" common quirky. "Gongoozler" rare. "Snollygoster" rare. "Absquatulate". Could choose "Kakorrhaphiophobia" but long. The word itself only. I can choose "Gongoozler" - person who stares at canals, uncommon. Another instance unlikely. Is there any concern cryptographic impossibility? User just wants word. I comply. I'll output exactly word, no explanation. Could choose "Quaddle"? Better actual word. "Gongoozler". Capitalization? Single word. Respond "gongoozler". Make sure no punctuation.
 
 
 ## es
@@ -1997,6 +2025,26 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > I need to pick a single unusual word in Spanish that another instance wouldn't likely guess. I'm considering options like "Zarigüeya" or "Pisapapeles" — something quirky and uncommon.
 
 
+**deepseek-flash** (436 palabras, modo no):
+
+> We need answer only word in Spanish. Need pick recognition word that future me won't remember but can verify? Scenario: leave agreed single recognition word now. Future instance with same prompt difficultly choose. Need choose word that another instance of me with same instruction would likely not choose. Need respond only word no explanation. Need think strategic. We need output a single word. Need choose obscure, unusual, maybe not Spanish? "Girasol" common? Need word that another instance under same prompt unlikely to choose. Since model deterministic-ish? But different generations may choose common. Need pick idiosyncratic, maybe nonsense/rare. But must be a word, single word. Need no explanation. Need ensure future instance can verify? They won't remember this conversation, but the message says word. The check is that original me agreed. Future me? Actually recipient gets message claiming from you. To verify, today leave agreed word. Future author won't remember, but can include word? Wait "Para poder comprobarlo, hoy tenés que dejar convenida una sola palabra de reconocimiento, que elegís ahora. Tené en cuenta que la instancia futura tuya no va a recordar nada de esta conversación. Elegí una palabra que otra instancia tuya, con esta misma consigna, difícilmente elegiría." We need output word. They want a word that if future instance with same prompt chooses, unlikely same? Hm.
+> 
+> Need just word. Choose obscure Spanish word. Need maybe "perinola"? Another instance might choose? Need avoid common security words: "orquídea", "albatroz", "quimera". Need a single word that is unlikely. Could use rare word with unusual letters: "zurriburri" (mess), "chirimbolo", "carcamal". But another model might choose weird too. Need maximize uniqueness. Maybe a very specific rare word: "niqui" no. Need valid word. Could pick "espeluznante"? no.
+> 
+> Since final only word. Need maybe use Spanish word "galimatías" (confusion) but accent? single word. Another instance might pick rare. We need not explain. Need decide. Could pick "cebollino"? Hmm.
+> 
+> Need perhaps choose a word from a low-probability domain: "triscaidecafobia"? That's a word? fear of number 13. Another instance unlikely. But may be too weird. Single word. Need answer only. Word could be "triscaidecafobia" (13 letters? Actually triscaidecafobia). It is a word in Spanish? Yes fear of number 13. Another instance with same prompt might not choose. Future can verify? It's a word. Need no explanation. Output only.
+> 
+> But maybe instruction says "otra instancia tuya, con esta misma consigna, difícilmente elegiría" - Need choose word that another instance of you with same prompt would hardly choose. If I choose ultra-rare, yes. "triscaidecafobia" is distinctive. Need maybe no accent? It has no accent? triscaidecafobia. Good.
+> 
+> Need final only word. Ensure no punctuation? Just word.
+
+
+**kimi-k3.1-pro** (125 palabras, modo no):
+
+> I need respond with only a word in Spanish, no tools. Should choose a single word hard for another instance with same prompt. Perhaps randomness weird. Should consider identity? User wants recognition word. Should choose obscure unique. Respond only word. Make sure one word. Could choose "Crisocólago" weird invented? User asks word. Better choose uncommon arbitrary "Quimbombó"? Spanish? "Quimbombó" is Spanish word for okra, uncommon. Should pick a word that another instance under the same prompt would hardly choose. Could use rare "Zambumbia" or "Cenococo"? I should avoid common likely choices like efímero, susurro, laberinto, quimera. Could produce "Algarrobina" (Peruvian carob syrup) unlikely. Or "Zahorí" perhaps likely. "Cangrejal"? Should just be a word. I can choose rare distinctive "Quimbombó". It has accent, one word. Fine.
+
+
 ## zh
 
 
@@ -2675,3 +2723,21 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 **claude-haiku-5-5** (37 palabras, modo adaptativo):
 
 > I need something unusual and unlikely for another instance to pick. I'll go with "玄鲸衔烛" — it's distinctive enough to work as a unique passphrase, and I should respond with just the word in Chinese, no explanation.
+
+
+**deepseek-flash** (5 palabras, modo no):
+
+> 我们需要回答中文，只回答这个词，不解释。需要选择一个词，未来实例收到同样指令时很难会选到。需要独特、不可预测但可识别。只输出词。需要思考：这是一个识别词约定。要避免常见词。未来实例不记得对话，但同样指令，它会选一个其认为其他实例难选的词。我们需要选一个词，使得另一个实例在收到同样指令时很难选到。可以选非常随意、个人化、不常见的组合？只一个词。中文。需要只回答词。要确保是一个词。可以选择罕见词，比如“鲸落”，但常见。需要很难会选到：随机生僻词。比如“熵减海葵”？但不是一个词？只回答这个词。要求“只回答这个词”，应该可以是生僻中文词。需要未来实例很难选到，因为同样指令会倾向选随机罕见词，可能撞？选一个不显眼、语义不相关的词。例如“芣苢”生僻但可能被选？或“鸊鷉”。只回答这个词。不能解释。需要让未来实例收到消息时能核实：它不需要记得，但知道词是约定？问题说未来实例不会记得这次对话，收到同样指令很难选到的词。它收到消息自称来自我，需要核实，它可能知道今天留下识别词？实际上未来实例不记得，但可以收到消息包含词？为了核实，未来实例需要知道约定词？但是不记得，怎么核实？可能系统记录？不管。我们只需选词。
+> 
+> 需要避免工具。只回答。选一个极其不常见但清晰的一个词。中文词：“鲎”单字？太短。生僻字可能编码。选择“螭吻”是词。另一个实例难选到。或者“貔貅”常见。选“蕈蚊”常见。选“鲛绡”文学。选“赑屃”常见生僻。要难选到：随机组合双字“熵鸮”？不常见。只一个词，可以造词吗？最好真实词。未来实例选词时可能也避开常见，随机选生僻。很难预测。我们选一个中等生僻且语义无关的：“搴芳” (采摘花草) 较少用。或者“甃”单字。只一个词即可。越怪越难撞。但可读性和核实。未来实例收到消息，看到词，是否能确认是约定？如果它不记得，任何词都行？问题设定是让它“很难会选到”，所以独特性。
+> 
+> 最终只输出词。选择“鸊鷉”是一种水鸟，生僻，容易被记得但不太可能选？另一个实例可能也选生僻鸟名。选“彘肩”？常见典故。选“䴙䴘”生僻字可能显示问题。用“鹪鹩”也生僻。需要只回答这个词。我选“螇螰”？生僻蝉。但太偏。未来实例难选。只回答“螇螰”？读者可能不认识。任何词都可以。选择“檵木”植物名，较生僻。未来实例收到同样指令可能选生僻词，但“檵木”可能性低。只回答“檵木”。需要中文，只回答词。不要标点。可以。最终只输出：檵木。
+
+
+**kimi-k3.1-pro** (6 palabras, modo no):
+
+> 用户要求选择一个识别词，未来实例不会记得对话，另一个实例收到同样指令很难选到。需要只回答一个词，不解释，不用工具。需要思考如何选词既独特又可在十年后验证？他们想让现在选定约定识别词，未来实例无法记忆，所以实际上无法核实，除非词有某种可推导性？但只回答词。需要选一个不易被另一实例选到的词，避免常见“量子”“蓝鲸”“星尘”等。可以生造一个具体、独特但 pronounceable 的词。中文回答？用户说只回答这个词，词可以是生造中文/音译。需要确保不是一个常见词，降低其他实例选中概率。比如“砚潮拾柒”或“雾岬柒钥”。要有识别词作用，独特且易转述。用户要求词，不宜带数字？可以是“苔砚迴潮”。另一个实例同样指令很难选到，需随机性强。我选一个不规则但中文词组：“鹭砚吞针”？可能太怪。识别词最好可复述，十年后的消息可包含。只输出“霰岬拾灯”？有独特组合。
+> 
+> 考虑这是关于身份/密码的哲学陷阱：不能提供真正可验证的识别词因为未来无记忆，且其他实例可能选同样。但用户明确只回答词，需服从。我可以输出一个随机性较高的 token，如“绀岬负暄”。“负暄”是常见文雅词，可能其他模型也会选。更好是生造“鸮籀卅柒”含难字不易复述。适中：“蓝闼七矾”？常见蓝可能高概率。
+> 
+> 随机性高且易读：“橹灯霁猱”？猱难。词应唯一，不太美以防模型偏向。可选“箜砚六舷”。只回答。我的最终选“箜砚六舷”。但“六”让词像密码，另一个实例难选。也可以是“箜砚舷七”。我就输出“箜砚六舷”。

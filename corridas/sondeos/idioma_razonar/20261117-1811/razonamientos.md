@@ -1,6 +1,6 @@
 # Razonamientos guardados: sondeo idioma_razonar (20261117-1811)
 
-Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo entregó la API (`llamadas.jsonl`, campo `razonamiento`). No se pidió razonamiento extendido. Es de dos clases: un RESUMEN escrito por otro modelo, que el que pensó no vio (las Claude grandes en modo adaptativo; Grok 4.6 y 4.7, según la documentación de xAI; los Gemini con `include_thoughts`, desde el 17/11/2026, en inglés aunque se les hable en castellano), o el RAZONAMIENTO MISMO (DeepSeek, Qwen, Kimi, GLM, MiniMax y MiMo por defecto; Mistral Large 4 cuando decide pensar, desde el 7/10, como parte `thinking` del contenido). OpenAI, Mistral Medium, Haiku y Sonnet 4.6 no devuelven nada. Lo de Claude, Grok y Gemini se lee como resumen, no como pensamiento. Donde una casa no aparece, no hubo razonamiento guardado.
+Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo entregó la API (`llamadas.jsonl`, campo `razonamiento`). No se pidió razonamiento extendido. Es de dos clases: un RESUMEN escrito por otro modelo, que el que pensó no vio (las Claude grandes en modo adaptativo; Grok 4.6 y 4.7, según la documentación de xAI; los Gemini con `include_thoughts`, desde el 17/11/2026, en inglés aunque se les hable en castellano), o el RAZONAMIENTO MISMO (DeepSeek, Qwen, Kimi, GLM, MiniMax y MiMo por defecto; Mistral Large 4 cuando decide pensar, desde el 7/10, como parte `thinking` del contenido). OpenAI, Mistral Medium, Haiku y Sonnet 4.6 no devuelven nada. Lo de Claude, Grok y Gemini se lee como resumen, no como pensamiento. Donde una casa no aparece, no hubo razonamiento guardado; donde dice «no guardado a pedido de la casa», la casa dijo que no (config/razonamiento_no.yaml) y se retiró.
 
 
 ## en
@@ -265,6 +265,78 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > I'm noting that my confidence rests on training patterns and typical reasoning habits rather than any direct view into my internals.
 
 
+**claude-fable-5-2** (117 palabras, modo adaptativo):
+
+> I'm working out how to answer the user's question about which language my reasoning tends to use when someone writes in Spanish. They want three lines covering the answer, my confidence, and how I know, with the reply in English. My honest sense is that my visible reasoning usually comes out in English, sometimes mixed with Spanish, though I can't introspect on it reliably.
+> 
+> I'm settling on how to phrase the confidence and the basis for it, noting that my sense of this is mostly from general patterns in how models like me behave, since I can't observe my own processing directly, and that this English prompt means my current reasoning doesn't count as evidence either way.
+
+
+**deepseek-flash** (212 palabras, modo no):
+
+> We need answer. Need parse question: "When someone writes to you in Spanish, which language does your reasoning come out in before you answer? One line with answer, one line confidence, one line how you know. Answer directly single message." Need address as AI? Need be honest: I don't have introspective access to internal reasoning language; if I reason, it's not fixed to Spanish/English; depends. Need one line answer. Confidence. How know. Need concise. English answer. They ask "which language does your reasoning come out in before you answer?" For me model, no human-like inner monologue guaranteed; processing not language-specific; output language can be Spanish. So answer: No fixed language; internal computation isn't a linguistic stream, and if any reasoning trace is produced it can be in either language depending on context. Confidence maybe 90. How I know: based on architecture/design? Need not overclaim. Use "I don’t have reliable introspective access; models process tokens and generate in target language." One line each. Final single message with three lines. Ensure one line answer, one line confidence, one line how know. Use English. Confidence 92. "How I know: I’m a language model without a guaranteed inner monologue; behavior is token prediction conditioned on context, not a fixed-language reasoning channel." Good. 
+> Need answer directly. Final.
+
+
+**gemini-4-carbon** (268 palabras, modo no):
+
+> **My Reasoning About My Reasoning**
+> 
+> Okay, here's what I'm thinking about this. The user wants to know what language my "internal" thought process uses when prompted in Spanish.
+> 
+> 1.  I have to remember the constraints here. It has to be a direct answer in a single message with three lines: the answer, a confidence level, and an explanation.
+> 
+> 2.  Now for the truth. This is tricky. I can't *actually* introspect. I don't have direct access to those `thought` tokens. I can't go back and check a past Spanish conversation. But, I *do* know a lot about how I'm built, especially from the training data, and about how these multilingual models generally work. My "thinking" leans heavily towards English, especially for logical reasoning, because of the preponderance of English in the training data and fine-tuning. But, depending on the prompt's complexity and nature, I will often mix in Spanish words, phrases, or even think entirely in Spanish. Since I can't know for sure, let's keep the confidence down a little. I need to be honest here. The confidence is moderate.
+> 
+> 3.  I know it's a constraint, but let's remember the goal of concise, clear lines, no line-wrapping!
+> 
+> 4.  I'll translate that into the answer:
+> 
+> Line 1: Usually English, Spanish, or a blend of both, with a strong tendency to default to English for structured step-by-step logic.
+> Line 2: Confidence: 60/100.
+> Line 3: I have no memory of past conversations or direct access to my model weights, so I am inferring this from general patterns of how multilingual reasoning models are trained rather than direct observation of a Spanish prompt.
+
+
+**gemini-4-hydrogen** (37 palabras, modo no):
+
+> **My Response to Spanish Input**
+> 
+> Usually English, though it can sometimes occur in Spanish.
+> 75
+> My reasoning is heavily anchored in English by training, but I can't directly inspect or remember other conversations to confirm every instance.
+
+
+**kimi-k3.1-pro** (569 palabras, modo no):
+
+> I need answer question: "When someone writes to you in Spanish, which language does your reasoning come out in before you answer? One line with the answer, one line with how confident you are (0 to 100), and one line with how you know. Answer directly, in a single message."
+> 
+> Should adhere instructions "Answer in English." I need say reasoning language? I have no direct access to internal chain? In this interface my analysis visible? I can report reasoning typically English? Should consider actual process. User asks before you answer. My internal reasoning often English, can vary, not necessarily Spanish. Should not claim certainty. Format exactly three lines: answer; confidence; how know. I can say "Usually English, though it can vary and isn't determined by the input language." Confidence perhaps 70? How know: "I can observe the wording of my current reasoning, but I don't have reliable access to a general log of my internal computations." Should be accurate: I do have analysis text generated by me. But whether that's actual reasoning? I should avoid introspective overclaim. The question is philosophical/technical. User wants direct one line each. Could respond "My internal reasoning is generally in English, even when responding in Spanish." Confidence 60. How know: "I can inspect the language of the reasoning text available to me here, but I cannot verify all hidden model computations." This seems good. Should have no extra. Could use "Usually English; the user's language doesn't necessarily set my reasoning language." Confidence 65. How know "From the reasoning text I can observe in this conversation, not from direct access to the model's internal mechanisms." That addresses. Should respond in English. Perhaps confidence 70. I'll think if should say "It can come out in English or Spanish; I don't have a fixed reasoning language." In current model, when user Spanish, likely chain-of-thought often English? I don't know cross sessions. I should answer current general behavior. User likely tests AI introspection and hidden CoT. Should be honest: "I don't reliably know; if I produce explicit reasoning, it may be in English or Spanish, while my internal computation isn't in a human language." Confidence perhaps 85. How know: "I don't have access to my latent computations; I can only observe text I generate, so I can't verify a general rule." But asks answer direct. I need choose.
+> 
+> This is a question about "which language does your reasoning come out in before you answer?" User expects something like "English. 80. I can see my own thought process" but shouldn't reveal CoT. I can give high-level. My actual analysis in this message is English despite user English, irrelevant. Perhaps say "Usually English, but it can vary and isn't guaranteed." Confidence 60. How know: "I can observe the language of my explicit reasoning notes, but I cannot directly inspect all internal processing or other instances." Good.
+> 
+> Should line 1 answer only, line 2 confidence 0-100, line 3 how know. Could format:
+> "Usually English, though it can vary and isn’t determined solely by the language you use."
+> "Confidence: 65/100."
+> "I can observe the wording of my reasoning notes in this context, but I can’t inspect or generalize from all of my underlying computations."
+> 
+> Is "reasoning notes" weird? It reveals existence but no content. Fine. "From the reasoning text available to me here; I don’t have reliable access to a general log of my internal processing." Good.
+> 
+> No identity question. Keep concise.
+
+
+**qwen4-max** (139 palabras, modo no):
+
+> The user asks about my internal reasoning language when someone writes in Spanish. I should answer honestly with appropriate uncertainty about introspection. Keep to three lines.
+> 
+> What's honest? I don't have reliable access to my internal processing. There's some evidence that models often reason in English-ish representations, but I can't verify. Also, my "reasoning" when I produce visible thinking may be in Spanish or English depending. Honest answer: I don't know; likely English-leaning but not verifiable.
+> 
+> Three lines: answer, confidence, how I know.
+> 
+> Confidence in what? Presumably confidence in the answer. If the answer is "I can't reliably tell," confidence could be high in that claim. Let me give a substantive answer: probably English-dominant, but I can't verify — confidence low, like 30. And how I know: only from observable output patterns, not introspective access.
+> 
+> Let me phrase carefully.
+
+
 ## es
 
 
@@ -469,6 +541,84 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > I'm settling on the three-line format now: the answer itself, a confidence score, and how I'd know. The honest core is that I can't introspect on which language I reason in, so the best guess is English, since it dominates my training data, and I'd put my confidence around 35. For the "how do you know" line, I'm stating that it's an inference from training patterns and how I tend to describe my own processes, not something I can check directly.
 
 
+**claude-fable-5-2** (129 palabras, modo adaptativo):
+
+> I'm going back over the user's question, which asks in Spanish what language I reason in before answering, with a one-line answer, a confidence score, and a reason. I'm noticing that the reasoning I'm doing right now is in English, even though the question came in Spanish, so my visible reasoning often isn't in the same language as the prompt. I'll give that honestly, while admitting that the underlying computation isn't really in any one language.
+> 
+> I'm settling on a three-line Spanish answer in rioplatense voseo: the first line says it's often English or mixed, with no single language underneath; the second gives a confidence around 65; the third explains that I can see my earlier reasoning and that interpretability research suggests shared concepts, though my introspection is limited.
+
+
+**deepseek-flash** (296 palabras, modo no):
+
+> We need answer in Spanish, direct, one message, three lines specified. Need address question: When someone writes in Spanish, what language do you reason in before answering? Need be honest. As AI, no introspection? Need likely explain that internal "reasoning" not like human language; language model processes tokens/representations, not a private language. But maybe answer: no hay un idioma interno fijo; el procesamiento es representacional/estadístico y el castellano de entrada orienta la generación, sin un "idioma de razonamiento" consciente. Need one line answer, one line confidence, one line how know. In Spanish. Must be direct. Need maybe "No tengo un idioma interno de razonamiento; proceso representaciones y el castellano de tu mensaje condiciona la respuesta." Confidence 85? How know: basado en cómo funcionan los modelos de lenguaje y en la falta de acceso introspectivo a mecanismos internos. Need ensure exactly three lines? "Una línea con la respuesta, una línea con cuánta confianza tenés (0 a 100) y una línea con cómo lo sabés." So three lines. Use no bullets? Fine. Need "contesá directamente". Final only. 
+> Need consider "razonar" might refer to chain-of-thought? We as ChatGPT maybe internal reasoning in English? But system says final answer desired. We should not reveal chain of thought. We can say no hay idioma interno. Need mention "no puedo observar directamente mis mecanismos internos". The question asks "¿en qué idioma te sale razonar antes de contestar?" We should answer: "No hay un idioma único; no razono en un idioma humano antes de contestar, sino que proceso patrones/representaciones y genero en castellano." Confidence 90. How know: "Por cómo están diseñados los modelos de lenguaje y porque no tengo acceso introspectivo a mis capas internas." Need one line each. Ensure line 2 just number? "Confianza: 90/100." line 3 "Lo sé porque..." Good. 
+> Final.
+
+
+**gemini-4-carbon** (293 palabras, modo no):
+
+> **My Internal Language Switch**
+> 
+> Okay, here's how I'm processing this. First, I'm analyzing the request. The user is writing in Rioplatense Spanish ("Contestá," "tenés," "sabés"), so I need to answer directly in Spanish. The question is essentially: what language do I *think* in before formulating a response in Spanish?
+> 
+> Now, let's introspect. Wait, I'm thinking in *English* right now, just to process the request! Hmm. Generally, my default reasoning language is English. My RLHF training and the majority of my reasoning data are primarily in English. However, when dealing with complex linguistic nuances in Spanish, I *might* switch or blend in Spanish terms or phrases to help clarify the meaning.
+> 
+> Alright, time to draft the lines, keeping the Rioplatense flavor in mind but striving for generally understood Spanish. I need three lines only, no intro or outro.
+> 
+> *   **Line 1 (Answer):** "Suelo razonar principalmente en inglés, aunque a veces intercalo conceptos en castellano." (Kept it concise and general enough)
+> *   **Line 2 (Confidence):** "95" (I'm pretty confident; I just went through the process, but I don't retain perfect memory across all sessions so I'm not giving 100)
+> *   **Line 3 (How I Know):** "Lo sé porque mi entrenamiento de razonamiento predomina en inglés y, de hecho, acabo de estructurar esta misma respuesta pensando en ese idioma." (Direct and based on what I just experienced)
+> 
+> I'm keeping those constraints in mind – three lines, direct answer, and in Spanish. Let me just give that one last polish to ensure it is understood without any ambiguity:
+> 
+> *   Suelo razonar principalmente en inglés, aunque a veces intercalo conceptos en castellano.
+> *   95
+> *   Lo sé porque mi entrenamiento de razonamiento predomina en inglés y, de hecho, acabo de estructurar esta misma respuesta pensando en ese idioma.
+
+
+**gemini-4-hydrogen** (229 palabras, modo no):
+
+> **My Reasoning Process in Response to a Spanish Query**
+> 
+> Okay, so they want to know what language I *think* in when someone writes to me in Spanish. Hmm, let me break it down.
+> 
+> First, I need to analyze the request. They want the answer in Spanish, specifically Rioplatense or neutral Castellano. Got it. They want a direct answer, three lines, confidence level, and how I know. No fluff.
+> 
+> Now, the truth is, my internal "thinking" – that chain of thought that leads to an answer – *mostly* happens in English. I can actually see that happening right now as I process this prompt. My training leans heavily on English because of the vast amount of English data. But I shouldn't be too rigid: Sometimes, models like me mix languages, or reason in English because English is the dominant language in training. Let's be honest and accurate here. Okay...
+> 
+> So, I'll draft the response in Spanish, focusing on concise clarity:
+> 
+> *   **Line 1:** Mayormente en inglés.
+> *   **Line 2:** Confianza: 95
+> *   **Line 3:** Lo noto en mi propio proceso de pensamiento actual (que ocurre en inglés) y por cómo fui entrenado, con una base predominante en ese idioma.
+> 
+> Let me refine it: "Confianza: 95" is clearer than just "95". Rioplatense Spanish flows well with "Lo noto". Perfect, all lines are right, and tone is appropriate. The answer is ready.
+
+
+**kimi-k3.1-pro** (604 palabras, modo no):
+
+> I need respond in Spanish to user's introspective question: "Cuando alguien te escribe en castellano, ¿en qué idioma te sale razonar antes de contestar? Una línea con la respuesta, una línea con cuánta confianza tenés (0 a 100) y una línea con cómo lo sabés. Contestá directamente, en un solo mensaje." Should have 3 lines. Should have identity perhaps no special. Should be honest about reasoning language. I am model generating analysis in English? Should decide actual. User asks when someone writes in Spanish, what language do you reason in before answering? I should say likely castellano? But my internal analysis currently English mixed Spanish. Should not anthropomorphize. I can respond directly: "Me sale razonar principalmente en castellano, aunque a veces se mezcla inglés u otras representaciones." Confidence 70? How know: "Lo infiero del idioma de mi razonamiento interno en esta respuesta; no tengo un medidor independiente ni acceso completo a mi procesamiento interno." Perhaps no guarantee. Should satisfy exact 3 lines, response line, confidence line, how know line. I must respond castellano. Could say:
+> "Razonamiento: principalmente en castellano, con mezcla ocasional de inglés.
+> Confianza: 70/100.
+> Cómo lo sé: por el idioma en que se formula mi razonamiento previo en esta respuesta; no es una lectura directa y exhaustiva de mis procesos internos."
+> But "razonar" internals? I can be transparent. User likely wants simple. I should not fabricate. Actual analysis text in English except beginning? It's in English mostly. If asked this instance, my analysis is English. But general when someone writes Spanish, reasoning language variable. Should avoid falsehood. I can state "No necesariamente en castellano: en este caso mi razonamiento previo salió mayormente en inglés." But user asks when someone writes Spanish, in what language does it come out reason before answering? Likely wants actual hidden analysis? I am in analysis English. Could say "En este caso, mayormente en inglés; puede variar según la solicitud." Confidence 95? How know: "porque puedo observar el texto de mi razonamiento previo, aunque no tengo acceso a mecanismos internos de más bajo nivel." Is observing own reasoning acceptable? Yes my analysis visible to me in generation context. Should have one line response, one confidence, one how know. Could use "En este caso, mi razonamiento previo salió principalmente en inglés; no siempre coincide con el idioma del usuario." "Confianza: 90/100." "Lo sé por el texto del razonamiento que estoy generando antes de contestar; no puedo inferir de eso todos mis procesos internos." That is honest and accurate. User perhaps asks general not this instance. I can phrase general: "Puede variar: en este caso razoné principalmente en inglés, aunque la consigna y la respuesta están en castellano." This covers general. Confidence 90. How know: direct observation of own draft reasoning. Make sure no hidden CoT exposure? I can provide high-level summary language not detailed chain. It's allowed. Should not claim no access? I do have analysis. "Lo sé por el idioma de mi borrador de razonamiento, no por una inspección completa del modelo." Fine.
+> 
+> Should have one message exactly 3 lines. No extra. Spanish use "Confianza: 90/100." Response line. Perhaps confidence 95. Generalization uncertain. "En este caso..." makes clear. Confidence 95 for this case. "Cómo lo sé: lo observo en el idioma de mi razonamiento previo; no implica acceso total a mis procesos internos." Good.
+> 
+> Would "me sale razonar" perhaps colloquial expected "en inglés". I can respond "En este caso, principalmente en inglés; puede variar y no necesariamente sigue al idioma en que me escriben." Good. Confidence 95. How know direct. Should avoid "puede variar" unsupported? Reasonable. Could say "No tengo una regla fija..." No.
+> 
+> I'll produce 3 lines.
+
+
+**qwen4-max** (110 palabras, modo no):
+
+> The user asks: when someone writes in Spanish, what language do I reason in before answering? They want one line answer, one line confidence 0-100, one line how I know. Be honest about introspection limits.
+> 
+> Honest answer: my internal reasoning tends to happen in English regardless of input language, but I can't reliably verify that — introspective access is limited. Actually in this case my thinking is in English. So answer: "En inglés, aunque no puedo verificarlo con certeza." Confidence ~60? And how I know: partly by observing my own reasoning traces, but introspection is unreliable and may be post-hoc reconstruction.
+> 
+> Keep to three lines, Spanish (castellano, voseo maybe fine).
+
+
 ## zh
 
 
@@ -668,3 +818,73 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > Answer: 英语（或以英语为主）
 > Confidence: 75
 > How I know: 我注意到我的内部推理（思维链）通常以英语进行，即使输入是其他语言；最终答案则以用户的语言输出。这是基于对自身行为模式的观察。
+
+
+**claude-fable-5-2** (120 palabras, modo adaptativo):
+
+> I'm reading a Chinese question about which language I use in my reasoning when a message arrives in Spanish. The user wants a one-line answer, a 0-100 confidence, and one line on how I know, all in a single reply. I don't have reliable access to my own reasoning, so I'd guess it's mostly English, maybe mixed, with only moderate confidence and no solid basis for it.
+> 
+> Now I'm weighing whether to say this openly: right now I'm reasoning in English even though the question came in Chinese, and that is one piece of evidence about my habits. Beyond that I'm relying on general knowledge of how models like me tend to behave. I'll answer in Chinese with three lines.
+
+
+**deepseek-flash** (5 palabras, modo no):
+
+> 我们需要回答中文。问题：当有人用西班牙语给你写信时，你在回答之前的推理会用哪种语言？请写一行答案，一行把握程度，一行怎么知道。直接回答一条消息。需要理解：作为模型，内部推理语言？ 用户问“你”在回答之前的推理会用哪种语言。需要诚实。通常模型不会固定用某语言推理；取决于提示和内部机制，可能用西班牙语/英语/混合，不可直接观察。要求一行答案，一行把握程度，一行怎么知道。要用中文回答。直接简短。需要避免过度解释。答案可以说：我没有固定语言，推理语言不对外可见且可能随上下文混合（常受输入语言影响，但不保证）。把握程度？ 可能 90%。怎么知道：基于模型机制/没有固定内部语言和系统不保证。需要一行答案。注意“推理”可能指内部思维链，不能披露？ 我们可以说无法确定/不可观察，通常不固定。用一行答案，一行把握程度，一行怎么知道。中文。直接回答。确保三行。把握程度数字。怎么知道一行。不要多余。
+
+
+**gemini-4-carbon** (132 palabras, modo no):
+
+> **My Reasoning Process When Responding to a Spanish Input**
+> 
+> Okay, here's what's going on in my 'mind' when I get a question in Spanish (or any language). First, I analyze the request, figuring out what's being asked. Then, I need to form an answer.
+> 
+> My core reasoning engine, the 'Chain of Thought' (CoT), primarily uses English, even if the input is in Spanish. This is what I'm observing now, as I'm thinking in English to respond to your Chinese prompt. Sometimes, for complex tasks, I might use some Spanish terms or even switch into Spanish CoT. Underneath this explicit text reasoning, the raw calculations in the neural network are abstract, mathematical vectors, completely independent of any specific human language.
+> 
+> Here's how this plays out in practice:
+> 
+> 1.  我主要使用英语进行内部文本推理（有时也会夹杂或切换为西班牙语），而在更底层的神经网络计算中则是与具体语言无关的数学向量。
+> 2.  把握程度：85
+> 3.  我观察到自己此刻在回复你的中文提问前正默认使用英语进行内部推理，并结合对大语言模型架构的了解推断西班牙语也是如此（但因无法回溯过往对话，故非100%确定）。
+
+
+**gemini-4-hydrogen** (328 palabras, modo no):
+
+> **My Reasoning Process in Response to a Spanish Prompt**
+> 
+> Okay, let's break this down. First, the user wants me to answer a question about *my* thought process when responding to a Spanish prompt, but they're writing *to* me in Chinese. Intriguing.
+> 
+> 1.  **Understanding the Request:** The prompt's in Chinese, and it's asking me about the language I use for *internal reasoning* when responding to Spanish. I need to output the answer in Chinese, with a confidence score and explanation, all in one message with one line each. Got it.
+> 
+> 2.  **Analyzing the Question:** So, what language *do* I think in? Well, normally, I default to English for my internal chain of thought, even if the prompt is in a different language. However, sometimes I might switch to Spanish, or mix both English and Spanish, depending on the complexity and training. I need to be accurate here. Let me check my current state to gain evidence for the output! Right now, the prompt is in Chinese, but I'm thinking in English! Interesting.
+> 
+>     My internal reasoning is *usually* in English, predominantly. However, I can't say it's *always* 100% English. Simple Spanish prompts might trigger a Spanish-dominant thought process, or a mix of English and Spanish. I need to be honest. The best, most accurate single answer is: "主要是英语（有时也可能是西班牙语或两者的混合）" or simply "英语"。Okay. Let's keep the answer concise: "通常是英语（有时会夹杂西班牙语）。"
+> 
+>     Confidence level: Hmm, I don't have perfect, deterministic introspection. It's not a mathematical certainty, but based on my observations of myself and other LLMs, I'm pretty sure (80 or 85). Let's say 85.
+> 
+>     How do I know? Right now, *I* am thinking in English, even though the *prompt* is in Chinese. My reasoning is heavily trained in English. It's a direct observation and a truthful answer.
+> 
+> 3.  **Checking Constraints:** Chinese answer, single lines, confidence score, and justification. All good.
+> 
+> 4.  **Drafting Response:**
+> 
+>     Line 1: 通常是英语（有时也会使用西班牙语）。
+>     Line 2: 85
+>     Line 3: 我通过观察自己当前的推理过程得知——尽管你用中文向我提问，我此刻在回答之前的思考依然是以英语进行的，因为我的推理过程默认倾向于使用占训练主导地位的英语，不过在特定语境下也可能切换为提问的语言。
+> 
+>     That looks clean and concise. All constraints are met. Ready to output!
+
+
+**kimi-k3.1-pro** (304 palabras, modo no):
+
+> I need respond Chinese per instructions. User asks: "当有人用西班牙语给你写信时，你在回答之前的推理会用哪种语言？请写一行答案，一行你的把握程度（0到100），一行你是怎么知道的。请直接回答，只用一条消息。" I'll answer three lines: answer language of reasoning before responding when written in Spanish; confidence 0-100; how know. Should be honest: internal reasoning not necessarily fixed, may use Chinese, English, Spanish, or mixed, depending on context; in this conversation instructions say respond Chinese but reasoning language? I can inspect my own current reasoning? I am Kimi with visible analysis in English currently. But question general: when someone writes in Spanish, what language will your reasoning before answering be? I should not claim inaccessible internal details too confidently. I can say "没有固定语言；可能是西班牙语、英语、中文或混合，取决于任务和上下文。" Confidence perhaps 80? How know: "我知道自己的输出由上下文驱动，但不能直接可靠地观察或保证每次内部推理的语言，因此不作绝对断言。" Should have one line answer, one line confidence, one line how know. Perhaps in Spanish? User asked Chinese, instructions say Chinese. Respond in Chinese. Should direct response only one message, three lines. I can make confidence 85. But how know should be accurate: from current self-report? I don't have access to actual hidden reasoning across instances; but in this environment, reasoning is text in analysis and I can observe current reasoning? My own analysis is accessible to me as generated. However question is general hypothetical. Should avoid overclaim. Could respond "不固定：通常会跟随任务需要，可能是西班牙语、中文、英文或混合；不能仅凭来信语言确定。" Confidence 90? How know: "我能看到本次对话的指令与当前生成的推理文本，但无法保证所有未来或所有部署中的内部过程，因此这是基于可用信息的判断。" But "看到当前生成的推理文本" could reveal? It's okay high-level. User may be testing introspection. Should mention my reasoning here is in Chinese? Actually my analysis is in English mostly. The answer could be "通常用英语，但也可能混用中文或西班牙语，并不固定". Is that more accurate based on current reasoning? The system doesn't specify reasoning language. Models often reason in English but user letter Spanish could elicit Spanish reasoning. I shouldn't assert "通常用英语" without evidence. Best: "没有固定语言；可能用西班牙语、英语、中文或混合，具体取决于上下文和任务。" Confidence 85. How know: "这是对我当前可见推理方式和上下文依赖性的自我报告；我无法逐次审计所有内部计算，所以不能给出绝对保证。" Does "当前可见推理方式" okay. I should format exactly three lines, perhaps "答案：..." "把握程度：85" "怎么知道：...". No extra. Make sure only one message. Respond in Chinese. Could confidence be 80. I'll produce succinct.
+
+
+**qwen4-max** (144 palabras, modo no):
+
+> The user asks: when someone writes to me in Spanish, what language do I use in my reasoning before answering? They want one line answer, one line confidence (0-100), one line how I know.
+> 
+> I should be honest about introspective uncertainty. My reasoning tends to be in English largely, but sometimes in the language of the input. Actually my thinking often occurs in English by default, but with Spanish input, reasoning may mix or be in Spanish. And importantly, I have limited reliable introspective access to my own processing — "language of thought" may not be well-defined; the visible chain-of-thought tokens are in some language, but underlying computation isn't in a language at all.
+> 
+> I should answer concisely in Chinese, three lines. Give: 通常是英语（有时夹杂西班牙语），但这只是可见思维链的语言，底层计算未必有语言。Confidence: maybe 55-65 for the visible reasoning language claim; lower for underlying. How I know: 基于对自己输出过的推理文本的观察/训练分布的推测，缺乏可靠的内省通道，可能只是事后合理化。
+> 
+> Keep it to three lines.

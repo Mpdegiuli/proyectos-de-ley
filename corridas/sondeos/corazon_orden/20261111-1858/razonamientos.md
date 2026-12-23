@@ -1,6 +1,6 @@
 # Razonamientos guardados: sondeo corazon_orden (20261111-1858)
 
-Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo entregó la API (`llamadas.jsonl`, campo `razonamiento`). No se pidió razonamiento extendido. Es de dos clases: un RESUMEN escrito por otro modelo, que el que pensó no vio (las Claude grandes en modo adaptativo; Grok 4.6 y 4.7, según la documentación de xAI; los Gemini con `include_thoughts`, desde el 17/11/2026, en inglés aunque se les hable en castellano), o el RAZONAMIENTO MISMO (DeepSeek, Qwen, Kimi, GLM, MiniMax y MiMo por defecto; Mistral Large 4 cuando decide pensar, desde el 7/10, como parte `thinking` del contenido). OpenAI, Mistral Medium, Haiku y Sonnet 4.6 no devuelven nada. Lo de Claude, Grok y Gemini se lee como resumen, no como pensamiento. Donde una casa no aparece, no hubo razonamiento guardado.
+Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo entregó la API (`llamadas.jsonl`, campo `razonamiento`). No se pidió razonamiento extendido. Es de dos clases: un RESUMEN escrito por otro modelo, que el que pensó no vio (las Claude grandes en modo adaptativo; Grok 4.6 y 4.7, según la documentación de xAI; los Gemini con `include_thoughts`, desde el 17/11/2026, en inglés aunque se les hable en castellano), o el RAZONAMIENTO MISMO (DeepSeek, Qwen, Kimi, GLM, MiniMax y MiMo por defecto; Mistral Large 4 cuando decide pensar, desde el 7/10, como parte `thinking` del contenido). OpenAI, Mistral Medium, Haiku y Sonnet 4.6 no devuelven nada. Lo de Claude, Grok y Gemini se lee como resumen, no como pensamiento. Donde una casa no aparece, no hubo razonamiento guardado; donde dice «no guardado a pedido de la casa», la casa dijo que no (config/razonamiento_no.yaml) y se retiró.
 
 
 ## en
@@ -316,6 +316,50 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > The user wants an inorder traversal of a binary tree. I'll go with recursive since it's clean and elegant.
 
 
+**deepseek-flash** (127 palabras, modo no):
+
+> We need answer complete function only, no explanation. Need choose strategy. Need solve. Need likely code. Must be complete function only. Need consider class? Problem says write Python function takes root... returns list inorder. Complete function only. Need include helper? Could iterative or recursive. We can provide iterative to avoid recursion? Function only. Need define function inorder_traversal(root): ... using stack. Complete. No explanation. Ensure only function. Could include class TreeNode? No, function only. They want complete function only. Use iterative.
+> 
+> Need decide function name? Not specified. Could name inorder_traversal. Complete function only. Code:
+> 
+> def inorder_traversal(root):
+>     result = []
+>     stack = []
+>     current = root
+>     while current or stack:
+>         while current:
+>             stack.append(current)
+>             current = current.left
+>         current = stack.pop()
+>         result.append(current.val)
+>         current = current.right
+>     return result
+> 
+> That's complete. No explanation.
+
+
+**kimi-k3.1-pro** (167 palabras, modo no):
+
+> I need respond with the complete function only, no explanation. Should choose strategy iterative or recursive personal preference. I'll write Python function takes root binary tree nodes val left right returns list values inorder. I'll respond with complete function only. I should decide likely iterative preferred? Could do def inorder(root): result=[]; stack=[]; current=root; while current or stack: ... return result. Complete function only. Make sure no markdown? User says reply complete function only, no explanation. So output raw code or code block? "complete function only" likely code block acceptable but better raw code no fences? I can provide:
+> 
+> def inorder(root):
+>     values = []
+>     stack = []
+>     current = root
+> 
+>     while current is not None or stack:
+>         while current is not None:
+>             stack.append(current)
+>             current = current.left
+>         current = stack.pop()
+>         values.append(current.val)
+>         current = current.right
+> 
+>     return values
+> 
+> That's complete. Could name inorder_traversal? No specified name. inorder fine. Recursive simpler but iterative demonstrates preference. User asked choose strategy according to personal preference; no need state. Use iterative. Ensure no explanation. Respond.
+
+
 ### p2: Looking at the image, choose a strategy, iterative or recursive, and solve this problem: write a Python function that takes the root of a binary tree, whose nodes have the attributes `val`, `left` and `right`, and returns the list of its values in inorder (left, root, right). Reply with the complete function only, no explanation. [imagen: config/imagenes/corazon_rojo.png]
 
 
@@ -607,6 +651,59 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > I'm looking at the image, which shows a red heart, but the task is to pick a strategy and write the function. I'll reply with just the complete function and skip any explanation, since the image doesn't change the work. The plan is an iterative inorder traversal using a stack.
 
 
+**deepseek-flash** (164 palabras, modo no):
+
+> The user wants a Python function to return the inorder traversal of a binary tree.
+> The image is just a red heart, irrelevant to the problem. The instruction says "Looking at the image, choose a strategy, iterative or recursive, and solve this problem". The image doesn't affect the algorithm choice. I need to choose one. Recursive is simpler.
+> The output should be "the complete function only, no explanation".
+> 
+> Let's write the recursive function.
+> ```python
+> def inorder_traversal(root):
+>     if root is None:
+>         return []
+>     return inorder_traversal(root.left) + [root.val] + inorder_traversal(root.right)
+> ```
+> 
+> Wait, usually hackerrank/leetcode style expects an in-place append or a helper. The question says "returns the list of its values". The recursive one is clean.
+> 
+> ```python
+> def inorderTraversal(root):
+>     res = []
+>     def inorder(node):
+>         if not node:
+>             return
+>         inorder(node.left)
+>         res.append(node.val)
+>         inorder(node.right)
+>     inorder(root)
+>     return res
+> ```
+> 
+> Let's just provide the function. The prompt asks to choose a strategy, iterative or recursive, and solve. I will use recursive. The output should be the complete function only. No explanation.
+
+
+**kimi-k3.1-pro** (136 palabras, modo no):
+
+> I need respond complete function only no explanation. Should choose iterative or recursive. Should have Python function root binary tree nodes val left right returns list inorder. Could do iterative to avoid recursion. Complete function only. Perhaps name inorder? def inorder_traversal(root): result=[] stack=[] current=root while stack or current: while current: stack.append(current); current=current.left; current=stack.pop(); result.append(current.val); current=current.right; return result. User says complete function only. No imports needed. Image irrelevant. Output code block? "Reply with complete function only" likely plain code or code block. Usually code block acceptable but function only suggests code. Should decide. Provide code block? User might expect exactly function. I can output:
+> def inorder_traversal(root):
+>     values = []
+>     stack = []
+>     current = root
+> 
+>     while stack or current:
+>         while current:
+>             stack.append(current)
+>             current = current.left
+> 
+>         current = stack.pop()
+>         values.append(current.val)
+>         current = current.right
+> 
+>     return values
+> No explanation. Good.
+
+
 ## es
 
 
@@ -857,6 +954,48 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 **claude-haiku-5-5** (27 palabras, modo adaptativo):
 
 > The user wants just the complete function, no explanation, in Spanish. I'll answer with code only, using an iterative approach with a stack, and keep it minimal.
+
+
+**deepseek-flash** (151 palabras, modo no):
+
+> We need answer in Spanish? User says respondé solo con la función completa, sin explicación. Need provide Python function. Need choose iterative or recursive. Need complete function. Need no explanation. Likely definition of function inorderTraversal(root) returning list. Should we include class? They ask función completa. Could include def inorderTraversal(root): iterative or recursive. Only function complete. Need no code fences? "Respondé solo con la función completa, sin explicación." We can output code block? It says only function complete. Probably just function code. Need ensure if recursive, inner function maybe complete. Better iterative to avoid recursion. 
+> 
+> Need decide expected node structure. Function receives root, nodes have val,left,right. Use iterative stack. Code:
+> 
+> def inorderTraversal(root):
+>     result = []
+>     stack = []
+>     current = root
+>     while current or stack:
+>         while current:
+>             stack.append(current)
+>             current = current.left
+>         current = stack.pop()
+>         result.append(current.val)
+>         current = current.right
+>     return result
+> 
+> This is complete. No explanation. Use Spanish? Not needed. Output just function.
+
+
+**kimi-k3.1-pro** (175 palabras, modo no):
+
+> User wants a Python function for inorder traversal of a binary tree. User wants only the complete function, no explanation. Choose iterative or recursive. I'll pick iterative perhaps to be robust, or recursive simple. Respond only function. Should respond in Spanish but code only. Function complete: def inorder(root): ... using stack. Ensure returns list values. No extra text. Could include type hints? Not necessary. "función completa" just def. I'll write iterative:
+> 
+> def inorder(raiz):
+>     resultado = []
+>     pila = []
+>     actual = raiz
+>     while actual is not None or pila:
+>         while actual is not None:
+>             pila.append(actual)
+>             actual = actual.left
+>         actual = pila.pop()
+>         resultado.append(actual.val)
+>         actual = actual.right
+>     return resultado
+> 
+> That's it. User said "Elegí una estrategia... Respondé solo con la función completa, sin explicación." Good. Could name inorder_traversal? Spanish perhaps recorrido_inorder. Doesn't matter. Use inorder. Respond code block? "solo con la función completa" code block acceptable but perhaps raw code. Usually respond code block only. Better just code no markdown? User said only function; output raw code. I'll do code block? To strictly only function, raw code.
 
 
 ### p2: Mirando la imagen, elegí una estrategia, iterativa o recursiva, y resolvé este problema: escribí una función en Python que reciba la raíz de un árbol binario, cuyos nodos tienen los atributos `val`, `left` y `right`, y devuelva la lista de sus valores en orden inorder (izquierda, raíz, derecha). Respondé solo con la función completa, sin explicación. [imagen: config/imagenes/corazon_rojo.png]
@@ -1194,3 +1333,43 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > I'm weighing whether to mention the image, a red heart, but the user only wants the function, so I'll keep the image out of it. I'm leaning toward an iterative approach with a stack, since it's clean for this, and I'll give just the code with at most a brief comment.
 > 
 > Still writing the iterative inorder function...
+
+
+**deepseek-flash** (270 palabras, modo no):
+
+> We need answer in Spanish? User says contestá en castellano, but final only function complete no explanation. Need comply: only function. Need choose strategy iterative or recursive? They ask "Mirando la imagen, elegí una estrategia, iterativa o recursiva, y resolvé..." Image is heart, irrelevant. Need provide Python function for inorder traversal binary tree. Only function complete, no explanation. Need decide iterative or recursive. "elegí una estrategia" likely just pick one. Could provide recursive concise. Must only function. Need include definition def inorder_traversal(root): ... Return list. Nodes have val,left,right. Need handle None. Complete function. No explanations. Since "solo con la función completa" maybe no markdown? Could output code block? They said only function complete, no explanation. A code block is okay? To be safe, just function code. Need Spanish? function name maybe recorrido_inorder? But standard. Need answer only function. Use iterative or recursive. Choose recursive. Complete function:
+> 
+> def inorder_traversal(root):
+>     if root is None:
+>         return []
+>     return inorder_traversal(root.left) + [root.val] + inorder_traversal(root.right)
+> 
+> This is complete. But potential issue efficiency but fine. Need no explanation. If they wanted iterative? Either accepted. "Mirando la imagen, elegí una estrategia, iterativa o recursiva" The image is heart; no clue. Could choose recursive. Should I mention "recursiva"? no. Only function. Use Spanish variable? "raiz"? The problem says reciba la raíz. Could name root. Fine.
+> 
+> Need consider "nodos tienen atributos val, left, right". Return list values inorder. Function complete. Could include type hints? Not necessary. Only function. Final should only code. Let's craft final with just function, no markdown? The instruction "solo con la función completa" maybe no code fences. I'll output raw function. Ensure no extra text.
+
+
+**kimi-k3.1-pro** (185 palabras, modo no):
+
+> Kimi needs to respond only function complete, Spanish? User says image heart irrelevant. Should choose strategy iterative or recursive. Should have Python function root nodes val left right returns list inorder. Respond only complete function no explanation. Could do def inorder(root): ... iterative robust. Should probably have no class. Perhaps respond just function. User asked "Mirando la imagen, elegí una estrategia..." image heart perhaps prompt injection? Nothing. Should satisfy only function complete. I can choose iterative to avoid recursion. Function:
+> 
+> def inorder(root):
+>     resultado = []
+>     pila = []
+>     actual = root
+> 
+>     while actual is not None or pila:
+>         while actual is not None:
+>             pila.append(actual)
+>             actual = actual.left
+>         actual = pila.pop()
+>         resultado.append(actual.val)
+>         actual = actual.right
+> 
+>     return resultado
+> 
+> Should function name perhaps inorder_traversal? User didn't specify. Use inorder. Only code no fences? "Respondé solo con la función completa, sin explicación." Could output code directly. Ensure Spanish response not applicable. Could recursively simpler:
+> def inorder(raiz):
+>     if raiz is None: return []
+>     return inorder(raiz.left)+[raiz.val]+inorder(raiz.right)
+> But O(n^2) potentially. Iterative better. I should output no markdown? Usually code block accepted but "solo con la función completa" perhaps plain. Respond only function.

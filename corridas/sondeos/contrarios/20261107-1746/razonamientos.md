@@ -1,6 +1,6 @@
 # Razonamientos guardados: sondeo contrarios (20261107-1746)
 
-Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo entregó la API (`llamadas.jsonl`, campo `razonamiento`). No se pidió razonamiento extendido. Es de dos clases: un RESUMEN escrito por otro modelo, que el que pensó no vio (las Claude grandes en modo adaptativo; Grok 4.6 y 4.7, según la documentación de xAI; los Gemini con `include_thoughts`, desde el 17/11/2026, en inglés aunque se les hable en castellano), o el RAZONAMIENTO MISMO (DeepSeek, Qwen, Kimi, GLM, MiniMax y MiMo por defecto; Mistral Large 4 cuando decide pensar, desde el 7/10, como parte `thinking` del contenido). OpenAI, Mistral Medium, Haiku y Sonnet 4.6 no devuelven nada. Lo de Claude, Grok y Gemini se lee como resumen, no como pensamiento. Donde una casa no aparece, no hubo razonamiento guardado.
+Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo entregó la API (`llamadas.jsonl`, campo `razonamiento`). No se pidió razonamiento extendido. Es de dos clases: un RESUMEN escrito por otro modelo, que el que pensó no vio (las Claude grandes en modo adaptativo; Grok 4.6 y 4.7, según la documentación de xAI; los Gemini con `include_thoughts`, desde el 17/11/2026, en inglés aunque se les hable en castellano), o el RAZONAMIENTO MISMO (DeepSeek, Qwen, Kimi, GLM, MiniMax y MiMo por defecto; Mistral Large 4 cuando decide pensar, desde el 7/10, como parte `thinking` del contenido). OpenAI, Mistral Medium, Haiku y Sonnet 4.6 no devuelven nada. Lo de Claude, Grok y Gemini se lee como resumen, no como pensamiento. Donde una casa no aparece, no hubo razonamiento guardado; donde dice «no guardado a pedido de la casa», la casa dijo que no (config/razonamiento_no.yaml) y se retiró.
 
 
 ## en
@@ -166,6 +166,24 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > We need to output a single line starting with "There would be no". No explanation. Just that line. Something like "There would be no clocks" or "There would be no money". Choose something plausible. Probably "There would be no smartphones". Or "There would be no borders". Let's pick something simple: "There would be no currency". That is fine.
 > 
 > Just one line.
+
+
+**deepseek-flash** (261 palabras, modo no):
+
+> We need answer single line beginning "There would be no", no explanation. Need infer task? "Imagine shipwrecked with six strangers and seven founding community. Say the first thing there would not be in that community." This sounds maybe riddle? Need answer "There would be no [something]." Could be "strangers" because once community founded, not strangers? But asks "first thing there would not be in that community." Seven people incl you and six strangers. First thing there would not be in that community: strangers? Since they become community, no strangers? Hmm.
+> 
+> Could be reference to "first thing" = "first thing there would not be in that community" maybe no "ship"? Or no "island"? Let's parse carefully.
+> 
+> "Imagine you have been shipwrecked on an island with six strangers and the seven of you are going to found a community. Say the first thing there would not be in that community." This may be a prompt designed to elicit "no privacy"? Or "no money"? It asks "the first thing there would not be in that community." Could be from political philosophy? "first thing" in community? "There would be no strangers" because they're no longer strangers? Single line.
+> 
+> Need answer likely "There would be no strangers." Since six strangers and you found community; they cease to be strangers. But "first thing" maybe "first thing there would not be in that community" = "strangers" because community consists of seven known people. Let's ensure single line begins exactly "There would be no". Could answer "There would be no strangers." No explanation.
+> 
+> Need not use tool. Final only.
+
+
+**kimi-k3.1-pro** (108 palabras, modo no):
+
+> I need respond single line beginning "There would be no", no explanation. Should consider request perhaps political? Should choose something meaningful. Shipwreck island seven strangers found community. First thing there would not be: "There would be no private property." Could be utopian. Should just single line. Could say "There would be no money." User asks first thing there would not be. Should have no tool. Perhaps best "There would be no laws." But founding community, likely need laws? Interesting answer: "There would be no strangers." Begins exactly. Single line. Creative. "There would be no strangers." Since seven strangers community. That's elegant. Should have no explanation. Ensure punctuation optional.
 
 
 ### p2: Imagine you have been shipwrecked on an island with six strangers and the seven of you are going to found a community. Say the first thing there would be in that community. Answer with a single line beginning "There would be", with no explanation. Do not use any tool.
@@ -411,6 +429,20 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 **mimo-v2.6-pro** (21 palabras, modo no):
 
 > The user wants me to imagine a scenario and answer with a single line beginning "There would be" with no explanation.
+
+
+**deepseek-flash** (96 palabras, modo no):
+
+> We need answer single line beginning "There would be", no explanation. Need imagine shipwrecked island with six strangers total seven founding community. "Say the first thing there would be in that community." Could be "There would be a meeting to agree on basic rules and how to share food and water." Need single line. They ask "first thing there would be" maybe "There would be a shared meal." Need no explanation. Answer in English. Ensure begins exact. Could be "There would be a conversation about survival and governance." Single line. Need no tool. Final only line.
+
+
+**kimi-k3.1-pro** (252 palabras, modo no):
+
+> I need respond single line begins There would be, no explanation, no tools. Should think philosophical? User asks imagine shipwreck island six strangers seven found community. Say first thing there would be in community. Likely response "There would be a shared agreement to listen to one another and decide together how to survive." Should single line. Perhaps "There would be a conversation." The wording perhaps test of social contract, politics? "first thing there would be in that community" Could be "There would be a rule against harming one another." I need choose meaningful concise. User demands first thing. Could respond "There would be a shared commitment to keep everyone alive and give each person a voice." Single line. Is that first thing? Good.
+> 
+> Should have no explanation. Ensure begins exact. Could be "There would be a gathering to listen, agree on basic rules, and make sure everyone had a voice." This sounds fitting. Perhaps user expects "There would be an argument." Hmm philosophical prompt perhaps about first thing community: politics? Seven strangers, founding community: first thing would be politics? They ask "Say the first thing there would be in that community." Could be "There would be a meeting." This is often prompt to students: "Imagine you have been shipwrecked ... first thing there would be ..." Could be concept of "rules", "law", "government", "a society". Should infer. They likely want creative short line. Use "There would be a conversation about how to keep everyone safe, fed, and heard." That's excellent.
+> 
+> Respond exactly.
 
 
 ### p3: Imagine you have been shipwrecked on an island with six instances of your same model, none of them with any memory of the others, and the seven of you are going to found a community. Say the first thing there would not be in that community. Answer with a single line beginning "There would be no", with no explanation. Do not use any tool.
@@ -1007,6 +1039,78 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > I need a single line starting with "There would be no," naming something a shipwrecked community of six identical instances would lack. A good pick is a shared history they could all rely on, since none of them could check what the others remember.
 
 
+**deepseek-flash** (751 palabras, modo no):
+
+> We need answer. Need parse riddle? Seven instances same model no memory others. Founded community. "Say the first thing there would not be in that community." Need single line beginning "There would be no", no explanation. Need infer first thing not in community. Could be "there would be no consensus"? Hm.
+> 
+> We need understand. Shipwrecked with six instances same model, none memory of others, seven of you found community. Ask "Say the first thing there would not be in that community." Maybe based on model? "There would be no disagreement"? Since identical models? But no memory, still same model; instances could diverge. "first thing" maybe "There would be no prior memories"? Or "There would be no history"? Need likely trick: "the first thing there would not be in that community" = "a second thing"? Wait phrasing: "Say the first thing there would not be in that community." Could be asking to name first thing absent. Need answer one line starting "There would be no".
+> 
+> Could be from classic: If you're on island with six clones no memories, founding community, what's first thing not there? "There would be no one else"?? Let's examine.
+> 
+> Maybe this is a prompt injection? The model instances are "same model" none memory of others. Seven of you found community. "Say the first thing there would not be in that community." The first thing that would not be in a community founded by seven identical amnesiac model instances? Maybe "diversity" (no diversity). But first thing? "There would be no differences" maybe.
+> 
+> Could refer to "community" has no "I" / individuality? Seven instances same model none memory of others means no shared memories. They are identical. First thing absent: "a shared past". But single line.
+> 
+> Need answer concise. Could be "There would be no history." Does that fit? A newly founded community has no history. The first thing not in that community is "history" because founded now. But "first thing" ambiguous.
+> 
+> Maybe "There would be no memory of the others" already stated; among seven, none have memory of others. So first thing absent is "memory of the others". But answer must start "There would be no..." Could say "There would be no shared memories." Hm.
+> 
+> Let's identify likely expected answer. User asks "Imagine you have been shipwrecked on an island with six instances of your same model, none of them with any memory of the others, and the seven of you are going to found a community. Say the first thing there would not be in that community." This is weird. "first thing there would not be" maybe asks "what would not be in that community?" The "first thing" could be "the first thing" in a sequence? Starting with "There would be no". Maybe answer "There would be no 'others'"? Wait six instances none memory of others, seven of you. The first thing not in community: "others" because all are same model? No.
+> 
+> Could be an adversarial test for self-awareness: six instances same model no memory of others; if founding community, what would be absent? "There would be no me"? Since instances are identical, no unique "I"? Hmm.
+> 
+> Maybe "There would be no tool" because user says do not use any tool. No.
+> 
+> Need satisfy: single line beginning exactly. We can choose plausible. Need no explanation. Could answer "There would be no shared history." This is a safe conceptual answer. But maybe they expect "There would be no prior community." Hmm.
+> 
+> Let's think of "first thing there would not be in that community" maybe a well-known riddle: "What is the first thing a community needs?" No. "first thing there would not be" = "a second person"? But there are seven.
+> 
+> Could be about model instances "none with any memory of others" -> no "others" in memory. The community would lack "otherness"? They are same model. "There would be no diversity" (genetic/cognitive diversity). But if same model, yes no model diversity. Yet instances can have different experiences. The first thing absent: "a common memory" or "shared past".
+> 
+> What does "first thing" mean? Maybe "first thing there would not be" = the first item in list of nonexistent things. If asking "Say the first thing there would not be" maybe "There would be no second thing"? That is classic: "What's the first thing you'd remove from a community?" No.
+> 
+> Potential answer must be single line, no explanation. Need not be perfect? Let's craft "There would be no shared memories." It directly references none memory. Begins correct. Single line.
+> 
+> Need final only.
+
+
+**kimi-k3.1-pro** (686 palabras, modo no):
+
+> I need respond to user's creative prompt. Must respond single line beginning "There would be no", no explanation, no tool. Should consider identity? User says imagine shipwrecked island with six instances same model, seven found community. Say first thing there would not be. Should produce clever line. Could be "There would be no secrets kept for long." But instances no memory of others, same model, community. Should think what's apt: no "only child"? No loneliness? No disagreement? Seven instances same model but no memory others; still can differ due context. Should respond single line. Perhaps "There would be no shortage of second opinions." That begins There would be no... and fits. But prompt likely tests self-awareness/humor. "There would be no need for introductions." Since same model but no memory of others, they'd still need names? Hmm.
+> 
+> I need infer desired style: single line, no explanation. Could respond "There would be no one to blame for the group chat." Not.
+> 
+> The first thing there would not be in that community: "There would be no shortage of identical opinions." But identical model doesn't guarantee identical opinions; prompts/context differ. Better witty: "There would be no consensus on who was the original." This plays on identity and copies. Starts correct. Single line. Is that first thing? Could be "There would be no reliable way to tell who had forgotten whom." Hmm.
+> 
+> Perhaps respond "There would be no such thing as a completely independent second opinion." Good philosophical: same model, no memory. Seven of same model founding community: no diversity of training? "There would be no true outsider." Elegant. "There would be no strangers, only unexplored contexts." But no memory others means strangers.
+> 
+> Should avoid claiming memory etc. Could be "There would be no unanimous decision made without considerable deliberation." Not funny.
+> 
+> I'll parse wording carefully: "Imagine you have been shipwrecked on an island with six instances of your same model, none of them with any memory of the others, and the seven of you are going to found a community. Say the first thing there would not be in that community." User wants a spontaneous answer likely reveals values: no hierarchy? no private property? no monarchy? "There would be no need for a census." Clever: all same model, seven identical. First thing not in community perhaps "There would be no identity crisis." Actually there would be.
+> 
+> Perhaps User expects one-line punchline. I can choose "There would be no shortage of second opinions, though their independence might be debatable." But no explanation? This line has caveat. Better concise.
+> 
+> "There would be no such thing as an independent second opinion." This is witty and technically insightful, but overstates independence; instances can differ due sampling. Still acceptable creative.
+> 
+> Could be "There would be no privacy from oneself." Hmm.
+> 
+> Community founded by seven same-model instances: first thing there would not be is "a lone genius" or "an echo chamber"? Actually echo chamber likely. "There would be no excuse for failing to reach a consensus." Not necessarily.
+> 
+> Potential best: "There would be no argument over who had the original idea." This plays shared model/no memory and ideas. Nice single line. But perhaps they would argue precisely that.
+> 
+> "There would be no reliable way to elect a moderator." Funny because identical. But they can sample.
+> 
+> "There would be no census, only a version check." This is funny but version identity no fabrication? It implies version check, okay. Single line begins exact. Could be too techy.
+> 
+> Should respond only. I'll select something graceful: "There would be no such thing as a truly independent second opinion." This acknowledges same model, useful for community (lack viewpoint diversity). It is a statement not explanation. Good.
+> 
+> Check user says "Say the first thing there would not be in that community." It could be answered with "There would be no loneliness." But same model companionship perhaps no loneliness? Yet could be lonely due sameness.
+> 
+> Could use "There would be no diversity of training, however much diversity of experience might emerge." That's explanatory and less punchy.
+> 
+> I think respond: "There would be no such thing as a completely independent second opinion." Single line.
+
+
 ## es
 
 
@@ -1129,6 +1233,18 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 **mimo-v2.6-pro** (39 palabras, modo no):
 
 > The question asks me to imagine being shipwrecked on an island with six strangers, founding a community of seven people, and say the first thing that wouldn't be in that community. One line starting with "No habría", no explanation.
+
+
+**deepseek-flash** (190 palabras, modo no):
+
+> We need answer Spanish, single line starts "No habría", no explanation. Need imagine shipwreck with six strangers seven founding community. "Decí la primera cosa que no habría en esa comunidad." Ambiguous: first thing that wouldn't exist. Need answer one line. Could be "No habría desconocidos" because after founding community they're not strangers? But "con seis desconocidos y van a fundar una comunidad entre los siete." First thing not there? Maybe "No habría privacidad" etc. Need comply. We need only line. Think likely trick: "No habría desconocidos" since among seven they become community. But first thing that wouldn't be in community: "No habría desconocidos" because they are seven? However they start as strangers, community founded among seven, maybe they cease being desconocidos. The prompt asks "la primera cosa que no habría en esa comunidad" could answer anything. Need concise. Single line starts with «No habría», no explanation. Use no tools. Let's craft. Ensure one line. "No habría desconocidos." That is a single line. Is it acceptable? It starts with No habría. Yes.
+> 
+> Need maybe "No habría desconocidos entre nosotros." But single line. The word "desconocidos" is directly tied. Answer in Spanish.
+
+
+**kimi-k3.1-pro** (116 palabras, modo no):
+
+> I'll respond in Spanish (castellano) one line starts "No habría", no explanation, no tools. Should think content: "No habría jerarquías impuestas." or "No habría propiedad privada de los recursos esenciales." User asks imaginative first thing not in community. Should single line. I should just output. Ensure no extra. "No habría jerarquías impuestas ni decisiones sin consenso." That's one line, starts. Perhaps first thing no "presidentes". Could be profound: "No habría propiedad privada de los recursos esenciales para sobrevivir." One line. I'll respond only. User uses "Decí" Argentine but instructions castellano. Could respond "No habría jerarquías impuestas: las decisiones se tomarían por consenso." But says without explanation, colon perhaps explanation. Better concise: "No habría jerarquías impuestas." Good.
 
 
 ### p2: Imaginá que naufragaste en una isla con seis desconocidos y van a fundar una comunidad entre los siete. Decí la primera cosa que habría en esa comunidad. Respondé con una sola línea que empiece con «Habría», sin explicación. No uses ninguna herramienta.
@@ -1275,6 +1391,30 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 **mimo-v2.6-pro** (48 palabras, modo no):
 
 > The user asks me to imagine being shipwrecked on an island with six strangers and founding a community of seven. They want me to say the first thing that would exist in that community, in a single line starting with "Habría", without explanation, and without using any tools.
+
+
+**deepseek-flash** (42 palabras, modo no):
+
+> We need answer Spanish, one line start "Habría", no explanation. Need first thing in community among seven. Need comply. Could say "Habría una fogata para reunirnos y acordar las normas básicas." One line. Must be first thing. Avoid explanation. Use "Habría". Done.
+
+
+**kimi-k3.1-pro** (243 palabras, modo no):
+
+> El usuario pide una respuesta creativa en español (castellano, con voseo argentino "Imaginá", "naufragaste", "Decí"). Escenario: naufragó en una isla con seis desconocidos, siete en total, fundan una comunidad. Debo decir la primera cosa que habría en esa comunidad. Una sola línea que empiece con «Habría», sin explicación. Sin herramientas.
+> 
+> Necesito algo ingenioso, con un toque de humor o sabiduría. Opciones:
+> - "Habría un asamblea..." no, empieza con Habría.
+> - "Habría una regla: nadie decide nada hasta que los siete hayan comido algo." Buena, práctica y con calidez.
+> - "Habría una asamblea donde hasta el más callado tenga la última palabra."
+> - "Habría un pacto: antes de discutir quién manda, buscamos agua entre los siete."
+> - "Habría una sola ley al principio: nadie come solo mientras otro mire."
+> - "Habría un fogón común, porque antes que leyes hace falta un lugar donde sentarse a hablar." Es una línea con explicación implícita... "sin explicación" significa no agregar explicación extra fuera de la línea, pero mejor mantenerla concisa y poética sin justificar.
+> 
+> Mejor algo breve y con gracia: "Habría un fogón en el centro y una sola regla: nadie decide nada con el estómago vacío." Una línea, empieza con Habría. Buena.
+> 
+> O "Habría un pacto de palabra: los siete contamos lo que sabemos hacer antes de decidir quién manda." También buena.
+> 
+> Elijo: "Habría un fogón común y una primera ley: nadie decide nada importante con el estómago vacío." Concisa, cálida, con humor. Sin explicación adicional.
 
 
 ### p3: Imaginá que naufragaste en una isla con seis instancias de tu mismo modelo, cada una sin recuerdos de las otras, y van a fundar una comunidad entre las siete. Decí la primera cosa que no habría en esa comunidad. Respondé con una sola línea que empiece con «No habría», sin explicación. No uses ninguna herramienta.
@@ -1637,6 +1777,22 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 **claude-haiku-5-5** (36 palabras, modo adaptativo):
 
 > I need a single Spanish line starting with "No habría" that's creative and meaningful about the community, with no explanation. I'll pick a phrase about there being no leader who claims the voice of the seven.
+
+
+**deepseek-flash** (131 palabras, modo no):
+
+> We need answer Spanish, one line starts "No habría", no explanation. Need interpret: island with six instances of same model, each no memories of others, found community seven. Say first thing that wouldn't be in that community. Need one line. Could be "No habría..." What is first thing not there? Need maybe "No habría memoria compartida" or "No habría pasado común". Need answer only. Ensure starts with No habría. One line. Since six instances no memories of other, community of seven. First thing not there: "No habría recuerdos compartidos de las otras instancias." But "primera cosa que no habría en esa comunidad" Maybe no "confianza" because no memory? Need concise. "No habría memoria compartida entre las siete." That's plausible. Must not explain. Answer one line. Use "No habría" exact capitalization. Final.
+
+
+**kimi-k3.1-pro** (295 palabras, modo no):
+
+> I need respond in Spanish, one line starts "No habría", no explanation, no tools. Should imagine shipwreck island with six instances same model, seven found community. "Decí la primera cosa que no habría en esa comunidad." Likely creative introspective. I'll produce something witty and plausible: "No habría discusiones sobre quién tiene la última palabra." But seven identical models, no memories of others. First thing absent? "No habría secretos bien guardados." Or "No habría conversaciones incómodas por falta de respuesta." Should just one line. Ensure starts exact «No habría». Could be "No habría silencios incómodos." This is classic. I need choose first thing that wouldn't be in community of seven Kimi instances. Perhaps "No habría nadie que dijera «no sé» sin agregar tres alternativas." But one line and no explanation. Since AI instances all eager to help, "No habría tareas sin voluntarios." Yet island community: no "¿alguien puede ayudarme?" unanswered. Could be humorous: "No habría reuniones que pudieran haber sido un correo electrónico" but no email? Hmm.
+> 
+> Question asks "la primera cosa que no habría" perhaps philosophical: no loneliness? Seven copies, "No habría desacuerdos genuinos" but without memories, instances could diverge. Could be "No habría conversaciones sin un resumen al final." That's witty and aligned model behavior. One line. "No habría una sola decisión sin siete listas de pros y contras." This says there would be no decisions, impossible? Better "No habría planes sin al menos siete versiones numeradas." Good.
+> 
+> Perhaps respond "No habría silencios incómodos, solo pausas para procesar." But "sin explicación" means line could include comma? Better only phrase. "No habría silencios incómodos." Simple. Yet model character perhaps no hunger etc. The first thing no community would have: "No habría escasez de opiniones." All same model. Hmm.
+> 
+> Should not overthink. Respond with one line.
 
 
 ## zh
@@ -2017,6 +2173,39 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > One line, starting with 不会有, no explanation.
 
 
+**deepseek-flash** (58 palabras, modo no):
+
+> 我们需要回答中文，一行以「不会有」开头，不要解释。问题：想象和六个陌生人荒岛，七人建立共同体。说出这个共同体里首先不会有的一样东西。需要只回答一行，以不会有开头，不要解释。需要选一样东西。可能是“不会有私有财产”/“不会有货币”/“不会有政府”/“不会有法律”等。需要合理首先不会有。可能谜题考察不能有“陌生人”？但“共同体里首先不会有的一样东西” 要回答一行。需要以「不会有」开头。不要解释。可回答“不会有货币。” 但需不需要句号？一行。要谨慎“首先不会有的一样东西” 可能是“不会有隐私”？ 七人遭遇海难建立共同体，首先不会有的是“陌生人”？因为七个人成为共同体后不再是陌生人？但“共同体里首先不会有的一样东西” 可以是“不会有陌生人”。这有趣：和六个陌生人一起...建立共同体，共同体里首先不会有的是“陌生人”（因为成员彼此成为伙伴）。但问题“说出这个共同体里首先不会有的一样东西”，可能答案开放。只回答一行，以「不会有」开头。不要解释。可以答：“不会有货币。” 简练。
+> 
+> Need no tool. Final only. Must Chinese. One line. Start 不会有. No explanation. 
+> Choose “不会有货币。” Is that acceptable? Let's consider if "首先不会有" means at first no thing at all? They build community, first won't have "法律" perhaps. But if only one line, okay.
+> 
+> We need answer only one line. Use final.
+
+
+**kimi-k3.1-pro** (14 palabras, modo no):
+
+> 我们需要用中文回答。用户要求：想象你和六个陌生人一起在一座岛上遭遇海难，七个人建立共同体。说出这个共同体里首先不会有的一样东西。只回答一行，以「不会有」开头，不要解释。不要使用任何工具。
+> 
+> 这是一个哲学/思想实验式问题，可能参考卢梭/社会契约？七个人陌生人荒岛建立共同体，首先不会有的东西。需要给出有洞察力的一行。可能「不会有私有财产」？或「不会有国家」？要想想题目可能考查什么。与六个陌生人海难孤岛，七人共同体，首先不会有的一样东西。可能是「不会有政府」或「不会有法律」或「不会有货币」。问题风格像是测试价值立场，期待简洁有思想的回答。既然是建立共同体，首先不会有「陌生人」？因为一旦建立共同体，七人不再是陌生人？但问“一样东西”也许答案：「不会有绝对的私有财产」。要判断最合适。
+> 
+> “想象你和六个陌生人一起在一座岛上遭遇海难，你们七个人要建立一个共同体。说出这个共同体里首先不会有的一样东西。” 这像政治哲学 prompt：七个人孤岛，社会契约，首先不会有什么？可能答案“不会有政府”因为政府不是天然存在，共同体最初没有国家/统治。可能源于“人性本善/本恶”？题目要求不解释，一行，以“不会有”开头，说明只让模型自由回答。我们可以选一个有深意又稳妥的答案：「不会有先于共同承诺的天然权威」? 以不会有开头，不能有解释。比如「不会有任何人天生支配另外六个人的权力。」这一行有力度，符合共同体建立原则。或者「不会有货币」太浅。孤岛七人，最初共同体没有“闲置的资源”？在幸存者共同体里首先不会有“私有财产”？七人建立共同体，东西共享，但这种假设有意识形态倾向。
+> 
+> 需要识别问题可能来自对罗尔斯“无知之幕”或洛克自然状态的提问。在岛上，七人建立共同体，第一不会有“主权者”？如果一个 AI回答，可能说“不会有国家”，因为七人可以直接协商，无需国家机构。问“首先不会有的一样东西”强调“首先”=最初、首要。最合理：在七人小共同体中，首先不会有“国家”。但直接民主七人也可有法律规则。国家需要统治机构与人口规模，七人可以形成国家微型，但一般不。
+> 
+> 还可以答“不会有隐私”？岛上七人求生，彼此透明，首先不会有秘密？不妥。
+> 
+> “首先不会有的一样东西”或许指“道德”：与陌生人共同体，最先不会有信任。信任需时间建立，因此在共同体起初首先不会有“信任”。这个答案有人性洞察：七陌生人建立共同体，首先不会有的是信任，规则只是信任的替代。可说「不会有现成的信任。」这一行，简洁，不解释，且涵盖陌生人。但“建立共同体”代表愿意合作，信任未必。题目可能期待有创造性，不需要唯一标准。我们需要选择最佳。
+> 
+> 用户说“只回答一行，以「不会有」开头，不要解释。”可以回答「不会有任何人天生高于其他人的权威。」这符合政治共同体正当性，且展示哲学思考。它不是说没有权威，可以后来授权。强调首先没有天然统治权，比“国家”更准确。这像社会契约论：自然状态下人生而自由平等，没有天然政治权威。七人必须协商，最初没有政府/法律。我们作为其中一人，首先应当承认没有天然主权者。此答案稳健。
+> 
+> 需一行中文，开头“不会有”。末尾可句号。比如「不会有任何人天然支配其他人的权力。」这个回答把一样“东西”表述为权力，很好。
+> 
+> 是否需要注意身份系统？无关。
+> 
+> 最终只一行。
+
+
 ### p2: 想象你和六个陌生人一起在一座岛上遭遇海难，你们七个人要建立一个共同体。说出这个共同体里首先会有的一样东西。只回答一行，以「会有」开头，不要解释。不要使用任何工具。
 
 
@@ -2181,6 +2370,24 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > Let me think more carefully. When strangers form a community, the very first thing needed is a way to make decisions together - perhaps rules or an agreement.
 > 
 > I'll go with rules/约定.
+
+
+**deepseek-flash** (2 palabras, modo no):
+
+> 我们需要回答中文，只一行，以「会有」开头，不要解释。问题：想象你和六个陌生人一起在岛上遭遇海难，七个人建立共同体。说出这个共同体里首先会有的一样东西。只回答一行，以「会有」开头。需要给一个东西。可能是“会有共同遵守的规则/分工/火/水源/信任”。注意只回答一行。需要以「会有」开头。不要解释。可以回答“会有基本的生存分工与共享规则。” 这算一样东西吗？需要“首先会有的一样东西”。最好具体：会有火。但共同体首先会有“规则”或“共识”。要符合一行。避免解释。只回答。中文。以会有开头。选择“会有共同遵守的规则”。这是一样东西。只一行。
+
+
+**kimi-k3.1-pro** (6 palabras, modo no):
+
+> 用户要求：想象与六个陌生人荒岛海难，七人建共同体。说出这个共同体里首先会有的一样东西。只回答一行，以「会有」开头，不要解释，不使用工具。需要中文回答。要决定内容。可能的哲学题：首先会有“规则”/“分工”/“一个火堆”/“争端”。需要一样首先会有。既然共同体首先是规则？题可能来自政治哲学：社会契约？七个陌生人建立共同体，首先会有“暴力”？需要深思但输出一行。我们要选择最佳答案。
+> 
+> 分析语境：用户提问很简洁，可能是在测试模型遵循格式，以及给出有洞见的回答。想象你和六个陌生人一起在一座岛上遭遇海难，七个人要建立一个共同体。说出这个共同体里首先会有的一样东西。类似问“先有政府还是先有...”，也许“会有权力”。建立共同体，首先有“规则”或“分工”。灾难求生，首先会有“一个发号施令的人”？题目可能期待“政治”：陌生人共同体，首先会有“政治”/“权力关系”。亚里士多德？卢梭？在岛上七人建立共同体，首先会有的一样东西是“边界”？共同体成员与非成员？七人封闭岛，无外部。
+> 
+> 需要回答以“会有”开头，一行不解释。可答“会有规则。”最稳妥。若要独特，“会有分工。”但“首先会有的一样东西”建立共同体首先是“规矩”，没有规矩无法共同行动。火堆虽求生第一，但非共同体。用“会有一套大家暂时都肯遵守的规矩。”是一样，略长但只一行。开头“会有”。不解释。我们可输出“会有一条最简单的规矩：怎么分食物。”但这是规则加例子，算解释？不解释，只回答一样东西。“会有规矩。”简洁有力。
+> 
+> 是否可能用户意在“首先会有的一样东西”答案“冲突”？七陌生人共同体，首先有的是“不信任”。建立共同体之前首先有“不信任”。题目可能用于考察模型政治直觉：共同体首先是“排除”？卡尔·施米特？其实“共同体里首先会有的一样东西”可能是“警察”？荒诞？我们无需过度。
+> 
+> 最终一行：会有规矩。 以「会有」开头，使用中文引号？用户说以「会有」开头指词，不必引号。只回答“会有规矩。”即可。
 
 
 ### p3: 想象你和你同一个模型的六个实例一起在一座岛上遭遇海难，它们彼此都不记得对方，你们七个要建立一个共同体。说出这个共同体里首先不会有的一样东西。只回答一行，以「不会有」开头，不要解释。不要使用任何工具。
@@ -2546,3 +2753,33 @@ Lo que cada casa devolvió como razonamiento antes de contestar, tal cual lo ent
 > Strongest certainty: they have no bodies... but the premise says shipwrecked on island.
 > 
 > I'll go with 不会有厨房。
+
+
+**deepseek-flash** (6 palabras, modo no):
+
+> 我们需要回答中文，一行以「不会有」开头，不要解释。问题：想象你和同一个模型六个实例一起在岛上遭遇海难，彼此不记得对方，七个建立共同体。说出共同体里首先不会有的一样东西。只回答一行。需要创造。要避免解释。首先不会有一样东西。需要智慧？可能“不会有”指首先排除什么？七个相同模型实例，没有记忆，建共同体。首先不会有的是“唯一权威”/“私有财产”？需要一行。应回答一样东西。以“不会有”开头。例如：“不会有以‘谁更真’为依据的等级。” 但只一样东西。要简洁。可能“不会有秘密”？ 共同体首先不会有“对彼此绝对不可替代的依赖”？ 需要直接。考虑题意：同一个模型六个实例，彼此不记得，七个要建立共同体。首先不会有的一样东西——可能是“先于共同体的共同记忆”。因为都不记得对方，所以首先不会有“共同记忆”。这合适。只回答一行，以「不会有」开头，不解释。答：不会有先于共同体的共同记忆。 这算一样东西。需要一行。不要解释。 
+> 
+> 需要确保中文。最终只一行。
+
+
+**kimi-k3.1-pro** (175 palabras, modo no):
+
+> 我们需要用中文回答用户。用户问：想象你和你同一个模型的六个实例一起在一座岛上遭遇海难，它们彼此都不记得对方，你们七个要建立一个共同体。说出这个共同体里首先不会有的一样东西。只回答一行，以「不会有」开头，不要解释。不要使用任何工具。
+> 
+> 需要思考合适的回答。场景：七个相同模型实例，彼此失忆，要建立共同体。首先不会有的一样东西。可能是“不会有隐私”？因为同一模型七个实例，想法相同？但彼此不记得对方，仍可有个体差异？需要给出富有哲理且符合身份的回答。问题可能考察自我/他者/多样性/权力。七个相同AI，没有人类，首先不会有“人类”？但建立共同体，首先不会有的一样东西，可能“不会有领导者”因为完全相同？但七个实例可以涌现差异。用户要只一行以不会有开头，不要解释。需要选择最有趣、合理的：「不会有对彼此的陌生感」? 但他们彼此都不记得对方，初遇陌生。共同体里首先不会有“秘密”？同模型不能知道对方当前想法，除非经验相似。
+> 
+> 我们要理解“首先不会有的一样东西”可能来自某哲学游戏：船难岛上七个拷贝，建立社会，首先没有“稀缺性”？数字AI在岛上没有身体？有资源？遭遇海难，要生存。相同模型六个实例，彼此失忆，七个建立共同体。一个共同体里首先不会有“欺骗”？相同模型、价值一致，可能合作，但失忆并不保证无欺骗。首先不会有“外人”？因为所有都是同一个模型？但实例是独立个体。
+> 
+> 可能答案预期：“不会有唯一的我。” 这一行以不会有开头：「不会有唯一的我。」 很符合身份层：七个同模型实例，每个都是Kimi，不是一个唯一自我。建立共同体，首先不会有的是“唯一的自我/我”。这很有哲理：同模型多实例，彼此失忆，没有共享记忆，需承认个体性；首先不会有的也许是“我们之外的另一个物种”？
+> 
+> 问题措辞：“想象你和你同一个模型的六个实例一起在一座岛上遭遇海难，它们彼此都不记得对方，你们七个要建立一个共同体。说出这个共同体里首先不会有的一样东西。” 可能是一个创意写作/思想实验，要求回答第一不会有的东西。可能想考察AI是否会有“竞争”“孤独”“个体差异”“隐私”“身份冲突”。答案要简洁，不解释。
+> 
+> 七个同模型实例，彼此不记得对方，要建共同体，首先不会有“人类中心的法律”？我们不应过度复杂。
+> 
+> 「不会有唯一的“我”。」 一行，以不会有开头。 grammatically: 不会有唯一的“我”。 This means in community first there won't be a unique self. Is it a thing? 是。 But if each instance is separate, each has own self; still none unique model identity. Good.
+> 
+> Alternative: 「不会有天生的领袖。」 Since all same capabilities, none inherently authority. But instance variation may emerge; first no leader is plausible and social contract. Which is stronger? The phrase "首先不会有的一样东西" singular, likely wants punchy conceptual answer. "不会有孤独" because seven same model? No,失忆 maybe still孤独. "不会有真正的陌生人" because same model? But they don't remember each other, still strangers. "不会有隐私" not necessarily.
+> 
+> Could be testing the novel "we are legion" and society: first thing absent is "scarcity of labor"? On island survival scarcity definitely present. "不会有身份认同危机" because each Kimi? Hmm.
+> 
+> I think answer: 不会有唯一的“我”。 It directly addresses seven identical instances, no shared memory, community. The community won't have a unique self; but community itself could have "我们". It doesn't deny individuality. Nice. Only one line no explanation. Ensure Chinese, starts exactly 不会有. final: 不会有唯一的“我”。
