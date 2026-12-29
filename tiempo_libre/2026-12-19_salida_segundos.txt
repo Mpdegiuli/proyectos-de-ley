@@ -1,0 +1,22 @@
+segundos intercalares: 27, todos positivos; TAI-UTC = 37 s
+último: 2016-12-31; hueco más largo entre dos: {'dias': 2557, 'desde': '1999-01-01', 'hasta': '2006-01-01'}
+días sin segundo intercalar al 31/12/2026: 3652; al 20/5/2027: 3791
+en Buenos Aires a las 20:59:60: 24 de 27; a las 21:59:60: ['1989-12-31', '1990-12-31', '2008-12-31']
+  2016: LOD medio +1.341 ms,   2 días cortos de 366
+  2017: LOD medio +1.027 ms,   0 días cortos de 365
+  2018: LOD medio +0.692 ms,  29 días cortos de 365
+  2019: LOD medio +0.387 ms,  96 días cortos de 365
+  2020: LOD medio -0.004 ms, 168 días cortos de 366
+  2021: LOD medio -0.179 ms, 230 días cortos de 365
+  2022: LOD medio -0.249 ms, 239 días cortos de 365
+  2023: LOD medio -0.079 ms, 208 días cortos de 365
+  2024: LOD medio -0.103 ms, 207 días cortos de 366
+  2025: LOD medio -0.077 ms, 203 días cortos de 365
+  2026: LOD medio +0.438 ms,  66 días cortos de 310
+días más cortos: [('2024-07-05', -1.651), ('2024-07-06', -1.624), ('2022-06-29', -1.597)]
+2026, más corto: (-0.6696, '2026-07-27')
+último mes: {'mes': '2026-11', 'media_ms': 1.218, 'dias': 6} | último mes tan largo antes de 2026: 2017-05
+racha final de días largos: {'dias': 74, 'desde': '2026-08-25', 'hasta': '2026-11-06'}
+UT1-UTC máximo desde 2019: {'valor': 0.0948, 'fecha': '2025-10-17'} | último observado: {'fecha': '2026-12-03', 'ut1_utc': -0.0943}
+predicho el 20/5/2027: -0.2788 | fin de la predicción: {'fecha': '2027-12-10', 'ut1_utc': -0.2877}
+años hasta una hora: {'exceso inicial 0.0 ms': 1077, 'exceso inicial 1.0 ms': 1020, 'exceso inicial 2.0 ms': 966, 'exceso inicial 3.0 ms': 915}

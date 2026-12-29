@@ -1,0 +1,121 @@
+15864 entradas, 13262 palabras distintas, 10314 formas planas (sin tilde)
+
+== 1. Cuadrados de las instancias frescas ==
+
+A: CASAS AROMA SOLAR AMARA SARAO  simétrico=True  palindrómico=False
+  CASAS: sí (con tilde: casás); noun,verb; solo forma flexiva; plural of casa
+  AROMA: sí (con tilde: aromá); noun,verb; sin marcas; aroma
+  SOLAR: sí; adj,noun,verb; sin marcas; ground, land
+  AMARA: sí (con tilde: amará); adj,verb; solo forma flexiva; third-person singular future indicative of amar
+  SARAO: sí; noun; sin marcas; party, soiree
+
+B: CASAS ABETO SETAS ATADO SOSOS  simétrico=True  palindrómico=False
+  CASAS: sí (con tilde: casás); noun,verb; solo forma flexiva; plural of casa
+  ABETO: sí; noun; sin marcas; fir
+  SETAS: sí; noun; solo forma flexiva; plural of seta
+  ATADO: sí; adj,noun,verb; sin marcas; tied, tied up, tied down
+  SOSOS: sí; adj,noun; solo forma flexiva; masculine plural of soso
+
+C: PATOS ABACO TAMAL OCASO SOLOS  simétrico=True  palindrómico=False
+  PATOS: sí; noun; solo forma flexiva; plural of pato
+  ABACO: sí (con tilde: ábaco); noun; sin marcas; abacus
+  TAMAL: sí; adj,noun; regional: Central-America,El-Salvador,Guatemala,Honduras,Mexico,Nicaragua; tamal, tamale
+  OCASO: sí; noun; marcada: literary; dusk, sunset
+  SOLOS: sí; adj; solo forma flexiva; masculine plural of solo
+
+D: RANAS ACATA NADAN ATACA SANAR  simétrico=True  palindrómico=True
+  RANAS: sí; noun; solo forma flexiva; plural of rana
+  ACATA: sí (con tilde: acatá); verb; solo forma flexiva; inflection of acatar:
+  NADAN: sí; verb; solo forma flexiva; third-person plural present indicative of nadar
+  ATACA: sí (con tilde: atacá); verb; solo forma flexiva; inflection of atacar:
+  SANAR: sí; verb; sin marcas; to cure; to heal
+
+E: SANAR ACATA NADAN ATACA RANAS  simétrico=True  palindrómico=True
+  SANAR: sí; verb; sin marcas; to cure; to heal
+  ACATA: sí (con tilde: acatá); verb; solo forma flexiva; inflection of acatar:
+  NADAN: sí; verb; solo forma flexiva; third-person plural present indicative of nadar
+  ATACA: sí (con tilde: atacá); verb; solo forma flexiva; inflection of atacar:
+  RANAS: sí; noun; solo forma flexiva; plural of rana
+
+F: RANAS ACATA NADAN ATACA SANAR  simétrico=True  palindrómico=True
+  RANAS: sí; noun; solo forma flexiva; plural of rana
+  ACATA: sí (con tilde: acatá); verb; solo forma flexiva; inflection of acatar:
+  NADAN: sí; verb; solo forma flexiva; third-person plural present indicative of nadar
+  ATACA: sí (con tilde: atacá); verb; solo forma flexiva; inflection of atacar:
+  SANAR: sí; verb; sin marcas; to cure; to heal
+
+== 2. Cuadrados tipo Sator (simétricos y palindrómicos) ==
+329 palabras cuyo reverso también es palabra; 49 palíndromos de cinco letras
+palíndromos: ababa aboba aerea alela amama anana anona apipa arara aviva azuza cayac datad dañad debed deved kayak nadan oidio orero ososo radar rajar rapar rasar rayar rever rotor sacas sagas sajas salas sanas sapas sayas sañas sedes seles senes seres sexes señes solos somos soros sosos sotos yatay zuluz
+658 cuadrados tipo Sator con esta lista (329 pares, porque cada uno aparece también dado vuelta)
+558 cuadrados distintos
+los primeros (menos marcas):
+  [0] CAYAC ABABA YATAY ABABA CAYAC
+  [0] CAYAC AMAMA YATAY AMAMA CAYAC
+  [0] CAYAC ARARA YATAY ARARA CAYAC
+  [0] KAYAK ABABA YATAY ABABA KAYAK
+  [0] KAYAK AMAMA YATAY AMAMA KAYAK
+  [0] KAYAK ARARA YATAY ARARA KAYAK
+  [0] RAYAR ABABA YATAY ABABA RAYAR
+  [0] RAYAR AMAMA YATAY AMAMA RAYAR
+  [0] RAYAR ARARA YATAY ARARA RAYAR
+  [1] ARARA RAPAR APIPA RAPAR ARARA
+  [1] ARARA REVER AVIVA REVER ARARA
+  [1] ARAZA RAPAZ APIPA ZAPAR AZARA
+  [1] CAYAC ABACA YATAY ACABA CAYAC
+  [1] CAYAC ACABA YATAY ABACA CAYAC
+  [1] CAYAC ANANA YATAY ANANA CAYAC
+  [1] CAYAC ARAZA YATAY AZARA CAYAC
+  [1] CAYAC AZARA YATAY ARAZA CAYAC
+  [1] KAYAK ABACA YATAY ACABA KAYAK
+  [1] KAYAK ACABA YATAY ABACA KAYAK
+  [1] KAYAK ANANA YATAY ANANA KAYAK
+  [1] KAYAK ARAZA YATAY AZARA KAYAK
+  [1] KAYAK AZARA YATAY ARAZA KAYAK
+  [1] LAYAS ABABA YATAY ABABA SAYAL
+  [1] LAYAS AMAMA YATAY AMAMA SAYAL
+  [1] LAYAS ARARA YATAY ARARA SAYAL
+9 cuadrados sin ninguna palabra marcada
+RANAS está entre los encontrados: True | marcas: 4
+centros (palíndromos) usados: [('yatay', 81), ('nadan', 66), ('datad', 34), ('dañad', 34), ('cayac', 33), ('debed', 20), ('deved', 20), ('sacas', 16), ('sagas', 16), ('sajas', 16), ('salas', 16), ('sanas', 16), ('sapas', 16), ('sayas', 16), ('sañas', 16), ('solos', 14), ('somos', 14), ('soros', 14), ('sosos', 14), ('sotos', 14), ('sedes', 10), ('seles', 10), ('senes', 10), ('seres', 10), ('sexes', 10), ('señes', 10), ('orero', 4), ('ososo', 3), ('apipa', 2), ('aviva', 1), ('rotor', 1), ('rever', 1)]
+
+== 2b. Cuadrados tipo Sator ordenados por su palabra más débil (Zipf, wordfreq) ==
+   1. RANAS ACATA NADAN ATACA SANAR   palabra más débil ACATA (2.70)
+   2. RANAS ATACA NADAN ACATA SANAR   palabra más débil ACATA (2.70)
+   3. SANAS ACATA NADAN ATACA SANAS   palabra más débil ACATA (2.70)
+   4. SANAS ATACA NADAN ACATA SANAS   palabra más débil ACATA (2.70)
+   5. RANAS ADAMA NADAN AMADA SANAR   palabra más débil ADAMA (2.51)
+   6. RANAS AMADA NADAN ADAMA SANAR   palabra más débil ADAMA (2.51)
+   7. SANAS ADAMA NADAN AMADA SANAS   palabra más débil ADAMA (2.51)
+   8. SANAS AMADA NADAN ADAMA SANAS   palabra más débil ADAMA (2.51)
+   9. NANAS ACATA NADAN ATACA SANAN   palabra más débil SANAN (2.47)
+  10. NANAS ADAMA NADAN AMADA SANAN   palabra más débil SANAN (2.47)
+  11. NANAS AMADA NADAN ADAMA SANAN   palabra más débil SANAN (2.47)
+  12. NANAS ATACA NADAN ACATA SANAN   palabra más débil SANAN (2.47)
+  13. RANAS ANANA NADAN ANANA SANAR   palabra más débil ANANA (2.32)
+  14. SANAS ANANA NADAN ANANA SANAS   palabra más débil ANANA (2.32)
+  15. NANAS ANANA NADAN ANANA SANAN   palabra más débil ANANA (2.32)
+  RANAS ACATA NADAN ATACA SANAR está en el puesto 1 de 558; su palabra más débil: ACATA (2.70)
+  cuadrados cuya palabra más débil tiene Zipf >= 3.0: 0
+  cuadrados cuya palabra más débil tiene Zipf >= 2.5: 8
+  cuadrados cuya palabra más débil tiene Zipf >= 2.0: 15
+  cuadrados cuya palabra más débil tiene Zipf >= 1.0: 135
+  cuadrados cuya palabra más débil tiene Zipf >= 0.01: 135
+  los cuadrados de las instancias, por su palabra más débil:
+    A: CASAS AROMA SOLAR AMARA SARAO  → SARAO (2.23)
+    B: CASAS ABETO SETAS ATADO SOSOS  → SOSOS (2.27)
+    C: PATOS ABACO TAMAL OCASO SOLOS  → ABACO (2.51)
+    D: RANAS ACATA NADAN ATACA SANAR  → ACATA (2.70)
+    E: SANAR ACATA NADAN ATACA RANAS  → ACATA (2.70)
+    F: RANAS ACATA NADAN ATACA SANAR  → ACATA (2.70)
+
+== 3. Cuadrados simétricos de 5x5 (sin la condición palindrómica) ==
+  CASAS abre 355006 cuadrados simétricos
+  PATOS abre 140707 cuadrados simétricos
+  RANAS abre 179483 cuadrados simétricos
+  SANAR abre 257646 cuadrados simétricos
+  SATOR abre — (no está en la lista) cuadrados simétricos
+  ROTAS abre 125615 cuadrados simétricos
+  TENET abre — (no está en la lista) cuadrados simétricos
+  muestra de 300 primeras filas: promedio 31758.8 cuadrados por palabra, 0 no abren ninguno; estimación del total: 327,560,779 cuadrados simétricos (con repeticiones de palabra)
+  las que más abren en la muestra: [(660905, 'nacar'), (537326, 'napas'), (533758, 'matar'), (456131, 'caras'), (435740, 'tapad')]

@@ -1,0 +1,560 @@
+Cuadrados tipo Sator en castellano ordenados por la frecuencia Zipf (wordfreq, es) de su palabra más débil
+
+  1. RANAS ACATA NADAN ATACA SANAR   más débil: ACATA 2.70   ranas=3.37  acata=2.70  nadan=2.80  ataca=4.04  sanar=3.47
+  2. RANAS ATACA NADAN ACATA SANAR   más débil: ACATA 2.70   ranas=3.37  ataca=4.04  nadan=2.80  acata=2.70  sanar=3.47
+  3. SANAS ACATA NADAN ATACA SANAS   más débil: ACATA 2.70   sanas=3.42  acata=2.70  nadan=2.80  ataca=4.04
+  4. SANAS ATACA NADAN ACATA SANAS   más débil: ACATA 2.70   sanas=3.42  ataca=4.04  nadan=2.80  acata=2.70
+  5. RANAS ADAMA NADAN AMADA SANAR   más débil: ADAMA 2.51   ranas=3.37  adama=2.51  nadan=2.80  amada=3.88  sanar=3.47
+  6. RANAS AMADA NADAN ADAMA SANAR   más débil: ADAMA 2.51   ranas=3.37  amada=3.88  nadan=2.80  adama=2.51  sanar=3.47
+  7. SANAS ADAMA NADAN AMADA SANAS   más débil: ADAMA 2.51   sanas=3.42  adama=2.51  nadan=2.80  amada=3.88
+  8. SANAS AMADA NADAN ADAMA SANAS   más débil: ADAMA 2.51   sanas=3.42  amada=3.88  nadan=2.80  adama=2.51
+  9. NANAS ACATA NADAN ATACA SANAN   más débil: SANAN 2.47   nanas=2.53  acata=2.70  nadan=2.80  ataca=4.04  sanan=2.47
+ 10. NANAS ADAMA NADAN AMADA SANAN   más débil: SANAN 2.47   nanas=2.53  adama=2.51  nadan=2.80  amada=3.88  sanan=2.47
+ 11. NANAS AMADA NADAN ADAMA SANAN   más débil: SANAN 2.47   nanas=2.53  amada=3.88  nadan=2.80  adama=2.51  sanan=2.47
+ 12. NANAS ATACA NADAN ACATA SANAN   más débil: SANAN 2.47   nanas=2.53  ataca=4.04  nadan=2.80  acata=2.70  sanan=2.47
+ 13. RANAS ANANA NADAN ANANA SANAR   más débil: ANANA 2.32   ranas=3.37  anana=2.32  nadan=2.80  sanar=3.47
+ 14. SANAS ANANA NADAN ANANA SANAS   más débil: ANANA 2.32   sanas=3.42  anana=2.32  nadan=2.80
+ 15. NANAS ANANA NADAN ANANA SANAN   más débil: ANANA 2.32   nanas=2.53  anana=2.32  nadan=2.80  sanan=2.47
+ 16. KAYAK ANANA YATAY ANANA KAYAK   más débil: YATAY 1.94   kayak=2.97  anana=2.32  yatay=1.94
+ 17. RAYAR ANANA YATAY ANANA RAYAR   más débil: YATAY 1.94   rayar=2.91  anana=2.32  yatay=1.94
+ 18. KAYAK ACATA YATAY ATACA KAYAK   más débil: YATAY 1.94   kayak=2.97  acata=2.70  yatay=1.94  ataca=4.04
+ 19. KAYAK ADAMA YATAY AMADA KAYAK   más débil: YATAY 1.94   kayak=2.97  adama=2.51  yatay=1.94  amada=3.88
+ 20. KAYAK AMADA YATAY ADAMA KAYAK   más débil: YATAY 1.94   kayak=2.97  amada=3.88  yatay=1.94  adama=2.51
+ 21. KAYAK ATACA YATAY ACATA KAYAK   más débil: YATAY 1.94   kayak=2.97  ataca=4.04  yatay=1.94  acata=2.70
+ 22. RAYAR ACATA YATAY ATACA RAYAR   más débil: YATAY 1.94   rayar=2.91  acata=2.70  yatay=1.94  ataca=4.04
+ 23. RAYAR ADAMA YATAY AMADA RAYAR   más débil: YATAY 1.94   rayar=2.91  adama=2.51  yatay=1.94  amada=3.88
+ 24. RAYAR AMADA YATAY ADAMA RAYAR   más débil: YATAY 1.94   rayar=2.91  amada=3.88  yatay=1.94  adama=2.51
+ 25. RAYAR ATACA YATAY ACATA RAYAR   más débil: YATAY 1.94   rayar=2.91  ataca=4.04  yatay=1.94  acata=2.70
+ 26. SAYAS ANANA YATAY ANANA SAYAS   más débil: YATAY 1.94   sayas=2.20  anana=2.32  yatay=1.94
+ 27. SAYAS ACATA YATAY ATACA SAYAS   más débil: YATAY 1.94   sayas=2.20  acata=2.70  yatay=1.94  ataca=4.04
+ 28. SAYAS ADAMA YATAY AMADA SAYAS   más débil: YATAY 1.94   sayas=2.20  adama=2.51  yatay=1.94  amada=3.88
+ 29. SAYAS AMADA YATAY ADAMA SAYAS   más débil: YATAY 1.94   sayas=2.20  amada=3.88  yatay=1.94  adama=2.51
+ 30. SAYAS ATACA YATAY ACATA SAYAS   más débil: YATAY 1.94   sayas=2.20  ataca=4.04  yatay=1.94  acata=2.70
+ 31. KAYAK ABABA YATAY ABABA KAYAK   más débil: ABABA 1.88   kayak=2.97  ababa=1.88  yatay=1.94
+ 32. RAYAR ABABA YATAY ABABA RAYAR   más débil: ABABA 1.88   rayar=2.91  ababa=1.88  yatay=1.94
+ 33. SAYAS ABABA YATAY ABABA SAYAS   más débil: ABABA 1.88   sayas=2.20  ababa=1.88  yatay=1.94
+ 34. RANAS ABABA NADAN ABABA SANAR   más débil: ABABA 1.88   ranas=3.37  ababa=1.88  nadan=2.80  sanar=3.47
+ 35. SANAS ABABA NADAN ABABA SANAS   más débil: ABABA 1.88   sanas=3.42  ababa=1.88  nadan=2.80
+ 36. NANAS ABABA NADAN ABABA SANAN   más débil: ABABA 1.88   nanas=2.53  ababa=1.88  nadan=2.80  sanan=2.47
+ 37. KAYAK ARARA YATAY ARARA KAYAK   más débil: ARARA 1.80   kayak=2.97  arara=1.80  yatay=1.94
+ 38. RAYAR ARARA YATAY ARARA RAYAR   más débil: ARARA 1.80   rayar=2.91  arara=1.80  yatay=1.94
+ 39. ARARA REVER AVIVA REVER ARARA   más débil: ARARA 1.80   arara=1.80  rever=2.35  aviva=2.88
+ 40. SAYAS ARARA YATAY ARARA SAYAS   más débil: ARARA 1.80   sayas=2.20  arara=1.80  yatay=1.94
+ 41. RANAS ARARA NADAN ARARA SANAR   más débil: ARARA 1.80   ranas=3.37  arara=1.80  nadan=2.80  sanar=3.47
+ 42. SANAS ARARA NADAN ARARA SANAS   más débil: ARARA 1.80   sanas=3.42  arara=1.80  nadan=2.80
+ 43. NANAS ARARA NADAN ARARA SANAN   más débil: ARARA 1.80   nanas=2.53  arara=1.80  nadan=2.80  sanan=2.47
+ 44. KAYAK AMAMA YATAY AMAMA KAYAK   más débil: AMAMA 1.66   kayak=2.97  amama=1.66  yatay=1.94
+ 45. RAYAR AMAMA YATAY AMAMA RAYAR   más débil: AMAMA 1.66   rayar=2.91  amama=1.66  yatay=1.94
+ 46. SAYAS AMAMA YATAY AMAMA SAYAS   más débil: AMAMA 1.66   sayas=2.20  amama=1.66  yatay=1.94
+ 47. RANAS AMAMA NADAN AMAMA SANAR   más débil: AMAMA 1.66   ranas=3.37  amama=1.66  nadan=2.80  sanar=3.47
+ 48. SANAS AMAMA NADAN AMAMA SANAS   más débil: AMAMA 1.66   sanas=3.42  amama=1.66  nadan=2.80
+ 49. NANAS AMAMA NADAN AMAMA SANAN   más débil: AMAMA 1.66   nanas=2.53  amama=1.66  nadan=2.80  sanan=2.47
+ 50. KAYAK ABACA YATAY ACABA KAYAK   más débil: ABACA 1.56   kayak=2.97  abaca=1.56  yatay=1.94  acaba=4.85
+ 51. KAYAK ACABA YATAY ABACA KAYAK   más débil: ABACA 1.56   kayak=2.97  acaba=4.85  yatay=1.94  abaca=1.56
+ 52. RAYAR ABACA YATAY ACABA RAYAR   más débil: ABACA 1.56   rayar=2.91  abaca=1.56  yatay=1.94  acaba=4.85
+ 53. RAYAR ACABA YATAY ABACA RAYAR   más débil: ABACA 1.56   rayar=2.91  acaba=4.85  yatay=1.94  abaca=1.56
+ 54. SAYAS ABACA YATAY ACABA SAYAS   más débil: ABACA 1.56   sayas=2.20  abaca=1.56  yatay=1.94  acaba=4.85
+ 55. SAYAS ACABA YATAY ABACA SAYAS   más débil: ABACA 1.56   sayas=2.20  acaba=4.85  yatay=1.94  abaca=1.56
+ 56. RANAS ABACA NADAN ACABA SANAR   más débil: ABACA 1.56   ranas=3.37  abaca=1.56  nadan=2.80  acaba=4.85  sanar=3.47
+ 57. RANAS ACABA NADAN ABACA SANAR   más débil: ABACA 1.56   ranas=3.37  acaba=4.85  nadan=2.80  abaca=1.56  sanar=3.47
+ 58. SANAS ABACA NADAN ACABA SANAS   más débil: ABACA 1.56   sanas=3.42  abaca=1.56  nadan=2.80  acaba=4.85
+ 59. SANAS ACABA NADAN ABACA SANAS   más débil: ABACA 1.56   sanas=3.42  acaba=4.85  nadan=2.80  abaca=1.56
+ 60. NANAS ABACA NADAN ACABA SANAN   más débil: ABACA 1.56   nanas=2.53  abaca=1.56  nadan=2.80  acaba=4.85  sanan=2.47
+ 61. NANAS ACABA NADAN ABACA SANAN   más débil: ABACA 1.56   nanas=2.53  acaba=4.85  nadan=2.80  abaca=1.56  sanan=2.47
+ 62. KAYAK ABATA YATAY ATABA KAYAK   más débil: ABATA 1.41   kayak=2.97  abata=1.41  yatay=1.94  ataba=2.44
+ 63. KAYAK ATABA YATAY ABATA KAYAK   más débil: ABATA 1.41   kayak=2.97  ataba=2.44  yatay=1.94  abata=1.41
+ 64. RAYAR ABATA YATAY ATABA RAYAR   más débil: ABATA 1.41   rayar=2.91  abata=1.41  yatay=1.94  ataba=2.44
+ 65. RAYAR ATABA YATAY ABATA RAYAR   más débil: ABATA 1.41   rayar=2.91  ataba=2.44  yatay=1.94  abata=1.41
+ 66. SAYAS ABATA YATAY ATABA SAYAS   más débil: ABATA 1.41   sayas=2.20  abata=1.41  yatay=1.94  ataba=2.44
+ 67. SAYAS ATABA YATAY ABATA SAYAS   más débil: ABATA 1.41   sayas=2.20  ataba=2.44  yatay=1.94  abata=1.41
+ 68. RANAS ABATA NADAN ATABA SANAR   más débil: ABATA 1.41   ranas=3.37  abata=1.41  nadan=2.80  ataba=2.44  sanar=3.47
+ 69. RANAS ATABA NADAN ABATA SANAR   más débil: ABATA 1.41   ranas=3.37  ataba=2.44  nadan=2.80  abata=1.41  sanar=3.47
+ 70. SANAS ABATA NADAN ATABA SANAS   más débil: ABATA 1.41   sanas=3.42  abata=1.41  nadan=2.80  ataba=2.44
+ 71. SANAS ATABA NADAN ABATA SANAS   más débil: ABATA 1.41   sanas=3.42  ataba=2.44  nadan=2.80  abata=1.41
+ 72. NANAS ABATA NADAN ATABA SANAN   más débil: ABATA 1.41   nanas=2.53  abata=1.41  nadan=2.80  ataba=2.44  sanan=2.47
+ 73. NANAS ATABA NADAN ABATA SANAN   más débil: ABATA 1.41   nanas=2.53  ataba=2.44  nadan=2.80  abata=1.41  sanan=2.47
+ 74. KAYAK ARAZA YATAY AZARA KAYAK   más débil: ARAZA 1.39   kayak=2.97  araza=1.39  yatay=1.94  azara=2.53
+ 75. KAYAK AZARA YATAY ARAZA KAYAK   más débil: ARAZA 1.39   kayak=2.97  azara=2.53  yatay=1.94  araza=1.39
+ 76. RAYAR ARAZA YATAY AZARA RAYAR   más débil: ARAZA 1.39   rayar=2.91  araza=1.39  yatay=1.94  azara=2.53
+ 77. RAYAR AZARA YATAY ARAZA RAYAR   más débil: ARAZA 1.39   rayar=2.91  azara=2.53  yatay=1.94  araza=1.39
+ 78. SAYAS ARAZA YATAY AZARA SAYAS   más débil: ARAZA 1.39   sayas=2.20  araza=1.39  yatay=1.94  azara=2.53
+ 79. SAYAS AZARA YATAY ARAZA SAYAS   más débil: ARAZA 1.39   sayas=2.20  azara=2.53  yatay=1.94  araza=1.39
+ 80. RANAS ARAZA NADAN AZARA SANAR   más débil: ARAZA 1.39   ranas=3.37  araza=1.39  nadan=2.80  azara=2.53  sanar=3.47
+ 81. RANAS AZARA NADAN ARAZA SANAR   más débil: ARAZA 1.39   ranas=3.37  azara=2.53  nadan=2.80  araza=1.39  sanar=3.47
+ 82. SANAS ARAZA NADAN AZARA SANAS   más débil: ARAZA 1.39   sanas=3.42  araza=1.39  nadan=2.80  azara=2.53
+ 83. SANAS AZARA NADAN ARAZA SANAS   más débil: ARAZA 1.39   sanas=3.42  azara=2.53  nadan=2.80  araza=1.39
+ 84. NANAS ARAZA NADAN AZARA SANAN   más débil: ARAZA 1.39   nanas=2.53  araza=1.39  nadan=2.80  azara=2.53  sanan=2.47
+ 85. NANAS AZARA NADAN ARAZA SANAN   más débil: ARAZA 1.39   nanas=2.53  azara=2.53  nadan=2.80  araza=1.39  sanan=2.47
+ 86. DANAS ABABA NADAN ABABA SANAD   más débil: SANAD 1.36   danas=1.43  ababa=1.88  nadan=2.80  sanad=1.36
+ 87. DANAS AMAMA NADAN AMAMA SANAD   más débil: SANAD 1.36   danas=1.43  amama=1.66  nadan=2.80  sanad=1.36
+ 88. DANAS ARARA NADAN ARARA SANAD   más débil: SANAD 1.36   danas=1.43  arara=1.80  nadan=2.80  sanad=1.36
+ 89. DANAS ABACA NADAN ACABA SANAD   más débil: SANAD 1.36   danas=1.43  abaca=1.56  nadan=2.80  acaba=4.85  sanad=1.36
+ 90. DANAS ACABA NADAN ABACA SANAD   más débil: SANAD 1.36   danas=1.43  acaba=4.85  nadan=2.80  abaca=1.56  sanad=1.36
+ 91. DANAS ANANA NADAN ANANA SANAD   más débil: SANAD 1.36   danas=1.43  anana=2.32  nadan=2.80  sanad=1.36
+ 92. DANAS ARAZA NADAN AZARA SANAD   más débil: SANAD 1.36   danas=1.43  araza=1.39  nadan=2.80  azara=2.53  sanad=1.36
+ 93. DANAS AZARA NADAN ARAZA SANAD   más débil: SANAD 1.36   danas=1.43  azara=2.53  nadan=2.80  araza=1.39  sanad=1.36
+ 94. DANAS ABATA NADAN ATABA SANAD   más débil: SANAD 1.36   danas=1.43  abata=1.41  nadan=2.80  ataba=2.44  sanad=1.36
+ 95. DANAS ACATA NADAN ATACA SANAD   más débil: SANAD 1.36   danas=1.43  acata=2.70  nadan=2.80  ataca=4.04  sanad=1.36
+ 96. DANAS ADAMA NADAN AMADA SANAD   más débil: SANAD 1.36   danas=1.43  adama=2.51  nadan=2.80  amada=3.88  sanad=1.36
+ 97. DANAS AMADA NADAN ADAMA SANAD   más débil: SANAD 1.36   danas=1.43  amada=3.88  nadan=2.80  adama=2.51  sanad=1.36
+ 98. DANAS ATABA NADAN ABATA SANAD   más débil: SANAD 1.36   danas=1.43  ataba=2.44  nadan=2.80  abata=1.41  sanad=1.36
+ 99. DANAS ATACA NADAN ACATA SANAD   más débil: SANAD 1.36   danas=1.43  ataca=4.04  nadan=2.80  acata=2.70  sanad=1.36
+100. KAYAK ABAJA YATAY AJABA KAYAK   más débil: AJABA 1.19   kayak=2.97  abaja=1.37  yatay=1.94  ajaba=1.19
+101. KAYAK AJABA YATAY ABAJA KAYAK   más débil: AJABA 1.19   kayak=2.97  ajaba=1.19  yatay=1.94  abaja=1.37
+102. RAYAR ABAJA YATAY AJABA RAYAR   más débil: AJABA 1.19   rayar=2.91  abaja=1.37  yatay=1.94  ajaba=1.19
+103. RAYAR AJABA YATAY ABAJA RAYAR   más débil: AJABA 1.19   rayar=2.91  ajaba=1.19  yatay=1.94  abaja=1.37
+104. SAYAS ABAJA YATAY AJABA SAYAS   más débil: AJABA 1.19   sayas=2.20  abaja=1.37  yatay=1.94  ajaba=1.19
+105. SAYAS AJABA YATAY ABAJA SAYAS   más débil: AJABA 1.19   sayas=2.20  ajaba=1.19  yatay=1.94  abaja=1.37
+106. RANAS ABAJA NADAN AJABA SANAR   más débil: AJABA 1.19   ranas=3.37  abaja=1.37  nadan=2.80  ajaba=1.19  sanar=3.47
+107. RANAS AJABA NADAN ABAJA SANAR   más débil: AJABA 1.19   ranas=3.37  ajaba=1.19  nadan=2.80  abaja=1.37  sanar=3.47
+108. SANAS ABAJA NADAN AJABA SANAS   más débil: AJABA 1.19   sanas=3.42  abaja=1.37  nadan=2.80  ajaba=1.19
+109. SANAS AJABA NADAN ABAJA SANAS   más débil: AJABA 1.19   sanas=3.42  ajaba=1.19  nadan=2.80  abaja=1.37
+110. DANAS ABAJA NADAN AJABA SANAD   más débil: AJABA 1.19   danas=1.43  abaja=1.37  nadan=2.80  ajaba=1.19  sanad=1.36
+111. DANAS AJABA NADAN ABAJA SANAD   más débil: AJABA 1.19   danas=1.43  ajaba=1.19  nadan=2.80  abaja=1.37  sanad=1.36
+112. NANAS ABAJA NADAN AJABA SANAN   más débil: AJABA 1.19   nanas=2.53  abaja=1.37  nadan=2.80  ajaba=1.19  sanan=2.47
+113. NANAS AJABA NADAN ABAJA SANAN   más débil: AJABA 1.19   nanas=2.53  ajaba=1.19  nadan=2.80  abaja=1.37  sanan=2.47
+114. SOROS ORERO REVER ORERO SOROS   más débil: ORERO 1.10   soros=3.04  orero=1.10  rever=2.35
+115. SOSOS ORERO SEDES ORERO SOSOS   más débil: ORERO 1.10   sosos=2.27  orero=1.10  sedes=3.77
+116. SOSOS ORERO SELES ORERO SOSOS   más débil: ORERO 1.10   sosos=2.27  orero=1.10  seles=2.17
+117. SOSOS ORERO SERES ORERO SOSOS   más débil: ORERO 1.10   sosos=2.27  orero=1.10  seres=4.61
+118. SOSOS ORERO SEXES ORERO SOSOS   más débil: ORERO 1.10   sosos=2.27  orero=1.10  sexes=1.47
+119. LAYAS ABABA YATAY ABABA SAYAL   más débil: LAYAS 1.09   layas=1.09  ababa=1.88  yatay=1.94  sayal=1.62
+120. LAYAS AMAMA YATAY AMAMA SAYAL   más débil: LAYAS 1.09   layas=1.09  amama=1.66  yatay=1.94  sayal=1.62
+121. LAYAS ARARA YATAY ARARA SAYAL   más débil: LAYAS 1.09   layas=1.09  arara=1.80  yatay=1.94  sayal=1.62
+122. LAYAS ABACA YATAY ACABA SAYAL   más débil: LAYAS 1.09   layas=1.09  abaca=1.56  yatay=1.94  acaba=4.85  sayal=1.62
+123. LAYAS ACABA YATAY ABACA SAYAL   más débil: LAYAS 1.09   layas=1.09  acaba=4.85  yatay=1.94  abaca=1.56  sayal=1.62
+124. LAYAS ANANA YATAY ANANA SAYAL   más débil: LAYAS 1.09   layas=1.09  anana=2.32  yatay=1.94  sayal=1.62
+125. LAYAS ARAZA YATAY AZARA SAYAL   más débil: LAYAS 1.09   layas=1.09  araza=1.39  yatay=1.94  azara=2.53  sayal=1.62
+126. LAYAS AZARA YATAY ARAZA SAYAL   más débil: LAYAS 1.09   layas=1.09  azara=2.53  yatay=1.94  araza=1.39  sayal=1.62
+127. LAYAS ABAJA YATAY AJABA SAYAL   más débil: LAYAS 1.09   layas=1.09  abaja=1.37  yatay=1.94  ajaba=1.19  sayal=1.62
+128. LAYAS ABATA YATAY ATABA SAYAL   más débil: LAYAS 1.09   layas=1.09  abata=1.41  yatay=1.94  ataba=2.44  sayal=1.62
+129. LAYAS ACATA YATAY ATACA SAYAL   más débil: LAYAS 1.09   layas=1.09  acata=2.70  yatay=1.94  ataca=4.04  sayal=1.62
+130. LAYAS ADAMA YATAY AMADA SAYAL   más débil: LAYAS 1.09   layas=1.09  adama=2.51  yatay=1.94  amada=3.88  sayal=1.62
+131. LAYAS AJABA YATAY ABAJA SAYAL   más débil: LAYAS 1.09   layas=1.09  ajaba=1.19  yatay=1.94  abaja=1.37  sayal=1.62
+132. LAYAS AMADA YATAY ADAMA SAYAL   más débil: LAYAS 1.09   layas=1.09  amada=3.88  yatay=1.94  adama=2.51  sayal=1.62
+133. LAYAS ATABA YATAY ABATA SAYAL   más débil: LAYAS 1.09   layas=1.09  ataba=2.44  yatay=1.94  abata=1.41  sayal=1.62
+134. LAYAS ATACA YATAY ACATA SAYAL   más débil: LAYAS 1.09   layas=1.09  ataca=4.04  yatay=1.94  acata=2.70  sayal=1.62
+135. SOSOS ORERO SENES ORERO SOSOS   más débil: SENES 1.09   sosos=2.27  orero=1.10  senes=1.09
+136. CAYAC ABABA YATAY ABABA CAYAC   más débil: CAYAC 0.00   cayac=0.00  ababa=1.88  yatay=1.94
+137. CAYAC AMAMA YATAY AMAMA CAYAC   más débil: CAYAC 0.00   cayac=0.00  amama=1.66  yatay=1.94
+138. CAYAC ARARA YATAY ARARA CAYAC   más débil: CAYAC 0.00   cayac=0.00  arara=1.80  yatay=1.94
+139. ARARA RAPAR APIPA RAPAR ARARA   más débil: APIPA 0.00   arara=1.80  rapar=2.05  apipa=0.00
+140. ARAZA RAPAZ APIPA ZAPAR AZARA   más débil: APIPA 0.00   araza=1.39  rapaz=2.67  apipa=0.00  zapar=1.32  azara=2.53
+141. CAYAC ABACA YATAY ACABA CAYAC   más débil: CAYAC 0.00   cayac=0.00  abaca=1.56  yatay=1.94  acaba=4.85
+142. CAYAC ACABA YATAY ABACA CAYAC   más débil: CAYAC 0.00   cayac=0.00  acaba=4.85  yatay=1.94  abaca=1.56
+143. CAYAC ANANA YATAY ANANA CAYAC   más débil: CAYAC 0.00   cayac=0.00  anana=2.32  yatay=1.94
+144. CAYAC ARAZA YATAY AZARA CAYAC   más débil: CAYAC 0.00   cayac=0.00  araza=1.39  yatay=1.94  azara=2.53
+145. CAYAC AZARA YATAY ARAZA CAYAC   más débil: CAYAC 0.00   cayac=0.00  azara=2.53  yatay=1.94  araza=1.39
+146. OSOSO SOSOS OSOSO SOSOS OSOSO   más débil: OSOSO 0.00   ososo=0.00  sosos=2.27
+147. RADAR ABABA DATAD ABABA RADAR   más débil: DATAD 0.00   radar=3.82  ababa=1.88  datad=0.00
+148. RADAR ABABA DAÑAD ABABA RADAR   más débil: DAÑAD 0.00   radar=3.82  ababa=1.88  dañad=0.00
+149. RADAR ACERA DEBED ARECA RADAR   más débil: DEBED 0.00   radar=3.82  acera=3.56  debed=0.00  areca=1.42
+150. RADAR ACERA DEVED ARECA RADAR   más débil: DEVED 0.00   radar=3.82  acera=3.56  deved=0.00  areca=1.42
+151. RADAR AMAMA DATAD AMAMA RADAR   más débil: DATAD 0.00   radar=3.82  amama=1.66  datad=0.00
+152. RADAR AMAMA DAÑAD AMAMA RADAR   más débil: DAÑAD 0.00   radar=3.82  amama=1.66  dañad=0.00
+153. RADAR ARARA DATAD ARARA RADAR   más débil: DATAD 0.00   radar=3.82  arara=1.80  datad=0.00
+154. RADAR ARARA DAÑAD ARARA RADAR   más débil: DAÑAD 0.00   radar=3.82  arara=1.80  dañad=0.00
+155. RADAR ARECA DEBED ACERA RADAR   más débil: DEBED 0.00   radar=3.82  areca=1.42  debed=0.00  acera=3.56
+156. RADAR ARECA DEVED ACERA RADAR   más débil: DEVED 0.00   radar=3.82  areca=1.42  deved=0.00  acera=3.56
+157. RASAR ABABA SACAS ABABA RASAR   más débil: RASAR 0.00   rasar=0.00  ababa=1.88  sacas=3.86
+158. RASAR ABABA SAGAS ABABA RASAR   más débil: RASAR 0.00   rasar=0.00  ababa=1.88  sagas=3.03
+159. RASAR ABABA SAJAS ABABA RASAR   más débil: RASAR 0.00   rasar=0.00  ababa=1.88  sajas=0.00
+160. RASAR ABABA SALAS ABABA RASAR   más débil: RASAR 0.00   rasar=0.00  ababa=1.88  salas=4.30
+161. RASAR ABABA SANAS ABABA RASAR   más débil: RASAR 0.00   rasar=0.00  ababa=1.88  sanas=3.42
+162. RASAR ABABA SAPAS ABABA RASAR   más débil: RASAR 0.00   rasar=0.00  ababa=1.88  sapas=1.12
+163. RASAR ABABA SAYAS ABABA RASAR   más débil: RASAR 0.00   rasar=0.00  ababa=1.88  sayas=2.20
+164. RASAR ABABA SAÑAS ABABA RASAR   más débil: RASAR 0.00   rasar=0.00  ababa=1.88  sañas=0.00
+165. RASAR ACERA SEDES ARECA RASAR   más débil: RASAR 0.00   rasar=0.00  acera=3.56  sedes=3.77  areca=1.42
+166. RASAR ACERA SELES ARECA RASAR   más débil: RASAR 0.00   rasar=0.00  acera=3.56  seles=2.17  areca=1.42
+167. RASAR ACERA SENES ARECA RASAR   más débil: RASAR 0.00   rasar=0.00  acera=3.56  senes=1.09  areca=1.42
+168. RASAR ACERA SERES ARECA RASAR   más débil: RASAR 0.00   rasar=0.00  acera=3.56  seres=4.61  areca=1.42
+169. RASAR ACERA SEXES ARECA RASAR   más débil: RASAR 0.00   rasar=0.00  acera=3.56  sexes=1.47  areca=1.42
+170. RASAR ACERA SEÑES ARECA RASAR   más débil: RASAR 0.00   rasar=0.00  acera=3.56  señes=0.00  areca=1.42
+171. RASAR AMAMA SACAS AMAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amama=1.66  sacas=3.86
+172. RASAR AMAMA SAGAS AMAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amama=1.66  sagas=3.03
+173. RASAR AMAMA SAJAS AMAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amama=1.66  sajas=0.00
+174. RASAR AMAMA SALAS AMAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amama=1.66  salas=4.30
+175. RASAR AMAMA SANAS AMAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amama=1.66  sanas=3.42
+176. RASAR AMAMA SAPAS AMAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amama=1.66  sapas=1.12
+177. RASAR AMAMA SAYAS AMAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amama=1.66  sayas=2.20
+178. RASAR AMAMA SAÑAS AMAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amama=1.66  sañas=0.00
+179. RASAR ANONA SOLOS ANONA RASAR   más débil: RASAR 0.00   rasar=0.00  anona=1.68  solos=4.43
+180. RASAR ANONA SOMOS ANONA RASAR   más débil: RASAR 0.00   rasar=0.00  anona=1.68  somos=5.38
+181. RASAR ANONA SOROS ANONA RASAR   más débil: RASAR 0.00   rasar=0.00  anona=1.68  soros=3.04
+182. RASAR ANONA SOSOS ANONA RASAR   más débil: RASAR 0.00   rasar=0.00  anona=1.68  sosos=2.27
+183. RASAR ANONA SOTOS ANONA RASAR   más débil: RASAR 0.00   rasar=0.00  anona=1.68  sotos=2.25
+184. RASAR ARARA SACAS ARARA RASAR   más débil: RASAR 0.00   rasar=0.00  arara=1.80  sacas=3.86
+185. RASAR ARARA SAGAS ARARA RASAR   más débil: RASAR 0.00   rasar=0.00  arara=1.80  sagas=3.03
+186. RASAR ARARA SAJAS ARARA RASAR   más débil: RASAR 0.00   rasar=0.00  arara=1.80  sajas=0.00
+187. RASAR ARARA SALAS ARARA RASAR   más débil: RASAR 0.00   rasar=0.00  arara=1.80  salas=4.30
+188. RASAR ARARA SANAS ARARA RASAR   más débil: RASAR 0.00   rasar=0.00  arara=1.80  sanas=3.42
+189. RASAR ARARA SAPAS ARARA RASAR   más débil: RASAR 0.00   rasar=0.00  arara=1.80  sapas=1.12
+190. RASAR ARARA SAYAS ARARA RASAR   más débil: RASAR 0.00   rasar=0.00  arara=1.80  sayas=2.20
+191. RASAR ARARA SAÑAS ARARA RASAR   más débil: RASAR 0.00   rasar=0.00  arara=1.80  sañas=0.00
+192. RASAR ARECA SEDES ACERA RASAR   más débil: RASAR 0.00   rasar=0.00  areca=1.42  sedes=3.77  acera=3.56
+193. RASAR ARECA SELES ACERA RASAR   más débil: RASAR 0.00   rasar=0.00  areca=1.42  seles=2.17  acera=3.56
+194. RASAR ARECA SENES ACERA RASAR   más débil: RASAR 0.00   rasar=0.00  areca=1.42  senes=1.09  acera=3.56
+195. RASAR ARECA SERES ACERA RASAR   más débil: RASAR 0.00   rasar=0.00  areca=1.42  seres=4.61  acera=3.56
+196. RASAR ARECA SEXES ACERA RASAR   más débil: RASAR 0.00   rasar=0.00  areca=1.42  sexes=1.47  acera=3.56
+197. RASAR ARECA SEÑES ACERA RASAR   más débil: RASAR 0.00   rasar=0.00  areca=1.42  señes=0.00  acera=3.56
+198. SACAS ABABA CAYAC ABABA SACAS   más débil: CAYAC 0.00   sacas=3.86  ababa=1.88  cayac=0.00
+199. SACAS AMAMA CAYAC AMAMA SACAS   más débil: CAYAC 0.00   sacas=3.86  amama=1.66  cayac=0.00
+200. SACAS ARARA CAYAC ARARA SACAS   más débil: CAYAC 0.00   sacas=3.86  arara=1.80  cayac=0.00
+201. SOROS OSOSO ROTOR OSOSO SOROS   más débil: OSOSO 0.00   soros=3.04  ososo=0.00  rotor=2.90
+202. SOSOS OSOSO SOSOS OSOSO SOSOS   más débil: OSOSO 0.00   sosos=2.27  ososo=0.00
+203. ALORA LASER OSOSO RESAL AROLA   más débil: OSOSO 0.00   alora=1.44  laser=3.80  ososo=0.00  resal=1.02  arola=1.79
+204. ALOSA LISES OSOSO SESIL ASOLA   más débil: OSOSO 0.00   alosa=1.35  lises=1.54  ososo=0.00  sesil=1.67  asola=2.31
+205. CAYAC ABAJA YATAY AJABA CAYAC   más débil: CAYAC 0.00   cayac=0.00  abaja=1.37  yatay=1.94  ajaba=1.19
+206. CAYAC ABATA YATAY ATABA CAYAC   más débil: CAYAC 0.00   cayac=0.00  abata=1.41  yatay=1.94  ataba=2.44
+207. CAYAC ACATA YATAY ATACA CAYAC   más débil: CAYAC 0.00   cayac=0.00  acata=2.70  yatay=1.94  ataca=4.04
+208. CAYAC ADAMA YATAY AMADA CAYAC   más débil: CAYAC 0.00   cayac=0.00  adama=2.51  yatay=1.94  amada=3.88
+209. CAYAC AJABA YATAY ABAJA CAYAC   más débil: CAYAC 0.00   cayac=0.00  ajaba=1.19  yatay=1.94  abaja=1.37
+210. CAYAC AMADA YATAY ADAMA CAYAC   más débil: CAYAC 0.00   cayac=0.00  amada=3.88  yatay=1.94  adama=2.51
+211. CAYAC ATABA YATAY ABATA CAYAC   más débil: CAYAC 0.00   cayac=0.00  ataba=2.44  yatay=1.94  abata=1.41
+212. CAYAC ATACA YATAY ACATA CAYAC   más débil: CAYAC 0.00   cayac=0.00  ataca=4.04  yatay=1.94  acata=2.70
+213. NACAS ABABA CAYAC ABABA SACAN   más débil: CAYAC 0.00   nacas=1.61  ababa=1.88  cayac=0.00  sacan=4.16
+214. NACAS AMAMA CAYAC AMAMA SACAN   más débil: CAYAC 0.00   nacas=1.61  amama=1.66  cayac=0.00  sacan=4.16
+215. NACAS ARARA CAYAC ARARA SACAN   más débil: CAYAC 0.00   nacas=1.61  arara=1.80  cayac=0.00  sacan=4.16
+216. NADAN ABABA DATAD ABABA NADAN   más débil: DATAD 0.00   nadan=2.80  ababa=1.88  datad=0.00
+217. NADAN ABABA DAÑAD ABABA NADAN   más débil: DAÑAD 0.00   nadan=2.80  ababa=1.88  dañad=0.00
+218. NADAN ACERA DEBED ARECA NADAN   más débil: DEBED 0.00   nadan=2.80  acera=3.56  debed=0.00  areca=1.42
+219. NADAN ACERA DEVED ARECA NADAN   más débil: DEVED 0.00   nadan=2.80  acera=3.56  deved=0.00  areca=1.42
+220. NADAN AMAMA DATAD AMAMA NADAN   más débil: DATAD 0.00   nadan=2.80  amama=1.66  datad=0.00
+221. NADAN AMAMA DAÑAD AMAMA NADAN   más débil: DAÑAD 0.00   nadan=2.80  amama=1.66  dañad=0.00
+222. NADAN ARARA DATAD ARARA NADAN   más débil: DATAD 0.00   nadan=2.80  arara=1.80  datad=0.00
+223. NADAN ARARA DAÑAD ARARA NADAN   más débil: DAÑAD 0.00   nadan=2.80  arara=1.80  dañad=0.00
+224. NADAN ARECA DEBED ACERA NADAN   más débil: DEBED 0.00   nadan=2.80  areca=1.42  debed=0.00  acera=3.56
+225. NADAN ARECA DEVED ACERA NADAN   más débil: DEVED 0.00   nadan=2.80  areca=1.42  deved=0.00  acera=3.56
+226. OSOSO SERES ORERO SERES OSOSO   más débil: OSOSO 0.00   ososo=0.00  seres=4.61  orero=1.10
+227. OSOSO SOROS ORERO SOROS OSOSO   más débil: OSOSO 0.00   ososo=0.00  soros=3.04  orero=1.10
+228. RADAR ABACA DATAD ACABA RADAR   más débil: DATAD 0.00   radar=3.82  abaca=1.56  datad=0.00  acaba=4.85
+229. RADAR ABACA DAÑAD ACABA RADAR   más débil: DAÑAD 0.00   radar=3.82  abaca=1.56  dañad=0.00  acaba=4.85
+230. RADAR ACABA DATAD ABACA RADAR   más débil: DATAD 0.00   radar=3.82  acaba=4.85  datad=0.00  abaca=1.56
+231. RADAR ACABA DAÑAD ABACA RADAR   más débil: DAÑAD 0.00   radar=3.82  acaba=4.85  dañad=0.00  abaca=1.56
+232. RADAR ALELA DEBED ALELA RADAR   más débil: ALELA 0.00   radar=3.82  alela=0.00  debed=0.00
+233. RADAR ALELA DEVED ALELA RADAR   más débil: ALELA 0.00   radar=3.82  alela=0.00  deved=0.00
+234. RADAR ALETA DEBED ATELA RADAR   más débil: ATELA 0.00   radar=3.82  aleta=3.47  debed=0.00  atela=0.00
+235. RADAR ALETA DEVED ATELA RADAR   más débil: ATELA 0.00   radar=3.82  aleta=3.47  deved=0.00  atela=0.00
+236. RADAR ANANA DATAD ANANA RADAR   más débil: DATAD 0.00   radar=3.82  anana=2.32  datad=0.00
+237. RADAR ANANA DAÑAD ANANA RADAR   más débil: DAÑAD 0.00   radar=3.82  anana=2.32  dañad=0.00
+238. RADAR ARAZA DATAD AZARA RADAR   más débil: DATAD 0.00   radar=3.82  araza=1.39  datad=0.00  azara=2.53
+239. RADAR ARAZA DAÑAD AZARA RADAR   más débil: DAÑAD 0.00   radar=3.82  araza=1.39  dañad=0.00  azara=2.53
+240. RADAR ATELA DEBED ALETA RADAR   más débil: ATELA 0.00   radar=3.82  atela=0.00  debed=0.00  aleta=3.47
+241. RADAR ATELA DEVED ALETA RADAR   más débil: ATELA 0.00   radar=3.82  atela=0.00  deved=0.00  aleta=3.47
+242. RADAR AZARA DATAD ARAZA RADAR   más débil: DATAD 0.00   radar=3.82  azara=2.53  datad=0.00  araza=1.39
+243. RADAR AZARA DAÑAD ARAZA RADAR   más débil: DAÑAD 0.00   radar=3.82  azara=2.53  dañad=0.00  araza=1.39
+244. RASAR ABACA SACAS ACABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaca=1.56  sacas=3.86  acaba=4.85
+245. RASAR ABACA SAGAS ACABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaca=1.56  sagas=3.03  acaba=4.85
+246. RASAR ABACA SAJAS ACABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaca=1.56  sajas=0.00  acaba=4.85
+247. RASAR ABACA SALAS ACABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaca=1.56  salas=4.30  acaba=4.85
+248. RASAR ABACA SANAS ACABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaca=1.56  sanas=3.42  acaba=4.85
+249. RASAR ABACA SAPAS ACABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaca=1.56  sapas=1.12  acaba=4.85
+250. RASAR ABACA SAYAS ACABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaca=1.56  sayas=2.20  acaba=4.85
+251. RASAR ABACA SAÑAS ACABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaca=1.56  sañas=0.00  acaba=4.85
+252. RASAR ABOBA SOLOS ABOBA RASAR   más débil: ABOBA 0.00   rasar=0.00  aboba=0.00  solos=4.43
+253. RASAR ABOBA SOMOS ABOBA RASAR   más débil: ABOBA 0.00   rasar=0.00  aboba=0.00  somos=5.38
+254. RASAR ABOBA SOROS ABOBA RASAR   más débil: ABOBA 0.00   rasar=0.00  aboba=0.00  soros=3.04
+255. RASAR ABOBA SOSOS ABOBA RASAR   más débil: ABOBA 0.00   rasar=0.00  aboba=0.00  sosos=2.27
+256. RASAR ABOBA SOTOS ABOBA RASAR   más débil: ABOBA 0.00   rasar=0.00  aboba=0.00  sotos=2.25
+257. RASAR ACABA SACAS ABACA RASAR   más débil: RASAR 0.00   rasar=0.00  acaba=4.85  sacas=3.86  abaca=1.56
+258. RASAR ACABA SAGAS ABACA RASAR   más débil: RASAR 0.00   rasar=0.00  acaba=4.85  sagas=3.03  abaca=1.56
+259. RASAR ACABA SAJAS ABACA RASAR   más débil: RASAR 0.00   rasar=0.00  acaba=4.85  sajas=0.00  abaca=1.56
+260. RASAR ACABA SALAS ABACA RASAR   más débil: RASAR 0.00   rasar=0.00  acaba=4.85  salas=4.30  abaca=1.56
+261. RASAR ACABA SANAS ABACA RASAR   más débil: RASAR 0.00   rasar=0.00  acaba=4.85  sanas=3.42  abaca=1.56
+262. RASAR ACABA SAPAS ABACA RASAR   más débil: RASAR 0.00   rasar=0.00  acaba=4.85  sapas=1.12  abaca=1.56
+263. RASAR ACABA SAYAS ABACA RASAR   más débil: RASAR 0.00   rasar=0.00  acaba=4.85  sayas=2.20  abaca=1.56
+264. RASAR ACABA SAÑAS ABACA RASAR   más débil: RASAR 0.00   rasar=0.00  acaba=4.85  sañas=0.00  abaca=1.56
+265. RASAR ALELA SEDES ALELA RASAR   más débil: ALELA 0.00   rasar=0.00  alela=0.00  sedes=3.77
+266. RASAR ALELA SELES ALELA RASAR   más débil: ALELA 0.00   rasar=0.00  alela=0.00  seles=2.17
+267. RASAR ALELA SENES ALELA RASAR   más débil: ALELA 0.00   rasar=0.00  alela=0.00  senes=1.09
+268. RASAR ALELA SERES ALELA RASAR   más débil: ALELA 0.00   rasar=0.00  alela=0.00  seres=4.61
+269. RASAR ALELA SEXES ALELA RASAR   más débil: ALELA 0.00   rasar=0.00  alela=0.00  sexes=1.47
+270. RASAR ALELA SEÑES ALELA RASAR   más débil: ALELA 0.00   rasar=0.00  alela=0.00  señes=0.00
+271. RASAR ALETA SEDES ATELA RASAR   más débil: ATELA 0.00   rasar=0.00  aleta=3.47  sedes=3.77  atela=0.00
+272. RASAR ALETA SELES ATELA RASAR   más débil: ATELA 0.00   rasar=0.00  aleta=3.47  seles=2.17  atela=0.00
+273. RASAR ALETA SENES ATELA RASAR   más débil: ATELA 0.00   rasar=0.00  aleta=3.47  senes=1.09  atela=0.00
+274. RASAR ALETA SERES ATELA RASAR   más débil: ATELA 0.00   rasar=0.00  aleta=3.47  seres=4.61  atela=0.00
+275. RASAR ALETA SEXES ATELA RASAR   más débil: ATELA 0.00   rasar=0.00  aleta=3.47  sexes=1.47  atela=0.00
+276. RASAR ALETA SEÑES ATELA RASAR   más débil: ATELA 0.00   rasar=0.00  aleta=3.47  señes=0.00  atela=0.00
+277. RASAR ALORA SOLOS AROLA RASAR   más débil: RASAR 0.00   rasar=0.00  alora=1.44  solos=4.43  arola=1.79
+278. RASAR ALORA SOMOS AROLA RASAR   más débil: RASAR 0.00   rasar=0.00  alora=1.44  somos=5.38  arola=1.79
+279. RASAR ALORA SOROS AROLA RASAR   más débil: RASAR 0.00   rasar=0.00  alora=1.44  soros=3.04  arola=1.79
+280. RASAR ALORA SOSOS AROLA RASAR   más débil: RASAR 0.00   rasar=0.00  alora=1.44  sosos=2.27  arola=1.79
+281. RASAR ALORA SOTOS AROLA RASAR   más débil: RASAR 0.00   rasar=0.00  alora=1.44  sotos=2.25  arola=1.79
+282. RASAR ALOSA SOLOS ASOLA RASAR   más débil: RASAR 0.00   rasar=0.00  alosa=1.35  solos=4.43  asola=2.31
+283. RASAR ALOSA SOMOS ASOLA RASAR   más débil: RASAR 0.00   rasar=0.00  alosa=1.35  somos=5.38  asola=2.31
+284. RASAR ALOSA SOROS ASOLA RASAR   más débil: RASAR 0.00   rasar=0.00  alosa=1.35  soros=3.04  asola=2.31
+285. RASAR ALOSA SOSOS ASOLA RASAR   más débil: RASAR 0.00   rasar=0.00  alosa=1.35  sosos=2.27  asola=2.31
+286. RASAR ALOSA SOTOS ASOLA RASAR   más débil: RASAR 0.00   rasar=0.00  alosa=1.35  sotos=2.25  asola=2.31
+287. RASAR ANANA SACAS ANANA RASAR   más débil: RASAR 0.00   rasar=0.00  anana=2.32  sacas=3.86
+288. RASAR ANANA SAGAS ANANA RASAR   más débil: RASAR 0.00   rasar=0.00  anana=2.32  sagas=3.03
+289. RASAR ANANA SAJAS ANANA RASAR   más débil: RASAR 0.00   rasar=0.00  anana=2.32  sajas=0.00
+290. RASAR ANANA SALAS ANANA RASAR   más débil: RASAR 0.00   rasar=0.00  anana=2.32  salas=4.30
+291. RASAR ANANA SANAS ANANA RASAR   más débil: RASAR 0.00   rasar=0.00  anana=2.32  sanas=3.42
+292. RASAR ANANA SAPAS ANANA RASAR   más débil: RASAR 0.00   rasar=0.00  anana=2.32  sapas=1.12
+293. RASAR ANANA SAYAS ANANA RASAR   más débil: RASAR 0.00   rasar=0.00  anana=2.32  sayas=2.20
+294. RASAR ANANA SAÑAS ANANA RASAR   más débil: RASAR 0.00   rasar=0.00  anana=2.32  sañas=0.00
+295. RASAR ARAZA SACAS AZARA RASAR   más débil: RASAR 0.00   rasar=0.00  araza=1.39  sacas=3.86  azara=2.53
+296. RASAR ARAZA SAGAS AZARA RASAR   más débil: RASAR 0.00   rasar=0.00  araza=1.39  sagas=3.03  azara=2.53
+297. RASAR ARAZA SAJAS AZARA RASAR   más débil: RASAR 0.00   rasar=0.00  araza=1.39  sajas=0.00  azara=2.53
+298. RASAR ARAZA SALAS AZARA RASAR   más débil: RASAR 0.00   rasar=0.00  araza=1.39  salas=4.30  azara=2.53
+299. RASAR ARAZA SANAS AZARA RASAR   más débil: RASAR 0.00   rasar=0.00  araza=1.39  sanas=3.42  azara=2.53
+300. RASAR ARAZA SAPAS AZARA RASAR   más débil: RASAR 0.00   rasar=0.00  araza=1.39  sapas=1.12  azara=2.53
+301. RASAR ARAZA SAYAS AZARA RASAR   más débil: RASAR 0.00   rasar=0.00  araza=1.39  sayas=2.20  azara=2.53
+302. RASAR ARAZA SAÑAS AZARA RASAR   más débil: RASAR 0.00   rasar=0.00  araza=1.39  sañas=0.00  azara=2.53
+303. RASAR AROLA SOLOS ALORA RASAR   más débil: RASAR 0.00   rasar=0.00  arola=1.79  solos=4.43  alora=1.44
+304. RASAR AROLA SOMOS ALORA RASAR   más débil: RASAR 0.00   rasar=0.00  arola=1.79  somos=5.38  alora=1.44
+305. RASAR AROLA SOROS ALORA RASAR   más débil: RASAR 0.00   rasar=0.00  arola=1.79  soros=3.04  alora=1.44
+306. RASAR AROLA SOSOS ALORA RASAR   más débil: RASAR 0.00   rasar=0.00  arola=1.79  sosos=2.27  alora=1.44
+307. RASAR AROLA SOTOS ALORA RASAR   más débil: RASAR 0.00   rasar=0.00  arola=1.79  sotos=2.25  alora=1.44
+308. RASAR ASOLA SOLOS ALOSA RASAR   más débil: RASAR 0.00   rasar=0.00  asola=2.31  solos=4.43  alosa=1.35
+309. RASAR ASOLA SOMOS ALOSA RASAR   más débil: RASAR 0.00   rasar=0.00  asola=2.31  somos=5.38  alosa=1.35
+310. RASAR ASOLA SOROS ALOSA RASAR   más débil: RASAR 0.00   rasar=0.00  asola=2.31  soros=3.04  alosa=1.35
+311. RASAR ASOLA SOSOS ALOSA RASAR   más débil: RASAR 0.00   rasar=0.00  asola=2.31  sosos=2.27  alosa=1.35
+312. RASAR ASOLA SOTOS ALOSA RASAR   más débil: RASAR 0.00   rasar=0.00  asola=2.31  sotos=2.25  alosa=1.35
+313. RASAR ATELA SEDES ALETA RASAR   más débil: ATELA 0.00   rasar=0.00  atela=0.00  sedes=3.77  aleta=3.47
+314. RASAR ATELA SELES ALETA RASAR   más débil: ATELA 0.00   rasar=0.00  atela=0.00  seles=2.17  aleta=3.47
+315. RASAR ATELA SENES ALETA RASAR   más débil: ATELA 0.00   rasar=0.00  atela=0.00  senes=1.09  aleta=3.47
+316. RASAR ATELA SERES ALETA RASAR   más débil: ATELA 0.00   rasar=0.00  atela=0.00  seres=4.61  aleta=3.47
+317. RASAR ATELA SEXES ALETA RASAR   más débil: ATELA 0.00   rasar=0.00  atela=0.00  sexes=1.47  aleta=3.47
+318. RASAR ATELA SEÑES ALETA RASAR   más débil: ATELA 0.00   rasar=0.00  atela=0.00  señes=0.00  aleta=3.47
+319. RASAR AZARA SACAS ARAZA RASAR   más débil: RASAR 0.00   rasar=0.00  azara=2.53  sacas=3.86  araza=1.39
+320. RASAR AZARA SAGAS ARAZA RASAR   más débil: RASAR 0.00   rasar=0.00  azara=2.53  sagas=3.03  araza=1.39
+321. RASAR AZARA SAJAS ARAZA RASAR   más débil: RASAR 0.00   rasar=0.00  azara=2.53  sajas=0.00  araza=1.39
+322. RASAR AZARA SALAS ARAZA RASAR   más débil: RASAR 0.00   rasar=0.00  azara=2.53  salas=4.30  araza=1.39
+323. RASAR AZARA SANAS ARAZA RASAR   más débil: RASAR 0.00   rasar=0.00  azara=2.53  sanas=3.42  araza=1.39
+324. RASAR AZARA SAPAS ARAZA RASAR   más débil: RASAR 0.00   rasar=0.00  azara=2.53  sapas=1.12  araza=1.39
+325. RASAR AZARA SAYAS ARAZA RASAR   más débil: RASAR 0.00   rasar=0.00  azara=2.53  sayas=2.20  araza=1.39
+326. RASAR AZARA SAÑAS ARAZA RASAR   más débil: RASAR 0.00   rasar=0.00  azara=2.53  sañas=0.00  araza=1.39
+327. SACAS ABACA CAYAC ACABA SACAS   más débil: CAYAC 0.00   sacas=3.86  abaca=1.56  cayac=0.00  acaba=4.85
+328. SACAS ACABA CAYAC ABACA SACAS   más débil: CAYAC 0.00   sacas=3.86  acaba=4.85  cayac=0.00  abaca=1.56
+329. SACAS ANANA CAYAC ANANA SACAS   más débil: CAYAC 0.00   sacas=3.86  anana=2.32  cayac=0.00
+330. SACAS ARAZA CAYAC AZARA SACAS   más débil: CAYAC 0.00   sacas=3.86  araza=1.39  cayac=0.00  azara=2.53
+331. SACAS AZARA CAYAC ARAZA SACAS   más débil: CAYAC 0.00   sacas=3.86  azara=2.53  cayac=0.00  araza=1.39
+332. SOSOS OSOSO SOLOS OSOSO SOSOS   más débil: OSOSO 0.00   sosos=2.27  ososo=0.00  solos=4.43
+333. SOSOS OSOSO SOMOS OSOSO SOSOS   más débil: OSOSO 0.00   sosos=2.27  ososo=0.00  somos=5.38
+334. SOSOS OSOSO SOROS OSOSO SOSOS   más débil: OSOSO 0.00   sosos=2.27  ososo=0.00  soros=3.04
+335. SOSOS OSOSO SOTOS OSOSO SOSOS   más débil: OSOSO 0.00   sosos=2.27  ososo=0.00  sotos=2.25
+336. DADOR ATESO DEBED OSETA RODAD   más débil: ATESO 0.00   dador=2.54  ateso=0.00  debed=0.00  oseta=0.00  rodad=0.00
+337. DADOR ATESO DEVED OSETA RODAD   más débil: ATESO 0.00   dador=2.54  ateso=0.00  deved=0.00  oseta=0.00  rodad=0.00
+338. NACAS ABACA CAYAC ACABA SACAN   más débil: CAYAC 0.00   nacas=1.61  abaca=1.56  cayac=0.00  acaba=4.85  sacan=4.16
+339. NACAS ACABA CAYAC ABACA SACAN   más débil: CAYAC 0.00   nacas=1.61  acaba=4.85  cayac=0.00  abaca=1.56  sacan=4.16
+340. NACAS ANANA CAYAC ANANA SACAN   más débil: CAYAC 0.00   nacas=1.61  anana=2.32  cayac=0.00  sacan=4.16
+341. NACAS ARAZA CAYAC AZARA SACAN   más débil: CAYAC 0.00   nacas=1.61  araza=1.39  cayac=0.00  azara=2.53  sacan=4.16
+342. NACAS AZARA CAYAC ARAZA SACAN   más débil: CAYAC 0.00   nacas=1.61  azara=2.53  cayac=0.00  araza=1.39  sacan=4.16
+343. NADAN ABACA DATAD ACABA NADAN   más débil: DATAD 0.00   nadan=2.80  abaca=1.56  datad=0.00  acaba=4.85
+344. NADAN ABACA DAÑAD ACABA NADAN   más débil: DAÑAD 0.00   nadan=2.80  abaca=1.56  dañad=0.00  acaba=4.85
+345. NADAN ACABA DATAD ABACA NADAN   más débil: DATAD 0.00   nadan=2.80  acaba=4.85  datad=0.00  abaca=1.56
+346. NADAN ACABA DAÑAD ABACA NADAN   más débil: DAÑAD 0.00   nadan=2.80  acaba=4.85  dañad=0.00  abaca=1.56
+347. NADAN ALELA DEBED ALELA NADAN   más débil: ALELA 0.00   nadan=2.80  alela=0.00  debed=0.00
+348. NADAN ALELA DEVED ALELA NADAN   más débil: ALELA 0.00   nadan=2.80  alela=0.00  deved=0.00
+349. NADAN ALETA DEBED ATELA NADAN   más débil: ATELA 0.00   nadan=2.80  aleta=3.47  debed=0.00  atela=0.00
+350. NADAN ALETA DEVED ATELA NADAN   más débil: ATELA 0.00   nadan=2.80  aleta=3.47  deved=0.00  atela=0.00
+351. NADAN ANANA DATAD ANANA NADAN   más débil: DATAD 0.00   nadan=2.80  anana=2.32  datad=0.00
+352. NADAN ANANA DAÑAD ANANA NADAN   más débil: DAÑAD 0.00   nadan=2.80  anana=2.32  dañad=0.00
+353. NADAN ARAZA DATAD AZARA NADAN   más débil: DATAD 0.00   nadan=2.80  araza=1.39  datad=0.00  azara=2.53
+354. NADAN ARAZA DAÑAD AZARA NADAN   más débil: DAÑAD 0.00   nadan=2.80  araza=1.39  dañad=0.00  azara=2.53
+355. NADAN ATELA DEBED ALETA NADAN   más débil: ATELA 0.00   nadan=2.80  atela=0.00  debed=0.00  aleta=3.47
+356. NADAN ATELA DEVED ALETA NADAN   más débil: ATELA 0.00   nadan=2.80  atela=0.00  deved=0.00  aleta=3.47
+357. NADAN AZARA DATAD ARAZA NADAN   más débil: DATAD 0.00   nadan=2.80  azara=2.53  datad=0.00  araza=1.39
+358. NADAN AZARA DAÑAD ARAZA NADAN   más débil: DAÑAD 0.00   nadan=2.80  azara=2.53  dañad=0.00  araza=1.39
+359. OSOSO SEROS ORERO SORES OSOSO   más débil: OSOSO 0.00   ososo=0.00  seros=1.84  orero=1.10  sores=1.54
+360. OSOSO SORES ORERO SEROS OSOSO   más débil: OSOSO 0.00   ososo=0.00  sores=1.54  orero=1.10  seros=1.84
+361. RADAR ABAJA DATAD AJABA RADAR   más débil: DATAD 0.00   radar=3.82  abaja=1.37  datad=0.00  ajaba=1.19
+362. RADAR ABAJA DAÑAD AJABA RADAR   más débil: DAÑAD 0.00   radar=3.82  abaja=1.37  dañad=0.00  ajaba=1.19
+363. RADAR ABATA DATAD ATABA RADAR   más débil: DATAD 0.00   radar=3.82  abata=1.41  datad=0.00  ataba=2.44
+364. RADAR ABATA DAÑAD ATABA RADAR   más débil: DAÑAD 0.00   radar=3.82  abata=1.41  dañad=0.00  ataba=2.44
+365. RADAR ACATA DATAD ATACA RADAR   más débil: DATAD 0.00   radar=3.82  acata=2.70  datad=0.00  ataca=4.04
+366. RADAR ACATA DAÑAD ATACA RADAR   más débil: DAÑAD 0.00   radar=3.82  acata=2.70  dañad=0.00  ataca=4.04
+367. RADAR ACEDA DEBED ADECA RADAR   más débil: DEBED 0.00   radar=3.82  aceda=1.12  debed=0.00  adeca=1.72
+368. RADAR ACEDA DEVED ADECA RADAR   más débil: DEVED 0.00   radar=3.82  aceda=1.12  deved=0.00  adeca=1.72
+369. RADAR ADAMA DATAD AMADA RADAR   más débil: DATAD 0.00   radar=3.82  adama=2.51  datad=0.00  amada=3.88
+370. RADAR ADAMA DAÑAD AMADA RADAR   más débil: DAÑAD 0.00   radar=3.82  adama=2.51  dañad=0.00  amada=3.88
+371. RADAR ADECA DEBED ACEDA RADAR   más débil: DEBED 0.00   radar=3.82  adeca=1.72  debed=0.00  aceda=1.12
+372. RADAR ADECA DEVED ACEDA RADAR   más débil: DEVED 0.00   radar=3.82  adeca=1.72  deved=0.00  aceda=1.12
+373. RADAR AJABA DATAD ABAJA RADAR   más débil: DATAD 0.00   radar=3.82  ajaba=1.19  datad=0.00  abaja=1.37
+374. RADAR AJABA DAÑAD ABAJA RADAR   más débil: DAÑAD 0.00   radar=3.82  ajaba=1.19  dañad=0.00  abaja=1.37
+375. RADAR AJENA DEBED ANEJA RADAR   más débil: DEBED 0.00   radar=3.82  ajena=4.02  debed=0.00  aneja=2.18
+376. RADAR AJENA DEVED ANEJA RADAR   más débil: DEVED 0.00   radar=3.82  ajena=4.02  deved=0.00  aneja=2.18
+377. RADAR AMADA DATAD ADAMA RADAR   más débil: DATAD 0.00   radar=3.82  amada=3.88  datad=0.00  adama=2.51
+378. RADAR AMADA DAÑAD ADAMA RADAR   más débil: DAÑAD 0.00   radar=3.82  amada=3.88  dañad=0.00  adama=2.51
+379. RADAR ANEJA DEBED AJENA RADAR   más débil: DEBED 0.00   radar=3.82  aneja=2.18  debed=0.00  ajena=4.02
+380. RADAR ANEJA DEVED AJENA RADAR   más débil: DEVED 0.00   radar=3.82  aneja=2.18  deved=0.00  ajena=4.02
+381. RADAR ATABA DATAD ABATA RADAR   más débil: DATAD 0.00   radar=3.82  ataba=2.44  datad=0.00  abata=1.41
+382. RADAR ATABA DAÑAD ABATA RADAR   más débil: DAÑAD 0.00   radar=3.82  ataba=2.44  dañad=0.00  abata=1.41
+383. RADAR ATACA DATAD ACATA RADAR   más débil: DATAD 0.00   radar=3.82  ataca=4.04  datad=0.00  acata=2.70
+384. RADAR ATACA DAÑAD ACATA RADAR   más débil: DAÑAD 0.00   radar=3.82  ataca=4.04  dañad=0.00  acata=2.70
+385. RASAR ABAJA SACAS AJABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaja=1.37  sacas=3.86  ajaba=1.19
+386. RASAR ABAJA SAGAS AJABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaja=1.37  sagas=3.03  ajaba=1.19
+387. RASAR ABAJA SAJAS AJABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaja=1.37  sajas=0.00  ajaba=1.19
+388. RASAR ABAJA SALAS AJABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaja=1.37  salas=4.30  ajaba=1.19
+389. RASAR ABAJA SANAS AJABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaja=1.37  sanas=3.42  ajaba=1.19
+390. RASAR ABAJA SAPAS AJABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaja=1.37  sapas=1.12  ajaba=1.19
+391. RASAR ABAJA SAYAS AJABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaja=1.37  sayas=2.20  ajaba=1.19
+392. RASAR ABAJA SAÑAS AJABA RASAR   más débil: RASAR 0.00   rasar=0.00  abaja=1.37  sañas=0.00  ajaba=1.19
+393. RASAR ABATA SACAS ATABA RASAR   más débil: RASAR 0.00   rasar=0.00  abata=1.41  sacas=3.86  ataba=2.44
+394. RASAR ABATA SAGAS ATABA RASAR   más débil: RASAR 0.00   rasar=0.00  abata=1.41  sagas=3.03  ataba=2.44
+395. RASAR ABATA SAJAS ATABA RASAR   más débil: RASAR 0.00   rasar=0.00  abata=1.41  sajas=0.00  ataba=2.44
+396. RASAR ABATA SALAS ATABA RASAR   más débil: RASAR 0.00   rasar=0.00  abata=1.41  salas=4.30  ataba=2.44
+397. RASAR ABATA SANAS ATABA RASAR   más débil: RASAR 0.00   rasar=0.00  abata=1.41  sanas=3.42  ataba=2.44
+398. RASAR ABATA SAPAS ATABA RASAR   más débil: RASAR 0.00   rasar=0.00  abata=1.41  sapas=1.12  ataba=2.44
+399. RASAR ABATA SAYAS ATABA RASAR   más débil: RASAR 0.00   rasar=0.00  abata=1.41  sayas=2.20  ataba=2.44
+400. RASAR ABATA SAÑAS ATABA RASAR   más débil: RASAR 0.00   rasar=0.00  abata=1.41  sañas=0.00  ataba=2.44
+401. RASAR ACATA SACAS ATACA RASAR   más débil: RASAR 0.00   rasar=0.00  acata=2.70  sacas=3.86  ataca=4.04
+402. RASAR ACATA SAGAS ATACA RASAR   más débil: RASAR 0.00   rasar=0.00  acata=2.70  sagas=3.03  ataca=4.04
+403. RASAR ACATA SAJAS ATACA RASAR   más débil: RASAR 0.00   rasar=0.00  acata=2.70  sajas=0.00  ataca=4.04
+404. RASAR ACATA SALAS ATACA RASAR   más débil: RASAR 0.00   rasar=0.00  acata=2.70  salas=4.30  ataca=4.04
+405. RASAR ACATA SANAS ATACA RASAR   más débil: RASAR 0.00   rasar=0.00  acata=2.70  sanas=3.42  ataca=4.04
+406. RASAR ACATA SAPAS ATACA RASAR   más débil: RASAR 0.00   rasar=0.00  acata=2.70  sapas=1.12  ataca=4.04
+407. RASAR ACATA SAYAS ATACA RASAR   más débil: RASAR 0.00   rasar=0.00  acata=2.70  sayas=2.20  ataca=4.04
+408. RASAR ACATA SAÑAS ATACA RASAR   más débil: RASAR 0.00   rasar=0.00  acata=2.70  sañas=0.00  ataca=4.04
+409. RASAR ACEDA SEDES ADECA RASAR   más débil: RASAR 0.00   rasar=0.00  aceda=1.12  sedes=3.77  adeca=1.72
+410. RASAR ACEDA SELES ADECA RASAR   más débil: RASAR 0.00   rasar=0.00  aceda=1.12  seles=2.17  adeca=1.72
+411. RASAR ACEDA SENES ADECA RASAR   más débil: RASAR 0.00   rasar=0.00  aceda=1.12  senes=1.09  adeca=1.72
+412. RASAR ACEDA SERES ADECA RASAR   más débil: RASAR 0.00   rasar=0.00  aceda=1.12  seres=4.61  adeca=1.72
+413. RASAR ACEDA SEXES ADECA RASAR   más débil: RASAR 0.00   rasar=0.00  aceda=1.12  sexes=1.47  adeca=1.72
+414. RASAR ACEDA SEÑES ADECA RASAR   más débil: RASAR 0.00   rasar=0.00  aceda=1.12  señes=0.00  adeca=1.72
+415. RASAR ACOLA SOLOS ALOCA RASAR   más débil: ACOLA 0.00   rasar=0.00  acola=0.00  solos=4.43  aloca=1.61
+416. RASAR ACOLA SOMOS ALOCA RASAR   más débil: ACOLA 0.00   rasar=0.00  acola=0.00  somos=5.38  aloca=1.61
+417. RASAR ACOLA SOROS ALOCA RASAR   más débil: ACOLA 0.00   rasar=0.00  acola=0.00  soros=3.04  aloca=1.61
+418. RASAR ACOLA SOSOS ALOCA RASAR   más débil: ACOLA 0.00   rasar=0.00  acola=0.00  sosos=2.27  aloca=1.61
+419. RASAR ACOLA SOTOS ALOCA RASAR   más débil: ACOLA 0.00   rasar=0.00  acola=0.00  sotos=2.25  aloca=1.61
+420. RASAR ACOTA SOLOS ATOCA RASAR   más débil: ATOCA 0.00   rasar=0.00  acota=2.62  solos=4.43  atoca=0.00
+421. RASAR ACOTA SOMOS ATOCA RASAR   más débil: ATOCA 0.00   rasar=0.00  acota=2.62  somos=5.38  atoca=0.00
+422. RASAR ACOTA SOROS ATOCA RASAR   más débil: ATOCA 0.00   rasar=0.00  acota=2.62  soros=3.04  atoca=0.00
+423. RASAR ACOTA SOSOS ATOCA RASAR   más débil: ATOCA 0.00   rasar=0.00  acota=2.62  sosos=2.27  atoca=0.00
+424. RASAR ACOTA SOTOS ATOCA RASAR   más débil: ATOCA 0.00   rasar=0.00  acota=2.62  sotos=2.25  atoca=0.00
+425. RASAR ADAMA SACAS AMADA RASAR   más débil: RASAR 0.00   rasar=0.00  adama=2.51  sacas=3.86  amada=3.88
+426. RASAR ADAMA SAGAS AMADA RASAR   más débil: RASAR 0.00   rasar=0.00  adama=2.51  sagas=3.03  amada=3.88
+427. RASAR ADAMA SAJAS AMADA RASAR   más débil: RASAR 0.00   rasar=0.00  adama=2.51  sajas=0.00  amada=3.88
+428. RASAR ADAMA SALAS AMADA RASAR   más débil: RASAR 0.00   rasar=0.00  adama=2.51  salas=4.30  amada=3.88
+429. RASAR ADAMA SANAS AMADA RASAR   más débil: RASAR 0.00   rasar=0.00  adama=2.51  sanas=3.42  amada=3.88
+430. RASAR ADAMA SAPAS AMADA RASAR   más débil: RASAR 0.00   rasar=0.00  adama=2.51  sapas=1.12  amada=3.88
+431. RASAR ADAMA SAYAS AMADA RASAR   más débil: RASAR 0.00   rasar=0.00  adama=2.51  sayas=2.20  amada=3.88
+432. RASAR ADAMA SAÑAS AMADA RASAR   más débil: RASAR 0.00   rasar=0.00  adama=2.51  sañas=0.00  amada=3.88
+433. RASAR ADECA SEDES ACEDA RASAR   más débil: RASAR 0.00   rasar=0.00  adeca=1.72  sedes=3.77  aceda=1.12
+434. RASAR ADECA SELES ACEDA RASAR   más débil: RASAR 0.00   rasar=0.00  adeca=1.72  seles=2.17  aceda=1.12
+435. RASAR ADECA SENES ACEDA RASAR   más débil: RASAR 0.00   rasar=0.00  adeca=1.72  senes=1.09  aceda=1.12
+436. RASAR ADECA SERES ACEDA RASAR   más débil: RASAR 0.00   rasar=0.00  adeca=1.72  seres=4.61  aceda=1.12
+437. RASAR ADECA SEXES ACEDA RASAR   más débil: RASAR 0.00   rasar=0.00  adeca=1.72  sexes=1.47  aceda=1.12
+438. RASAR ADECA SEÑES ACEDA RASAR   más débil: RASAR 0.00   rasar=0.00  adeca=1.72  señes=0.00  aceda=1.12
+439. RASAR AJABA SACAS ABAJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajaba=1.19  sacas=3.86  abaja=1.37
+440. RASAR AJABA SAGAS ABAJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajaba=1.19  sagas=3.03  abaja=1.37
+441. RASAR AJABA SAJAS ABAJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajaba=1.19  sajas=0.00  abaja=1.37
+442. RASAR AJABA SALAS ABAJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajaba=1.19  salas=4.30  abaja=1.37
+443. RASAR AJABA SANAS ABAJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajaba=1.19  sanas=3.42  abaja=1.37
+444. RASAR AJABA SAPAS ABAJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajaba=1.19  sapas=1.12  abaja=1.37
+445. RASAR AJABA SAYAS ABAJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajaba=1.19  sayas=2.20  abaja=1.37
+446. RASAR AJABA SAÑAS ABAJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajaba=1.19  sañas=0.00  abaja=1.37
+447. RASAR AJENA SEDES ANEJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajena=4.02  sedes=3.77  aneja=2.18
+448. RASAR AJENA SELES ANEJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajena=4.02  seles=2.17  aneja=2.18
+449. RASAR AJENA SENES ANEJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajena=4.02  senes=1.09  aneja=2.18
+450. RASAR AJENA SERES ANEJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajena=4.02  seres=4.61  aneja=2.18
+451. RASAR AJENA SEXES ANEJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajena=4.02  sexes=1.47  aneja=2.18
+452. RASAR AJENA SEÑES ANEJA RASAR   más débil: RASAR 0.00   rasar=0.00  ajena=4.02  señes=0.00  aneja=2.18
+453. RASAR ALOCA SOLOS ACOLA RASAR   más débil: ACOLA 0.00   rasar=0.00  aloca=1.61  solos=4.43  acola=0.00
+454. RASAR ALOCA SOMOS ACOLA RASAR   más débil: ACOLA 0.00   rasar=0.00  aloca=1.61  somos=5.38  acola=0.00
+455. RASAR ALOCA SOROS ACOLA RASAR   más débil: ACOLA 0.00   rasar=0.00  aloca=1.61  soros=3.04  acola=0.00
+456. RASAR ALOCA SOSOS ACOLA RASAR   más débil: ACOLA 0.00   rasar=0.00  aloca=1.61  sosos=2.27  acola=0.00
+457. RASAR ALOCA SOTOS ACOLA RASAR   más débil: ACOLA 0.00   rasar=0.00  aloca=1.61  sotos=2.25  acola=0.00
+458. RASAR AMADA SACAS ADAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amada=3.88  sacas=3.86  adama=2.51
+459. RASAR AMADA SAGAS ADAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amada=3.88  sagas=3.03  adama=2.51
+460. RASAR AMADA SAJAS ADAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amada=3.88  sajas=0.00  adama=2.51
+461. RASAR AMADA SALAS ADAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amada=3.88  salas=4.30  adama=2.51
+462. RASAR AMADA SANAS ADAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amada=3.88  sanas=3.42  adama=2.51
+463. RASAR AMADA SAPAS ADAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amada=3.88  sapas=1.12  adama=2.51
+464. RASAR AMADA SAYAS ADAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amada=3.88  sayas=2.20  adama=2.51
+465. RASAR AMADA SAÑAS ADAMA RASAR   más débil: RASAR 0.00   rasar=0.00  amada=3.88  sañas=0.00  adama=2.51
+466. RASAR ANEJA SEDES AJENA RASAR   más débil: RASAR 0.00   rasar=0.00  aneja=2.18  sedes=3.77  ajena=4.02
+467. RASAR ANEJA SELES AJENA RASAR   más débil: RASAR 0.00   rasar=0.00  aneja=2.18  seles=2.17  ajena=4.02
+468. RASAR ANEJA SENES AJENA RASAR   más débil: RASAR 0.00   rasar=0.00  aneja=2.18  senes=1.09  ajena=4.02
+469. RASAR ANEJA SERES AJENA RASAR   más débil: RASAR 0.00   rasar=0.00  aneja=2.18  seres=4.61  ajena=4.02
+470. RASAR ANEJA SEXES AJENA RASAR   más débil: RASAR 0.00   rasar=0.00  aneja=2.18  sexes=1.47  ajena=4.02
+471. RASAR ANEJA SEÑES AJENA RASAR   más débil: RASAR 0.00   rasar=0.00  aneja=2.18  señes=0.00  ajena=4.02
+472. RASAR ANOTA SOLOS ATONA RASAR   más débil: RASAR 0.00   rasar=0.00  anota=3.67  solos=4.43  atona=1.92
+473. RASAR ANOTA SOMOS ATONA RASAR   más débil: RASAR 0.00   rasar=0.00  anota=3.67  somos=5.38  atona=1.92
+474. RASAR ANOTA SOROS ATONA RASAR   más débil: RASAR 0.00   rasar=0.00  anota=3.67  soros=3.04  atona=1.92
+475. RASAR ANOTA SOSOS ATONA RASAR   más débil: RASAR 0.00   rasar=0.00  anota=3.67  sosos=2.27  atona=1.92
+476. RASAR ANOTA SOTOS ATONA RASAR   más débil: RASAR 0.00   rasar=0.00  anota=3.67  sotos=2.25  atona=1.92
+477. RASAR ATABA SACAS ABATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataba=2.44  sacas=3.86  abata=1.41
+478. RASAR ATABA SAGAS ABATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataba=2.44  sagas=3.03  abata=1.41
+479. RASAR ATABA SAJAS ABATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataba=2.44  sajas=0.00  abata=1.41
+480. RASAR ATABA SALAS ABATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataba=2.44  salas=4.30  abata=1.41
+481. RASAR ATABA SANAS ABATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataba=2.44  sanas=3.42  abata=1.41
+482. RASAR ATABA SAPAS ABATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataba=2.44  sapas=1.12  abata=1.41
+483. RASAR ATABA SAYAS ABATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataba=2.44  sayas=2.20  abata=1.41
+484. RASAR ATABA SAÑAS ABATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataba=2.44  sañas=0.00  abata=1.41
+485. RASAR ATACA SACAS ACATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataca=4.04  sacas=3.86  acata=2.70
+486. RASAR ATACA SAGAS ACATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataca=4.04  sagas=3.03  acata=2.70
+487. RASAR ATACA SAJAS ACATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataca=4.04  sajas=0.00  acata=2.70
+488. RASAR ATACA SALAS ACATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataca=4.04  salas=4.30  acata=2.70
+489. RASAR ATACA SANAS ACATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataca=4.04  sanas=3.42  acata=2.70
+490. RASAR ATACA SAPAS ACATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataca=4.04  sapas=1.12  acata=2.70
+491. RASAR ATACA SAYAS ACATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataca=4.04  sayas=2.20  acata=2.70
+492. RASAR ATACA SAÑAS ACATA RASAR   más débil: RASAR 0.00   rasar=0.00  ataca=4.04  sañas=0.00  acata=2.70
+493. RASAR ATOCA SOLOS ACOTA RASAR   más débil: ATOCA 0.00   rasar=0.00  atoca=0.00  solos=4.43  acota=2.62
+494. RASAR ATOCA SOMOS ACOTA RASAR   más débil: ATOCA 0.00   rasar=0.00  atoca=0.00  somos=5.38  acota=2.62
+495. RASAR ATOCA SOROS ACOTA RASAR   más débil: ATOCA 0.00   rasar=0.00  atoca=0.00  soros=3.04  acota=2.62
+496. RASAR ATOCA SOSOS ACOTA RASAR   más débil: ATOCA 0.00   rasar=0.00  atoca=0.00  sosos=2.27  acota=2.62
+497. RASAR ATOCA SOTOS ACOTA RASAR   más débil: ATOCA 0.00   rasar=0.00  atoca=0.00  sotos=2.25  acota=2.62
+498. RASAR ATONA SOLOS ANOTA RASAR   más débil: RASAR 0.00   rasar=0.00  atona=1.92  solos=4.43  anota=3.67
+499. RASAR ATONA SOMOS ANOTA RASAR   más débil: RASAR 0.00   rasar=0.00  atona=1.92  somos=5.38  anota=3.67
+500. RASAR ATONA SOROS ANOTA RASAR   más débil: RASAR 0.00   rasar=0.00  atona=1.92  soros=3.04  anota=3.67
+501. RASAR ATONA SOSOS ANOTA RASAR   más débil: RASAR 0.00   rasar=0.00  atona=1.92  sosos=2.27  anota=3.67
+502. RASAR ATONA SOTOS ANOTA RASAR   más débil: RASAR 0.00   rasar=0.00  atona=1.92  sotos=2.25  anota=3.67
+503. SACAS ABAJA CAYAC AJABA SACAS   más débil: CAYAC 0.00   sacas=3.86  abaja=1.37  cayac=0.00  ajaba=1.19
+504. SACAS ABATA CAYAC ATABA SACAS   más débil: CAYAC 0.00   sacas=3.86  abata=1.41  cayac=0.00  ataba=2.44
+505. SACAS ACATA CAYAC ATACA SACAS   más débil: CAYAC 0.00   sacas=3.86  acata=2.70  cayac=0.00  ataca=4.04
+506. SACAS ADAMA CAYAC AMADA SACAS   más débil: CAYAC 0.00   sacas=3.86  adama=2.51  cayac=0.00  amada=3.88
+507. SACAS AJABA CAYAC ABAJA SACAS   más débil: CAYAC 0.00   sacas=3.86  ajaba=1.19  cayac=0.00  abaja=1.37
+508. SACAS AMADA CAYAC ADAMA SACAS   más débil: CAYAC 0.00   sacas=3.86  amada=3.88  cayac=0.00  adama=2.51
+509. SACAS ATABA CAYAC ABATA SACAS   más débil: CAYAC 0.00   sacas=3.86  ataba=2.44  cayac=0.00  abata=1.41
+510. SACAS ATACA CAYAC ACATA SACAS   más débil: CAYAC 0.00   sacas=3.86  ataca=4.04  cayac=0.00  acata=2.70
+511. SOSOS ORERO SEÑES ORERO SOSOS   más débil: SEÑES 0.00   sosos=2.27  orero=1.10  señes=0.00
+512. DADOR ABATO DATAD OTABA RODAD   más débil: ABATO 0.00   dador=2.54  abato=0.00  datad=0.00  otaba=0.00  rodad=0.00
+513. DADOR ABATO DAÑAD OTABA RODAD   más débil: ABATO 0.00   dador=2.54  abato=0.00  dañad=0.00  otaba=0.00  rodad=0.00
+514. LASER AGORE SOLOS EROGA RESAL   más débil: AGORE 0.00   laser=3.80  agore=0.00  solos=4.43  eroga=1.57  resal=1.02
+515. LASER AGORE SOMOS EROGA RESAL   más débil: AGORE 0.00   laser=3.80  agore=0.00  somos=5.38  eroga=1.57  resal=1.02
+516. LASER AGORE SOROS EROGA RESAL   más débil: AGORE 0.00   laser=3.80  agore=0.00  soros=3.04  eroga=1.57  resal=1.02
+517. LASER AGORE SOSOS EROGA RESAL   más débil: AGORE 0.00   laser=3.80  agore=0.00  sosos=2.27  eroga=1.57  resal=1.02
+518. LASER AGORE SOTOS EROGA RESAL   más débil: AGORE 0.00   laser=3.80  agore=0.00  sotos=2.25  eroga=1.57  resal=1.02
+519. NACAS ABAJA CAYAC AJABA SACAN   más débil: CAYAC 0.00   nacas=1.61  abaja=1.37  cayac=0.00  ajaba=1.19  sacan=4.16
+520. NACAS ABATA CAYAC ATABA SACAN   más débil: CAYAC 0.00   nacas=1.61  abata=1.41  cayac=0.00  ataba=2.44  sacan=4.16
+521. NACAS ACATA CAYAC ATACA SACAN   más débil: CAYAC 0.00   nacas=1.61  acata=2.70  cayac=0.00  ataca=4.04  sacan=4.16
+522. NACAS ADAMA CAYAC AMADA SACAN   más débil: CAYAC 0.00   nacas=1.61  adama=2.51  cayac=0.00  amada=3.88  sacan=4.16
+523. NACAS AJABA CAYAC ABAJA SACAN   más débil: CAYAC 0.00   nacas=1.61  ajaba=1.19  cayac=0.00  abaja=1.37  sacan=4.16
+524. NACAS AMADA CAYAC ADAMA SACAN   más débil: CAYAC 0.00   nacas=1.61  amada=3.88  cayac=0.00  adama=2.51  sacan=4.16
+525. NACAS ATABA CAYAC ABATA SACAN   más débil: CAYAC 0.00   nacas=1.61  ataba=2.44  cayac=0.00  abata=1.41  sacan=4.16
+526. NACAS ATACA CAYAC ACATA SACAN   más débil: CAYAC 0.00   nacas=1.61  ataca=4.04  cayac=0.00  acata=2.70  sacan=4.16
+527. NADAN ABAJA DATAD AJABA NADAN   más débil: DATAD 0.00   nadan=2.80  abaja=1.37  datad=0.00  ajaba=1.19
+528. NADAN ABAJA DAÑAD AJABA NADAN   más débil: DAÑAD 0.00   nadan=2.80  abaja=1.37  dañad=0.00  ajaba=1.19
+529. NADAN ABATA DATAD ATABA NADAN   más débil: DATAD 0.00   nadan=2.80  abata=1.41  datad=0.00  ataba=2.44
+530. NADAN ABATA DAÑAD ATABA NADAN   más débil: DAÑAD 0.00   nadan=2.80  abata=1.41  dañad=0.00  ataba=2.44
+531. NADAN ACATA DATAD ATACA NADAN   más débil: DATAD 0.00   nadan=2.80  acata=2.70  datad=0.00  ataca=4.04
+532. NADAN ACATA DAÑAD ATACA NADAN   más débil: DAÑAD 0.00   nadan=2.80  acata=2.70  dañad=0.00  ataca=4.04
+533. NADAN ACEDA DEBED ADECA NADAN   más débil: DEBED 0.00   nadan=2.80  aceda=1.12  debed=0.00  adeca=1.72
+534. NADAN ACEDA DEVED ADECA NADAN   más débil: DEVED 0.00   nadan=2.80  aceda=1.12  deved=0.00  adeca=1.72
+535. NADAN ADAMA DATAD AMADA NADAN   más débil: DATAD 0.00   nadan=2.80  adama=2.51  datad=0.00  amada=3.88
+536. NADAN ADAMA DAÑAD AMADA NADAN   más débil: DAÑAD 0.00   nadan=2.80  adama=2.51  dañad=0.00  amada=3.88
+537. NADAN ADECA DEBED ACEDA NADAN   más débil: DEBED 0.00   nadan=2.80  adeca=1.72  debed=0.00  aceda=1.12
+538. NADAN ADECA DEVED ACEDA NADAN   más débil: DEVED 0.00   nadan=2.80  adeca=1.72  deved=0.00  aceda=1.12
+539. NADAN AJABA DATAD ABAJA NADAN   más débil: DATAD 0.00   nadan=2.80  ajaba=1.19  datad=0.00  abaja=1.37
+540. NADAN AJABA DAÑAD ABAJA NADAN   más débil: DAÑAD 0.00   nadan=2.80  ajaba=1.19  dañad=0.00  abaja=1.37
+541. NADAN AJENA DEBED ANEJA NADAN   más débil: DEBED 0.00   nadan=2.80  ajena=4.02  debed=0.00  aneja=2.18
+542. NADAN AJENA DEVED ANEJA NADAN   más débil: DEVED 0.00   nadan=2.80  ajena=4.02  deved=0.00  aneja=2.18
+543. NADAN AMADA DATAD ADAMA NADAN   más débil: DATAD 0.00   nadan=2.80  amada=3.88  datad=0.00  adama=2.51
+544. NADAN AMADA DAÑAD ADAMA NADAN   más débil: DAÑAD 0.00   nadan=2.80  amada=3.88  dañad=0.00  adama=2.51
+545. NADAN ANEJA DEBED AJENA NADAN   más débil: DEBED 0.00   nadan=2.80  aneja=2.18  debed=0.00  ajena=4.02
+546. NADAN ANEJA DEVED AJENA NADAN   más débil: DEVED 0.00   nadan=2.80  aneja=2.18  deved=0.00  ajena=4.02
+547. NADAN ATABA DATAD ABATA NADAN   más débil: DATAD 0.00   nadan=2.80  ataba=2.44  datad=0.00  abata=1.41
+548. NADAN ATABA DAÑAD ABATA NADAN   más débil: DAÑAD 0.00   nadan=2.80  ataba=2.44  dañad=0.00  abata=1.41
+549. NADAN ATACA DATAD ACATA NADAN   más débil: DATAD 0.00   nadan=2.80  ataca=4.04  datad=0.00  acata=2.70
+550. NADAN ATACA DAÑAD ACATA NADAN   más débil: DAÑAD 0.00   nadan=2.80  ataca=4.04  dañad=0.00  acata=2.70
+551. SACOS ABATO CAYAC OTABA SOCAS   más débil: ABATO 0.00   sacos=3.50  abato=0.00  cayac=0.00  otaba=0.00  socas=1.85
+552. SADOS ATESO DEBED OSETA SODAS   más débil: ATESO 0.00   sados=1.36  ateso=0.00  debed=0.00  oseta=0.00  sodas=2.44
+553. SADOS ATESO DEVED OSETA SODAS   más débil: ATESO 0.00   sados=1.36  ateso=0.00  deved=0.00  oseta=0.00  sodas=2.44
+554. SAYOS ABATO YATAY OTABA SOYAS   más débil: ABATO 0.00   sayos=1.48  abato=0.00  yatay=1.94  otaba=0.00  soyas=0.00
+555. DANOS ABATO NADAN OTABA SONAD   más débil: ABATO 0.00   danos=3.28  abato=0.00  nadan=2.80  otaba=0.00  sonad=0.00
+556. SADOS ABATO DATAD OTABA SODAS   más débil: ABATO 0.00   sados=1.36  abato=0.00  datad=0.00  otaba=0.00  sodas=2.44
+557. SADOS ABATO DAÑAD OTABA SODAS   más débil: ABATO 0.00   sados=1.36  abato=0.00  dañad=0.00  otaba=0.00  sodas=2.44
+558. SANOS ABATO NADAN OTABA SONAS   más débil: ABATO 0.00   sanos=3.68  abato=0.00  nadan=2.80  otaba=0.00  sonas=0.00
