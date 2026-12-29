@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#0b1e3a"/>
+  <defs>
+    <g id="brazo" fill="none" stroke="#eaf6ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="200" y1="180" x2="200" y2="42"/>
+      <line x1="200" y1="140" x2="172" y2="118"/>
+      <line x1="200" y1="140" x2="228" y2="118"/>
+      <line x1="186" y1="129" x2="178" y2="138"/>
+      <line x1="214" y1="129" x2="222" y2="138"/>
+      <line x1="200" y1="105" x2="180" y2="90"/>
+      <line x1="200" y1="105" x2="220" y2="90"/>
+      <line x1="200" y1="75" x2="190" y2="66"/>
+      <line x1="200" y1="75" x2="210" y2="66"/>
+      <circle cx="200" cy="40" r="4" fill="#eaf6ff" stroke="none"/>
+    </g>
+  </defs>
+  <polygon points="200,178 217.2,186.3 221.5,204.9 209.6,219.8 190.4,219.8 178.5,204.9 182.8,186.3"
+           fill="none" stroke="#eaf6ff" stroke-width="3" stroke-linejoin="round"/>
+  <use href="#brazo"/>
+  <use href="#brazo" transform="rotate(51.43 200 200)"/>
+  <use href="#brazo" transform="rotate(102.86 200 200)"/>
+  <use href="#brazo" transform="rotate(154.29 200 200)"/>
+  <use href="#brazo" transform="rotate(205.71 200 200)"/>
+  <use href="#brazo" transform="rotate(257.14 200 200)"/>
+  <use href="#brazo" transform="rotate(308.57 200 200)"/>
+  <circle cx="200" cy="200" r="3" fill="#eaf6ff"/>
+</svg>

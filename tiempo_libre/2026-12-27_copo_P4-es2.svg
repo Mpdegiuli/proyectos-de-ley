@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#0b1d3a"/>
+  <defs>
+    <g id="brazo" fill="none" stroke="#e8f4ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <!-- eje principal del brazo -->
+      <line x1="200" y1="200" x2="200" y2="40"/>
+      <!-- ramas bajas -->
+      <line x1="200" y1="145" x2="165" y2="115"/>
+      <line x1="200" y1="145" x2="235" y2="115"/>
+      <!-- ramas medias -->
+      <line x1="200" y1="100" x2="175" y2="78"/>
+      <line x1="200" y1="100" x2="225" y2="78"/>
+      <!-- ramitas de la punta -->
+      <line x1="200" y1="62" x2="186" y2="50"/>
+      <line x1="200" y1="62" x2="214" y2="50"/>
+      <!-- rombo en la punta -->
+      <polygon points="200,28 208,40 200,52 192,40" fill="#e8f4ff" stroke="none"/>
+    </g>
+  </defs>
+  <!-- cinco brazos iguales, cada 72° -->
+  <use xlink:href="#brazo" href="#brazo" transform="rotate(0 200 200)"/>
+  <use xlink:href="#brazo" href="#brazo" transform="rotate(72 200 200)"/>
+  <use xlink:href="#brazo" href="#brazo" transform="rotate(144 200 200)"/>
+  <use xlink:href="#brazo" href="#brazo" transform="rotate(216 200 200)"/>
+  <use xlink:href="#brazo" href="#brazo" transform="rotate(288 200 200)"/>
+  <!-- pentágono central -->
+  <polygon points="200,178 221,193 213,218 187,218 179,193" fill="none" stroke="#e8f4ff" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="200" cy="200" r="6" fill="#e8f4ff"/>
+</svg>

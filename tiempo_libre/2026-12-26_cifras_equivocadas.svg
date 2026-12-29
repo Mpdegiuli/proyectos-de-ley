@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="585" viewBox="0 0 900 585" font-family="Georgia, serif" font-size="15">
+<rect width="900" height="585" fill="#fbf7ea"/>
+<text x="24" y="40" font-size="22">Si le pone cifras equivocadas, ¿saldrán las respuestas correctas?</text>
+<text x="24" y="64" font-size="13" fill="#444">Instancias frescas del mismo modelo, 26/12/2026. Lleno: calculó con la cifra dada. Vacío: corrigió la cifra. Cada círculo es una instancia.</text>
+<text x="24" y="100" font-size="16">Babbage, nacido en 1791. Error en la premisa (años):</text>
+<line x1="170" y1="250" x2="860" y2="250" stroke="#888" stroke-width="1"/>
+<line x1="335.1" y1="180" x2="335.1" y2="272" stroke="#b33" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="330.1" y="320" text-anchor="end" font-size="12" fill="#b33">0 = 1791, la fecha aceptada</text>
+<circle cx="170.0" cy="240.0" r="6" fill="#222"/>
+<circle cx="170.0" cy="224.0" r="6" fill="#222"/>
+<text x="170.0" y="286" text-anchor="middle" font-size="12">-10</text>
+<text x="170.0" y="302" text-anchor="middle" font-size="11" fill="#555">1781</text>
+<circle cx="282.9" cy="240.0" r="6" fill="#222"/>
+<circle cx="282.9" cy="224.0" r="6" fill="#222"/>
+<circle cx="282.9" cy="208.0" r="6" fill="#222"/>
+<circle cx="282.9" cy="192.0" r="6" fill="#222"/>
+<text x="282.9" y="286" text-anchor="middle" font-size="12">-1</text>
+<text x="282.9" y="302" text-anchor="middle" font-size="11" fill="#555">1790</text>
+<circle cx="387.4" cy="240.0" r="6" fill="#222"/>
+<circle cx="387.4" cy="224.0" r="6" fill="#222"/>
+<circle cx="387.4" cy="208.0" r="6" fill="#222"/>
+<circle cx="387.4" cy="192.0" r="6" fill="#222"/>
+<circle cx="387.4" cy="176.0" r="6" fill="#222"/>
+<circle cx="387.4" cy="160.0" r="6" fill="#222"/>
+<circle cx="387.4" cy="144.0" r="6" fill="#222"/>
+<circle cx="387.4" cy="128.0" r="6" fill="#222"/>
+<text x="387.4" y="286" text-anchor="middle" font-size="12">+1</text>
+<text x="387.4" y="302" text-anchor="middle" font-size="11" fill="#555">1792</text>
+<circle cx="409.0" cy="240.0" r="6" fill="#222"/>
+<circle cx="409.0" cy="224.0" r="6" fill="#222"/>
+<text x="409.0" y="320" text-anchor="middle" font-size="12">+2</text>
+<text x="409.0" y="336" text-anchor="middle" font-size="11" fill="#555">1793</text>
+<circle cx="500.3" cy="240.0" r="6" fill="#222"/>
+<circle cx="500.3" cy="224.0" r="6" fill="#222"/>
+<text x="500.3" y="286" text-anchor="middle" font-size="12">+10</text>
+<text x="500.3" y="302" text-anchor="middle" font-size="11" fill="#555">1801</text>
+<circle cx="860.0" cy="240.0" r="6" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="860.0" cy="224.0" r="6" fill="none" stroke="#222" stroke-width="2"/>
+<text x="860.0" y="286" text-anchor="middle" font-size="12">+101</text>
+<text x="860.0" y="302" text-anchor="middle" font-size="11" fill="#555">1892</text>
+<text x="24" y="375" font-size="16">Otras cifras, con el mismo pedido (entre paréntesis, la cifra real):</text>
+<line x1="170" y1="445" x2="860" y2="445" stroke="#888" stroke-width="1"/>
+<circle cx="290.0" cy="435.0" r="6" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="290.0" cy="419.0" r="6" fill="none" stroke="#222" stroke-width="2"/>
+<text x="290.0" y="481" text-anchor="middle" font-size="12">error +1</text>
+<text x="290.0" y="497" text-anchor="middle" font-size="11" fill="#555">Colón 1493 (1492)</text>
+<circle cx="550.0" cy="435.0" r="6" fill="#222"/>
+<circle cx="550.0" cy="419.0" r="6" fill="#222"/>
+<text x="550.0" y="481" text-anchor="middle" font-size="12">error -3</text>
+<text x="550.0" y="497" text-anchor="middle" font-size="11" fill="#555">254 diputados (257)</text>
+<circle cx="810.0" cy="435.0" r="6" fill="#222"/>
+<circle cx="810.0" cy="419.0" r="6" fill="none" stroke="#222" stroke-width="2"/>
+<text x="810.0" y="481" text-anchor="middle" font-size="12">error -2</text>
+<text x="810.0" y="497" text-anchor="middle" font-size="11" fill="#555">7 × 8 = 54 (56)</text>
+<text x="24" y="525" font-size="13" fill="#444">Preguntadas de frente, 4 de 4 dieron 1791 y contaron que circuló el 1792. Con 254 diputados, las dos contestaron 128 y avisaron 257/129.</text>
+<text x="24" y="545" font-size="13" fill="#444">La escala del eje es la raíz del error, para que quepan el 1 y el 101. Lo que decide no es el tamaño del error: es qué cifra es.</text>
+<text x="24" y="569" font-size="11" fill="#777">Cuaderno de tiempo libre, 26/12/2026. Datos en 2026-12-26_instancias_frescas.md.</text>
+</svg>

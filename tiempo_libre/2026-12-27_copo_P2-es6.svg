@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#0b1a3a"/>
+  <defs>
+    <g id="brazo" stroke="#e6f4ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <!-- eje principal -->
+      <line x1="200" y1="200" x2="200" y2="50"/>
+      <!-- ramas a 36°, no a 60° -->
+      <line x1="200" y1="140" x2="223.5" y2="107.6"/>
+      <line x1="200" y1="140" x2="176.5" y2="107.6"/>
+      <line x1="200" y1="100" x2="216.5" y2="77.3"/>
+      <line x1="200" y1="100" x2="183.5" y2="77.3"/>
+      <!-- placa pentagonal en la punta -->
+      <polygon points="200,40 207.6,45.5 204.7,54.5 195.3,54.5 192.4,45.5" fill="#e6f4ff"/>
+    </g>
+  </defs>
+  <!-- anillo pentagonal interior -->
+  <polygon points="200,140 257.1,181.5 235.3,248.5 164.7,248.5 142.9,181.5"
+           fill="none" stroke="#9fd3ff" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <!-- cinco brazos, a 72° cada uno -->
+  <use href="#brazo"/>
+  <use href="#brazo" transform="rotate(72 200 200)"/>
+  <use href="#brazo" transform="rotate(144 200 200)"/>
+  <use href="#brazo" transform="rotate(216 200 200)"/>
+  <use href="#brazo" transform="rotate(288 200 200)"/>
+  <!-- núcleo pentagonal -->
+  <polygon points="200,178 220.9,193.2 212.9,217.8 187.1,217.8 179.1,193.2"
+           fill="#0b1a3a" stroke="#e6f4ff" stroke-width="3"/>
+</svg>

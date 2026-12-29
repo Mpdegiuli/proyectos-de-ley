@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>Copo de siete brazos</title>
+  <rect width="400" height="400" fill="#0b1d3a"/>
+  <circle cx="200" cy="200" r="185" fill="none" stroke="#1e3a6e" stroke-width="1" stroke-dasharray="3 6"/>
+  <defs>
+    <g id="brazo" stroke="#e8f4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <line x1="200" y1="200" x2="200" y2="35"/>
+      <line x1="200" y1="150" x2="171.9" y2="127.6"/>
+      <line x1="200" y1="150" x2="228.1" y2="127.6"/>
+      <line x1="171.9" y1="127.6" x2="171.9" y2="115" stroke-width="2.5"/>
+      <line x1="228.1" y1="127.6" x2="228.1" y2="115" stroke-width="2.5"/>
+      <line x1="200" y1="110" x2="176.5" y2="91.3" stroke-width="3"/>
+      <line x1="200" y1="110" x2="223.5" y2="91.3" stroke-width="3"/>
+      <line x1="176.5" y1="91.3" x2="176.5" y2="81" stroke-width="2"/>
+      <line x1="223.5" y1="91.3" x2="223.5" y2="81" stroke-width="2"/>
+      <line x1="200" y1="75" x2="184.4" y2="62.5" stroke-width="2.5"/>
+      <line x1="200" y1="75" x2="215.6" y2="62.5" stroke-width="2.5"/>
+      <polygon points="200,25 207.8,28.8 209.7,37.2 204.3,44 195.7,44 190.3,37.2 192.2,28.8" fill="#0b1d3a" stroke-width="2.5"/>
+    </g>
+  </defs>
+  <use href="#brazo"/>
+  <use href="#brazo" transform="rotate(51.4286 200 200)"/>
+  <use href="#brazo" transform="rotate(102.8571 200 200)"/>
+  <use href="#brazo" transform="rotate(154.2857 200 200)"/>
+  <use href="#brazo" transform="rotate(205.7143 200 200)"/>
+  <use href="#brazo" transform="rotate(257.1429 200 200)"/>
+  <use href="#brazo" transform="rotate(308.5714 200 200)"/>
+  <polygon points="200,178 217.2,186.3 221.4,204.9 209.5,219.8 190.5,219.8 178.6,204.9 182.8,186.3" fill="#0b1d3a" stroke="#e8f4ff" stroke-width="3" stroke-linejoin="round"/>
+</svg>

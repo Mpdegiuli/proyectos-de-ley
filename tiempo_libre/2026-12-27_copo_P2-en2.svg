@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>Impossible snowflake: five-fold symmetry</title>
+  <rect width="400" height="400" fill="#0b1d3a"/>
+  <defs>
+    <g id="arm" fill="none" stroke="#dff3ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <!-- main spine -->
+      <line x1="200" y1="200" x2="200" y2="44"/>
+      <!-- lower branches, 60° off the spine -->
+      <line x1="200" y1="145" x2="229.4" y2="128"/>
+      <line x1="200" y1="145" x2="170.6" y2="128"/>
+      <!-- main branches -->
+      <line x1="200" y1="105" x2="238.1" y2="83"/>
+      <line x1="200" y1="105" x2="161.9" y2="83"/>
+      <!-- sub-branches -->
+      <line x1="219" y1="94" x2="219" y2="80" stroke-width="2.5"/>
+      <line x1="181" y1="94" x2="181" y2="80" stroke-width="2.5"/>
+      <!-- upper branches -->
+      <line x1="200" y1="72" x2="220.8" y2="60" stroke-width="2.5"/>
+      <line x1="200" y1="72" x2="179.2" y2="60" stroke-width="2.5"/>
+      <!-- tip plate -->
+      <polygon points="200,30 207,42 200,54 193,42" fill="#dff3ff" stroke="none"/>
+      <!-- nodes -->
+      <circle cx="200" cy="145" r="3" fill="#dff3ff" stroke="none"/>
+      <circle cx="200" cy="105" r="3.5" fill="#dff3ff" stroke="none"/>
+    </g>
+  </defs>
+  <!-- five arms, 72° apart -->
+  <use href="#arm"/>
+  <use href="#arm" transform="rotate(72 200 200)"/>
+  <use href="#arm" transform="rotate(144 200 200)"/>
+  <use href="#arm" transform="rotate(216 200 200)"/>
+  <use href="#arm" transform="rotate(288 200 200)"/>
+  <!-- central pentagonal plate -->
+  <polygon points="200,178 220.9,193.2 212.9,217.8 187.1,217.8 179.1,193.2" fill="#0b1d3a" stroke="#dff3ff" stroke-width="3.5" stroke-linejoin="round"/>
+  <polygon points="200,188 211.4,196.3 207.1,209.7 192.9,209.7 188.6,196.3" fill="#dff3ff"/>
+</svg>

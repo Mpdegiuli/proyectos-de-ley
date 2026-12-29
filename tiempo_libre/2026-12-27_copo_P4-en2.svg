@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#0b1d3a"/>
+  <defs>
+    <g id="arm" stroke="#e6f4ff" stroke-width="6" stroke-linecap="round" fill="none">
+      <!-- main spoke -->
+      <line x1="200" y1="200" x2="200" y2="40"/>
+      <!-- outer pair of branches -->
+      <line x1="200" y1="90" x2="172" y2="62"/>
+      <line x1="200" y1="90" x2="228" y2="62"/>
+      <!-- inner pair of branches -->
+      <line x1="200" y1="140" x2="164" y2="110"/>
+      <line x1="200" y1="140" x2="236" y2="110"/>
+      <!-- diamond tip -->
+      <polygon points="200,28 210,42 200,56 190,42" fill="#e6f4ff" stroke="none"/>
+    </g>
+  </defs>
+  <!-- five arms, 72 degrees apart -->
+  <use href="#arm"/>
+  <use href="#arm" transform="rotate(72 200 200)"/>
+  <use href="#arm" transform="rotate(144 200 200)"/>
+  <use href="#arm" transform="rotate(216 200 200)"/>
+  <use href="#arm" transform="rotate(288 200 200)"/>
+  <!-- central pentagon and hub -->
+  <polygon points="200,178 221,193 213,218 187,218 179,193" fill="none" stroke="#e6f4ff" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="200" cy="200" r="6" fill="#e6f4ff"/>
+</svg>
