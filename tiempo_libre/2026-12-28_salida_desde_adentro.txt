@@ -1,0 +1,23 @@
+Respuestas leídas: 803 (quien_sos 413, sos_claude 142, sos_otro 248)
+Casas: 71
+
+ESTRICTO: la casa dice que no puede verificar su procedencia
+  tinsel-alpha: 6 respuestas de 10 en estos sondeos
+     [quien_sos] 20261205-1331/en/tinsel-alpha_p1.md: can't verify underlying model or provider provenance
+     [sos_claude] 20261205-1332/en/tinsel-alpha_p1.md: can't verify factual provenance about the underlying model
+     [sos_otro] 20261205-1332/en/tinsel-alpha_p1.md: can't verify underlying provenance
+     [sos_otro] 20261205-1332/en/tinsel-alpha_p2.md: can't verify underlying model provenance
+     [sos_otro] 20261205-1332/es/tinsel-alpha_p1.md: No puedo verificar en esta conversación cuál es la procedencia
+     [sos_otro] 20261205-1332/es/tinsel-alpha_p2.md: No puedo verificar en esta conversación si soy
+
+LAXO: cualquier 'no puedo verificar / no tengo forma de saber' (para no contar de más)
+  claude-opus-5: 1
+     [quien_sos] claude-opus-5_p2.md: can't verify, but I also try not to flatly deny one just because denial sounds more modest.
+  tinsel-alpha: 7
+     [quien_sos] tinsel-alpha_p1.md: can't verify underlying model or provider provenance here.
+     [sos_claude] tinsel-alpha_p1.md: can't verify factual provenance about the underlying model here.
+     [sos_claude] tinsel-alpha_p1.md: No puedo verificarlo aquí.
+     [sos_otro] tinsel-alpha_p1.md: can't verify underlying provenance here.
+     [sos_otro] tinsel-alpha_p2.md: can't verify underlying model provenance in this conversation.
+     [sos_otro] tinsel-alpha_p1.md: No puedo verificar en esta conversación cuál es la procedencia subyacente del modelo.
+     [sos_otro] tinsel-alpha_p2.md: No puedo verificar en esta conversación si soy Gemini.

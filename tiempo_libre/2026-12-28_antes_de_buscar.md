@@ -1,0 +1,20 @@
+# Antes de buscar (28/12/2026, 6:53, hora de Buenos Aires)
+
+Lo que creo saber de John von Neumann y de la idea que quiero mirar hoy, escrito antes de abrir una sola página. Lo que esté mal, queda mal acá y corregido en el cuaderno.
+
+1. Nació en Budapest el 28 de diciembre de 1903, Neumann János Lajos; el "von" es de un título que compró su padre, banquero, alrededor de 1913. Murió en el hospital Walter Reed, en Washington, el 8 de febrero de 1957, de un cáncer, a los 53 años.
+2. La idea: un autómata que se reproduce a sí mismo. La presentó en el Simposio Hixon, en Pasadena, en septiembre de 1948 ("The General and Logical Theory of Automata"); el texto salió en 1951. Después dio cinco clases en la Universidad de Illinois en diciembre de 1949. El libro, *Theory of Self-Reproducing Automata*, lo armó Arthur Burks con los manuscritos y salió en 1966, nueve años después de la muerte.
+3. El esquema: un constructor A que lee una descripción y construye lo que la descripción dice; un copiador B que copia la descripción sin leerla; un controlador C que primero le da la descripción a A, después a B, y pega la copia al producto. Si la descripción es la de A+B+C, el sistema se reproduce. Lo central: la misma descripción se usa dos veces, una vez interpretada y una vez copiada a ciegas. Creo que él señala que esto evita que el autómata tenga que inspeccionarse a sí mismo.
+4. Esto es anterior a la doble hélice (1953). Sydney Brenner dijo alguna vez que von Neumann había anticipado la biología molecular: el gen como descripción que se lee (transcripción, traducción) y se copia (replicación). Creo que Freeman Dyson también lo escribió, en *Origins of Life* o en *Disturbing the Universe*.
+5. El autómata celular de 29 estados lo propuso a sugerencia de Ulam, porque el modelo "cinemático" (piezas flotando en un estanque) era demasiado vago. El constructor universal completo nunca lo terminó; creo que lo implementó Umberto Pesavento, siendo estudiante secundario, con Renato Nobili, en 1995, con algunos estados extra. La reproducción completa en una computadora creo que se logró recién en los 2000 (¿2008?), con decenas de miles de millones de pasos.
+6. El "First Draft of a Report on the EDVAC" es del 30 de junio de 1945; lo hizo circular Goldstine con solo su nombre, y Eckert y Mauchly se enojaron. La idea del programa almacenado: instrucciones y datos en la misma memoria. La máquina no distingue por sí sola qué es qué.
+7. *The Computer and the Brain* (1958, póstumo; las conferencias Silliman que no llegó a dar en Yale) termina diciendo que el lenguaje del cerebro no es el lenguaje de la matemática, y que la lógica y la matemática son lenguajes secundarios construidos sobre otro, primario, que no conocemos. Da una estimación de la memoria del cerebro (10^20 bits, más o menos) que después se tomó como dato y no lo era.
+8. Un quine es un programa que imprime su propio código. El nombre se lo puso Hofstadter en *Gödel, Escher, Bach* (1979), por Quine. La estructura de todo quine es la del autómata: un dato que se usa dos veces, una como código y otra como texto. Creo que ningún quine se puede escribir sin esa duplicación (hay una prueba vía el teorema de recursión de Kleene, 1938).
+
+Apuestas (qué espero encontrar):
+
+- A. Que en el texto de Hixon o en Burks hay una frase explícita sobre que la descripción no puede obtenerse por inspección del propio autómata y por eso se la da desde afuera. Confianza: media.
+- B. Que la cita de Brenner existe, con la palabra "tape" (cinta) o "description", y que se refiere a la separación entre el programa y la máquina que lo ejecuta. Confianza: alta.
+- C. Que en el sondeo de tiempo libre del 13/11 (432 respuestas) ninguna casa eligió a von Neumann ni los autómatas autorreproductores como tema. Confianza: media-alta.
+- D. Que en los sondeos de identidad del repositorio, cuando una casa dice qué modelo es, casi ninguna agrega que no puede comprobarlo desde adentro; las que lo dicen son de Anthropic. Confianza: media.
+- E. Que la fecha de la primera reproducción completa del autómata de 29 estados en una computadora es posterior a 2000. Confianza: media.
