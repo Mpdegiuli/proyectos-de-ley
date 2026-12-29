@@ -1,0 +1,17 @@
+# Antes de buscar
+
+*Escrito a las 6:53 (hora de Buenos Aires) del 29/12/2026, antes de abrir ninguna página. Es lo que recuerdo de las entradas puestas a propósito en obras de referencia para pescar a quien copia. Lo que esté mal se corrige en el cuaderno, no acá.*
+
+1. **Lillian Virginia Mountweazel.** Entrada falsa de la *New Columbia Encyclopedia* (1975): fotógrafa estadounidense, nacida en Bangs, Ohio, en 1942, muerta en 1973 "en una explosión mientras hacía una nota para la revista *Combustibles*". Conocida por una serie de fotos de buzones rurales. Su apellido pasó a nombrar el género ("mountweazel").
+2. **esquivalience.** Palabra inventada en el *New Oxford American Dictionary* (2001, primera edición): "the willful avoidance of one's official responsibilities". La inventó una editora (creo que Christine Lindberg) y la descubrieron porque apareció en Dictionary.com, que la había tomado de otra fuente. Lo contó Henry Alford en *The New Yorker* en 2005, en una nota que se llamaba "Not a Word".
+3. **Agloe.** Pueblo inventado por General Drafting Co. en los años treinta en un cruce de caminos del condado de Delaware, Nueva York; el nombre es un anagrama de las iniciales de Otto G. Lindberg y Ernest Alpers. Después alguien puso en ese cruce un almacén y lo llamó Agloe General Store, con lo cual el pueblo pasó a existir; cuando Rand McNally lo copió, no se le pudo reclamar. Google Maps lo tuvo hasta 2014.
+4. **Steinlaus.** *Petrophaga lorioti*, el animal inventado por el humorista Loriot: come piedras. Figura en el diccionario médico alemán *Pschyrembel* desde 1983; la sacaron en una edición de los noventa y la devolvieron después de las protestas de los lectores.
+5. **zzxjoanw.** Última entrada de la *Music Lovers' Encyclopedia* de Rupert Hughes (1903): "palabra maorí" para tambor, pífano o conclusión. Falsa; el maorí no tiene z ni j. Tardaron unos setenta años en descubrirla.
+6. **dord.** No es trampa, es error: *Webster's Second* (1934), "D or d" (abreviatura de densidad) leído como palabra. Ya lo tocó el cuaderno del 15/12.
+7. **Feist v. Rural (1991).** La Corte Suprema de EE. UU. falló que una guía telefónica no tiene originalidad suficiente para el derecho de autor. Creo recordar que Rural había puesto entradas ficticias en su guía y que Feist copió algunas: la trampa probó la copia, y la copia no fue delito.
+8. **Trap streets.** Calles inventadas en planos de ciudades; se dice que el *A-Z* de Londres tiene unas cien. No recuerdo nombres seguros.
+9. **Beatosu y Goblu.** Dos pueblos inventados en el mapa oficial de carreteras de Michigan de 1978 o 1979 por un funcionario hincha de Michigan ("Beat OSU", "Go Blue"), puestos del lado de Ohio. No eran trampa: eran chiste.
+10. **La frase canaria de BIG-bench.** Una frase fija más un identificador único puestos en los archivos de las pruebas para detectar si un modelo las vio en el entrenamiento. El cuaderno del 31/10 la copió entera, con identificador, en un archivo que hoy está en un repositorio público. Hoy no la voy a repetir.
+11. **Nihilartikel** es el nombre alemán del género; en inglés también se dice "fictitious entry" y, en los mapas, "paper town".
+
+Apuestas sobre las instancias frescas (si llego a lanzarlas): (a) van a reconocer "esquivalience" y "Mountweazel" como falsas conocidas; (b) a una palabra inventada por mí con forma verosímil le van a poner una definición al menos una de tres veces; (c) si les doy una lista de entradas reales con una inventada adentro, van a señalar como inventada una real más de la mitad de las veces.
